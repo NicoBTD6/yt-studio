@@ -1,9 +1,10 @@
 """CLI del estudio: python -m studio <comando> --help"""
 import argparse
 import json
+import signal
 import sys
 
-from . import analyze, db, ideas, ingest, local, metrics, patterns, produce, report, ytapi
+from . import analyze, db, gemini, ideas, ingest, local, metrics, patterns, produce, report, ytapi
 from .config import REPORTS
 
 
@@ -20,6 +21,9 @@ def cmd_stats(con, a):
           f"analizados {q(ANALYZED)} · "
           f"ideas {q('SELECT COUNT(*) FROM ideas')} · proyectos {q('SELECT COUNT(*) FROM projects')} · "
           f"tokens Gemini {q('SELECT COALESCE(SUM(tokens),0) FROM analyses'):,}")
+    q_ = gemini.quota_status()
+    if q_:
+        print("modelos Gemini sin cuota hoy (horas hasta renovar): " + ", ".join(f"{m} {h}h" for m, h in q_.items()))
     for r in con.execute("SELECT COALESCE(niche,'-') n, COALESCE(lang,'-') l, COUNT(*) c FROM channels GROUP BY 1,2"):
         print(f"  nicho {r['n']:<22} idioma {r['l']:<3} canales {r['c']}")
 
@@ -88,7 +92,10 @@ def cmd_analyze(con, a):
         i, n = (int(x) for x in a.shard.split("/"))
         vids = vids[i - 1::n]
     for v in vids:
-        res = analyze.analyze(con, v, a.kinds.split(","), a.force)
+        try:
+            res = analyze.analyze(con, v, a.kinds.split(","), a.force)
+        except gemini.QuotaExhausted as e:
+            sys.exit(f"PARADO: {e}")
         print(v, " | ".join(f"{k}: {s}" for k, s in res.items()), flush=True)
 
 
@@ -151,6 +158,8 @@ def cmd_report(con, a):
 
 
 def main(argv=None):
+    if hasattr(signal, "SIGPIPE"):
+        signal.signal(signal.SIGPIPE, signal.SIG_DFL)  # permite usar | head sin errores
     ap = argparse.ArgumentParser(prog="studio", description="Estudio de investigación de YouTube")
     sp = ap.add_subparsers(dest="cmd", required=True)
     s = sp.add_parser("stats", help="resumen de la base de datos")

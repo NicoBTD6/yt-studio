@@ -13,11 +13,47 @@ import time
 
 import requests
 
-from .config import CACHE, GEMINI_BASE, GEMINI_KEY, TEXT_MODELS, VIDEO_MODELS
+from .config import CACHE, GEMINI_BASE, GEMINI_KEY, TEXT_MODELS, VIDEO_MODELS  # noqa: F401
 
 
 class GeminiError(RuntimeError):
     pass
+
+
+class QuotaExhausted(GeminiError):
+    pass
+
+
+QUOTA_FILE = CACHE / "quota_exhausted.json"
+
+
+def _quota():
+    try:
+        return json.loads(QUOTA_FILE.read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def _exhausted(model):
+    return _quota().get(model, 0) > time.time()
+
+
+def _mark_if_daily(model, d):
+    """Si el 429 es de cuota diaria, recuerda el modelo como agotado hasta su retryDelay."""
+    det = d.get("error", {}).get("details", [])
+    daily = any("PerDay" in (v.get("quotaId") or "") for x in det for v in x.get("violations", []))
+    if not daily:
+        return False
+    delay = next((x["retryDelay"] for x in det if "retryDelay" in x), "3600s")
+    q = _quota()
+    q[model] = time.time() + float(str(delay).rstrip("s") or 3600)
+    QUOTA_FILE.write_text(json.dumps(q))
+    return True
+
+
+def quota_status():
+    now = time.time()
+    return {m: round((t - now) / 3600, 1) for m, t in _quota().items() if t > now}
 
 
 def _post(model, body, timeout=600):
@@ -59,7 +95,11 @@ def generate(parts, models=None, as_json=True, media_res="MEDIA_RESOLUTION_LOW",
 
     last = None
     for rnd in range(max_rounds):
-        for model in models:
+        live = [m for m in models if not _exhausted(m)]
+        if not live:
+            raise QuotaExhausted("Cuota diaria agotada en todos los modelos; se renueva a medianoche (hora del Pacífico). "
+                                 "Vuelve a lanzar el mismo comando mañana: lo ya hecho está en caché.")
+        for model in live:
             try:
                 code, d = _post(model, body)
             except requests.RequestException as e:
@@ -80,6 +120,9 @@ def generate(parts, models=None, as_json=True, media_res="MEDIA_RESOLUTION_LOW",
                 return result, model, tokens
             msg = d.get("error", {}).get("message", "")[:200]
             last = f"{model}: HTTP {code} {msg}"
+            if code == 429 and _mark_if_daily(model, d):
+                print(f"  · {model}: cuota diaria agotada, se omite hasta que se renueve", file=sys.stderr)
+                continue
             if code in (400, 403) and "API key" not in msg and "quota" not in msg.lower():
                 raise GeminiError(last)  # error de la petición (p.ej. vídeo privado)
             print(f"  · {last}", file=sys.stderr)

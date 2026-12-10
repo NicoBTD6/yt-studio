@@ -40,8 +40,15 @@ def analyze(con, vid, kinds=("full", "hook", "thumb"), force=False, hook_secs=60
             continue
         try:
             if kind == "full":
-                p = prompts.FULL.format(title=m["title"], dur=m["duration_s"], channel=m["channel"])
-                res, model, tok = gemini.watch(vid, p, fps=_fps(m["duration_s"]))
+                # una sola petición: vídeo + miniatura (ahorra cuota diaria de Gemini)
+                p = prompts.FULL.format(title=m["title"], dur=m["duration_s"], channel=m["channel"]) + prompts.THUMB_ADDON
+                res, model, tok = gemini.generate(
+                    [gemini.yt_part(vid, fps=_fps(m["duration_s"])),
+                     gemini.image_part(f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"), {"text": p}],
+                    models=gemini.VIDEO_MODELS)
+                th = res.pop("miniatura_titulo", None) if isinstance(res, dict) else None
+                if th and (force or not db.get_analysis(con, vid, "thumb")):
+                    db.save_analysis(con, vid, "thumb", model, th, 0)
             elif kind == "hook":
                 secs = min(hook_secs, m["duration_s"] or hook_secs)
                 p = prompts.HOOK.format(secs=secs, title=m["title"])
@@ -56,6 +63,8 @@ def analyze(con, vid, kinds=("full", "hook", "thumb"), force=False, hook_secs=60
                 continue
             db.save_analysis(con, vid, kind, model, res, tok)
             done[kind] = f"{model} {tok} tok"
+        except gemini.QuotaExhausted:
+            raise
         except gemini.GeminiError as e:
             done[kind] = f"ERROR {e}"
             print(f"[{vid}] {kind}: {e}", file=sys.stderr)

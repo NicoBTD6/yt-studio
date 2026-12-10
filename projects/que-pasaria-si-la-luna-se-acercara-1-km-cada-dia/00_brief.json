@@ -1,0 +1,24 @@
+{
+ "titulo": "¿Qué pasaría si la Luna se acercara 1 km cada día?",
+ "idea": {
+  "titulo": "¿Qué pasaría si la Luna se acercara 1 km cada día?",
+  "concepto": "Escalada día a día de los efectos físicos de una Luna que se acerca, en segunda persona, con contador de distancia.",
+  "gancho_inicial": "Esta noche la Luna está un kilómetro más cerca. Mañana, otro. Nadie puede pararlo.",
+  "desarrollo": [
+   "mareas",
+   "eclipses más largos",
+   "terremotos",
+   "límite de Roche"
+  ],
+  "giro_o_final": "La Luna se rompe en anillos",
+  "duracion_min": 12,
+  "propuesta_visual": "3D estilizado, HUD con distancia y día",
+  "serie": "Y si no se detuviera",
+  "potencial": "alto"
+ },
+ "canal": {
+  "canal": "prueba",
+  "idioma": "español neutro",
+  "duracion_min": 12
+ }
+}

@@ -7,6 +7,7 @@ El digest compacto (pocos KB) es lo que leen el Creative Director y Claude.
 """
 import json
 import statistics
+import unicodedata
 from collections import Counter
 
 from . import db, gemini, prompts
@@ -25,8 +26,15 @@ def _stats(vals):
             "max": round(max(vals), 2)}
 
 
+def _norm(v):
+    if not isinstance(v, str):
+        return v
+    v = unicodedata.normalize("NFKD", v.strip().lower()).encode("ascii", "ignore").decode()
+    return v.replace(" ", "_")
+
+
 def _freq(vals, top=8):
-    c = Counter(v for v in vals if v)
+    c = Counter(_norm(v) for v in vals if v and isinstance(v, str))
     n = sum(c.values())
     return [f"{k} {round(100 * v / n)}% ({v})" for k, v in c.most_common(top)] if n else []
 

@@ -107,5 +107,11 @@ Dependencias de Python: solo `requests` (ya presente) y `sqlite3` (incluido). Si
 ## 7. Uso legal y ético
 Solo vídeos públicos. Sin descargas, sin acceso a contenido privado o protegido. El análisis sirve para entender técnicas: las ideas y los guiones deben ser originales (el Creative Director descarta ideas demasiado parecidas a vídeos existentes).
 
-## 8. Tests
+## 8. Notas de uso
+- Si un ID de vídeo empieza por `-`, sepáralo con `--`: `python3 -m studio analyze --kinds full,hook -- -GFNcSZYgtY`.
+- Varios procesos en paralelo: `--shard 1/3`, `--shard 2/3`, `--shard 3/3`.
+- Grupo de control (vídeos normales de los mismos canales, para no confundir correlación con causalidad): `analyze --controls 12`.
+- `python3 -m studio stats` muestra qué modelos de Gemini han agotado la cuota de hoy.
+
+## 9. Tests
 `python3 -m pytest -q tests`

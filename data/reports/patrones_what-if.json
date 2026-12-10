@@ -4,540 +4,785 @@
  "observado": {
   "todos": {
    "grupo": "todos los analizados",
-   "n_videos": 12,
+   "n_videos": 65,
    "metricas": {
     "vistas": {
-     "n": 12,
-     "mediana": 2000000.0,
-     "min": 286000,
+     "n": 65,
+     "mediana": 756000,
+     "min": 51000,
      "max": 6800000
     },
     "outlier": {
-     "n": 12,
-     "mediana": 39.38,
-     "min": 19.23,
+     "n": 65,
+     "mediana": 6.54,
+     "min": 0.93,
      "max": 210.53
     },
     "duracion_min": {
-     "n": 12,
-     "mediana": 9.48,
-     "min": 7.22,
+     "n": 65,
+     "mediana": 10.1,
+     "min": 5.1,
      "max": 25.6
     },
     "engagement": null
    },
    "formato": [
-    "pov_segunda_persona 42% (5)",
-    "historia_personaje 25% (3)",
-    "narrador_explicativo 17% (2)",
-    "documental 8% (1)",
-    "comparacion_escala 8% (1)"
+    "historia_personaje 51% (33)",
+    "pov_segunda_persona 34% (22)",
+    "narrador_explicativo 8% (5)",
+    "comparacion_escala 5% (3)",
+    "documental 3% (2)"
    ],
    "gancho_tipo": [
-    "pregunta_hipotetica 50% (6)",
-    "in_media_res 17% (2)",
-    "amenaza_o_peligro 17% (2)",
-    "cifra_extrema 8% (1)",
-    "afirmacion_impactante 8% (1)"
+    "pregunta_hipotetica 41% (26)",
+    "in_media_res 34% (22)",
+    "afirmacion_impactante 8% (5)",
+    "amenaza_o_peligro 6% (4)",
+    "misterio 5% (3)",
+    "cifra_extrema 3% (2)",
+    "contraste 2% (1)",
+    "presentacion 2% (1)"
    ],
    "gancho_duracion_s": {
-    "n": 12,
-    "mediana": 10.0,
-    "min": 4,
+    "n": 65,
+    "mediana": 10,
+    "min": 1,
     "max": 35
    },
    "final_tipo": [
-    "conclusion_reflexiva 67% (8)",
-    "giro 8% (1)",
-    "loop 8% (1)",
-    "cliffhanger_parte2 8% (1)",
-    "cta_siguiente_video 8% (1)"
+    "conclusion_reflexiva 52% (34)",
+    "cliffhanger_parte2 15% (10)",
+    "loop 11% (7)",
+    "cta_siguiente_video 11% (7)",
+    "abierto 8% (5)",
+    "giro 3% (2)"
    ],
    "tecnicas_retencion": [
-    "escalada_de_apuestas 23% (11)",
-    "contador_creciente 19% (9)",
-    "revelacion_gradual 17% (8)",
-    "interrupcion_de_patron 15% (7)",
-    "cliffhanger 9% (4)",
-    "cuenta_atras 6% (3)",
-    "anticipacion 4% (2)",
-    "misterio 2% (1)",
-    "humor 2% (1)",
-    "bucle_abierto 2% (1)"
+    "escalada_de_apuestas 22% (51)",
+    "contador_creciente 15% (35)",
+    "revelacion_gradual 14% (33)",
+    "cliffhanger 9% (21)",
+    "bucle_abierto 8% (19)",
+    "pregunta_al_espectador 8% (18)",
+    "interrupcion_de_patron 8% (18)",
+    "cuenta_atras 8% (18)",
+    "anticipacion 3% (7)",
+    "humor 2% (5)",
+    "misterio 1% (2)",
+    "recap 1% (2)"
    ],
    "voz_tipo": [
-    "humana 58% (7)",
-    "sin_voz 25% (3)",
-    "mixta 8% (1)",
-    "ia_tts 8% (1)"
+    "humana 63% (41)",
+    "ia_tts 31% (20)",
+    "sin_voz 5% (3)",
+    "mixta 2% (1)"
    ],
    "voz_genero": [
-    "masculina 75% (9)",
-    "no_aplica 25% (3)"
+    "masculina 94% (61)",
+    "no_aplica 5% (3)",
+    "femenina 2% (1)"
    ],
    "voz_velocidad": [
-    "media 58% (7)",
-    "no_aplica 25% (3)",
-    "lenta 17% (2)"
+    "media 86% (56)",
+    "lenta 8% (5)",
+    "no_aplica 5% (3)",
+    "variable 2% (1)"
    ],
    "ppm": {
-    "n": 11,
-    "mediana": 115,
+    "n": 64,
+    "mediana": 140.0,
     "min": 15,
-    "max": 145
+    "max": 155
    },
    "animacion": [
-    "3d_low_poly 50% (6)",
-    "2d_vectorial 25% (3)",
-    "2d_ilustrada 8% (1)",
-    "3d_toon 8% (1)",
-    "motion_graphics 8% (1)"
+    "2d_vectorial 42% (27)",
+    "3d_low_poly 31% (20)",
+    "2d_ilustrada 12% (8)",
+    "3d_toon 9% (6)",
+    "motion_graphics 3% (2)",
+    "3d_realista 2% (1)",
+    "imagenes_ia 2% (1)"
    ],
    "ritmo": [
-    "variable 58% (7)",
-    "medio 33% (4)",
-    "rapido 8% (1)"
+    "medio 48% (31)",
+    "variable 26% (17)",
+    "rapido 22% (14)",
+    "lento 5% (3)"
    ],
    "plano_medio_s_estimado": {
-    "n": 12,
-    "mediana": 5.25,
+    "n": 65,
+    "mediana": 4,
     "min": 2.5,
-    "max": 541
+    "max": 600
    },
    "cambios_visuales_min": {
-    "n": 12,
-    "mediana": 14.5,
-    "min": 6,
+    "n": 64,
+    "mediana": 15.0,
+    "min": 1,
     "max": 26
    },
    "plano_medio_gancho_s_medido": {
-    "n": 11,
-    "mediana": 5.45,
-    "min": 1.36,
+    "n": 65,
+    "mediana": 3.33,
+    "min": 1.0,
     "max": 60.0
    },
    "titulo_tipo": [
-    "pregunta_what_if 100% (9)"
+    "pregunta_what_if 82% (53)",
+    "afirmacion 11% (7)",
+    "pregunta_otra 5% (3)",
+    "misterio 2% (1)",
+    "numero_o_cifra 2% (1)"
    ],
    "titulo_palabras": {
-    "n": 9,
+    "n": 65,
     "mediana": 9,
-    "min": 6,
-    "max": 12
+    "min": 5,
+    "max": 15
    },
    "miniatura_palabras": {
-    "n": 9,
-    "mediana": 4,
-    "min": 1,
-    "max": 12
+    "n": 65,
+    "mediana": 3,
+    "min": 0,
+    "max": 14
    },
    "miniatura_estilo": [
-    "ilustracion_dedicada 67% (6)",
-    "captura_del_video 33% (3)"
+    "ilustracion_dedicada 85% (55)",
+    "captura_del_video 15% (10)"
    ],
    "ejemplos": [
     "What If You Were Born With Infinite IQ? (What If Effect, 2,000,000 vistas, x210.53)",
+    "If all humans died, how long until Earth erased every trace of us? (What if | Science Questions, 837,000 vistas, x143.08)",
+    "A Black Hole Smaller Than an Atom Appears Over a City (Minute by Minute) (What If Calculated, 134,000 vistas, x134.0)",
+    "What if you shrank and couldn't stop? (What If Animations, 889,000 vistas, x80.82)",
     "What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 796,000 vistas, x79.6)",
-    "What If You Sped Up and Couldn’t Stop? (Minute Zero, 2,500,000 vistas, x56.18)",
-    "What If You Could See How Much Everyone Loves You? (Primer Nivel, 3,100,000 vistas, x53.91)",
-    "What If Time Sped Up and Couldn't Stop? (Minute Zero, 2,100,000 vistas, x47.19)",
-    "What If Earth Spun Faster and Couldn’t Stop? (What If Sim, 2,000,000 vistas, x44.94)"
+    "What If You Sped Up and Couldn’t Stop? (Minute Zero, 2,500,000 vistas, x56.18)"
    ]
   },
   "outliers_x2": {
    "grupo": "outlier >= 2x la mediana del canal",
-   "n_videos": 12,
+   "n_videos": 53,
    "metricas": {
     "vistas": {
-     "n": 12,
-     "mediana": 2000000.0,
-     "min": 286000,
+     "n": 53,
+     "mediana": 885000,
+     "min": 73000,
      "max": 6800000
     },
     "outlier": {
-     "n": 12,
-     "mediana": 39.38,
-     "min": 19.23,
+     "n": 53,
+     "mediana": 8.11,
+     "min": 2.95,
      "max": 210.53
     },
     "duracion_min": {
-     "n": 12,
-     "mediana": 9.48,
-     "min": 7.22,
+     "n": 53,
+     "mediana": 10.12,
+     "min": 5.1,
      "max": 25.6
     },
     "engagement": null
    },
    "formato": [
-    "pov_segunda_persona 42% (5)",
-    "historia_personaje 25% (3)",
-    "narrador_explicativo 17% (2)",
-    "documental 8% (1)",
-    "comparacion_escala 8% (1)"
+    "historia_personaje 47% (25)",
+    "pov_segunda_persona 38% (20)",
+    "narrador_explicativo 8% (4)",
+    "comparacion_escala 6% (3)",
+    "documental 2% (1)"
    ],
    "gancho_tipo": [
-    "pregunta_hipotetica 50% (6)",
-    "in_media_res 17% (2)",
-    "amenaza_o_peligro 17% (2)",
-    "cifra_extrema 8% (1)",
-    "afirmacion_impactante 8% (1)"
+    "pregunta_hipotetica 43% (23)",
+    "in_media_res 28% (15)",
+    "afirmacion_impactante 9% (5)",
+    "amenaza_o_peligro 8% (4)",
+    "cifra_extrema 4% (2)",
+    "misterio 4% (2)",
+    "contraste 2% (1)",
+    "presentacion 2% (1)"
    ],
    "gancho_duracion_s": {
-    "n": 12,
-    "mediana": 10.0,
-    "min": 4,
+    "n": 53,
+    "mediana": 10,
+    "min": 1,
     "max": 35
    },
    "final_tipo": [
-    "conclusion_reflexiva 67% (8)",
-    "giro 8% (1)",
-    "loop 8% (1)",
-    "cliffhanger_parte2 8% (1)",
-    "cta_siguiente_video 8% (1)"
+    "conclusion_reflexiva 55% (29)",
+    "cliffhanger_parte2 13% (7)",
+    "loop 11% (6)",
+    "cta_siguiente_video 9% (5)",
+    "abierto 8% (4)",
+    "giro 4% (2)"
    ],
    "tecnicas_retencion": [
-    "escalada_de_apuestas 23% (11)",
-    "contador_creciente 19% (9)",
-    "revelacion_gradual 17% (8)",
-    "interrupcion_de_patron 15% (7)",
-    "cliffhanger 9% (4)",
-    "cuenta_atras 6% (3)",
-    "anticipacion 4% (2)",
-    "misterio 2% (1)",
-    "humor 2% (1)",
-    "bucle_abierto 2% (1)"
+    "escalada_de_apuestas 23% (43)",
+    "revelacion_gradual 15% (29)",
+    "contador_creciente 14% (27)",
+    "cliffhanger 9% (18)",
+    "cuenta_atras 9% (17)",
+    "interrupcion_de_patron 8% (15)",
+    "pregunta_al_espectador 7% (14)",
+    "bucle_abierto 7% (14)",
+    "anticipacion 4% (7)",
+    "humor 2% (3)",
+    "misterio 1% (2)",
+    "recap 1% (2)"
    ],
    "voz_tipo": [
-    "humana 58% (7)",
-    "sin_voz 25% (3)",
-    "mixta 8% (1)",
-    "ia_tts 8% (1)"
+    "humana 60% (32)",
+    "ia_tts 32% (17)",
+    "sin_voz 6% (3)",
+    "mixta 2% (1)"
    ],
    "voz_genero": [
-    "masculina 75% (9)",
-    "no_aplica 25% (3)"
+    "masculina 92% (49)",
+    "no_aplica 6% (3)",
+    "femenina 2% (1)"
    ],
    "voz_velocidad": [
-    "media 58% (7)",
-    "no_aplica 25% (3)",
-    "lenta 17% (2)"
+    "media 85% (45)",
+    "lenta 8% (4)",
+    "no_aplica 6% (3)",
+    "variable 2% (1)"
    ],
    "ppm": {
-    "n": 11,
-    "mediana": 115,
+    "n": 52,
+    "mediana": 140.0,
     "min": 15,
-    "max": 145
+    "max": 155
    },
    "animacion": [
-    "3d_low_poly 50% (6)",
-    "2d_vectorial 25% (3)",
-    "2d_ilustrada 8% (1)",
-    "3d_toon 8% (1)",
-    "motion_graphics 8% (1)"
+    "2d_vectorial 40% (21)",
+    "3d_low_poly 32% (17)",
+    "2d_ilustrada 13% (7)",
+    "3d_toon 8% (4)",
+    "motion_graphics 4% (2)",
+    "3d_realista 2% (1)",
+    "imagenes_ia 2% (1)"
    ],
    "ritmo": [
-    "variable 58% (7)",
-    "medio 33% (4)",
-    "rapido 8% (1)"
+    "medio 47% (25)",
+    "variable 30% (16)",
+    "rapido 19% (10)",
+    "lento 4% (2)"
    ],
    "plano_medio_s_estimado": {
-    "n": 12,
-    "mediana": 5.25,
+    "n": 53,
+    "mediana": 4,
     "min": 2.5,
-    "max": 541
+    "max": 600
    },
    "cambios_visuales_min": {
-    "n": 12,
-    "mediana": 14.5,
-    "min": 6,
+    "n": 53,
+    "mediana": 15,
+    "min": 1,
     "max": 26
    },
    "plano_medio_gancho_s_medido": {
-    "n": 11,
-    "mediana": 5.45,
-    "min": 1.36,
+    "n": 53,
+    "mediana": 3.75,
+    "min": 1.0,
     "max": 60.0
    },
    "titulo_tipo": [
-    "pregunta_what_if 100% (9)"
+    "pregunta_what_if 83% (44)",
+    "afirmacion 9% (5)",
+    "pregunta_otra 4% (2)",
+    "misterio 2% (1)",
+    "numero_o_cifra 2% (1)"
    ],
    "titulo_palabras": {
-    "n": 9,
+    "n": 53,
     "mediana": 9,
     "min": 6,
-    "max": 12
+    "max": 15
    },
    "miniatura_palabras": {
-    "n": 9,
-    "mediana": 4,
-    "min": 1,
-    "max": 12
+    "n": 53,
+    "mediana": 3,
+    "min": 0,
+    "max": 14
    },
    "miniatura_estilo": [
-    "ilustracion_dedicada 67% (6)",
-    "captura_del_video 33% (3)"
+    "ilustracion_dedicada 85% (45)",
+    "captura_del_video 15% (8)"
    ],
    "ejemplos": [
     "What If You Were Born With Infinite IQ? (What If Effect, 2,000,000 vistas, x210.53)",
+    "If all humans died, how long until Earth erased every trace of us? (What if | Science Questions, 837,000 vistas, x143.08)",
+    "A Black Hole Smaller Than an Atom Appears Over a City (Minute by Minute) (What If Calculated, 134,000 vistas, x134.0)",
+    "What if you shrank and couldn't stop? (What If Animations, 889,000 vistas, x80.82)",
     "What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 796,000 vistas, x79.6)",
-    "What If You Sped Up and Couldn’t Stop? (Minute Zero, 2,500,000 vistas, x56.18)",
-    "What If You Could See How Much Everyone Loves You? (Primer Nivel, 3,100,000 vistas, x53.91)",
-    "What If Time Sped Up and Couldn't Stop? (Minute Zero, 2,100,000 vistas, x47.19)",
-    "What If Earth Spun Faster and Couldn’t Stop? (What If Sim, 2,000,000 vistas, x44.94)"
+    "What If You Sped Up and Couldn’t Stop? (Minute Zero, 2,500,000 vistas, x56.18)"
    ]
   },
   "resto": {
    "grupo": "outlier < 2x",
-   "n_videos": 0
+   "n_videos": 12,
+   "metricas": {
+    "vistas": {
+     "n": 12,
+     "mediana": 176000.0,
+     "min": 51000,
+     "max": 916000
+    },
+    "outlier": {
+     "n": 12,
+     "mediana": 1.0,
+     "min": 0.93,
+     "max": 1.15
+    },
+    "duracion_min": {
+     "n": 12,
+     "mediana": 9.85,
+     "min": 7.32,
+     "max": 23.53
+    },
+    "engagement": null
+   },
+   "formato": [
+    "historia_personaje 67% (8)",
+    "pov_segunda_persona 17% (2)",
+    "documental 8% (1)",
+    "narrador_explicativo 8% (1)"
+   ],
+   "gancho_tipo": [
+    "in_media_res 64% (7)",
+    "pregunta_hipotetica 27% (3)",
+    "misterio 9% (1)"
+   ],
+   "gancho_duracion_s": {
+    "n": 12,
+    "mediana": 11.0,
+    "min": 5,
+    "max": 35
+   },
+   "final_tipo": [
+    "conclusion_reflexiva 42% (5)",
+    "cliffhanger_parte2 25% (3)",
+    "cta_siguiente_video 17% (2)",
+    "loop 8% (1)",
+    "abierto 8% (1)"
+   ],
+   "tecnicas_retencion": [
+    "contador_creciente 21% (8)",
+    "escalada_de_apuestas 21% (8)",
+    "bucle_abierto 13% (5)",
+    "pregunta_al_espectador 11% (4)",
+    "revelacion_gradual 11% (4)",
+    "cliffhanger 8% (3)",
+    "interrupcion_de_patron 8% (3)",
+    "humor 5% (2)",
+    "cuenta_atras 3% (1)"
+   ],
+   "voz_tipo": [
+    "humana 75% (9)",
+    "ia_tts 25% (3)"
+   ],
+   "voz_genero": [
+    "masculina 100% (12)"
+   ],
+   "voz_velocidad": [
+    "media 92% (11)",
+    "lenta 8% (1)"
+   ],
+   "ppm": {
+    "n": 12,
+    "mediana": 150.0,
+    "min": 110,
+    "max": 150
+   },
+   "animacion": [
+    "2d_vectorial 50% (6)",
+    "3d_low_poly 25% (3)",
+    "3d_toon 17% (2)",
+    "2d_ilustrada 8% (1)"
+   ],
+   "ritmo": [
+    "medio 50% (6)",
+    "rapido 33% (4)",
+    "lento 8% (1)",
+    "variable 8% (1)"
+   ],
+   "plano_medio_s_estimado": {
+    "n": 12,
+    "mediana": 3.5,
+    "min": 3,
+    "max": 540
+   },
+   "cambios_visuales_min": {
+    "n": 11,
+    "mediana": 17,
+    "min": 2,
+    "max": 20
+   },
+   "plano_medio_gancho_s_medido": {
+    "n": 12,
+    "mediana": 3.0,
+    "min": 1.33,
+    "max": 20.0
+   },
+   "titulo_tipo": [
+    "pregunta_what_if 75% (9)",
+    "afirmacion 17% (2)",
+    "pregunta_otra 8% (1)"
+   ],
+   "titulo_palabras": {
+    "n": 12,
+    "mediana": 8.0,
+    "min": 5,
+    "max": 11
+   },
+   "miniatura_palabras": {
+    "n": 12,
+    "mediana": 2.0,
+    "min": 0,
+    "max": 11
+   },
+   "miniatura_estilo": [
+    "ilustracion_dedicada 83% (10)",
+    "captura_del_video 17% (2)"
+   ],
+   "ejemplos": [
+    "What If Gravity Got Weaker and Couldn't Stop? (Minute Zero, 51,000 vistas, x1.15)",
+    "What If You Lived Rayo's Number Years? (Alternate You, 119,000 vistas, x1.06)",
+    "What If Saitama Trained You? (Miko, 243,000 vistas, x1.04)",
+    "What IF You Could Control Gravity? (IFOLOGY, 285,000 vistas, x1.02)",
+    "Part 2: 1,000,000 Years Later, the Island Dogs Went Back to the Sea (Simulation exe, 67,000 vistas, x1.0)",
+    "What If You Grew 1 Inch Every Time You Said Sorry? (IFNation, 916,000 vistas, x1.0)"
+   ]
   },
   "es": {
    "grupo": "canales en español",
-   "n_videos": 2,
+   "n_videos": 25,
    "metricas": {
     "vistas": {
-     "n": 2,
-     "mediana": 1693000.0,
-     "min": 286000,
+     "n": 25,
+     "mediana": 577000,
+     "min": 132000,
      "max": 3100000
     },
     "outlier": {
-     "n": 2,
-     "mediana": 39.95,
-     "min": 26.0,
+     "n": 25,
+     "mediana": 4.42,
+     "min": 0.93,
      "max": 53.91
     },
     "duracion_min": {
-     "n": 2,
-     "mediana": 18.59,
-     "min": 11.58,
+     "n": 25,
+     "mediana": 13.23,
+     "min": 5.1,
      "max": 25.6
     },
     "engagement": null
    },
    "formato": [
-    "historia_personaje 50% (1)",
-    "documental 50% (1)"
+    "historia_personaje 60% (15)",
+    "pov_segunda_persona 28% (7)",
+    "narrador_explicativo 8% (2)",
+    "documental 4% (1)"
    ],
    "gancho_tipo": [
-    "cifra_extrema 50% (1)",
-    "afirmacion_impactante 50% (1)"
+    "in_media_res 44% (11)",
+    "pregunta_hipotetica 20% (5)",
+    "afirmacion_impactante 16% (4)",
+    "cifra_extrema 4% (1)",
+    "amenaza_o_peligro 4% (1)",
+    "contraste 4% (1)",
+    "misterio 4% (1)",
+    "presentacion 4% (1)"
    ],
    "gancho_duracion_s": {
-    "n": 2,
-    "mediana": 15.0,
-    "min": 14,
-    "max": 16
+    "n": 25,
+    "mediana": 10,
+    "min": 1,
+    "max": 24
    },
    "final_tipo": [
-    "conclusion_reflexiva 100% (2)"
+    "conclusion_reflexiva 64% (16)",
+    "abierto 12% (3)",
+    "cliffhanger_parte2 12% (3)",
+    "cta_siguiente_video 12% (3)"
    ],
    "tecnicas_retencion": [
-    "escalada_de_apuestas 20% (2)",
-    "cuenta_atras 20% (2)",
-    "misterio 10% (1)",
-    "humor 10% (1)",
-    "revelacion_gradual 10% (1)",
-    "anticipacion 10% (1)",
-    "interrupcion_de_patron 10% (1)",
-    "cliffhanger 10% (1)"
+    "escalada_de_apuestas 20% (19)",
+    "revelacion_gradual 14% (13)",
+    "pregunta_al_espectador 13% (12)",
+    "bucle_abierto 12% (11)",
+    "cliffhanger 9% (9)",
+    "interrupcion_de_patron 8% (8)",
+    "cuenta_atras 8% (8)",
+    "contador_creciente 7% (7)",
+    "humor 3% (3)",
+    "anticipacion 3% (3)",
+    "misterio 1% (1)",
+    "recap 1% (1)"
    ],
    "voz_tipo": [
-    "humana 50% (1)",
-    "ia_tts 50% (1)"
+    "humana 68% (17)",
+    "ia_tts 32% (8)"
    ],
    "voz_genero": [
-    "masculina 100% (2)"
+    "masculina 100% (25)"
    ],
    "voz_velocidad": [
-    "media 100% (2)"
+    "media 96% (24)",
+    "variable 4% (1)"
    ],
    "ppm": {
-    "n": 2,
-    "mediana": 131.5,
+    "n": 25,
+    "mediana": 140,
     "min": 125,
-    "max": 138
+    "max": 155
    },
    "animacion": [
-    "2d_ilustrada 50% (1)",
-    "motion_graphics 50% (1)"
+    "2d_vectorial 44% (11)",
+    "2d_ilustrada 20% (5)",
+    "3d_toon 12% (3)",
+    "3d_low_poly 12% (3)",
+    "motion_graphics 8% (2)",
+    "imagenes_ia 4% (1)"
    ],
    "ritmo": [
-    "medio 100% (2)"
+    "medio 72% (18)",
+    "rapido 16% (4)",
+    "variable 8% (2)",
+    "lento 4% (1)"
    ],
    "plano_medio_s_estimado": {
-    "n": 2,
-    "mediana": 4.0,
-    "min": 3.5,
-    "max": 4.5
+    "n": 25,
+    "mediana": 4,
+    "min": 3,
+    "max": 5
    },
    "cambios_visuales_min": {
-    "n": 2,
-    "mediana": 16.0,
-    "min": 14,
-    "max": 18
+    "n": 25,
+    "mediana": 15,
+    "min": 12,
+    "max": 20
    },
    "plano_medio_gancho_s_medido": {
-    "n": 1,
-    "mediana": 4.29,
-    "min": 4.29,
-    "max": 4.29
+    "n": 25,
+    "mediana": 3.53,
+    "min": 1.15,
+    "max": 10.0
    },
    "titulo_tipo": [
-    "pregunta_what_if 100% (1)"
+    "pregunta_what_if 64% (16)",
+    "afirmacion 20% (5)",
+    "pregunta_otra 8% (2)",
+    "misterio 4% (1)",
+    "numero_o_cifra 4% (1)"
    ],
    "titulo_palabras": {
-    "n": 1,
-    "mediana": 9,
-    "min": 9,
-    "max": 9
+    "n": 25,
+    "mediana": 10,
+    "min": 6,
+    "max": 15
    },
    "miniatura_palabras": {
-    "n": 1,
-    "mediana": 2,
-    "min": 2,
-    "max": 2
+    "n": 25,
+    "mediana": 3,
+    "min": 0,
+    "max": 6
    },
    "miniatura_estilo": [
-    "ilustracion_dedicada 100% (1)"
+    "ilustracion_dedicada 100% (25)"
    ],
    "ejemplos": [
     "What If You Could See How Much Everyone Loves You? (Primer Nivel, 3,100,000 vistas, x53.91)",
-    "Los primeros 365 días de una toma de control por la IA (Escenario Oscuro, 286,000 vistas, x26.0)"
+    "En la punta de tu dedo hay un mundo donde la física se rompe (Simetría Rota, 577,000 vistas, x41.21)",
+    "Los primeros 365 días de una toma de control por la IA (Escenario Oscuro, 286,000 vistas, x26.0)",
+    "Sobrevivir a un Apocalipsis Zombi: Los Primeros 7 Días del Colapso (Don Zombi, 1,700,000 vistas, x9.19)",
+    "Memoricé una cárcel ENTERA en 11 segundos (IQ infinito) (HUMANO 2.0, 1,200,000 vistas, x9.09)",
+    "¿Qué Pasaría si Estuvieras Esposado con tu CRUSH por 1 Semana? (YsiVerso, 1,800,000 vistas, x8.11)"
    ]
   },
   "en": {
    "grupo": "canales en inglés",
-   "n_videos": 10,
+   "n_videos": 40,
    "metricas": {
     "vistas": {
-     "n": 10,
-     "mediana": 2000000.0,
-     "min": 756000,
+     "n": 40,
+     "mediana": 854500.0,
+     "min": 51000,
      "max": 6800000
     },
     "outlier": {
-     "n": 10,
-     "mediana": 39.38,
-     "min": 19.23,
+     "n": 40,
+     "mediana": 8.97,
+     "min": 1.0,
      "max": 210.53
     },
     "duracion_min": {
-     "n": 10,
-     "mediana": 8.99,
-     "min": 7.22,
-     "max": 14.87
+     "n": 40,
+     "mediana": 9.04,
+     "min": 5.33,
+     "max": 20.07
     },
     "engagement": null
    },
    "formato": [
-    "pov_segunda_persona 50% (5)",
-    "historia_personaje 20% (2)",
-    "narrador_explicativo 20% (2)",
-    "comparacion_escala 10% (1)"
+    "historia_personaje 45% (18)",
+    "pov_segunda_persona 38% (15)",
+    "narrador_explicativo 8% (3)",
+    "comparacion_escala 8% (3)",
+    "documental 2% (1)"
    ],
    "gancho_tipo": [
-    "pregunta_hipotetica 60% (6)",
-    "in_media_res 20% (2)",
-    "amenaza_o_peligro 20% (2)"
+    "pregunta_hipotetica 54% (21)",
+    "in_media_res 28% (11)",
+    "amenaza_o_peligro 8% (3)",
+    "misterio 5% (2)",
+    "cifra_extrema 3% (1)",
+    "afirmacion_impactante 3% (1)"
    ],
    "gancho_duracion_s": {
-    "n": 10,
-    "mediana": 9.5,
-    "min": 4,
+    "n": 40,
+    "mediana": 10.0,
+    "min": 3,
     "max": 35
    },
    "final_tipo": [
-    "conclusion_reflexiva 60% (6)",
-    "giro 10% (1)",
-    "loop 10% (1)",
-    "cliffhanger_parte2 10% (1)",
-    "cta_siguiente_video 10% (1)"
+    "conclusion_reflexiva 45% (18)",
+    "loop 18% (7)",
+    "cliffhanger_parte2 18% (7)",
+    "cta_siguiente_video 10% (4)",
+    "giro 5% (2)",
+    "abierto 5% (2)"
    ],
    "tecnicas_retencion": [
-    "contador_creciente 24% (9)",
-    "escalada_de_apuestas 24% (9)",
-    "revelacion_gradual 19% (7)",
-    "interrupcion_de_patron 16% (6)",
-    "cliffhanger 8% (3)",
-    "anticipacion 3% (1)",
-    "bucle_abierto 3% (1)",
-    "cuenta_atras 3% (1)"
+    "escalada_de_apuestas 24% (32)",
+    "contador_creciente 21% (28)",
+    "revelacion_gradual 15% (20)",
+    "cliffhanger 9% (12)",
+    "interrupcion_de_patron 7% (10)",
+    "cuenta_atras 7% (10)",
+    "bucle_abierto 6% (8)",
+    "pregunta_al_espectador 4% (6)",
+    "anticipacion 3% (4)",
+    "humor 1% (2)",
+    "recap 1% (1)",
+    "misterio 1% (1)"
    ],
    "voz_tipo": [
-    "humana 60% (6)",
-    "sin_voz 30% (3)",
-    "mixta 10% (1)"
+    "humana 60% (24)",
+    "ia_tts 30% (12)",
+    "sin_voz 8% (3)",
+    "mixta 2% (1)"
    ],
    "voz_genero": [
-    "masculina 70% (7)",
-    "no_aplica 30% (3)"
+    "masculina 90% (36)",
+    "no_aplica 8% (3)",
+    "femenina 2% (1)"
    ],
    "voz_velocidad": [
-    "media 50% (5)",
-    "no_aplica 30% (3)",
-    "lenta 20% (2)"
+    "media 80% (32)",
+    "lenta 12% (5)",
+    "no_aplica 8% (3)"
    ],
    "ppm": {
-    "n": 9,
-    "mediana": 110,
+    "n": 39,
+    "mediana": 140,
     "min": 15,
-    "max": 145
+    "max": 150
    },
    "animacion": [
-    "3d_low_poly 60% (6)",
-    "2d_vectorial 30% (3)",
-    "3d_toon 10% (1)"
+    "3d_low_poly 42% (17)",
+    "2d_vectorial 40% (16)",
+    "2d_ilustrada 8% (3)",
+    "3d_toon 8% (3)",
+    "3d_realista 2% (1)"
    ],
    "ritmo": [
-    "variable 70% (7)",
-    "medio 20% (2)",
-    "rapido 10% (1)"
+    "variable 38% (15)",
+    "medio 32% (13)",
+    "rapido 25% (10)",
+    "lento 5% (2)"
    ],
    "plano_medio_s_estimado": {
-    "n": 10,
-    "mediana": 7.0,
+    "n": 40,
+    "mediana": 4.0,
     "min": 2.5,
-    "max": 541
+    "max": 600
    },
    "cambios_visuales_min": {
-    "n": 10,
-    "mediana": 13.5,
-    "min": 6,
+    "n": 39,
+    "mediana": 15,
+    "min": 1,
     "max": 26
    },
    "plano_medio_gancho_s_medido": {
-    "n": 10,
-    "mediana": 7.72,
-    "min": 1.36,
+    "n": 40,
+    "mediana": 3.33,
+    "min": 1.0,
     "max": 60.0
    },
    "titulo_tipo": [
-    "pregunta_what_if 100% (8)"
+    "pregunta_what_if 92% (37)",
+    "afirmacion 5% (2)",
+    "pregunta_otra 2% (1)"
    ],
    "titulo_palabras": {
-    "n": 8,
-    "mediana": 9.0,
-    "min": 6,
-    "max": 12
+    "n": 40,
+    "mediana": 8.0,
+    "min": 5,
+    "max": 15
    },
    "miniatura_palabras": {
-    "n": 8,
-    "mediana": 5.0,
-    "min": 1,
-    "max": 12
+    "n": 40,
+    "mediana": 4.0,
+    "min": 0,
+    "max": 14
    },
    "miniatura_estilo": [
-    "ilustracion_dedicada 62% (5)",
-    "captura_del_video 38% (3)"
+    "ilustracion_dedicada 75% (30)",
+    "captura_del_video 25% (10)"
    ],
    "ejemplos": [
     "What If You Were Born With Infinite IQ? (What If Effect, 2,000,000 vistas, x210.53)",
+    "If all humans died, how long until Earth erased every trace of us? (What if | Science Questions, 837,000 vistas, x143.08)",
+    "A Black Hole Smaller Than an Atom Appears Over a City (Minute by Minute) (What If Calculated, 134,000 vistas, x134.0)",
+    "What if you shrank and couldn't stop? (What If Animations, 889,000 vistas, x80.82)",
     "What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 796,000 vistas, x79.6)",
-    "What If You Sped Up and Couldn’t Stop? (Minute Zero, 2,500,000 vistas, x56.18)",
-    "What If Time Sped Up and Couldn't Stop? (Minute Zero, 2,100,000 vistas, x47.19)",
-    "What If Earth Spun Faster and Couldn’t Stop? (What If Sim, 2,000,000 vistas, x44.94)",
-    "What If Your Reaction Time Was 10x Faster? (Ifverse, 4,700,000 vistas, x33.81)"
+    "What If You Sped Up and Couldn’t Stop? (Minute Zero, 2,500,000 vistas, x56.18)"
    ]
+  }
+ },
+ "hipotesis_modelo": "gemini-3.1-flash-lite",
+ "HIPOTESIS": {
+  "hipotesis": [
+   {
+    "hipotesis": "El formato de 'historia de personaje' con escalada de apuestas maximiza el tiempo de visualización.",
+    "evidencia": "Los vídeos de alto rendimiento utilizan frecuentemente la escalada de apuestas (23% en outliers) frente a formatos puramente explicativos.",
+    "confianza": "media",
+    "como_probarla": "Realizar un test A/B con un mismo guion: una versión centrada en hechos científicos y otra transformando la información en una narrativa con un protagonista que enfrenta retos crecientes."
+   },
+   {
+    "hipotesis": "La brevedad en el plano medio inicial (gancho) es crítica para retener a la audiencia de vídeos 'what-if'.",
+    "evidencia": "Los vídeos con mejor rendimiento (outliers) mantienen una mediana de cambio de plano en el gancho de 3.75s, sugiriendo una necesidad de dinamismo visual temprano.",
+    "confianza": "baja",
+    "como_probarla": "Comparar vídeos con ganchos de 3 segundos frente a otros de 10 segundos, midiendo la tasa de retención en los primeros 30 segundos."
+   },
+   {
+    "hipotesis": "Los títulos con formato 'pregunta what-if' poseen una mayor probabilidad de viralidad que las afirmaciones.",
+    "evidencia": "El 83% de los vídeos con mayor rendimiento usan este formato de título.",
+    "confianza": "alta",
+    "como_probarla": "Analizar CTR de 5 vídeos idénticos en contenido pero variando el título entre pregunta hipotética y afirmación directa."
+   }
+  ],
+  "oportunidades": [
+   {
+    "oportunidad": "Exploración de narrativas basadas en 'miedo o supervivencia' en el mercado español.",
+    "por_que": "El mercado inglés utiliza más el 'misterio' y 'amenazas' (13% combinado), mientras que el español depende mucho de 'preguntas hipotéticas'. Hay un hueco para tonos más oscuros o de suspenso."
+   },
+   {
+    "oportunidad": "Uso estratégico de los 'bucles' (loops) finales.",
+    "por_que": "El mercado inglés utiliza loops en el 18% de sus vídeos de alto rendimiento, mientras que en español solo se menciona como una técnica minoritaria, lo que podría aumentar artificialmente la retención media por usuario."
+   }
+  ],
+  "diferencias_es_en": {
+   "observacion": "Existen diferencias marcadas en estilo narrativo y técnico. El mercado inglés es más experimental con el ritmo (variable 38%) y la técnica de 'contador creciente' (21%), lo que indica un público acostumbrado a estímulos visuales constantes. Por el contrario, el mercado español tiende a ser más tradicional (ritmo medio 72%) y enfocado en la 'historia de personaje' (60%), lo cual sugiere que la audiencia hispana valora más la conexión emocional o la narrativa estructurada que la estimulación visual frenética."
   }
  }
 }

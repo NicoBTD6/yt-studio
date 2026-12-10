@@ -16,10 +16,10 @@ GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "dummy")
 GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
 # Cadena de modelos: si uno falla por saturación/cuota se prueba el siguiente.
 VIDEO_MODELS = os.environ.get(
-    "STUDIO_VIDEO_MODELS", "gemini-3.5-flash,gemini-3.6-flash,gemini-3-flash-preview,gemini-3.8-flash,gemini-flash-latest,gemini-3.5-flash-lite,gemini-3.1-flash-lite"
+    "STUDIO_VIDEO_MODELS", "gemini-3.5-flash,gemini-3.6-flash,gemini-3-flash-preview,gemini-3.7-flash,gemini-3.8-flash,gemini-flash-latest,gemini-3.5-flash-lite,gemini-flash-lite-latest,gemini-3.1-flash-lite,gemini-3.1-flash-lite-preview"
 ).split(",")
 TEXT_MODELS = os.environ.get(
-    "STUDIO_TEXT_MODELS", "gemini-3.5-flash,gemini-3.6-flash,gemini-3-flash-preview,gemini-3.8-flash,gemini-flash-latest,gemini-3.5-flash-lite,gemini-3.1-flash-lite"
+    "STUDIO_TEXT_MODELS", "gemini-3.5-flash,gemini-3.6-flash,gemini-3-flash-preview,gemini-3.7-flash,gemini-3.8-flash,gemini-flash-latest,gemini-3.5-flash-lite,gemini-flash-lite-latest,gemini-3.1-flash-lite,gemini-3.1-flash-lite-preview"
 ).split(",")
 
 # YouTube Data API v3 (opcional, gratis 10k unidades/día).

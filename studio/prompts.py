@@ -75,3 +75,13 @@ Devuelve SOLO JSON: {{"ideas": [{{
  "propuesta_visual": "", "miniatura": "", "serie": "nombre de serie posible o vacío", "episodios_serie": [""],
  "patrones_que_usa": [""], "riesgo": "", "potencial": "bajo|medio|alto"
 }}]}}"""
+
+# Se añade al prompt FULL junto con la imagen de la miniatura (una sola petición).
+THUMB_ADDON = """
+
+ADEMÁS, la IMAGEN adjunta es la miniatura del vídeo. Añade al JSON la clave "miniatura_titulo" con esta forma:
+{
+ "miniatura": {"texto": "", "n_palabras_texto": 0, "colores_dominantes": [""], "contraste": "bajo|medio|alto", "composicion": "", "elementos": [""], "punto_focal": "", "personaje_o_cara": "", "emocion": "", "legible_en_movil": true, "estilo": "captura_del_video|ilustracion_dedicada|collage|texto_dominante|otro"},
+ "titulo": {"tipo": "pregunta_what_if|pregunta_otra|afirmacion|numero_o_cifra|desafio|misterio|comparacion|otro", "n_palabras": 0, "idioma": "", "palabras_clave_emocionales": [""], "brecha_de_curiosidad": ""},
+ "relacion_titulo_miniatura": "", "promesa_vs_contenido": "", "por_que_genera_clic_hipotesis": [""]
+}"""
