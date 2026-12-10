@@ -14,6 +14,8 @@ python3 -m studio report --niche what-if     # informe completo en data/reports/
 
 En Claude Code basta con pedir: *"investiga el nicho X"* (skill `investigar-nicho`) o *"produce la idea 7"* (skill `producir-video`).
 
+**Primera investigación (10-dic-2026, nicho what-if):** empieza por `data/reports/RESUMEN.md`. Datos: 76 canales, 539 vídeos, 65 vídeos analizados en profundidad, 4 informes de especialistas y 30 ideas originales en `data/reports/what-if_ideas.md`. Ejemplo de proyecto de producción en `projects/`.
+
 ---
 
 ## 1. Qué puede hacer realmente (comprobado)

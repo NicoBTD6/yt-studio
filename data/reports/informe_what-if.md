@@ -5,29 +5,29 @@
 | # | Vídeo | Canal | Vistas | x mediana | Vistas/día | Min |
 |---|---|---|---|---|---|---|
 | 1 | [What If You Wore 1,000-Pound Weights for 10 Years?](https://youtu.be/i6uMvou3VYI) | Miko | 6.8M | 29.12 | 1.2M | 14 |
-| 2 | [What If You Could See How Much Everyone Loves You?](https://youtu.be/mZycvkys-Vc) | Primer Nivel | 3.1M | 53.91 | 100.6K | 11 |
+| 2 | [What If You Could See How Much Everyone Loves You?](https://youtu.be/mZycvkys-Vc) | Primer Nivel | 3.1M | 53.91 | 100.5K | 11 |
 | 3 | [What If You Sped Up and Couldn’t Stop?](https://youtu.be/gpLC_ELulyg) | Minute Zero | 2.5M | 56.18 | 81.1K | 9 |
 | 4 | [What If Time Sped Up and Couldn't Stop?](https://youtu.be/5gbgKYMEySI) | Minute Zero | 2.1M | 47.19 | 68.1K | 8 |
 | 5 | [What If You Were Born With Infinite IQ?](https://youtu.be/_4UaoCZFXsQ) | What If Effect | 2.0M | 210.53 | 91.6K | 9 |
 | 6 | [What If Earth Spun Faster and Couldn’t Stop?](https://youtu.be/cqlHrns32sg) | What If Sim | 2.0M | 44.94 | 64.9K | 7 |
 | 7 | [What If the Human Population Kept Growing and Couldn't Stop?](https://youtu.be/0Ei7uVIEfQg) | Δ Delta | 1.1M | 21.15 | 35.7K | 8 |
-| 8 | [What If You Trained IN SECRET for 1 YEAR and Told NO ONE?](https://youtu.be/IZijHSIkRs0) | What if City | 796.0K | 79.6 | 36.5K | 10 |
+| 8 | [What If You Trained IN SECRET for 1 YEAR and Told NO ONE?](https://youtu.be/IZijHSIkRs0) | What if City | 796.0K | 79.6 | 36.4K | 10 |
 | 9 | [What If You Became 1% More Radioactive Every Second?](https://youtu.be/l10gi_U-6rQ) | Δ Delta | 1.0M | 19.23 | 32.4K | 11 |
 | 10 | [What if Project Sundial was detonated?](https://youtu.be/i031XXUCaCQ) | OutwardAnimates | 756.0K | 22.24 | 33.1K | 8 |
-| 11 | [En la punta de tu dedo hay un mundo donde la física se rompe](https://youtu.be/bE-xuPi8b8g) | Simetría Rota | 577.0K | 41.21 | 32.4K | 13 |
+| 11 | [En la punta de tu dedo hay un mundo donde la física se rompe](https://youtu.be/bE-xuPi8b8g) | Simetría Rota | 577.0K | 41.21 | 32.3K | 13 |
 | 12 | [Los primeros 365 días de una toma de control por la IA](https://youtu.be/Xwsa7yzDIjY) | Escenario Oscuro | 286.0K | 26.0 | 16.0K | 25 |
 | 13 | [What If Your Reaction Time Was 10x Faster?](https://youtu.be/MroF1XmHOZw) | Ifverse | 4.7M | 33.81 | 76.0K | 7 |
 | 14 | [A Black Hole Smaller Than an Atom Appears Over a City (Minute by Minut](https://youtu.be/JGQIffo3u2g) | What If Calculated | 134.0K | 134.0 | 4.0K | 8 |
-| 15 | [What Happens When 2 Chickens Are Left on an Island for 10 Million Year](https://youtu.be/tyjo1_j9e1Y) | Simulation exe | 964.0K | 14.39 | 141.2K | 9 |
+| 15 | [What Happens When 2 Chickens Are Left on an Island for 10 Million Year](https://youtu.be/tyjo1_j9e1Y) | Simulation exe | 964.0K | 14.39 | 141.0K | 9 |
 | 16 | [What If a Snail Hussed 2× Faster Every Second… Forever?](https://youtu.be/po8HOfqJBpY) | What would happen? | 140.0K | 19.44 | 4.5K | 5 |
 | 17 | [What if Your Car Couldn't Stop Speeding Up?](https://youtu.be/xxBeQuOn4vA) | Minute Zero | 662.0K | 14.88 | 21.5K | 9 |
 | 18 | [What if you shrank and couldn't stop?](https://youtu.be/YayPaipjNAM) | What If Animations | 889.0K | 80.82 | 13.7K | 6 |
 | 19 | [Imagine If Every Human Woke Up 1 cm Tall](https://youtu.be/p7Gc28Jzrfk) | Just Imagine if | 596.0K | 12.68 | 17.6K | 10 |
 | 20 | [What If You Had 500 IQ?](https://youtu.be/4kHPfx6Gy00) | Ifverse | 1.4M | 10.07 | 45.4K | 8 |
 | 21 | [Sobrevivir a un Apocalipsis Zombi: Los Primeros 7 Días del Colapso](https://youtu.be/PGgfKTamqco) | Don Zombi | 1.7M | 9.19 | 55.1K | 15 |
-| 22 | [Memoricé una cárcel ENTERA en 11 segundos (IQ infinito)](https://youtu.be/3-LxH7mq6-0) | HUMANO 2.0 | 1.2M | 9.09 | 55.0K | 18 |
+| 22 | [Memoricé una cárcel ENTERA en 11 segundos (IQ infinito)](https://youtu.be/3-LxH7mq6-0) | HUMANO 2.0 | 1.2M | 9.09 | 54.9K | 18 |
 | 23 | [What If You Could See How Long Someone Has Crush on You?](https://youtu.be/D6KvIriFvXQ) | Miko | 1.9M | 8.14 | 87.0K | 13 |
-| 24 | [¿Qué Pasaría si Estuvieras Esposado con tu CRUSH por 1 Semana?](https://youtu.be/doxKI8yjYNE) | YsiVerso | 1.8M | 8.11 | 263.6K | 13 |
+| 24 | [¿Qué Pasaría si Estuvieras Esposado con tu CRUSH por 1 Semana?](https://youtu.be/doxKI8yjYNE) | YsiVerso | 1.8M | 8.11 | 263.2K | 13 |
 | 25 | [If all humans died, how long until Earth erased every trace of us?](https://youtu.be/0HKNEiZBfWU) | What if | Science Questions | 837.0K | 143.08 | 2.3K | 6 |
 | 26 | [What If Time Ran Backwards and Couldn't Stop?](https://youtu.be/YwyEzQVNynU) | Minute Zero | 436.0K | 9.8 | 14.1K | 10 |
 | 27 | [What If You and Your Best Friend Lived a Googolplex Years?](https://youtu.be/UgIdpJG13Gc) | Alternate You | 872.0K | 7.75 | 28.3K | 9 |
@@ -40,14 +40,14 @@
 | 34 | [Why do you always wake up at 3 AM?](https://youtu.be/hvvO9brPNZM) | Homo Curioso | 885.0K | 5.6 | 28.7K | 22 |
 | 35 | [¿Y si Kanao renaciera con sus recuerdos?](https://youtu.be/wMsjHetQlHY) | Y Si Nichirin | 242.0K | 6.54 | 22.3K | 18 |
 | 36 | [What If You and Your Dog Lived a Googolplex Years?](https://youtu.be/szYw8Htg6Dk) | WhatIf Scenario | 192.0K | 6.62 | 5.8K | 8 |
-| 37 | [What If You Grew and Couldn't Stop?](https://youtu.be/sgM6Fm0B_0E) | Minute Zero | 276.0K | 6.2 | 9.0K | 8 |
+| 37 | [What If You Grew and Couldn't Stop?](https://youtu.be/sgM6Fm0B_0E) | Minute Zero | 276.0K | 6.2 | 8.9K | 8 |
 | 38 | [What If You Were Reborn With All Your Memories?](https://youtu.be/297D7Xesn8Q) | OTHERWISE | 955.0K | 5.08 | 29.1K | 10 |
 | 39 | [¿Podrían 2 personas realmente reiniciar la humanidad?](https://youtu.be/3TVv987CHfc) | YsiVerso | 979.0K | 4.41 | 66.0K | 12 |
 | 40 | [What If You Could See Everyone’s Lie Count?](https://youtu.be/MGZdDZyQUGg) | Miko | 988.0K | 4.23 | 32.0K | 10 |
 
 ## Patrones — nicho: what-if
 
-> OBSERVADO = recuento sobre vídeos analizados; no implica causalidad. Muestras pequeñas = poca fiabilidad.
+> OBSERVADO = recuento sobre vídeos analizados; no implica causalidad. Muestras pequeñas = poca fiabilidad. Los análisis hechos con modelos lite (modelo_lite_pct) son menos fiables en voz y edición: usa `analyze --upgrade`.
 
 ## DATOS OBSERVADOS
 
@@ -57,6 +57,7 @@
 | outlier | mediana 6.54 (rango 0.93–210.53, n=65) | mediana 8.11 (rango 2.95–210.53, n=53) | mediana 1.0 (rango 0.93–1.15, n=12) | mediana 4.42 (rango 0.93–53.91, n=25) | mediana 8.97 (rango 1.0–210.53, n=40) |
 | duracion_min | mediana 10.1 (rango 5.1–25.6, n=65) | mediana 10.12 (rango 5.1–25.6, n=53) | mediana 9.85 (rango 7.32–23.53, n=12) | mediana 13.23 (rango 5.1–25.6, n=25) | mediana 9.04 (rango 5.33–20.07, n=40) |
 | engagement | — | — | — | — | — |
+| % analizado con modelo lite (menos fiable) | 75 | 70 | 100 | 76 | 75 |
 | Formato | historia_personaje 51% (33); pov_segunda_persona 34% (22); narrador_explicativo 8% (5); comparacion_escala 5% (3); documental 3% (2) | historia_personaje 47% (25); pov_segunda_persona 38% (20); narrador_explicativo 8% (4); comparacion_escala 6% (3); documental 2% (1) | historia_personaje 67% (8); pov_segunda_persona 17% (2); documental 8% (1); narrador_explicativo 8% (1) | historia_personaje 60% (15); pov_segunda_persona 28% (7); narrador_explicativo 8% (2); documental 4% (1) | historia_personaje 45% (18); pov_segunda_persona 38% (15); narrador_explicativo 8% (3); comparacion_escala 8% (3); documental 2% (1) |
 | Tipo de gancho | pregunta_hipotetica 41% (26); in_media_res 34% (22); afirmacion_impactante 8% (5); amenaza_o_peligro 6% (4); misterio 5% (3); cifra_extrema 3% (2); contraste 2% (1); presentacion 2% (1) | pregunta_hipotetica 43% (23); in_media_res 28% (15); afirmacion_impactante 9% (5); amenaza_o_peligro 8% (4); cifra_extrema 4% (2); misterio 4% (2); contraste 2% (1); presentacion 2% (1) | in_media_res 64% (7); pregunta_hipotetica 27% (3); misterio 9% (1) | in_media_res 44% (11); pregunta_hipotetica 20% (5); afirmacion_impactante 16% (4); cifra_extrema 4% (1); amenaza_o_peligro 4% (1); contraste 4% (1); misterio 4% (1); presentacion 4% (1) | pregunta_hipotetica 54% (21); in_media_res 28% (11); amenaza_o_peligro 8% (3); misterio 5% (2); cifra_extrema 3% (1); afirmacion_impactante 3% (1) |
 | Duración del gancho (s) | mediana 10 (rango 1–35, n=65) | mediana 10 (rango 1–35, n=53) | mediana 11.0 (rango 5–35, n=12) | mediana 10 (rango 1–24, n=25) | mediana 10.0 (rango 3–35, n=40) |
@@ -87,18 +88,19 @@
 
 ## HIPÓTESIS (interpretación, no hechos)
 
-- **El formato de 'historia de personaje' con escalada de apuestas maximiza el tiempo de visualización.** — evidencia: Los vídeos de alto rendimiento utilizan frecuentemente la escalada de apuestas (23% en outliers) frente a formatos puramente explicativos. · confianza: media · cómo probarla: Realizar un test A/B con un mismo guion: una versión centrada en hechos científicos y otra transformando la información en una narrativa con un protagonista que enfrenta retos crecientes.
-- **La brevedad en el plano medio inicial (gancho) es crítica para retener a la audiencia de vídeos 'what-if'.** — evidencia: Los vídeos con mejor rendimiento (outliers) mantienen una mediana de cambio de plano en el gancho de 3.75s, sugiriendo una necesidad de dinamismo visual temprano. · confianza: baja · cómo probarla: Comparar vídeos con ganchos de 3 segundos frente a otros de 10 segundos, midiendo la tasa de retención en los primeros 30 segundos.
-- **Los títulos con formato 'pregunta what-if' poseen una mayor probabilidad de viralidad que las afirmaciones.** — evidencia: El 83% de los vídeos con mayor rendimiento usan este formato de título. · confianza: alta · cómo probarla: Analizar CTR de 5 vídeos idénticos en contenido pero variando el título entre pregunta hipotética y afirmación directa.
+- **Los ganchos basados en preguntas hipotéticas directas aumentan la retención inicial y el rendimiento general en comparación con otros enfoques.** — evidencia: El 41% de todos los vídeos analizados y el 43% de los outliers utilizan 'pregunta_hipotetica' como gancho principal. · confianza: baja · cómo probarla: Publicar dos vídeos con la misma temática central: uno empezando con una pregunta hipotética directa y otro con un inicio 'in media res', midiendo la retención en el minuto 1.
+- **El formato de historia de personaje combinada con técnicas de escalada de apuestas impulsa los vídeos a convertirse en outliers.** — evidencia: El formato 'historia_personaje' domina tanto en general (51%) como en los outliers (47%), acompañado de la técnica 'escalada_de_apuestas' (presente en el 22% de las técnicas). · confianza: baja · cómo probarla: Crear una serie de vídeos donde la mitad sigan una estructura puramente informativa y la otra mitad sigan una narrativa centrada en un personaje que sufre una progresión extrema y acumulativa.
+- **Las miniaturas con ilustraciones dedicadas y un número bajo de palabras (mediana de 3) generan mejores CTRs y superan la mediana de visualizaciones.** — evidencia: El 85% de los outliers utilizan miniaturas con ilustraciones dedicadas frente a capturas de vídeo. · confianza: baja · cómo probarla: Realizar pruebas A/B de miniaturas en vídeos nuevos alternando entre una captura directa del vídeo y una ilustración personalizada con foco dramático.
 
 ## Oportunidades
 
-- **Exploración de narrativas basadas en 'miedo o supervivencia' en el mercado español.** — El mercado inglés utiliza más el 'misterio' y 'amenazas' (13% combinado), mientras que el español depende mucho de 'preguntas hipotéticas'. Hay un hueco para tonos más oscuros o de suspenso.
-- **Uso estratégico de los 'bucles' (loops) finales.** — El mercado inglés utiliza loops en el 18% de sus vídeos de alto rendimiento, mientras que en español solo se menciona como una técnica minoritaria, lo que podría aumentar artificialmente la retención media por usuario.
+- **Mayor uso de bucles (loops) al final del vídeo en el mercado hispanohablante.** — Mientras que en el mercado inglés el final tipo 'loop' o 'cliffhanger_parte2' tiene mucha presencia (18% cada uno), en español predominan fuertemente las conclusiones reflexivas (64%), desaprovechando la oportunidad de disparar las métricas de visualizaciones repetidas.
+- **Experimentación con la animación 3D de bajo poligonaje (3d_low_poly) en canales en español.** — El mercado inglés utiliza 3D low poly en un 42% de sus vídeos (asociado a altos rendimientos), mientras que en español predomina la animación 2D vectorial e ilustrada, lo que deja un espacio visualmente diferenciador poco explotado.
+- **Diversificación de los tipos de gancho inicial en el mercado anglosajón.** — El mercado en inglés confía mayoritariamente en la pregunta hipotética (54%), dejando un hueco claro para captar la atención mediante afirmaciones impactantes o cifras extremas al inicio, que funcionan bien en otros segmentos.
 
 ## Español vs inglés
 
-{'observacion': "Existen diferencias marcadas en estilo narrativo y técnico. El mercado inglés es más experimental con el ritmo (variable 38%) y la técnica de 'contador creciente' (21%), lo que indica un público acostumbrado a estímulos visuales constantes. Por el contrario, el mercado español tiende a ser más tradicional (ritmo medio 72%) y enfocado en la 'historia de personaje' (60%), lo cual sugiere que la audiencia hispana valora más la conexión emocional o la narrativa estructurada que la estimulación visual frenética."}
+{'diferencia': 'Duración de los vídeos', 'detalle': 'Los canales en español tienden a hacer vídeos sustancialmente más largos, con una mediana de duración de 13.23 minutos, frente a los 9.04 minutos de mediana en el mercado inglés.'}; {'diferencia': 'Estilo de animación', 'detalle': 'En inglés hay una fuerte inclinación hacia el 3D low poly (42%), mientras que el español prioriza la animación 2D vectorial (44%) e ilustrada (20%).'}; {'diferencia': 'Estructura de cierre', 'detalle': 'El mercado inglés utiliza más los bucles (18%) y cliffhangers de segunda parte para retener al usuario, en contraste con el mercado en español, donde la conclusión reflexiva acapara el 64% de los finales.'}
 
 ## Análisis individuales (65)
 
@@ -116,12 +118,12 @@ https://youtu.be/i6uMvou3VYI · Miko · 6,800,000 vistas · x29.12 · 14 min
 - 150 s · contexto · El Maestro y la Montaña: Se revela el origen de su fuerza: 10 años viviendo con un maestro y cargando bandas de 1,000 libras en cada extremidad.
 - 352 s · escalada · La Traición de los Campeones: Los rivales de la academia atacan la casa del maestro, provocando un incendio trágico.
 - 641 s · giro · El Entrenamiento de la Densidad: Tras la muerte del maestro, el protagonista entrena hasta que sus huesos se vuelven más duros que la piedra.
-- 915 s · climax · Las Finales de la Academia: El protagonista regresa para humillar a los campeones usando la física a su favor.
-- 1423 s · resolucion · Justicia Poética: El protagonista demuestra que está 'listo' al atrapar balas con los dedos, tal como atrapaba ciruelas.
+- 555 s · climax · Las Finales de la Academia: El protagonista regresa para humillar a los campeones usando la física a su favor.
+- 863 s · resolucion · Justicia Poética: El protagonista demuestra que está 'listo' al atrapar balas con los dedos, tal como atrapaba ciruelas.
 **Retención:**
 - 10 s · revelacion_gradual: Muestra el texto '1000 LB' en las muñequeras después de ver al protagonista resistir un peso enorme.
 - 724 s · escalada_de_apuestas: Uso de infografía científica (esqueleto) para explicar cómo los huesos se transforman, elevando la curiosidad técnica.
-- 1109 s · interrupcion_de_patron: El gigante ataca con una barra de 400 lbs, pero el protagonista la detiene con un dedo.
+- 669 s · interrupcion_de_patron: El gigante ataca con una barra de 400 lbs, pero el protagonista la detiene con un dedo.
 **Transiciones:** Utiliza saltos temporales ('21 días antes', 'hoy') apoyados por cambios drásticos en la iluminación y la paleta de colores para diferenciar el pasado del presente.
 **Escalada:** Comienza con una tensión física alta, baja a una exposición melancólica sobre el entrenamiento, y sube exponencialmente en el acto final con proezas físicas sobrehumanas.
 **Final:** conclusion_reflexiva — El protagonista perdona al rival bajo la premisa de que su maestro lo habría hecho, pero demostrando que ahora es el ser más poderoso de la Tierra.
@@ -171,9 +173,9 @@ https://youtu.be/mZycvkys-Vc · Primer Nivel · 3,100,000 vistas · x53.91 · 11
 - 249 s · giro · La decepción de Bruno y Camila: Descubre que su mejor amigo Bruno solo lo quiere un 3% para usar sus tareas y consola, y que su amor platónico Camila se ama a sí misma un 99% y a él solo un 12%.
 - 350 s · giro · El 97% de Sofía y la revelación bajo la lluvia: Sofía, la chica que siempre lo critica, tiene un 97%. Bajo la lluvia le confiesa que le da rabia ver cómo desperdicia su potencial dejándose utilizar.
 - 540 s · escalada · El espejo y el esfuerzo de su padre: Encuentra que su amor propio es de solo 22%. Por la madrugada descubre a su padre calculando deudas para pagar su universidad, entendiendo la razón de su 64% inicial.
-- 730 s · climax · Reconstrucción de vínculos y puesta de límites: Mateo se niega a hacerle las tareas a Bruno, aumenta su autoestima al 25%, se disculpa con Sofía y fortalece la relación con su padre cantando sus propias canciones.
-- 1038 s · resolucion · La desaparición del poder y lección aprendida: Los números desaparecen al día siguiente. Mateo comprende que el afecto real no siempre se expresa con palabras bonitas y que el número más difícil de subir es el propio.
-- 1117 s · cta · Llamado a la acción final: Pregunta reflexiva al espectador para comentar en el video qué porcentaje cree que tendría sobre su cabeza.
+- 450 s · climax · Reconstrucción de vínculos y puesta de límites: Mateo se niega a hacerle las tareas a Bruno, aumenta su autoestima al 25%, se disculpa con Sofía y fortalece la relación con su padre cantando sus propias canciones.
+- 638 s · resolucion · La desaparición del poder y lección aprendida: Los números desaparecen al día siguiente. Mateo comprende que el afecto real no siempre se expresa con palabras bonitas y que el número más difícil de subir es el propio.
+- 677 s · cta · Llamado a la acción final: Pregunta reflexiva al espectador para comentar en el video qué porcentaje cree que tendría sobre su cabeza.
 **Retención:**
 - 14 s · misterio: Muestra un medidor rojo parpadeante en el espejo con '??%' antes de iniciar la narración.
 - 110 s · humor: La llamada de la abuela sobrecarga el medidor a más de 999% haciendo explotar la pantalla del teléfono.
@@ -282,13 +284,13 @@ https://youtu.be/5gbgKYMEySI · Minute Zero · 2,100,000 vistas · x47.19 · 8 m
 - 135 s · escalada · Erosión de la Tierra y eras glaciares: Ríos forman cañones en segundos, las glaciaciones se suceden como respiraciones y los continentes se fusionan.
 - 320 s · escalada · Desertificación y hervido de los océanos: El Sol aumenta su brillo, la vegetación muere y los océanos se evaporan por completo.
 - 440 s · escalada · Colisión galáctica y muerte estelar: Andrómeda colisiona con la Vía Láctea, el Sol se convierte en gigante roja y luego en enana blanca.
-- 624 s · climax · La era de los agujeros negros y la entropía: Las estrellas se apagan. Solo quedan agujeros negros que se evaporan lentamente por radiación Hawking.
-- 825 s · resolucion · La nada cósmica y el Bucle temporal: El tiempo alcanza cifras inimaginables (10^100+ años) hasta que una luz de farola reaparece, devolviendo al espectador al momento inicial exactamente a las 5:42 PM.
+- 384 s · climax · La era de los agujeros negros y la entropía: Las estrellas se apagan. Solo quedan agujeros negros que se evaporan lentamente por radiación Hawking.
+- 505 s · resolucion · La nada cósmica y el Bucle temporal: El tiempo alcanza cifras inimaginables (10^100+ años) hasta que una luz de farola reaparece, devolviendo al espectador al momento inicial exactamente a las 5:42 PM.
 **Retención:**
 - 6 s · contador_creciente: El HUD muestra el año actual, el valor de equivalencia de 'un segundo para ti' y el tiempo total transcurrido.
 - 41 s · escalada_de_apuestas: El Sol pasa de ser un disco visible a una franja continua de luz por la extrema velocidad de rotación terrestre.
 - 218 s · interrupcion_de_patron: El punto de vista desciende hacia los propios pies del observador mientras una gruesa capa de hielo lo eleva.
-- 843 s · cliffhanger: Tras incontables eones de oscuridad absoluta, un punto de luz solitario brilla a lo lejos.
+- 523 s · cliffhanger: Tras incontables eones de oscuridad absoluta, un punto de luz solitario brilla a lo lejos.
 **Transiciones:** Transiciones fluidas sin cortes bruscos; la cámara permanece fija o realiza paneos suaves mientras el mapa de entorno (estaciones, cielo, terreno) evoluciona procedimentalmente a gran velocidad.
 **Escalada:** Exponencial pura: comienza en segundos/minutos (peatones caminando), pasa a días (ciclo sol/noche), años (edificios que nacen y caen), millones de años (tectónica de placas, glaciaciones), miles de millones (fase estelar) y potencias de 10 (era oscura del universo).
 **Final:** loop — Regresa exactamente al segundo inicial (5:42:07 PM del lunes 12 de octubre), conectando el final con el principio del vídeo.
@@ -391,8 +393,8 @@ https://youtu.be/cqlHrns32sg · What If Sim · 2,000,000 vistas · x44.94 · 7 m
 - 133 s · escalada · Vista global y deformación tectónica: Desde el espacio se observa el abultamiento acuático en el ecuador; en la superficie se desatan terremotos destructivos masivos.
 - 233 s · escalada · Efectos en la gravedad y ciclos ultrarrápidos: Los días pasan en minutos, la fuerza centrífuga reduce el peso corporal y la tierra parece inclinarse por el empuje hacia el ecuador.
 - 398 s · climax · Velocidad orbital e ingravidez: Al alcanzar un día de 84 minutos, la gravedad efectiva se vuelve cero y todo sale flotando antes de ser arrasado por un tsunami global.
-- 519 s · resolucion · Desintegración del planeta: La Tierra supera la velocidad de escape, expulsa su corteza al espacio formando un anillo de escombros y se convierte en un disco plano de lava fundida.
-- 715 s · cta · Explicación científica y conclusión: Tarjetas finales con los datos físicos reales y llamada a interactuar y ver más contenido.
+- 319 s · resolucion · Desintegración del planeta: La Tierra supera la velocidad de escape, expulsa su corteza al espacio formando un anillo de escombros y se convierte en un disco plano de lava fundida.
+- 435 s · cta · Explicación científica y conclusión: Tarjetas finales con los datos físicos reales y llamada a interactuar y ver más contenido.
 **Retención:**
 - 4 s · contador_creciente: El HUD muestra de forma ininterrumpida la cuenta atrás del tiempo que dura un día y el aumento vertiginoso de millas por hora.
 - 101 s · revelacion_gradual: Muestra las consecuencias contrapuestas en diferentes puntos del globo (inundación en el ecuador vs. secado total en Oregón).
@@ -446,14 +448,14 @@ https://youtu.be/0Ei7uVIEfQg · Δ Delta · 1,100,000 vistas · x21.15 · 8 min
 - 150 s · escalada · Ciudades en el desierto y la Antártida (2200 - 2280): El desierto del Sáhara se convierte en una sola megaciudad y la Antártida se cubre de cúpulas climatizadas.
 - 300 s · escalada · Torres hiperaltas y ciudades oceánicas (2281 - 2599): Las torres superan la milla de altura, se urbanizan los océanos con plataformas hexagonales y el calor disipado por la civilización se convierte en el problema principal.
 - 421 s · giro · Bloqueo solar y megacapas atmosféricas (2600 - 2990): Se atenúa la luz solar artificialmente para enfriar el planeta, las ciudades se construyen encima de otras capas y se instala un ascensor espacial.
-- 641 s · climax · Enjambres de asteroides y desmantelamiento de Mercurio (2991 - 4999): La población alcanza los trillones y quintillones. Se habita el cinturón de asteroides y Mercurio se desmantela para construir hábitats espaciales.
-- 750 s · resolucion · La Esfera de Dyson completa (5000 - 5135): El Sol queda totalmente rodeado por una Esfera de Dyson habita por 225 sextillones de humanos, convirtiendo el sistema solar en una megaestructura viva.
-- 815 s · cta · Cierre y Call to Action: El narrador pregunta qué debería ocurrir en la Parte 2 e invita a suscribirse y comentar.
+- 401 s · climax · Enjambres de asteroides y desmantelamiento de Mercurio (2991 - 4999): La población alcanza los trillones y quintillones. Se habita el cinturón de asteroides y Mercurio se desmantela para construir hábitats espaciales.
+- 470 s · resolucion · La Esfera de Dyson completa (5000 - 5135): El Sol queda totalmente rodeado por una Esfera de Dyson habita por 225 sextillones de humanos, convirtiendo el sistema solar en una megaestructura viva.
+- 495 s · cta · Cierre y Call to Action: El narrador pregunta qué debería ocurrir en la Parte 2 e invita a suscribirse y comentar.
 **Retención:**
 - 0 s · contador_creciente: El contador digital de años y personas vivas en la esquina superior derecha que no para de acelerar.
 - 45 s · escalada_de_apuestas: Pasar de construir rascacielos a domar desiertos, cubrir la Antártida y finalmente construir sobre los océanos.
 - 422 s · interrupcion_de_patron: El calor generado por la propia gente exige bloquear la luz del Sol con un gran escudo espacial.
-- 724 s · revelacion_gradual: Desmantelar un planeta entero (Mercurio) para convertirlo en hábitats orbitales alrededor del Sol.
+- 444 s · revelacion_gradual: Desmantelar un planeta entero (Mercurio) para convertirlo en hábitats orbitales alrededor del Sol.
 **Transiciones:** Utiliza marcas temporales de fecha/año en el HUD junto a frases puente basadas en hitos cuantitativos ('By the year 2200...', 'With over a trillion of us now...', 'By 5100...').
 **Escalada:** Comienza en las calles de una ciudad contemporánea, se eleva a vistas aéreas de megaciudades, pasa a escalas planetarias (Sáhara, Antártida, océanos), salta a la órbita terrestre, escala a la transformación de Mercurio y concluye en la envolvente total del Sol a escala astronómica.
 **Final:** cta_siguiente_video — Muestra la Esfera de Dyson completa alejándose hacia la galaxia mientras plantea la pregunta de hacia dónde irá la humanidad ahora y pide comentarios para la Parte 2.
@@ -612,8 +614,8 @@ https://youtu.be/i031XXUCaCQ · OutwardAnimates · 756,000 vistas · x22.24 · 8
 - 152 s · climax · La Orden y Detonación: Un búnker remoto da la orden de disparo; cuenta atrás y explosión inicial.
 - 237 s · escalada · Efectos Inmediatos (0-200 km): Crecimiento de la bola de fuego, calor extremo y destrucción de la geografía cercana.
 - 410 s · escalada · Impacto en la Ciudad (105 km): Cronología detallada de la llegada de la luz, el terremoto, la onda de choque y el incendio.
-- 522 s · resolucion · Consecuencias Globales: Ondas de presión circunnavegando la Tierra, tsunamis y el inicio del invierno nuclear.
-- 811 s · recap · Epílogo: Reflexión sobre los archivos clasificados y la naturaleza teórica del proyecto.
+- 322 s · resolucion · Consecuencias Globales: Ondas de presión circunnavegando la Tierra, tsunamis y el inicio del invierno nuclear.
+- 491 s · recap · Epílogo: Reflexión sobre los archivos clasificados y la naturaleza teórica del proyecto.
 **Retención:**
 - 145 s · revelacion_gradual: Muestra el esquema interno de la bomba (Trigger, Gnomon, Sundial) justo antes de detonarla.
 - 227 s · cuenta_atras: Cuenta regresiva de 10 segundos para maximizar la tensión antes del flash blanco.
@@ -666,15 +668,15 @@ https://youtu.be/bE-xuPi8b8g · Simetría Rota · 577,000 vistas · x41.21 · 13
 - 319 s · giro · Parada 3: 300 nm - El Límite de Difracción de la Luz: Al ser menor que la longitud de onda de la luz visible, los ojos ya no enfocan y el concepto de color macroscópico pierde significado físico.
 - 416 s · escalada · Parada 4: 1 nm - Teoría Cinética y Choques Térmicos: Entre moléculas de agua y aire a 500 m/s, se evidencia que el calor no es una sustancia sino movimiento cinético vibratorio caótico.
 - 494 s · climax · Parada 5: 0,1 nm - El Átomo, la Nube Cuántica y el Tacto: Desmonta el modelo planetario escolar de Bohr mostrando orbitales probabilísticos, el principio de Heisenberg, la energía de punto cero, la solidez de la materia por exclusión de Pauli y la paradoja de la doble rendija resuelta por decoherencia.
-- 1014 s · resolucion · Parada 6: 10 fm a la Longitud de Planck - El Núcleo y la Masa Real: Desciende al núcleo atómico, quarks y gluones; revela que el 99% del peso corporal es energía confinada (E=mc²), antes de alcanzar el abismo conceptual en la longitud de Planck.
-- 1227 s · recap · Conclusión, Recapitulación y Llamada a la Acción: Repasa las transformaciones vividas durante el viaje y abre conversación en comentarios invitando a suscribirse.
+- 614 s · resolucion · Parada 6: 10 fm a la Longitud de Planck - El Núcleo y la Masa Real: Desciende al núcleo atómico, quarks y gluones; revela que el 99% del peso corporal es energía confinada (E=mc²), antes de alcanzar el abismo conceptual en la longitud de Planck.
+- 747 s · recap · Conclusión, Recapitulación y Llamada a la Acción: Repasa las transformaciones vividas durante el viaje y abre conversación en comentarios invitando a suscribirse.
 **Retención:**
 - 62 s · anticipacion: Analogía canica-Luna para anticipar la abrumadora diferencia de orden de magnitud antes de iniciar el descenso.
 - 106 s · contador_creciente: Infografía lineal con las 6 paradas numeradas que sitúa al espectador en un progreso medible del viaje.
 - 501 s · interrupcion_de_patron: Tacha con una cruz roja el icónico dibujo escolar del átomo planetario diciendo: 'el átomo no es así'.
 - 634 s · bucle_abierto: Plantea la paradoja cotidiana de por qué la mano no atraviesa la mesa si los átomos son nubes casi vacías.
-- 923 s · revelacion_gradual: Desmonta el mito de la consciencia en la mecánica cuántica explicando físicamente qué significa 'medir' e interactuar.
-- 1108 s · cliffhanger: Retoma la promesa del inicio: ¿de dónde sale realmente tu peso en la báscula si los quarks solo aportan el 1%?
+- 563 s · revelacion_gradual: Desmonta el mito de la consciencia en la mecánica cuántica explicando físicamente qué significa 'medir' e interactuar.
+- 668 s · cliffhanger: Retoma la promesa del inicio: ¿de dónde sale realmente tu peso en la báscula si los quarks solo aportan el 1%?
 **Transiciones:** Utiliza un HUD con barra vertical de escala métrica a la derecha con zoom logarítmico ('Sigues bajando', 'Y entonces notas algo más', 'A partir de aquí...') y efectos sonoros espaciales y de glitch digital.
 **Escalada:** Comienza en la física de fluidos clásica intuitiva (tensión, caída), pasa por la óptica ondulatoria, se sumerge en las paradojas probabilísticas del átomo cuántico y culmina en la física nuclear profunda y el límite teórico absoluto del espacio-tiempo.
 **Final:** conclusion_reflexiva — Resume las transformaciones aprendidas, conecta la revelación física con el cuerpo del espectador en tiempo real y plantea una pregunta abierta en pantalla para fomentar comentarios en la comunidad.
@@ -790,16 +792,16 @@ https://youtu.be/MroF1XmHOZw · Ifverse · 4,700,000 vistas · x33.81 · 7 min
 - 214 s · escalada · Dominación en deportes: Ping-pong, béisbol y boxeo: Supera rivales en tenis de mesa, batea una bola rápida de 160 km/h y esquiva todos los golpes en el ring.
 - 328 s · escalada · Ascenso como portero de fútbol profesional: Paradas de penaltis imposibles, fichaje por la selección nacional y pruebas antidopaje que confirman su habilidad cerebral pura.
 - 413 s · giro · El límite en atletismo y los efectos secundarios: Descalificación en 100 m por falsa salida (reaccionar en menos de 0,1 s está prohibido). Cefaleas, hambre constante y tedio existencial.
-- 446 s · climax · Clímax: La final del Mundial y el dilema: Tanda de penaltis decisiva en la final del Mundial. Cae una cámara suspendida sobre un recogepelotas y debe elegir entre parar el penalti o salvar al niño.
-- 551 s · resolucion · Resolución y ovación pública: Pierde la copa pero salva la vida del chico; el estadio y los medios lo aclaman como un verdadero héroe.
-- 630 s · giro · El coche negro y reclutamiento misterioso: Una limusina llega a su casa; un agente secreto le ofrece probar sus reflejos contra algo mucho más rápido.
-- 702 s · cta · Llamada a la acción: Pregunta al espectador qué deporte dominaría y cierre con suscripción.
+- 286 s · climax · Clímax: La final del Mundial y el dilema: Tanda de penaltis decisiva en la final del Mundial. Cae una cámara suspendida sobre un recogepelotas y debe elegir entre parar el penalti o salvar al niño.
+- 351 s · resolucion · Resolución y ovación pública: Pierde la copa pero salva la vida del chico; el estadio y los medios lo aclaman como un verdadero héroe.
+- 390 s · giro · El coche negro y reclutamiento misterioso: Una limusina llega a su casa; un agente secreto le ofrece probar sus reflejos contra algo mucho más rápido.
+- 422 s · cta · Llamada a la acción: Pregunta al espectador qué deporte dominaría y cierre con suscripción.
 **Retención:**
 - 28 s · contador_creciente: Cronómetro en pantalla contrastando 0.25 s de una persona normal contra 0.025 s del protagonista.
 - 98 s · escalada_de_apuestas: Comparación milimétrica en la prueba de la regla: 30 cm frente a 3 mm.
 - 420 s · interrupcion_de_patron: En vez de ganar los 100 m lisos, es descalificado por una regla real de atletismo sobre falso inicio por debajo de 0,1 s.
-- 512 s · cliffhanger: Cable de cámara cenital partiéndose a mitad del último penalti del Mundial; decisión en 0,5 s entre gloria deportiva o salvar una vida.
-- 648 s · bucle_abierto: Aparición de los hombres de negro invitándolo a subir al coche para una misión secreta no desvelada.
+- 312 s · cliffhanger: Cable de cámara cenital partiéndose a mitad del último penalti del Mundial; decisión en 0,5 s entre gloria deportiva o salvar una vida.
+- 408 s · bucle_abierto: Aparición de los hombres de negro invitándolo a subir al coche para una misión secreta no desvelada.
 **Transiciones:** Combina efectos de corte sonoro rápidos ('woosh'), aceleraciones y desaceleraciones de tiempo (efecto 'bullet-time'), y frases narrativas que aumentan la exigencia motriz ('Where it gets really crazy is sports', 'Two years later').
 **Escalada:** Comienza con reflejos domésticos mínimos, escala a salvar vidas fortuitas, pasa por dominio deportivo amateur y profesional hasta el escenario de máxima tensión posible (la final de una Copa del Mundo con 80.000 espectadores), añadiendo después el coste psicológico y el reclutamiento conspirativo.
 **Final:** cliffhanger_parte2 — El protagonista sube a la limusina del hombre del sombrero y gafas oscuras para una misteriosa prueba secreta, dejando el destino del personaje abierto a una secuela.
@@ -848,7 +850,7 @@ https://youtu.be/JGQIffo3u2g · What If Calculated · 134,000 vistas · x134.0 �
 - 144 s · escalada · El río fluye hacia arriba: El agua del río es atraída verticalmente hacia el agujero negro formando una columna.
 - 308 s · climax · Mareas extremas y destrucción del puente: Las fuerzas de marea destrozan la infraestructura y los edificios cercanos.
 - 426 s · climax · La caída bajo tierra: El agujero negro atraviesa la corteza terrestre rumbo al centro de la Tierra.
-- 618 s · resolucion · El planeta transformado: El agujero negro se estabiliza en el núcleo y la Tierra continúa su órbita con un pasajero invisible.
+- 378 s · resolucion · El planeta transformado: El agujero negro se estabiliza en el núcleo y la Tierra continúa su órbita con un pasajero invisible.
 **Retención:**
 - 0 s · contador_creciente: HUD superior izquierdo con el tiempo transcurrido desde que apareció.
 - 20 s · revelacion_gradual: Escala de tamaño comparada con un átomo y las mediciones en nanómetros.
@@ -902,13 +904,13 @@ https://youtu.be/tyjo1_j9e1Y · Simulation exe · 964,000 vistas · x14.39 · 9 
 - 245 s · escalada · Era 2: Yendo a lo Salvaje: Año 1,000. Los pollos se vuelven más ligeros y recuperan instintos y vuelo.
 - 357 s · escalada · Era 3: Aterrados: Año 100,000. Vuelo costoso energéticamente; se vuelven terrestres y más pesados.
 - 503 s · giro · Era 4: Uno se vuelve muchos: Año 1,000,000. Diversificación en especies (Grazers, Beachcombers, Treetop Flyers).
-- 610 s · escalada · Era 5: Carrera armamentística: Año 5,000,000. Evolución paralela a los terror birds y tiranosaurios con brazos diminutos.
-- 733 s · climax · Era 6: El T-Rex de la Isla: Año 10,000,000. El clímax evolutivo: el Island Rex como superdepredador de la isla.
-- 911 s · resolucion · Conclusión: Recuento final del estado de la isla tras 10 millones de años.
+- 370 s · escalada · Era 5: Carrera armamentística: Año 5,000,000. Evolución paralela a los terror birds y tiranosaurios con brazos diminutos.
+- 453 s · climax · Era 6: El T-Rex de la Isla: Año 10,000,000. El clímax evolutivo: el Island Rex como superdepredador de la isla.
+- 551 s · resolucion · Conclusión: Recuento final del estado de la isla tras 10 millones de años.
 **Retención:**
 - 112 s · cuenta_atras: None
 - 55 s · revelacion_gradual: None
-- 650 s · anticipacion: None
+- 410 s · anticipacion: None
 **Transiciones:** Uso de marcadores temporales claros (Eras 1 a 6, años específicos), mapas animados y transiciones de cámara cenitales sobre la isla volcánica.
 **Escalada:** Comienza con dos pollos comunes en una caja a la deriva; pasa a una población masiva, luego a la especialización ecológica por nichos, y culmina en la aparición de un superdepredador aviar gigante estilo T. Rex.
 **Final:** loop — El vídeo cierra exactamente como empezó, con el amanecer sobre la isla y el gallo cantando, pero con la revelación de que ahora el gallo es un depredador gigante.
@@ -960,13 +962,13 @@ https://youtu.be/po8HOfqJBpY · What would happen? · 140,000 vistas · x19.44 �
 - 209 s · escalada · El Espacio: Sale de la atmósfera, pasa la Luna y bate naves espaciales.
 - 232 s · giro · La Barrera de la Luz: Explica la física real y cruza el límite de la luz.
 - 300 s · escalada · El Sistema Solar y Galaxias: Los planetas pasan como farolas y abandona la Vía Láctea.
-- 423 s · climax · Mirando Atrás: Mira la Tierra 66 millones de años atrás en el pasado.
-- 451 s · resolucion · El Borde: Llega al borde del universo observable y deja una pregunta abierta.
+- 263 s · climax · Mirando Atrás: Mira la Tierra 66 millones de años atrás en el pasado.
+- 291 s · resolucion · El Borde: Llega al borde del universo observable y deja una pregunta abierta.
 **Retención:**
 - 0 s · bucle_abierto: Mostrar el final en los primeros segundos.
 - 27 s · contador_creciente: La tabla de doblamientos (1x, 2x, 4x... 1.073.741.824x).
 - 135 s · escalada_de_apuestas: De adelantar una ladybug a adelantar un tsunami, un jet, la luz y galaxias enteras.
-- 513 s · pregunta_al_espectador: 'What should it do next? Comment one word'.
+- 313 s · pregunta_al_espectador: 'What should it do next? Comment one word'.
 **Transiciones:** Frases puente vinculadas al entorno alcanzado (ej. de la calle pasa al sonido, luego al océano, al espacio y a las galaxias mediante contadores de velocidad constantes).
 **Escalada:** Exponencial pura. Empieza en milímetros por segundo y termina en quintillones de veces la velocidad de la luz.
 **Final:** abierto — El caracol llega al borde del universo observable y pregunta al espectador qué debería hacer en una sola palabra.
@@ -1014,7 +1016,7 @@ https://youtu.be/xxBeQuOn4vA · Minute Zero · 662,000 vistas · x14.88 · 9 min
 - 118 s · escalada · Velocidad de superdeportivos y trenes: Adelantando a trenes y batiendo récords terrestres.
 - 305 s · giro · Rompiendo la barrera del sonido: El coche supera Match 1, generando ondas de choque.
 - 387 s · climax · Velocidad supersónica e hiperónica: El capó se calienta a temperaturas extremas y el coche pesa menos por la curvatura terrestre.
-- 846 s · resolucion · Velocidad Orbital: Se alcanzan 17,000 mph, ingravidez y el fin del asfalto.
+- 526 s · resolucion · Velocidad Orbital: Se alcanzan 17,000 mph, ingravidez y el fin del asfalto.
 **Retención:**
 - 12 s · contador_creciente: El velocímetro y los HUD laterales muestran constantemente velocidad, peso, Gs y comparativas.
 - 12 s · escalada_de_apuestas: De adelantar a un camión a competir con cazas, trenes, la velocidad del sonido y naves espaciales.
@@ -1064,8 +1066,8 @@ https://youtu.be/YayPaipjNAM · What If Animations · 889,000 vistas · x80.82 �
 - 30 s · escalada · Microscópico y alfombra: El protagonista cae en una alfombra cuyas fibras parecen árboles gigantes.
 - 120 s · giro · Torrente sanguíneo: Entra en un vaso sanguíneo, glóbulos rojos y el ataque de un glóbulo blanco.
 - 300 s · escalada · ADN y Átomos: Viaje a través del ADN, el núcleo, un átomo de carbono y protones.
-- 510 s · climax · Quarks y escala de Planck: Llegada al límite físico conocido del universo, los quarks y la longitud de Planck.
-- 634 s · resolucion · Conclusión: Reflexión final sobre la escala humana frente al universo y el microuniverso.
+- 310 s · climax · Quarks y escala de Planck: Llegada al límite físico conocido del universo, los quarks y la longitud de Planck.
+- 394 s · resolucion · Conclusión: Reflexión final sobre la escala humana frente al universo y el microuniverso.
 **Retención:**
 - 0 s · contador_creciente: El contador superior izquierdo muestra la talla exacta decreciente en tiempo real (m, cm, mm, µm, nm, pm, fm).
 - 15 s · escalada_de_apuestas: Pasa de ser más pequeño que un gato, a un ratón, una moneda, un ácaro, un virus, un átomo y un quark.
@@ -1119,7 +1121,7 @@ https://youtu.be/p7Gc28Jzrfk · Just Imagine if · 596,000 vistas · x12.68 · 1
 - 309 s · escalada · El mundo exterior: Coches parados, palomas gigantes y lluvia peligrosa.
 - 418 s · resolucion · Nueva civilización: Comida infinita (una baguette alimenta a 13.000), ciudades de Lego y acuarios.
 - 602 s · climax · El viaje a Marte: Usar cohetes reales para viajar a Marte a escala.
-- 900 s · final · El regreso: El gato vuelve a cerrar la puerta y todo se reinicia.
+- 540 s · final · El regreso: El gato vuelve a cerrar la puerta y todo se reinicia.
 **Retención:**
 - 20 s · revelacion_gradual: Explicar las matemáticas de la reducción cúbica paso a paso.
 - 217 s · interrupcion_de_patron: Aparece el gato de la casa como si fuera Godzilla.
@@ -1171,14 +1173,14 @@ https://youtu.be/4kHPfx6Gy00 · Ifverse · 1,400,000 vistas · x10.07 · 8 min
 - 110 s · giro · El Desamor y la Soledad: La incapacidad de sentir sorpresas emocionales y la asfixia intelectual.
 - 300 s · escalada · La Tentación del Dinero: Ganar un millón de dólares y las consecuencias colaterales.
 - 448 s · climax · El Clímax del Fraude Telefónico: Descubrimiento del fraude a su madre y su venganza meticulosa contra la red de estafadores.
-- 724 s · resolucion · Resolución y Cierre: El regreso a la normalidad y la aceptación de su condición.
-- 845 s · cta · CTA y Cierre: Pregunta final a la audiencia y llamada a la suscripción para la parte 2.
+- 444 s · resolucion · Resolución y Cierre: El regreso a la normalidad y la aceptación de su condición.
+- 525 s · cta · CTA y Cierre: Pregunta final a la audiencia y llamada a la suscripción para la parte 2.
 **Retención:**
 - 17 s · pregunta_al_espectador: What if you had 500 IQ?
 - 110 s · bucle_abierto: ¿Cómo afecta el superintelecto a las relaciones personales?
 - 300 s · escalada_de_apuestas: Pasar de resolver crucigramas a hackear sistemas bancarios.
 - 448 s · cliffhanger: El descubrimiento de la estafa a su madre.
-- 724 s · revelacion_gradual: Cómo vació las cuentas de la red de estafadores simultáneamente.
+- 444 s · revelacion_gradual: Cómo vació las cuentas de la red de estafadores simultáneamente.
 **Transiciones:** Mediante frases puente narrativas sobre la psicología del protagonista, saltos temporales indicados con contadores y cambios de color o iluminación.
 **Escalada:** Comienza con inventos caseros simples, escala a problemas cotidianos de relaciones, pasa al ámbito financiero y culmina en un thriller de venganza cibernética global.
 **Final:** cta_siguiente_video — Pregunta final sobre qué harías tú con 500 de CI, invitando a comentar y suscribirse para la parte 2.
@@ -1287,9 +1289,9 @@ https://youtu.be/3-LxH7mq6-0 · HUMANO 2.0 · 1,200,000 vistas · x9.09 · 18 mi
 - 698 s · escalada · Educando y analizando el propio caso: Clases a reclusos, desgaste metabólico del cerebro, visita de su hermana Lucía y hallazgo del reflejo del reloj.
 - 1032 s · giro · La extorsión de Valverde: El capo Valverde amenaza a su hermana para que orqueste una fuga durante una tormenta.
 - 1195 s · climax · La noche del motín y la trampa: Apagón provocado, Valverde encerrado en el patio interior y la tentación de la puerta abierta hacia la libertad.
-- 1424 s · resolucion · La decisión moral y el desenlace: Decide no escapar, Ramírez y el alcaide apoyan su revisión, el juicio se reabre y sale absuelto.
-- 1642 s · giro · Fundación 21:22 y el misterio final: Creación de la fundación pro inocentes y llegada de una carta con un acertijo de ajedrez imposible de resolver.
-- 1809 s · cta · Llamada a la acción: Pregunta de debate al público y despedida habitual del canal.
+- 864 s · resolucion · La decisión moral y el desenlace: Decide no escapar, Ramírez y el alcaide apoyan su revisión, el juicio se reabre y sale absuelto.
+- 1002 s · giro · Fundación 21:22 y el misterio final: Creación de la fundación pro inocentes y llegada de una carta con un acertijo de ajedrez imposible de resolver.
+- 1089 s · cta · Llamada a la acción: Pregunta de debate al público y despedida habitual del canal.
 **Retención:**
 - 0 s · cuenta_atras: Contador en pantalla de 00:00 a 00:11 memorizando la cárcel.
 - 49 s · revelacion_gradual: Enumeración de 4 detalles anatómicos y de conducta que desmontan al matón.
@@ -1297,8 +1299,8 @@ https://youtu.be/3-LxH7mq6-0 · HUMANO 2.0 · 1,200,000 vistas · x9.09 · 18 mi
 - 349 s · escalada_de_apuestas: Comparación del número de partidas de ajedrez (10^120) frente a átomos del universo (10^80).
 - 901 s · cliffhanger: El descubrimiento del reloj reflejado en el cristal a las 21:22 que anula el testimonio.
 - 1098 s · escalada_de_apuestas: Valverde muestra la foto de su hermana frente a la frutería para forzar la fuga.
-- 1408 s · cliffhanger: ¿Cruzar la puerta abierta hacia la libertad ilegal o quedarse para probar la inocencia?
-- 1746 s · cliffhanger: Carta anónima con jaque mate en tres que por primera vez no logra resolver.
+- 848 s · cliffhanger: ¿Cruzar la puerta abierta hacia la libertad ilegal o quedarse para probar la inocencia?
+- 1066 s · cliffhanger: Carta anónima con jaque mate en tres que por primera vez no logra resolver.
 **Transiciones:** Marcadores temporales rotulados ('Día 1', 'En 6 meses', 'Viernes 23:40', '4 meses después'), preguntas retóricas directas ('¿Imposible?', 'Y hay un precio') y paneos horizontales continuos en el pasillo o patio.
 **Escalada:** Comienza como una demostración de memoria y deducción interpersonal, escala a reformas internas carcelarias y auditorías complejas, asciende a un dilema de vida o muerte bajo extorsión mafiosa con motín en tormenta, y concluye con una batalla legal y la revelación de un antagonista cerebral invisible.
 **Final:** cliffhanger_parte2 — El protagonista funda una organización para inocentes pero recibe un tablero de ajedrez dibujado a mano con un jaque mate en tres que no consigue resolver en una hora, sugiriendo la presencia de una mente superior que busca jugar contra él.
@@ -1401,15 +1403,15 @@ https://youtu.be/doxKI8yjYNE · YsiVerso · 1,800,000 vistas · x8.11 · 13 min
 - 541 s · escalada · Parte 3: Taquicardia: Clase de enfermería y examen de contabilidad juntos; el estetoscopio delata la aceleración cardíaca del protagonista.
 - 710 s · escalada · Parte 4: Feliz Cumpleaños: Fiesta de cumpleaños de Rafa donde bailan juntos y el protagonista reflexiona sobre sus sentimientos.
 - 813 s · giro · Parte 5: La otra llave: El protagonista descubre una llave dorada idéntica en el estuche de Abril pero decide no decir nada.
-- 910 s · escalada · Sábado de show infantil: El protagonista ayuda a Abril en una fiesta infantil y le hace el truco de la moneda que le enseñó su abuelo.
-- 1005 s · climax · Parte 6: Libres: Cumplidas las 168 horas, el cerrajero los libera; se despiden pero no pueden evitar regresar sobre sus pasos.
-- 1140 s · resolucion · La confesión de los pulsos y las llaves: Ambos confiesan que sabían de la llave de repuesto desde días atrás pero prefirieron permanecer esposados para estar juntos.
-- 1246 s · cta · Un mes después y Cierre: Repiten el truco en el escenario como pareja formal y se lanza una pregunta interactiva a la comunidad.
+- 550 s · escalada · Sábado de show infantil: El protagonista ayuda a Abril en una fiesta infantil y le hace el truco de la moneda que le enseñó su abuelo.
+- 605 s · climax · Parte 6: Libres: Cumplidas las 168 horas, el cerrajero los libera; se despiden pero no pueden evitar regresar sobre sus pasos.
+- 700 s · resolucion · La confesión de los pulsos y las llaves: Ambos confiesan que sabían de la llave de repuesto desde días atrás pero prefirieron permanecer esposados para estar juntos.
+- 766 s · cta · Un mes después y Cierre: Repiten el truco en el escenario como pareja formal y se lanza una pregunta interactiva a la comunidad.
 **Retención:**
 - 126 s · contador_creciente: Contador temporal de 'hora 0 de 168' que marca la cuenta regresiva de la semana.
 - 438 s · escalada_de_apuestas: La toma del pulso a 130 pulsaciones revela la atracción física y emocional sin palabras.
 - 821 s · revelacion_gradual: Aparición de la llave de repuesto en el bolso de Abril a mitad de semana.
-- 1317 s · pregunta_al_espectador: Interpelación directa preguntando qué haría el espectador si estuviera esposado con su crush.
+- 797 s · pregunta_al_espectador: Interpelación directa preguntando qué haría el espectador si estuviera esposado con su crush.
 **Transiciones:** Carteles capitulares temáticos en notas adhesivas o pizarrones ('Parte 1: Siete Días', 'Parte 2: Cero Privacidad', etc.) acompañados de sonidos de reloj y paso de días.
 **Escalada:** Inicia con incomodidad cómica logística (ropa, comida, baño), pasa a intimidad emocional al compartir secretos familiares, roza la tensión romántica explícita con el contacto físico y culmina en la revelación mutua de complicidad romántica.
 **Final:** conclusion_reflexiva — Ambos se declaran mutuamente a través del truco del pulso y se besan; luego se muestra cómo un mes después repiten el truco juntos como novios en el escenario de la universidad.
@@ -1461,7 +1463,7 @@ https://youtu.be/0HKNEiZBfWU · What if | Science Questions · 837,000 vistas ·
 **Retención:**
 - 46 s · escalada_de_apuestas: De la incertidumbre inicial pasamos al peligro real de las centrales nucleares.
 - 304 s · contador_creciente: Uso de saltos temporales marcados en pantalla (500, 1000, 10,000 años).
-- 637 s · pregunta_al_espectador: Reflexión existencial sobre la fragilidad de nuestro legado.
+- 397 s · pregunta_al_espectador: Reflexión existencial sobre la fragilidad de nuestro legado.
 **Transiciones:** Basadas en saltos temporales explícitos (texto en pantalla) y narración que guía el paso de una etapa de degradación a la siguiente.
 **Escalada:** Lineal creciente: comienza con el fallo de pequeñas cosas (luces), sigue con colapsos masivos (edificios) y termina con procesos geológicos lentos.
 **Final:** conclusion_reflexiva — Cierra con una metáfora sobre cómo nuestro legado está escrito en la arena y será arrastrado por la marea del tiempo.
@@ -1508,12 +1510,12 @@ https://youtu.be/YwyEzQVNynU · Minute Zero · 436,000 vistas · x9.8 · 10 min
 - 120 s · escalada · La Tierra primitiva y la era glacial: Desaparece la humanidad, se suceden las eras de hielo, los continentes se mueven, los mamuts aparecen.
 - 240 s · giro · Los dinosaurios y la era mesozoica: El asteroide 'des-impacta', los dinosaurios regresan, los continentes se unifican en Pangea.
 - 420 s · climax · La Tierra sin vida y océanos hirviendo: El agua desaparece, el planeta se funde en lava, la Luna cae hacia la Tierra.
-- 740 s · climax · El nacimiento del sistema solar y el universo temprano: La Tierra se disuelve en una nebulosa, las estrellas des-explotan, las galaxias se comprimen.
-- 850 s · resolucion · El Big Bang (La oscuridad y la radiación de fondo): El universo se contrae hasta un punto de energía pura y temperatura extrema (0 segundos).
+- 460 s · climax · El nacimiento del sistema solar y el universo temprano: La Tierra se disuelve en una nebulosa, las estrellas des-explotan, las galaxias se comprimen.
+- 530 s · resolucion · El Big Bang (La oscuridad y la radiación de fondo): El universo se contrae hasta un punto de energía pura y temperatura extrema (0 segundos).
 **Retención:**
 - 0 s · contador_creciente: El HUD superior muestra el contador de tiempo de pie y la escala temporal de cuánto retrocede cada segundo.
 - 15 s · escalada_de_apuestas: Se pasa de segundos a días, luego a años, siglos, milenios, millones y miles de millones de años.
-- 850 s · cuenta_atras: El tiempo cuenta regresivamente hacia el inicio del universo (Big Bang a 0).
+- 530 s · cuenta_atras: El tiempo cuenta regresivamente hacia el inicio del universo (Big Bang a 0).
 **Transiciones:** Aceleración continua del tiempo mostrada en pantalla mediante texto dinámico (HUD) y cambios de iluminación y paisaje fluidos.
 **Escalada:** Exponencial: comienza con minutos, avanza a días, años, milenios, millones de años y finalmente miles de millones de años por segundo.
 **Final:** loop — El tiempo llega a cero (Big Bang) y el vídeo reinicia instantáneamente en el mismo banco del parque con las hojas cayendo hacia arriba.
@@ -1560,8 +1562,8 @@ https://youtu.be/UgIdpJG13Gc · Alternate You · 872,000 vistas · x7.75 · 9 mi
 - 38 s · contexto · Explicación del Googolplex: Se define matemáticamente la magnitud del número googolplex.
 - 108 s · escalada · Escala Cósmica: El viaje por el espacio, la muerte de estrellas y galaxias.
 - 312 s · climax · El fin del universo: Descomposición de átomos, el vacío y los cerebros de Boltzmann.
-- 700 s · resolucion · Resolución de la apuesta: Alcanzan el 100% de la apuesta, resolviendo el conflicto de la paciencia.
-- 850 s · cta · Conclusión y CTA: Invitación a suscribirse y reflexionar sobre la apuesta.
+- 420 s · resolucion · Resolución de la apuesta: Alcanzan el 100% de la apuesta, resolviendo el conflicto de la paciencia.
+- 530 s · cta · Conclusión y CTA: Invitación a suscribirse y reflexionar sobre la apuesta.
 **Retención:**
 - 15 s · contador_creciente: El medidor de días/años en la esquina superior derecha.
 - 310 s · revelacion_gradual: La explicación de por qué podrían ser un 'Cerebro de Boltzmann'.
@@ -1612,11 +1614,11 @@ https://youtu.be/tKaALYfJ6xo · Versión Extrema · 1,300,000 vistas · x6.99 ·
 - 54 s · escalada · Regreso al origen: El protagonista despierta en la guardería con el conocimiento acumulado.
 - 131 s · escalada · Desafíos y conexiones: El protagonista destaca y conoce a 'Mía', la única persona de la que no tiene recuerdos.
 - 509 s · giro · El efecto mariposa: Explicación de la teoría del caos aplicada a su nueva vida y la alteración del destino.
-- 845 s · climax · Clímax: La carrera contrarreloj para cambiar el futuro de Mía.
-- 952 s · cta · Conclusión: Reflexión final y llamado a la acción sobre qué haría el espectador.
+- 525 s · climax · Clímax: La carrera contrarreloj para cambiar el futuro de Mía.
+- 592 s · cta · Conclusión: Reflexión final y llamado a la acción sobre qué haría el espectador.
 **Retención:**
-- 845 s · cuenta_atras: El tiempo restante del autobús para ver a Mía.
-- 952 s · pregunta_al_espectador: ¿Qué harías tú con todos tus recuerdos en el kinder?
+- 525 s · cuenta_atras: El tiempo restante del autobús para ver a Mía.
+- 592 s · pregunta_al_espectador: ¿Qué harías tú con todos tus recuerdos en el kinder?
 **Transiciones:** Uso de saltos temporales, transiciones gráficas y narración continua que conecta las etapas del desarrollo.
 **Escalada:** La tensión aumenta desde la curiosidad intelectual inicial hacia una urgencia emocional y dramática por salvar el futuro de un ser querido.
 **Final:** cliffhanger_parte2 — El video termina con la promesa de una continuación al recibir un mensaje misterioso.
@@ -1663,11 +1665,11 @@ https://youtu.be/uFodYaKTFeE · ¿Y Si? en Español · 1,000,000 vistas · x6.99
 - 12 s · contexto · Pruebas cotidianas: Se muestra cómo pierde en fútbol, ping-pong y videojuegos.
 - 114 s · giro · El sueño y el cambio: Gui sueña que esquiva una bala y despierta con reflejos sobrehumanos.
 - 247 s · escalada · La nueva realidad: Gui esquiva todo, pero comprende que reaccionar antes no le otorga más fuerza física.
-- 546 s · climax · El misterio del Wi-Fi: Descubre que sus reflejos sobrehumanos fallaban por interferencias del microondas con el router.
-- 657 s · resolucion · Resolución: Semana después, con cable directo, vuelve a tener reflejos divinos hasta que el ping de internet vuelve a ser el límite.
+- 346 s · climax · El misterio del Wi-Fi: Descubre que sus reflejos sobrehumanos fallaban por interferencias del microondas con el router.
+- 417 s · resolucion · Resolución: Semana después, con cable directo, vuelve a tener reflejos divinos hasta que el ping de internet vuelve a ser el límite.
 **Retención:**
 - 114 s · pregunta_al_espectador: ¿Y si de la noche a la mañana despertaras con reflejos sobrehumanos?
-- 550 s · revelacion_gradual: El giro de que el problema no era su cuerpo, sino el lag por el microondas.
+- 350 s · revelacion_gradual: El giro de que el problema no era su cuerpo, sino el lag por el microondas.
 **Transiciones:** Preguntas retóricas del narrador, saltos temporales ('una semana después') y conexiones lógicas entre el mundo de los sueños y la realidad.
 **Escalada:** Comienza con la frustración cotidiana de Gui, sube con la adquisición de superpoderes, escala con las lecciones de física sobre la diferencia entre velocidad de reacción y fuerza, y culmina con el giro tecnológico del router y el microondas.
 **Final:** conclusion_reflexiva — Se plantea la pregunta final al espectador sobre qué probaría si tuviera reflejos sobrehumanos, cerrando con llamada a la acción.
@@ -1714,8 +1716,8 @@ https://youtu.be/bXSYcV6zW_g · Miko · 1,500,000 vistas · x6.42 · 10 min
 - 103 s · escalada · Día 1: Las Semillas Senzu: Comienza el entrenamiento físico brutal basado en reflejos y dolor al límite.
 - 323 s · escalada · Día 31: La Trinchera de Sonido: Entrenamiento de velocidad extrema superando la barrera del sonido y la presión del aire.
 - 541 s · giro · Día 90: La Caída del Primer Dedo: Kazan aparece antes de tiempo y derrota a Goku con un solo dedo.
-- 809 s · climax · Día 365: El Combate Final: Llega el enfrentamiento definitivo en el coliseo contra Kazan tras un año de entrenamiento implacable.
-- 1023 s · resolucion · Un Año Después: El ciclo se repite: ahora el protagonista es el elegido para entrenar al siguiente novato.
+- 489 s · climax · Día 365: El Combate Final: Llega el enfrentamiento definitivo en el coliseo contra Kazan tras un año de entrenamiento implacable.
+- 623 s · resolucion · Un Año Después: El ciclo se repite: ahora el protagonista es el elegido para entrenar al siguiente novato.
 **Retención:**
 - 30 s · cuenta_atras: Conteo de 3 a 1 antes de la revelación de Goku.
 - 103 s · contador_creciente: Contadores de días, beans (semillas senzu) y velocidad en pantalla.
@@ -1770,7 +1772,7 @@ https://youtu.be/JAjHobu22Do · What would happen? · 73,000 vistas · x10.14 ·
 - 203 s · escalada · Plan 3: Convertirse en caracol: El humano también acelera al doble cada segundo.
 - 300 s · giro · Plan 4: Ir al espacio: Enviar al caracol a la Estación Espacial Internacional.
 - 351 s · climax · Plan 5: Agujero negro: Lanzar al caracol a Sagitario A*.
-- 449 s · resolucion · Plan 6: Dos caracoles inmortales: Aceptar el trato dos veces para que dos caracoles choquen entre sí.
+- 289 s · resolucion · Plan 6: Dos caracoles inmortales: Aceptar el trato dos veces para que dos caracoles choquen entre sí.
 **Retención:**
 - 1 s · contador_creciente: El marcador de velocidad del caracol (km/h) sube frenéticamente.
 - 105 s · escalada_de_apuestas: Cada plan es más extremo y físico que el anterior.
@@ -1822,12 +1824,12 @@ https://youtu.be/0MHO3czAO60 · Giro Imposible · 1,300,000 vistas · x6.34 · 5
 - 50 s · escalada · La vida sin dolor: El protagonista participa en retos virales extremos sin inmutarse.
 - 242 s · climax · El límite del cuerpo: El incendio en casa donde no nota el fuego y salva a su hermana a costa de sus manos.
 - 499 s · resolucion · Reflexión final: El dolor como protector y llamada a la acción.
-- 523 s · cta · Cierre: Pregunta final a los espectadores y suscripción.
+- 323 s · cta · Cierre: Pregunta final a los espectadores y suscripción.
 **Retención:**
 - 7 s · interrupcion_de_patron: El contraste entre el golpe del dedo y la ausencia de dolor con el medidor en cero.
 - 50 s · escalada_de_apuestas: Pasar de la vacuna escolar al chile del diablo y luego a atajar balones con la cara.
 - 228 s · bucle_abierto: La subida imparable de visualizaciones en redes sociales.
-- 412 s · cliffhanger: La alarma de humo suena mientras duerme y el fuego invade la cocina.
+- 252 s · cliffhanger: La alarma de humo suena mientras duerme y el fuego invade la cocina.
 **Transiciones:** Preguntas retóricas del narrador, saltos temporales ('Esa noche...', 'Una mañana...') y cambios de escenario fluidos mediante fundidos y movimientos de cámara laterales.
 **Escalada:** Arranca con pequeños tropiezos cotidianos, escala a retos virales de internet con millones de visualizaciones y culmina con una situación de vida o muerte por un incendio que revela el daño físico real.
 **Final:** conclusion_reflexiva — Reflexión sobre que el dolor no es un enemigo sino un protector, seguida de una pregunta abierta a la comunidad y llamada a suscribirse.
@@ -1922,7 +1924,7 @@ https://youtu.be/hvvO9brPNZM · Homo Curioso · 885,000 vistas · x5.6 · 22 min
 - 397 s · escalada · La hipótesis del centinela: Por qué nuestros cuerpos evolutivamente se turnan para vigilar en la noche.
 - 655 s · giro · El reloj interno y el cortisol: El papel de las hormonas de estrés y la configuración de fábrica del cuerpo.
 - 1031 s · climax · La trampa de mirar el reloj: Por qué mirar la hora refuerza el insomnio y activa el cerebro.
-- 1753 s · resolucion · Soluciones y conclusión: Técnicas de control de estímulos y reencuadre mental para volver a dormir.
+- 1073 s · resolucion · Soluciones y conclusión: Técnicas de control de estímulos y reencuadre mental para volver a dormir.
 **Retención:**
 - 7 s · pregunta_al_espectador: ¿Por qué tu propio cuerpo te despierta casi a la misma hora?
 - 150 s · bucle_abierto: Plantea el experimento de aislar la luz artificial durante un mes.
@@ -1973,14 +1975,14 @@ https://youtu.be/wMsjHetQlHY · Y Si Nichirin · 242,000 vistas · x6.54 · 18 m
 - 144 s · escalada · Noche 1: Kanao cambia su actitud con Kanae en el puente, rompiendo el patrón original.
 - 414 s · giro · Noche 2: Kanao cuenta la verdad sobre Doma a las hermanas mariposa, adelantando los acontecimientos.
 - 753 s · escalada · Noche 3: Kanao participa en la selección final y toma decisiones diferentes con los aspirantes.
-- 1108 s · climax · Noche 4: Kanao descubre que Doma conoce la historia y se prepara el enfrentamiento definitivo.
-- 1414 s · resolucion · Noche 5: La batalla final en el castillo infinito, el sacrificio de Shinobu y el uso del ojo derecho de Kanao.
+- 668 s · climax · Noche 4: Kanao descubre que Doma conoce la historia y se prepara el enfrentamiento definitivo.
+- 854 s · resolucion · Noche 5: La batalla final en el castillo infinito, el sacrificio de Shinobu y el uso del ojo derecho de Kanao.
 **Retención:**
 - 52 s · revelacion_gradual: None
 - 145 s · interrupcion_de_patron: None
 - 512 s · bucle_abierto: None
-- 1109 s · escalada_de_apuestas: None
-- 1500 s · cliffhanger: None
+- 669 s · escalada_de_apuestas: None
+- 900 s · cliffhanger: None
 **Transiciones:** Mediante saltos temporales nocturnos marcados por 'Noche 1', 'Noche 2', etc., acompañados de frases puente reflexivas sobre el coste de alterar el destino.
 **Escalada:** Comienza con la tensión psicológica de una niña traumatizada que intenta cambiar su primer encuentro, pasa por la preparación táctica y la alianza con los pilares, y culmina en una batalla frenética y desesperada en el castillo infinito contra la Luna Superior Dos.
 **Final:** cliffhanger_parte2 — Doma es derrotado pero Shinobu queda herida de gravedad; Kanao guarda su último ojo y se plantea el destino de la guerra con Muzan, dejando abierta la continuación.
@@ -2029,12 +2031,12 @@ https://youtu.be/szYw8Htg6Dk · WhatIf Scenario · 192,000 vistas · x6.62 · 8 
 - 227 s · giro · Miles de Millones de Años: El Sol se expande, los océanos hierven, la Tierra muere.
 - 322 s · climax · Eras Cósmicas: Las galaxias se alejan, las estrellas mueren, la oscuridad total.
 - 451 s · climax · Evaporación de Agujeros Negros: Paso de eones con radiación de Hawking hasta que desaparece todo.
-- 705 s · resolucion · Año Googolplex: Llegada al final del contador y reencuentro inesperado.
-- 756 s · cta · Conclusión: Reflexión final sobre la realidad científica y llamada a la acción.
+- 425 s · resolucion · Año Googolplex: Llegada al final del contador y reencuentro inesperado.
+- 476 s · cta · Conclusión: Reflexión final sobre la realidad científica y llamada a la acción.
 **Retención:**
 - 40 s · contador_creciente: El reloj del tiempo y la barra de progreso hacia el googolplex.
 - 102 s · escalada_de_apuestas: De 1 año a 1.000 millones, luego 100 mil millones, hasta 10 a la 76 años.
-- 724 s · bucle_abierto: Alguien silba en la oscuridad lejana al final de los tiempos.
+- 444 s · bucle_abierto: Alguien silba en la oscuridad lejana al final de los tiempos.
 **Transiciones:** Saltos temporales marcados por la progresión de los años en la esquina superior derecha y la barra de progreso del reloj.
 **Escalada:** Crece exponencialmente desde escalas humanas terrenales hasta la física cuántica, el fin del universo y más allá de la comprensión humana.
 **Final:** conclusion_reflexiva — Se desglosa qué parte de la hipótesis es científicamente real y qué parte es fantasía, cerrando con una pregunta interactiva.
@@ -2082,13 +2084,13 @@ https://youtu.be/297D7Xesn8Q · OTHERWISE · 955,000 vistas · x5.08 · 10 min
 - 145 s · escalada · La Relacion con Dad: Crece intentando convencer a su padre (un conductor de autobús) de comprar Google y Apple.
 - 317 s · giro · El plan para Dad: Escribe predicciones en un cuaderno para su padre y se obsesiona con evitar su muerte por infarto.
 - 597 s · climax · El Climax y Desenlace: El padre sufre un ataque al corazón en 2018; gracias a que el protagonista colocó un desfibrilador antes, le salvan la vida.
-- 854 s · resolucion · Conclusion: Reflexiona sobre que el dinero era lo fácil, lo verdaderamente importante era salvar a su padre.
+- 534 s · resolucion · Conclusion: Reflexiona sobre que el dinero era lo fácil, lo verdaderamente importante era salvar a su padre.
 **Retención:**
 - 17 s · revelacion_gradual: El monitor cardíaco se detiene y la línea pasa a puntos antes de revelar el nacimiento.
 - 204 s · humor: Comentarios irónicos como 'Still driving the bus, Frank?' a su tío conductor.
 - 319 s · cuenta_atras: Lista de eventos futuros predichos (Lotería, Pluto, Google, iPhone, Bitcoin).
-- 736 s · cliffhanger: La tensión sobre el infarto del padre en marzo de 2018 y si logrará salvarlo a tiempo.
-- 941 s · recap: Resumen final de llamadas perdidas a cero y net worth 'a lot'.
+- 456 s · cliffhanger: La tensión sobre el infarto del padre en marzo de 2018 y si logrará salvarlo a tiempo.
+- 581 s · recap: Resumen final de llamadas perdidas a cero y net worth 'a lot'.
 **Transiciones:** Utiliza saltos temporales marcados en pantalla con años y edad (+2000 · 10 MONTHS), acompañados de cambios en la voz en off y transiciones visuales de zoom o barrido.
 **Escalada:** Comienza con la vulnerabilidad extrema de un recién nacido, escala a la frustración de no poder comprar acciones a los 6 años, pasa por la acumulación de millonazos con Bitcoin y culmina en la desesperada carrera contrarreloj para salvar la vida de su padre.
 **Final:** conclusion_reflexiva — El protagonista sostiene el cuaderno abierto en la página de su padre, concluyendo que el dinero fue la parte fácil y que lo único que importaba era salvarlo.
@@ -2137,8 +2139,8 @@ https://youtu.be/3TVv987CHfc · YsiVerso · 979,000 vistas · x4.41 · 12 min
 - 315 s · escalada · Parte 3: El problema de la sangre: Problemas genéticos por endogamia y mutaciones ocultas.
 - 552 s · giro · Parte 4: Contra el nitrógeno: Descubrimiento del banco de fertilidad y la necesidad de mantener el nitrógeno líquido.
 - 737 s · escalada · Parte 5: Lo que se olvida: Pérdida de civilización, conocimientos técnicos y comparación con el cuello de botella histórico.
-- 851 s · climax · Parte 6: El único tipo: Paso de los años, convivencia y nacimiento de la primera hija (Nayeli).
-- 1007 s · resolucion · Parte 7: La respuesta: Conclusión de que 2 personas no bastan sin bancos de fertilidad y mucha paciencia.
+- 531 s · climax · Parte 6: El único tipo: Paso de los años, convivencia y nacimiento de la primera hija (Nayeli).
+- 607 s · resolucion · Parte 7: La respuesta: Conclusión de que 2 personas no bastan sin bancos de fertilidad y mucha paciencia.
 **Retención:**
 - 12 s · pregunta_al_espectador: ¿Podrían dos personas de verdad volver a llenar el planeta?
 - 123 s · cuenta_atras: Omar manejó 400 km y tardó 3 días.
@@ -2146,7 +2148,7 @@ https://youtu.be/3TVv987CHfc · YsiVerso · 979,000 vistas · x4.41 · 12 min
 - 333 s · revelacion_gradual: Explicación visual del ADN y mutaciones escondidas.
 - 598 s · bucle_abierto: Inventario del hospital y clínica de fertilidad.
 - 756 s · interrupcion_de_patron: Apagón progresivo de la ciudad y pérdida de agua.
-- 1130 s · recap: 30 años después, la nueva generación.
+- 690 s · recap: 30 años después, la nueva generación.
 **Transiciones:** Uso de rótulos con títulos de capítulos, preguntas directas del narrador, cambios temporales explícitos y saltos geográficos mediante mapas animados.
 **Escalada:** Empieza con un misterio global de dos personas, pasa a cálculos matemáticos imposibles, introduce el terror genético de la endogamia, descubre la salvación en los bancos de fertilidad y culmina en la fundación de una nueva sociedad con tecnología mixta.
 **Final:** conclusion_reflexiva — Reflexión final sobre si el espectador intentaría reiniciar la humanidad o dejar descansar el planeta.
@@ -2245,13 +2247,13 @@ https://youtu.be/y300HjYnHPw · IFOLOGY · 1,100,000 vistas · x3.94 · 10 min
 - 150 s · escalada · Ventajas y riesgos: Tareas diarias vs problemas del aire y desgaste del calzado.
 - 312 s · escalada · Física extrema: Problemas de fricción, aire y frenado.
 - 542 s · climax · El incidente del balón: Escena del rescate del niño y el balón, captado en cámara.
-- 754 s · giro · Confrontación: Aparición de personas con otras habilidades (Proyecto IF).
-- 1007 s · cta · Conclusión: Pregunta final al espectador sobre el villano.
+- 474 s · giro · Confrontación: Aparición de personas con otras habilidades (Proyecto IF).
+- 607 s · cta · Conclusión: Pregunta final al espectador sobre el villano.
 **Retención:**
 - 12 s · pregunta_al_espectador: What if you were 10x faster?
 - 30 s · contador_creciente: Velocímetro en pantalla comparando 25 km/h vs 250 km/h.
 - 542 s · cliffhanger: La escena del rescate del balón que se vuelve viral y atrae a los antagonistas.
-- 801 s · revelacion_gradual: Descubrimiento de que otros personajes tienen poderes similares.
+- 481 s · revelacion_gradual: Descubrimiento de que otros personajes tienen poderes similares.
 **Transiciones:** Utiliza frases narrativas que conectan la teoría científica con el ejemplo práctico del protagonista en su día a día.
 **Escalada:** Comienza con la ventaja de llegar a clase, sigue con problemas cotidianos (calzado, comida), escala a peligros físicos (aire, frenado) y termina en una intriga global.
 **Final:** cliffhanger_parte2 — El grupo de personajes poderosos acorrala al protagonista, planteando el misterio de quién es el villano.
@@ -2300,11 +2302,11 @@ https://youtu.be/fOm0beG9iwg · Noah_Ketalsi · 451,000 vistas · x4.3 · 24 min
 - 324 s · escalada · Los retos intelectuales: Casos prácticos como el cubo de Rubik y el ajedrez.
 - 602 s · giro · El misterio del reloj de la plaza: La trama principal sobre ayudar al abuelo con demencia.
 - 738 s · climax · El problema matemático: La resolución de un problema matemático complejo en secreto.
-- 1500 s · resolucion · Resolución: La crisis final con la desaparición del abuelo y la conexión emocional con el ajedrez.
-- 2200 s · recap · Conclusión: Cierre reflexivo sobre los datos científicos presentados.
+- 900 s · resolucion · Resolución: La crisis final con la desaparición del abuelo y la conexión emocional con el ajedrez.
+- 1320 s · recap · Conclusión: Cierre reflexivo sobre los datos científicos presentados.
 **Retención:**
 - 602 s · escalada_de_apuestas: El problema del reloj de la plaza que escala hacia una tragedia familiar.
-- 1500 s · cliffhanger: La desaparición del abuelo crea urgencia narrativa.
+- 900 s · cliffhanger: La desaparición del abuelo crea urgencia narrativa.
 **Transiciones:** Utiliza transiciones temporales (citas, días de la semana) y preguntas retóricas que sirven como puentes lógicos entre los casos de estudio.
 **Escalada:** Comienza como una curiosidad intelectual, escala hacia la resolución de problemas científicos y termina en un clímax emocional muy alto.
 **Final:** conclusion_reflexiva — Una reflexión sobre la importancia de las conexiones humanas por encima de la inteligencia, con una nota de melancolía.
@@ -2349,14 +2351,14 @@ https://youtu.be/RrKjHP9PDiA · HUMANO 2.0 · 549,000 vistas · x4.16 · 20 min
 - 60 s · contexto · El origen: la corriente en Cádiz: Flashback al evento hace 4 meses que cambió su capacidad respiratoria.
 - 200 s · escalada · Consecuencias y exploración profunda: El protagonista empieza a explorar más profundo, descubriendo naufragios y maravillas.
 - 720 s · giro · El hallazgo del naufragio: Encuentra un barco histórico con tesoros, alertando a las autoridades.
-- 1300 s · climax · El clímax: rescate y sacrificio: El equipo de investigación queda atrapado y el protagonista debe salvarlos.
-- 1728 s · resolucion · Nueva normalidad: El protagonista adapta su vida y su hogar para vivir entre dos mundos.
-- 1800 s · recap · Conclusión: Reflexión final sobre el descubrimiento y cierre con la pregunta al espectador.
+- 780 s · climax · El clímax: rescate y sacrificio: El equipo de investigación queda atrapado y el protagonista debe salvarlos.
+- 1048 s · resolucion · Nueva normalidad: El protagonista adapta su vida y su hogar para vivir entre dos mundos.
+- 1080 s · recap · Conclusión: Reflexión final sobre el descubrimiento y cierre con la pregunta al espectador.
 **Retención:**
 - 0 s · bucle_abierto: La situación peligrosa inicial en la piscina.
 - 200 s · cuenta_atras: Cronómetro en pantalla sobre la capacidad de aguantar sin respirar.
-- 1300 s · escalada_de_apuestas: El submarino atrapado y la cuenta atrás del oxígeno.
-- 1950 s · pregunta_al_espectador: ¿Seguirías bajando o te quedarías en la orilla?
+- 780 s · escalada_de_apuestas: El submarino atrapado y la cuenta atrás del oxígeno.
+- 1190 s · pregunta_al_espectador: ¿Seguirías bajando o te quedarías en la orilla?
 **Transiciones:** Utiliza saltos temporales ('hace 4 meses', '1 año después') y frases que enlazan su nueva realidad con el descubrimiento científico.
 **Escalada:** Comienza como una curiosidad personal, escala a la fama pública y termina en una situación de peligro vital y heroísmo submarino.
 **Final:** abierto — Reflexión existencial sobre lo que significa ser un explorador que ha descubierto algo que nadie más ha visto, invitando a la interacción en comentarios.
@@ -2405,11 +2407,11 @@ https://youtu.be/-GFNcSZYgtY · Ifverse · 562,000 vistas · x4.04 · 8 min
 - 138 s · recap · La construcción del hombre inexistente: Explicación teórica de cómo Leo engañó al sistema usando patrones.
 - 315 s · giro · El rostro, la prueba final: El papel clave de un bolígrafo con luz infrarroja para hackear cámaras.
 - 435 s · climax · Clímax: Los atacantes invaden el apartamento y Leo contraataca devolviendo el dinero a las víctimas.
-- 630 s · cta · Desenlace y CTA: Reflexión sobre el anonimato y llamada a la acción para la tercera parte.
+- 390 s · cta · Desenlace y CTA: Reflexión sobre el anonimato y llamada a la acción para la tercera parte.
 **Retención:**
 - 0 s · misterio: El rostro que nadie puede leer.
 - 435 s · escalada_de_apuestas: La invasión física del apartamento tras el ataque digital.
-- 600 s · cuenta_atras: La cuenta atrás para enviar el reembolso del dinero.
+- 360 s · cuenta_atras: La cuenta atrás para enviar el reembolso del dinero.
 **Transiciones:** Uso de cronómetros, mapas digitales con líneas de conexión y transiciones rápidas con efectos de sonido glitch.
 **Escalada:** Comienza con la intriga del anonimato, escala hacia una guerra de hackers, se calma para explicar el método y culmina en un gran contraataque financiero.
 **Final:** cliffhanger_parte2 — El vídeo termina con la intriga de si el protagonista realmente ha desaparecido o si será encontrado nuevamente, preparando el terreno para la parte 3.
@@ -2459,11 +2461,11 @@ https://youtu.be/cPw3qkLoPjQ · IFNation · 2,800,000 vistas · x3.06 · 20 min
 - 506 s · escalada · Autosuficiencia: Creación de tecnología para agua, energía y agricultura propia.
 - 1010 s · climax · Crisis política: Conflicto con la autoridad del búnker y toma del mando.
 - 1494 s · resolucion · Salida a la superficie: El cumplimiento de la cuenta atrás y la salida triunfal.
-- 1956 s · recap · Conclusión: Reflexión final sobre la inteligencia en situaciones extremas.
+- 1196 s · recap · Conclusión: Reflexión final sobre la inteligencia en situaciones extremas.
 **Retención:**
 - 35 s · contador_creciente: El uso constante de 'Day X' para marcar el paso del tiempo.
 - 214 s · revelacion_gradual: Explicación paso a paso de cómo la luz de las estrellas o el polvo en filtros revelan la historia global.
-- 1228 s · escalada_de_apuestas: La tensión creciente por la escasez de comida y la posible rebelión.
+- 748 s · escalada_de_apuestas: La tensión creciente por la escasez de comida y la posible rebelión.
 **Transiciones:** Utiliza hitos temporales ('Day X') como anclas y frases puente que conectan la necesidad técnica (ej. filtrar agua) con el resultado social.
 **Escalada:** La tensión comienza como un problema de supervivencia física y escala hasta convertirse en un complejo drama sociopolítico y científico.
 **Final:** conclusion_reflexiva — El protagonista sale con los supervivientes, revelando que su 'inteligencia infinita' se enfocó en mantener la esperanza y la estructura social.
@@ -2512,12 +2514,12 @@ https://youtu.be/QdaK20aguGc · Alternate You · 448,000 vistas · x3.98 · 9 mi
 - 210 s · giro · El museo: El protagonista es exhibido en un museo durante décadas.
 - 290 s · escalada · Mil años de religión: Se crea una religión alrededor del durmiente que dura mil años.
 - 340 s · escalada · Eones y fin de la Tierra: Pasan decenas de miles de años, la Tierra se deshabita y viajan al espacio en una nave.
-- 550 s · climax · Fin del universo: El viaje espacial continúa hasta los trillones de años y la evaporación de los agujeros negros.
-- 807 s · resolucion · Resolución: El universo se apaga, solo quedan ellos dos y la promesa final de Nick.
+- 350 s · climax · Fin del universo: El viaje espacial continúa hasta los trillones de años y la evaporación de los agujeros negros.
+- 487 s · resolucion · Resolución: El universo se apaga, solo quedan ellos dos y la promesa final de Nick.
 **Retención:**
 - 15 s · contador_creciente: None
 - 49 s · escalada_de_apuestas: None
-- 807 s · bucle_abierto: None
+- 487 s · bucle_abierto: None
 **Transiciones:** Se utiliza el cambio de noche numerada ('Night X') junto a saltos temporales masivos indicados en pantalla.
 **Escalada:** Comienza con problemas cotidianos de sueño y escala rápidamente a escala geológica, estelar, galáctica y finalmente cósmica hasta el fin del tiempo.
 **Final:** conclusion_reflexiva — Un final emotivo donde, en la oscuridad total del fin del universo, Nick sigue cumpliendo su promesa de despertar al protagonista.
@@ -2664,7 +2666,7 @@ https://youtu.be/seGAdDGd6cc · Δ Delta · 217,000 vistas · x4.17 · 9 min
 **Estructura:**
 - 0 s · gancho · Inicio y Primer Retraso: Presenta el momento antes del lanzamiento y el primer retraso a 2027.
 - 135 s · escalada · La Escalada del Retraso: El juego se retrasa cada vez más (2029, 2033), los fans asaltan sedes y se mudan a la Luna.
-- 551 s · climax · La Guerra Nuclear Lunar y Resolución: Guerra espacial por el retraso definitivo a 2057 y el bucle final.
+- 351 s · climax · La Guerra Nuclear Lunar y Resolución: Guerra espacial por el retraso definitivo a 2057 y el bucle final.
 **Retención:**
 - 35 s · escalada_de_apuestas: Cada retraso duplica el tiempo de espera y la violencia de los fans.
 - 421 s · cuenta_atras: Las fechas en pantalla de los nuevos años de lanzamiento (2041, 2049, 2057).
@@ -2765,8 +2767,8 @@ https://youtu.be/zkcvdKEF67I · ¿Y Si? en Español · 497,000 vistas · x3.48 �
 - 0 s · gancho · Introducción: Presentación de Gui y su lentitud inicial.
 - 50 s · escalada · Día 1: Gui llega tarde, su velocidad se duplica a 38 km/h y sufre un golpe en la parada.
 - 350 s · escalada · Día 2: La velocidad sube a 76 km/h, superando a un caballo de carreras y generando caos en su casa.
-- 1029 s · climax · Día 3: La velocidad alcanza los 152 km/h, superando a un guepardo y provocando situaciones caóticas en el supermercado.
-- 1126 s · resolucion · Conclusión: Pregunta final al espectador sobre qué haría en el lugar de Gui.
+- 629 s · climax · Día 3: La velocidad alcanza los 152 km/h, superando a un guepardo y provocando situaciones caóticas en el supermercado.
+- 686 s · resolucion · Conclusión: Pregunta final al espectador sobre qué haría en el lugar de Gui.
 **Retención:**
 - 50 s · contador_creciente: El velocímetro en pantalla marca 19 km/h, 38 km/h, etc.
 - 126 s · bucle_abierto: Se plantea el golpe de Gui y cómo empezó un segundo antes.
@@ -2867,7 +2869,7 @@ https://youtu.be/y7qNlAk6HwM · Supongamos · 849,000 vistas · x3.17 · 10 min
 - 56 s · escalada · La regla de los tres: Introducción de los principios tácticos del SEAL adaptados a la vida escolar.
 - 110 s · escalada · Simulacro de incendio: Aplicación de la disciplina militar en una situación escolar caótica.
 - 605 s · climax · El rescate: El momento de tensión máxima en la granja donde el protagonista debe actuar para salvar a un compañero.
-- 1012 s · cta · Conclusión: Reflexión final sobre la supervivencia y llamada a la acción para la parte 2.
+- 612 s · cta · Conclusión: Reflexión final sobre la supervivencia y llamada a la acción para la parte 2.
 **Retención:**
 - 56 s · pregunta_al_espectador: ¿Y si volvieras al kínder con la mente de un Navy SEAL?
 - 346 s · cuenta_atras: Explicación de la regla de los tres en situaciones de vida o muerte.
@@ -2917,12 +2919,12 @@ https://youtu.be/Nma7BRz1cp0 · One Small If · 1,200,000 vistas · x2.95 · 9 m
 - 0 s · gancho · Lunes: El primer rescate: El protagonista es rescatado de la bahía sin haber exhalado ni una sola burbuja.
 - 40 s · contexto · Pruebas científicas y la ballena: Se analiza el oxígeno del agua de mar y se detecta el canto de la ballena más solitaria del mundo.
 - 208 s · escalada · Martes y Jueves: Escalada de inmersiones: El personaje se adentra en el cañón submarino, pierde sus gafas ante una nutria y requiere nuevos rescates.
-- 625 s · climax · El Clímax en la gran tormenta: Un rescate bajo condiciones extremas y olas gigantescas pone a prueba los límites de la supervivencia y la paciencia de los rescatadores.
-- 844 s · resolucion · Resolución y revelación: Se descubre que el protagonista nunca estuvo en peligro real; solo fingía para llamar la atención y conectar con la ballena solitaria.
+- 385 s · climax · El Clímax en la gran tormenta: Un rescate bajo condiciones extremas y olas gigantescas pone a prueba los límites de la supervivencia y la paciencia de los rescatadores.
+- 524 s · resolucion · Resolución y revelación: Se descubre que el protagonista nunca estuvo en peligro real; solo fingía para llamar la atención y conectar con la ballena solitaria.
 **Retención:**
 - 15 s · cuenta_atras: Contadores de rescates (SAVED: 1, 2, 3...)
 - 120 s · revelacion_gradual: La investigación sobre el canto de la ballena y su ubicación en el cañón.
-- 633 s · escalada_de_apuestas: Aumento de la profundidad de 100 pies a 1000 pies bajo el agua durante una tormenta.
+- 393 s · escalada_de_apuestas: Aumento de la profundidad de 100 pies a 1000 pies bajo el agua durante una tormenta.
 **Transiciones:** Uso de días de la semana (Monday, Tuesday, Thursday) y transiciones visuales mediante gráficos explicativos científicos y mapas.
 **Escalada:** Comienza con un rescate simple en la superficie y escala progresivamente hacia inmersiones a 1000 pies de profundidad, tormentas marinas severas y el encuentro final con la ballena.
 **Final:** conclusion_reflexiva — El protagonista finalmente puede nadar con libertad y desayunar con la comunidad, habiendo respondido al misterioso canto de la ballena.
@@ -2973,7 +2975,7 @@ https://youtu.be/Ba6P05ndlw4 · IFNation · 916,000 vistas · x1.0 · 7 min
 - 290 s · giro · El límite de las puertas y los dolores: Las puertas se quedan pequeñas, su cuerpo empieza a sufrir dolores extremos por el crecimiento.
 - 328 s · climax · El récord mundial y la crisis: Supera los 8 pies, recuerda al hombre más alto de la historia y rompe accidentalmente el trofeo del colegio.
 - 405 s · resolucion · La resolución y el nuevo equilibrio: Aprende a gestionar sus disculpas, utiliza aparatos ortopédicos y estabiliza su altura con una nueva dinámica familiar.
-- 708 s · cta · Llamada a la acción final: Pregunta al espectador a quién le debería una disculpa y cierre del vídeo.
+- 428 s · cta · Llamada a la acción final: Pregunta al espectador a quién le debería una disculpa y cierre del vídeo.
 **Retención:**
 - 43 s · contador_creciente: Gráficas que muestran la regla '1 sorry = 1 inch'.
 - 123 s · escalada_de_apuestas: El acoso en los casilleros evoluciona hasta romper trofeos escolares caros.
@@ -3077,14 +3079,14 @@ https://youtu.be/qDM4u0o_4B0 · IFOLOGY · 285,000 vistas · x1.02 · 18 min
 - 624 s · escalada · Problema 2: Pesarse en Júpiter: Intenta aumentar su peso como Júpiter y casi se desmaya por la falta de sangre al cerebro.
 - 722 s · escalada · Problema 3: El cuerpo está hecho para la gravedad: Duerme en el techo sin gravedad y sus huesos se debilitan y estiran, sufriendo dolores al volver a la gravedad normal.
 - 952 s · climax · El accidente del beam de acero: Un haz de acero cae hacia una parada de autobús llena de gente; lo detiene con la gravedad pero causa pánico mundial y fama viral.
-- 1225 s · giro · La aparición de los Time Stoppers: Aparece un grupo misterioso liderado por una mujer en abrigo gris que controla el tiempo y busca reclutarlo.
-- 1733 s · climax · El robo al banco y la revelación: El grupo de control temporal roba un banco alterando la gravedad y el tiempo simultáneamente, dejando al protagonista cuestionando su bando.
-- 1836 s · cliffhanger · Desenlace y Cliffhanger: El protagonista se enfrenta a la disyuntiva de unirse al grupo o seguir solo, preparando una segunda parte.
+- 745 s · giro · La aparición de los Time Stoppers: Aparece un grupo misterioso liderado por una mujer en abrigo gris que controla el tiempo y busca reclutarlo.
+- 1053 s · climax · El robo al banco y la revelación: El grupo de control temporal roba un banco alterando la gravedad y el tiempo simultáneamente, dejando al protagonista cuestionando su bando.
+- 1116 s · cliffhanger · Desenlace y Cliffhanger: El protagonista se enfrenta a la disyuntiva de unirse al grupo o seguir solo, preparando una segunda parte.
 **Retención:**
 - 35 s · pregunta_al_espectador: ¿Qué pasaría si pudieras controlar la gravedad?
 - 201 s · revelacion_gradual: Presentación de las tres reglas del poder una a una.
 - 519 s · escalada_de_apuestas: Pasar de saltar cercas a mover coches, y luego alterar la gravedad de todo el planeta.
-- 1225 s · bucle_abierto: La aparición del grupo con superpoderes temporales que contrasta con el protagonista.
+- 745 s · bucle_abierto: La aparición del grupo con superpoderes temporales que contrasta con el protagonista.
 **Transiciones:** Enlaza conceptos científicos teóricos con demostraciones prácticas del protagonista mediante saltos de escena guiados por la voz en off y preguntas retóricas.
 **Escalada:** Comienza con un tropiezo cómico y pruebas inofensivas en el patio, escala a problemas físicos personales, luego a catástrofes urbanas masivas (coches volando, vigas de acero cayendo), y culmina en un conflicto con una facción de otros seres con superpoderes.
 **Final:** cliffhanger_parte2 — El protagonista se queda solo ante la disyuntiva de unirse a los manipuladores del tiempo o enfrentarse a ellos, dejando la historia abierta.
@@ -3132,8 +3134,8 @@ https://youtu.be/dHSBpNbpJAI · Miko · 243,000 vistas · x1.04 · 10 min
 - 250 s · escalada · Día 23: La Fiebre: El estudiante enferma y Saitama le enseña que el entrenamiento se hace incluso con fiebre.
 - 316 s · giro · Día 41: El Brazo Roto: El número 1 de la escuela se rompe el brazo; análisis científico de la fuerza y el cableado corporal.
 - 421 s · climax · Día 90: El Ataque del Dragón: Un monstruo nivel Dragón ataca la academia y Saitama lo derrota con un solo golpe.
-- 630 s · escalada · Día 94-100: Nuevos Límites: El estudiante intenta duplicar el entrenamiento y su cuerpo colapsa.
-- 741 s · resolucion · Día 180: El Examen Final: Llega el examen final contra el estudiante número 1; el golpe de Saitama sigue sin funcionar en términos convencionales, pero se alcanza el rango 1.
+- 390 s · escalada · Día 94-100: Nuevos Límites: El estudiante intenta duplicar el entrenamiento y su cuerpo colapsa.
+- 461 s · resolucion · Día 180: El Examen Final: Llega el examen final contra el estudiante número 1; el golpe de Saitama sigue sin funcionar en términos convencionales, pero se alcanza el rango 1.
 **Retención:**
 - 18 s · contador_creciente: None
 - 120 s · humor: None
@@ -3184,12 +3186,12 @@ https://youtu.be/xh8SOBhqrqM · YsiVerso · 222,000 vistas · x1.0 · 7 min
 - 122 s · escalada · 1. Todos quieren contigo: El acoso masivo de 4000 millones de hombres intentando conquistarla.
 - 251 s · giro · 2. El problema: La crisis demográfica: no hay bebés porque no hay úteros ni óvulos.
 - 419 s · resolucion · 4. Los papás: La humanidad se salva mediante úteros artificiales y clases masivas de pañales.
-- 639 s · recap · Año 10 y conclusión: Diez años después, la rutina se estabiliza con su pareja y su hija.
-- 734 s · cta · Outro: Pregunta final al espectador sobre qué haría el primer día.
+- 399 s · recap · Año 10 y conclusión: Diez años después, la rutina se estabiliza con su pareja y su hija.
+- 454 s · cta · Outro: Pregunta final al espectador sobre qué haría el primer día.
 **Retención:**
 - 48 s · contador_creciente: Contador de llamadas globales disparándose hasta saturar la red.
 - 196 s · escalada_de_apuestas: De 4000 millones de perfiles de citas a 100 hombres haciendo lagartijas en la ventana.
-- 508 s · pregunta_al_espectador: Pregunta final interactiva invitando a comentar.
+- 308 s · pregunta_al_espectador: Pregunta final interactiva invitando a comentar.
 **Transiciones:** Uso de saltos temporales ('10 minutos después', 'A la semana'), cambios geográficos en el globo terráqueo y frases puente narradas con tono irónico.
 **Escalada:** Crece desde la confusión inicial en una clase de pilates hasta una saturación global de llamadas y pretendientes, luego evoluciona hacia el drama biológico de la extinción y culmina en la industrialización de úteros artificiales y clases masivas de crianza.
 **Final:** conclusion_reflexiva — La protagonista reflexiona sobre si ser la última mujer fue un sueño o una pesadilla, cerrando con una pregunta directa al espectador.
@@ -3236,9 +3238,9 @@ https://youtu.be/JeyrGsYNXQQ · Giro Imposible · 205,000 vistas · x1.0 · 10 m
 - 121 s · escalada · Los intentos fallidos: Prueba colgarse, aguantar la respiración y esconderse, pero nada frena el encogimiento.
 - 254 s · giro · El teléfono y los turnos: El teléfono gigante se convierte en su medio de comunicación y la familia organiza turnos para vigilarlo.
 - 415 s · escalada · La escala de ratón: El protagonista alcanza el tamaño de un ratón y luego el de insectos, experimentando la física de la tensión superficial y el aire.
-- 655 s · climax · La revelación final: Se descubre que el encogimiento se detiene cuando alguien te mira, y la hermana menor descubre la verdad.
-- 811 s · resolucion · La casa vacía: Los minutos pasan, la casa queda vacía y el protagonista comprende que necesita atención constante.
-- 944 s · cta · El turno de las 3 AM: Cierre con los turnos establecidos y llamada a la suscripción con pregunta final al espectador.
+- 415 s · climax · La revelación final: Se descubre que el encogimiento se detiene cuando alguien te mira, y la hermana menor descubre la verdad.
+- 491 s · resolucion · La casa vacía: Los minutos pasan, la casa queda vacía y el protagonista comprende que necesita atención constante.
+- 584 s · cta · El turno de las 3 AM: Cierre con los turnos establecidos y llamada a la suscripción con pregunta final al espectador.
 **Retención:**
 - 38 s · contador_creciente: Las marcas de altura en el marco de la puerta con horas exactas (8:03, 8:04...).
 - 122 s · bucle_abierto: ¿Cómo va a frenar el encogimiento antes de ser invisible?
@@ -3345,11 +3347,11 @@ https://youtu.be/COmlJ63sGY8 · Ifverse · 139,000 vistas · x1.0 · 17 min
 - 635 s · climax · La imposibilidad de superar la luz: El repartidor intenta ir más rápido y descubre el muro de energía.
 - 823 s · climax · Contracción de longitud: La distancia recorrida parece acortarse para el repartidor.
 - 1007 s · resolucion · El precio de la velocidad: Reflexión sobre las consecuencias personales y temporales de viajar rápido.
-- 1110 s · giro · La paradoja final: Hipótesis sobre si el límite es absoluto para todo o solo una cuestión de percepción.
+- 670 s · giro · La paradoja final: Hipótesis sobre si el límite es absoluto para todo o solo una cuestión de percepción.
 **Retención:**
 - 0 s · bucle_abierto: El misterio de por qué las luces cambian de color y el tiempo es distinto.
 - 635 s · escalada_de_apuestas: El intento desesperado del repartidor por ir más rápido contra la física.
-- 1420 s · None: El temporizador de la entrega y el reloj del tren.
+- 860 s · None: El temporizador de la entrega y el reloj del tren.
 **Transiciones:** Utiliza rótulos tipo 'Paso X' y frases del narrador que actúan como puente lógico entre la narrativa y la explicación científica.
 **Escalada:** Comienza como una entrega simple, evoluciona hacia una crisis física y termina en una reflexión existencial sobre la relatividad.
 **Final:** abierto — El autor plantea dos opciones sobre la realidad de la relatividad y pide a la audiencia que vote en los comentarios, manteniendo la curiosidad activa.
@@ -3396,8 +3398,8 @@ https://youtu.be/F7vZCaRAQ4I · HUMANO 2.0 · 132,000 vistas · x1.0 · 21 min
 - 140 s · contexto · El diagnóstico: Pruebas médicas confirman que tiene dos corazones.
 - 310 s · escalada · Récords y gloria: El protagonista arrasa en maratones y ciclismo gracias a su súper condición.
 - 840 s · giro · Aparece Inés: Conoce a Inés, una chica con una cardiopatía grave que necesita un corazón.
-- 1500 s · climax · El dilema: Debe decidir si dona su segundo corazón para salvar a Inés a cambio de perder sus capacidades.
-- 1850 s · resolucion · Resolución: Dona el corazón, vive como una persona normal y recupera el amor con Inés.
+- 900 s · climax · El dilema: Debe decidir si dona su segundo corazón para salvar a Inés a cambio de perder sus capacidades.
+- 1130 s · resolucion · Resolución: Dona el corazón, vive como una persona normal y recupera el amor con Inés.
 **Retención:**
 - 12 s · bucle_abierto: ¿Por qué se paró el corazón y empezó a latir otro?
 - 310 s · escalada_de_apuestas: Pasa de correr a ganar maratones mundiales.
@@ -3498,12 +3500,12 @@ https://youtu.be/0nS47GX6sBk · Simulation exe · 67,000 vistas · x1.0 · 9 min
 - 55 s · contexto · Era 1: El recién llegado: Se narra la historia real que inspira el vídeo: la llegada de lobos a Isle Royale en 1997.
 - 318 s · escalada · Era 2: El hielo: Explicación de cómo las eras glaciares actúan como filtros evolutivos.
 - 523 s · climax · Era 3: El regreso del mar: El cambio en el nivel del mar y la lucha constante contra la extinción.
-- 610 s · recap · Era 4: Diez eras glaciares: Resumen del proceso evolutivo y la estabilización de los rasgos.
-- 708 s · resolucion · Era 5: Vuelta al mar: La forma final de la especie (Selkies) y la reflexión sobre qué constituye una nueva especie.
+- 370 s · recap · Era 4: Diez eras glaciares: Resumen del proceso evolutivo y la estabilización de los rasgos.
+- 428 s · resolucion · Era 5: Vuelta al mar: La forma final de la especie (Selkies) y la reflexión sobre qué constituye una nueva especie.
 **Retención:**
 - 38 s · contador_creciente: El 'año' en la esquina superior izquierda aumenta constantemente para mantener la escala temporal.
-- 622 s · revelacion_gradual: La transformación física del perro desde un labrador común hasta un animal adaptado al agua se muestra paso a paso.
-- 935 s · cliffhanger: Termina con la promesa de una nueva historia: 'Next time... two cats'.
+- 382 s · revelacion_gradual: La transformación física del perro desde un labrador común hasta un animal adaptado al agua se muestra paso a paso.
+- 575 s · cliffhanger: Termina con la promesa de una nueva historia: 'Next time... two cats'.
 **Transiciones:** Utiliza frases puente que conectan la biología teórica con la historia específica de los lobos de Isle Royale y los perros del vídeo.
 **Escalada:** Comienza con una historia simple y se vuelve más técnica conforme introduce conceptos como la genética, los niveles del mar y la deriva de especies.
 **Final:** cliffhanger_parte2 — Cierra el ciclo evolutivo de los perros con una mirada retrospectiva y un avance hacia un experimento similar con gatos.
@@ -3553,9 +3555,9 @@ https://youtu.be/ELk0tl7RZL0 · Homo Curioso · 147,000 vistas · x0.93 · 23 mi
 - 735 s · escalada · Solución 2: Atrapavientos (Malqaf): Arquitectura de ventilación pasiva.
 - 944 s · escalada · Solución 3: La ropa (lino): Propiedades del lino frente al algodón.
 - 1251 s · giro · La importancia de la dieta: Cerveza, sal y dieta como gestión de electrolitos.
-- 1656 s · climax · Gestión del tiempo y trabajo: Rutinas laborales alineadas con el clima.
-- 1820 s · resolucion · Medicina y supervivencia final: Uso de papiros médicos y sabiduría popular.
-- 1900 s · recap · Conclusión: El desierto como herramienta de civilización.
+- 1016 s · climax · Gestión del tiempo y trabajo: Rutinas laborales alineadas con el clima.
+- 1100 s · resolucion · Medicina y supervivencia final: Uso de papiros médicos y sabiduría popular.
+- 1140 s · recap · Conclusión: El desierto como herramienta de civilización.
 **Retención:**
 - 48 s · pregunta_al_espectador: ¿Tú crees que los antiguos egipcios sufrían el calor a puro aguante...?
 - 255 s · interrupcion_de_patron: Cambio de tema hacia el 'menos glamuroso' sudor.

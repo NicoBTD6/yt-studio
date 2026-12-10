@@ -1,0 +1,780 @@
+{
+ "ideas": [
+  {
+   "titulo": "¿Y si el mar subiera un metro cada día?",
+   "titulos_alternativos": [
+    "El mar sube un metro al día: así desaparece la costa",
+    "Día 1: la playa. Día 650: Madrid tiene playa"
+   ],
+   "tipo": "a) escalada continua + b) escala",
+   "concepto": "El nivel del mar sube exactamente un metro cada 24 horas y no se detiene. Lo vives desde un piso en la costa valenciana mientras el contador de metros redibuja el mapa de España día a día hasta que Madrid, a 650 m, se convierte en ciudad costera.",
+   "gancho_inicial": [
+    "Hoy el mar ha subido un metro.",
+    "Mañana subirá otro. Y pasado, otro.",
+    "Dentro de 650 días, las olas romperán en la Puerta del Sol."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: plano del mar lamiendo el paseo marítimo; mapa de España que se encoge en 2 s",
+    "0:10-0:14 CONTADOR en pantalla: NIVEL DEL MAR +1 m · DÍA 1 (esquina sup. izq.) y mini-mapa de España (sup. der.)",
+    "0:25 2.ª SECCIÓN: días 1-3: desaparecen las playas, los chiringuitos flotan, el ayuntamiento coloca sacos (gag)",
+    "1:26 ESCALADA: día 7: Sevilla, a 7 m, empieza a inundarse; el Guadalquivir corre al revés",
+    "2:21 ESCALADA: día 15: el delta del Ebro y la Albufera ya son mar; evacuaciones en tren",
+    "3:16 ESCALADA: día 40: Barcelona pierde el puerto y medio Eixample; mudanza al interior",
+    "4:26 GIRO (~37 %): día 70: ya se ha derretido TODO el hielo del planeta (≈70 m)… y el agua sigue subiendo. Nadie sabe de dónde sale",
+    "6:14 SUBIDA: día 200: España es un archipiélago; Galicia y los Pirineos son islas; ferris de Toledo a Cuenca",
+    "7:55 CLÍMAX (~66 %): día 650: el mar llega a Madrid; los últimos 48 millones se apiñan en la meseta y en las montañas",
+    "10:34 FINAL: reflexión: la costa siempre se movió, solo que despacio; plano final del mapa de 1 cm al año frente a 1 m al día"
+   ],
+   "giro_o_final": "Giro: al día 70 ya no queda hielo que derretir y el mar sigue subiendo (el misterio cambia la pregunta de 'cuánto' a 'de dónde'). Final reflexivo sobre la subida real (milímetros al año) y lo que cuesta mover una ciudad.",
+   "tipo_final": "reflexivo",
+   "duracion_min": 12,
+   "propuesta_visual": "Maqueta low-poly de España tipo mapa 3D con agua toon que sube en time-lapse; planos a pie de calle en Valencia, Sevilla y Madrid con el protagonista (avatar toon sin cara real) mudándose; cartelas de altitud de cada ciudad que se 'hunden'. Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Puerta del Sol con olas rompiendo, protagonista con flotador; texto '+650 m' en amarillo y 'DÍA 650' pequeño.",
+   "serie": "Y si no se detuviera",
+   "episodios_serie": [
+    "¿Qué pasaría si la Luna se acercara 1 km cada día? (ya en producción)",
+    "¿Y si el mar subiera un metro cada día?",
+    "¿Y si el Teide creciera 100 metros cada día?",
+    "¿Y si cada día cayera un meteorito el doble de grande?",
+    "¿Y si las hormigas se duplicaran cada día?",
+    "¿Y si cada día hubiera un 1 % menos de oxígeno?",
+    "¿Y si la gravedad bajara un 1 % cada hora?"
+   ],
+   "patrones_que_usa": [
+    "Premisa de escalada continua: 22/53 outliers con mediana x17 frente a 3/12 controles; '…y no paraba' es el 28 % de la cola x≥5 pero mediana x0,7 (alta varianza)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "2.ª sección antes de 30 s (53 % del top-15 frente a 24 % de los vídeos ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final reflexivo (55 % de outliers, 11/15 del top-15)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras",
+    "3D low-poly 'simulador' con HUD: 50 % de los x≥10 y solo 3/25 en ES (editing-analyst H3)",
+    "HUD persistente en esquinas (50 % de x≥10; solo 8 % de vídeos ES)"
+   ],
+   "riesgo": "Bajo-medio: el mar que sube puede leerse como mensaje climático; mantenerlo como fantasía física sin opinión política. Hay que diferenciar el estilo del vídeo de la Luna (mismo formato).",
+   "potencial": "Alto: localización española (ciudades reconocibles) + escalada continua sin competencia en ES + cifra final muy clickable."
+  },
+  {
+   "titulo": "¿Y si el Teide creciera 100 metros cada día?",
+   "titulos_alternativos": [
+    "El Teide crece 100 metros al día y no para",
+    "Día 52: el Teide supera al Everest"
+   ],
+   "tipo": "a) escalada continua + b) ciencia",
+   "concepto": "El volcán más alto de España gana 100 m de altura cada 24 h. Sigues la escalada desde La Laguna: récords mundiales, aviones que lo esquivan, nieve perpetua en Canarias… hasta que la montaña llega al límite físico de lo que la roca puede soportar.",
+   "gancho_inicial": [
+    "El Teide mide 3.715 metros.",
+    "Desde hoy, crece 100 metros cada día.",
+    "En 52 días será más alto que el Everest. En 100, saldrá de la atmósfera respirable."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: time-lapse del Teide estirándose como plastilina; avión que vira a tiempo",
+    "0:10-0:14 CONTADOR en pantalla: ALTITUD 3.715 m · DÍA 0 + barra comparativa con el Everest",
+    "0:25 2.ª SECCIÓN: días 1-10: nieve en agosto, turistas haciendo cola, la isla se enfría",
+    "1:20 ESCALADA: día 20 (5.715 m): por encima del Kilimanjaro; el teleférico ya no llega",
+    "2:10 ESCALADA: día 35: las nubes del alisio se estrellan contra la ladera; llueve sin parar en el norte",
+    "3:01 ESCALADA: día 52 (8.915 m): supera al Everest; alpinistas de todo el mundo, oxígeno embotellado",
+    "4:04 GIRO (~37 %): día 60: la montaña empieza a hundirse por su propio peso: la corteza de Tenerife no la aguanta (las montañas tienen techo físico)",
+    "5:43 SUBIDA: día 75: grietas, terremotos y una nueva chimenea volcánica; evacuación de la isla",
+    "7:16 CLÍMAX (~66 %): día 100 (13.715 m): erupción en la cima por encima de la estratosfera, columna de ceniza que llega a la Península",
+    "9:41 FINAL: reflexión: el Teide ya creció así… en cientos de miles de años; cierre con el Teide real al atardecer"
+   ],
+   "giro_o_final": "Giro: la montaña no puede crecer infinitamente; se hunde y la presión abre una erupción. Final reflexivo sobre el tiempo geológico.",
+   "tipo_final": "reflexivo",
+   "duracion_min": 11,
+   "propuesta_visual": "Isla de Tenerife low-poly con cámara aérea en espiral; regla gigante holográfica al lado del volcán; comparativas lado a lado con Everest, Mauna Kea y el monte Olimpo de Marte; nubes toon que se parten contra la ladera. Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Teide gigantesco atravesando las nubes con un avión diminuto; texto '13.715 m' y flecha hacia arriba.",
+   "serie": "Y si no se detuviera",
+   "episodios_serie": [
+    "¿Qué pasaría si la Luna se acercara 1 km cada día? (ya en producción)",
+    "¿Y si el mar subiera un metro cada día?",
+    "¿Y si el Teide creciera 100 metros cada día?",
+    "¿Y si cada día cayera un meteorito el doble de grande?",
+    "¿Y si las hormigas se duplicaran cada día?",
+    "¿Y si cada día hubiera un 1 % menos de oxígeno?",
+    "¿Y si la gravedad bajara un 1 % cada hora?"
+   ],
+   "patrones_que_usa": [
+    "Premisa de escalada continua: 22/53 outliers con mediana x17 frente a 3/12 controles; '…y no paraba' es el 28 % de la cola x≥5 pero mediana x0,7 (alta varianza)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final reflexivo (55 % de outliers, 11/15 del top-15)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras",
+    "3D low-poly 'simulador' con HUD: 50 % de los x≥10 y solo 3/25 en ES (editing-analyst H3)",
+    "Impacto/whoosh marcando cada salto de escala (EN 62 %/42 % frente a ES 36 %/24 %)"
+   ],
+   "riesgo": "Medio: cifras de límite de altura y erupción deben revisarse con fuentes geológicas; menos universal que el mar.",
+   "potencial": "Medio-alto: orgullo local (Canarias) + comparativa con el Everest; nicho de escala casi vacío en ES."
+  },
+  {
+   "titulo": "¿Y si cada día cayera un meteorito el doble de grande?",
+   "titulos_alternativos": [
+    "Día 1: un guijarro. Día 21: los dinosaurios",
+    "Un meteorito que dobla su tamaño cada día"
+   ],
+   "tipo": "a) escalada continua + b) espacio",
+   "concepto": "Cada día cae un meteorito en algún lugar de la Tierra, y cada uno mide el doble que el anterior. Empieza siendo una canica en tu terraza; el día 13 iguala a Tunguska; el día 21 mide lo mismo que el que extinguió a los dinosaurios.",
+   "gancho_inicial": [
+    "Hoy ha caído un meteorito de un centímetro.",
+    "Mañana caerá uno de dos. Pasado, de cuatro.",
+    "El día 21 caerá uno de diez kilómetros. Y tú sabes lo que pasó la última vez."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: canica incandescente que agujerea una sombrilla; zoom out brutal hasta el planeta",
+    "0:10-0:14 CONTADOR en pantalla: DIÁMETRO 1 cm · DÍA 1 + contador 'faltan 20 días' (cuenta atrás al día 21)",
+    "0:25 2.ª SECCIÓN: días 1-7: coleccionistas, memes, el meteorito del día 7 (64 cm) rompe un tejado",
+    "1:26 ESCALADA: día 10 (5 m): primera bola de fuego vista en media Europa",
+    "2:21 ESCALADA: día 13 (41 m): un bosque arrasado, como Tunguska",
+    "3:16 ESCALADA: día 15 (164 m): cae en el océano; tsunami regional",
+    "4:26 GIRO (~37 %): día 16: la humanidad deja de mirar y empieza a disparar: misión de desvío tipo DART; funciona… solo una vez",
+    "6:14 SUBIDA: día 18-20: refugios, ciudades que se vacían, el planeta entero sabe dónde caerá el próximo",
+    "7:55 CLÍMAX (~66 %): día 21 (10,5 km): impacto; invierno de impacto en tiempo real visto desde la órbita",
+    "10:34 FINAL: reflexión: los pequeños caen a diario (unas 50 t de polvo cósmico al día); lo grande es cuestión de tiempo y de vigilancia"
+   ],
+   "giro_o_final": "Giro: el desvío funciona y parece que se acaba, pero la duplicación sigue. Final reflexivo sobre la defensa planetaria real.",
+   "tipo_final": "reflexivo",
+   "duracion_min": 12,
+   "propuesta_visual": "Globo terráqueo low-poly con trayectorias brillantes; cada meteorito escalado junto a objetos conocidos (canica, coche, catedral, Teide); estelas con partículas y ondas de choque toon. Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Roca enorme sobre una ciudad toon con el texto '10 km' y en pequeño 'DÍA 21'.",
+   "serie": "Y si no se detuviera",
+   "episodios_serie": [
+    "¿Qué pasaría si la Luna se acercara 1 km cada día? (ya en producción)",
+    "¿Y si el mar subiera un metro cada día?",
+    "¿Y si el Teide creciera 100 metros cada día?",
+    "¿Y si cada día cayera un meteorito el doble de grande?",
+    "¿Y si las hormigas se duplicaran cada día?",
+    "¿Y si cada día hubiera un 1 % menos de oxígeno?",
+    "¿Y si la gravedad bajara un 1 % cada hora?"
+   ],
+   "patrones_que_usa": [
+    "Premisa de escalada continua: 22/53 outliers con mediana x17 frente a 3/12 controles; '…y no paraba' es el 28 % de la cola x≥5 pero mediana x0,7 (alta varianza)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final reflexivo (55 % de outliers, 11/15 del top-15)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras",
+    "Impacto/whoosh marcando cada salto de escala (EN 62 %/42 % frente a ES 36 %/24 %)",
+    "Música que sube por capas con la escalada (patrón de outliers no-Lite)"
+   ],
+   "riesgo": "Bajo: premisa clara; vigilar no parecerse a 'Black Hole Appears Over a City' (formato distinto: duplicación diaria).",
+   "potencial": "Alto: duplicación exponencial + referente universal (dinosaurios) en el día 21 da un 'destino cuantificado' perfecto para el gancho."
+  },
+  {
+   "titulo": "¿Y si las hormigas se duplicaran cada día?",
+   "titulos_alternativos": [
+    "Las hormigas se duplican cada día: día 47, pesan más que la Tierra",
+    "20.000 billones de hormigas… y doblando"
+   ],
+   "tipo": "a) escalada continua + b) escala",
+   "concepto": "Hay unos 20.000 billones de hormigas en el planeta. Desde hoy, su número se duplica cada 24 horas. Sigues la invasión desde tu cocina hasta que, el día 47, pesan más que la propia Tierra.",
+   "gancho_inicial": [
+    "Ahora mismo hay veinte mil billones de hormigas en la Tierra.",
+    "Mañana habrá el doble.",
+    "Dentro de 47 días pesarán más que el planeta entero."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: fila de hormigas en el fregadero que se convierte en río",
+    "0:10-0:14 CONTADOR en pantalla: HORMIGAS 2×10¹⁶ · DÍA 1 y balanza 'hormigas vs humanos'",
+    "0:25 2.ª SECCIÓN: días 1-3: plagas en cocinas, los insecticidas se agotan",
+    "1:15 ESCALADA: día 4: las hormigas ya pesan más que todos los humanos juntos",
+    "2:00 ESCALADA: día 10: cosechas devoradas; carreteras cortadas por alfombras negras",
+    "2:45 ESCALADA: día 20: el suelo se mueve; ciudades bajo capas de hormigas",
+    "3:42 GIRO (~37 %): día 25: ya no hay comida para ellas: se devoran entre sí y aun así siguen duplicándose (la regla no respeta la biología)",
+    "5:12 SUBIDA: día 35: una capa de hormigas cubre los océanos; el cielo se oscurece de alas",
+    "6:36 CLÍMAX (~66 %): día 47: la masa de hormigas supera la de la Tierra; el planeta deja de ser el centro de su propia gravedad",
+    "8:48 FINAL: LOOP: todo desaparece de golpe salvo una reina en tu fregadero… 'Hoy hay una hormiga. Mañana, el doble'"
+   ],
+   "giro_o_final": "Giro: sin comida, la duplicación sigue igualmente. Final en LOOP: queda una sola hormiga y el narrador repite la frase inicial.",
+   "tipo_final": "loop (experimento)",
+   "duracion_min": 10,
+   "propuesta_visual": "Hormigas instanciadas (InstancedMesh) en miles, cámara que baja a ras de suelo y sube a órbita; mancha negra que cubre el globo como una textura; balanza 3D estilo infografía. Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Planeta cubierto de hormigas con una hormiga gigante encima; texto 'DÍA 47'.",
+   "serie": "Y si no se detuviera",
+   "episodios_serie": [
+    "¿Qué pasaría si la Luna se acercara 1 km cada día? (ya en producción)",
+    "¿Y si el mar subiera un metro cada día?",
+    "¿Y si el Teide creciera 100 metros cada día?",
+    "¿Y si cada día cayera un meteorito el doble de grande?",
+    "¿Y si las hormigas se duplicaran cada día?",
+    "¿Y si cada día hubiera un 1 % menos de oxígeno?",
+    "¿Y si la gravedad bajara un 1 % cada hora?"
+   ],
+   "patrones_que_usa": [
+    "Premisa de escalada continua: 22/53 outliers con mediana x17 frente a 3/12 controles; '…y no paraba' es el 28 % de la cola x≥5 pero mediana x0,7 (alta varianza)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final en loop como experimento (EN 7 loops, ES 0: oportunidad señalada en patrones)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras",
+    "3D low-poly 'simulador' con HUD: 50 % de los x≥10 y solo 3/25 en ES (editing-analyst H3)"
+   ],
+   "riesgo": "Medio: el final en loop es experimental en ES; algo de repulsión visual (insectos) puede bajar el CTR en parte del público.",
+   "potencial": "Medio-alto: crecimiento exponencial fácil de visualizar y con datos reales de partida."
+  },
+  {
+   "titulo": "¿Y si cada día hubiera un 1 % menos de oxígeno?",
+   "titulos_alternativos": [
+    "El aire pierde un 1 % de oxígeno al día",
+    "Día 30: el fuego deja de existir"
+   ],
+   "tipo": "a) escalada continua + b) ciencia",
+   "concepto": "El oxígeno del aire baja un 1 % cada día. Al principio nadie lo nota; el día 30 el fuego deja de prender; el día 70 respirar en la playa es como estar en la cima del Kilimanjaro.",
+   "gancho_inicial": [
+    "El aire que respiras tiene un 21 % de oxígeno.",
+    "Desde hoy, cada día tiene un 1 % menos.",
+    "El día 30 ya no podrás encender una cerilla. El día 100, ni siquiera respirar sin ayuda."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: vela que tiembla y se apaga; el protagonista bosteza",
+    "0:10-0:14 CONTADOR en pantalla: O₂ 21,0 % · DÍA 1 + 'equivale a estar a 0 m de altitud'",
+    "0:25 2.ª SECCIÓN: días 1-10: cansancio, deportistas que no baten marcas, dolores de cabeza",
+    "1:20 ESCALADA: día 15 (18 %): como vivir en un pueblo de alta montaña; ascensores llenos",
+    "2:10 ESCALADA: día 25: las barbacoas cuestan, los coches pierden potencia",
+    "3:01 ESCALADA: día 30 (≈15,5 %): el fuego se apaga en todo el planeta",
+    "4:04 GIRO (~37 %): sin fuego no hay incendios forestales… pero tampoco motores de combustión, cocinas de gas ni centrales térmicas: el mundo se vuelve eléctrico a la fuerza",
+    "5:43 SUBIDA: día 50: los hospitales reparten oxígeno; las montañas se vacían, todo el mundo baja a la costa",
+    "7:16 CLÍMAX (~66 %): día 70 (≈10 %): nivel del mar = cumbre a 5.800 m; ciudades con cúpulas presurizadas y plantas en cada balcón",
+    "9:41 FINAL: reflexión: el oxígeno lo fabrican algas y plantas; plano final de un bosque y el plancton brillando"
+   ],
+   "giro_o_final": "Giro: el fuego desaparece del planeta y obliga a electrificarlo todo. Final reflexivo sobre de dónde sale realmente el oxígeno.",
+   "tipo_final": "reflexivo",
+   "duracion_min": 11,
+   "propuesta_visual": "Ciudad toon cuyo color se apaga levemente según baja el O₂; HUD con % y 'altitud equivalente'; inserto de cerillas que no prenden; cúpulas transparentes y mascarillas toon. Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Personaje con mascarilla junto a una vela apagada; texto '10 % O₂' en rojo.",
+   "serie": "Y si no se detuviera",
+   "episodios_serie": [
+    "¿Qué pasaría si la Luna se acercara 1 km cada día? (ya en producción)",
+    "¿Y si el mar subiera un metro cada día?",
+    "¿Y si el Teide creciera 100 metros cada día?",
+    "¿Y si cada día cayera un meteorito el doble de grande?",
+    "¿Y si las hormigas se duplicaran cada día?",
+    "¿Y si cada día hubiera un 1 % menos de oxígeno?",
+    "¿Y si la gravedad bajara un 1 % cada hora?"
+   ],
+   "patrones_que_usa": [
+    "Premisa de escalada continua: 22/53 outliers con mediana x17 frente a 3/12 controles; '…y no paraba' es el 28 % de la cola x≥5 pero mediana x0,7 (alta varianza)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final reflexivo (55 % de outliers, 11/15 del top-15)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras",
+    "Narrador cálido-cómplice con tensión contenida, no burlón (ES outliers 48 % cálido; 3/4 controles ES irónicos)"
+   ],
+   "riesgo": "Medio: el contenido médico (hipoxia) exige cifras correctas; la caída es lenta visualmente y necesita gags de ritmo.",
+   "potencial": "Medio-alto: giro sorprendente (el fuego desaparece) muy compartible."
+  },
+  {
+   "titulo": "¿Y si la gravedad bajara un 1 % cada hora?",
+   "titulos_alternativos": [
+    "La gravedad baja un 1 % cada hora",
+    "Hora 179: la Tierra pesa como la Luna"
+   ],
+   "tipo": "a) escalada continua + b) ciencia",
+   "concepto": "La gravedad se debilita un 1 % cada hora en todo el universo. Primero es divertido: saltas más, pesas menos. A la hora 179 la Tierra tira de ti como la Luna… y el Sol empieza a soltar a la Tierra.",
+   "gancho_inicial": [
+    "Ahora mismo pesas lo de siempre.",
+    "Cada hora, la gravedad pierde un 1 %.",
+    "En una semana pesarás como en la Luna. Y la Tierra dejará de dar vueltas al Sol."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: canasta imposible de un chaval; pelota que tarda demasiado en caer",
+    "0:10-0:14 CONTADOR en pantalla: GRAVEDAD 1,00 g · HORA 0 + 'tu peso: 75 kg'",
+    "0:25 2.ª SECCIÓN: horas 1-12: saltos récord, partidos de fútbol absurdos, ascensores que frenan mal",
+    "1:15 ESCALADA: hora 24 (0,79 g): todo el mundo flota un poco al dormir; café que no cae",
+    "2:00 ESCALADA: hora 48: las nubes suben, llueve menos; los aviones gastan la mitad",
+    "2:45 ESCALADA: hora 69 (0,5 g): los edificios crujen, el océano se ondula raro",
+    "3:42 GIRO (~37 %): no es solo la Tierra: el Sol también tira menos, y la órbita de la Tierra empieza a abrirse; el año se alarga y hace frío",
+    "5:12 SUBIDA: hora 120: la Luna se aleja visiblemente; mareas que desaparecen",
+    "6:36 CLÍMAX (~66 %): hora 179 (≈0,17 g): pesas como en la Luna; la atmósfera empieza a escaparse al espacio",
+    "8:48 FINAL: reflexión: la fuerza más débil del universo es la que lo mantiene todo unido"
+   ],
+   "giro_o_final": "Giro: el problema no es saltar más, es que el Sol suelta a la Tierra. Final reflexivo sobre la gravedad.",
+   "tipo_final": "reflexivo",
+   "duracion_min": 10,
+   "propuesta_visual": "Física toon exagerada (saltos, objetos flotando con rotación lenta), órbita Tierra-Sol en mini-mapa que se abre en espiral; HUD con g, peso del protagonista y duración del año. Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Protagonista flotando sobre su cama con objetos alrededor; texto '0,17 g'.",
+   "serie": "Y si no se detuviera",
+   "episodios_serie": [
+    "¿Qué pasaría si la Luna se acercara 1 km cada día? (ya en producción)",
+    "¿Y si el mar subiera un metro cada día?",
+    "¿Y si el Teide creciera 100 metros cada día?",
+    "¿Y si cada día cayera un meteorito el doble de grande?",
+    "¿Y si las hormigas se duplicaran cada día?",
+    "¿Y si cada día hubiera un 1 % menos de oxígeno?",
+    "¿Y si la gravedad bajara un 1 % cada hora?"
+   ],
+   "patrones_que_usa": [
+    "Premisa de escalada continua: 22/53 outliers con mediana x17 frente a 3/12 controles; '…y no paraba' es el 28 % de la cola x≥5 pero mediana x0,7 (alta varianza)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final reflexivo (55 % de outliers, 11/15 del top-15)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras",
+    "3D low-poly 'simulador' con HUD: 50 % de los x≥10 y solo 3/25 en ES (editing-analyst H3)",
+    "HUD persistente en esquinas (50 % de x≥10; solo 8 % de vídeos ES)"
+   ],
+   "riesgo": "Medio-alto: premisa parecida a los 'Earth spun slower/heavier' de What If Sim (EN); la física de una G variable es especulativa y hay que presentarla como simplificación.",
+   "potencial": "Medio: muy visual, pero el 'gravedad' está trillado en EN."
+  },
+  {
+   "titulo": "¿Y si cavaras un metro cada hora durante un año?",
+   "titulos_alternativos": [
+    "Cavas sin parar 365 días: ¿hasta dónde llegas?",
+    "8.760 metros bajo tu casa"
+   ],
+   "tipo": "a) escalada continua + b) ciencia",
+   "concepto": "Empiezas a cavar en el patio de tu casa y avanzas un metro cada hora, día y noche, durante un año. El contador de profundidad atraviesa tuberías, el metro, acuíferos, fósiles, roca a 200 °C… y se acerca al agujero más profundo jamás hecho.",
+   "gancho_inicial": [
+    "Empiezas a cavar en tu patio. Un metro cada hora.",
+    "Sin parar. Durante un año.",
+    "Al final estarás a 8.760 metros bajo tierra, donde la roca está a más de 200 grados."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: pala que golpea; corte a sección transversal de la Tierra",
+    "0:10-0:14 CONTADOR en pantalla: PROFUNDIDAD 0 m · TEMPERATURA 18 °C · DÍA 1",
+    "0:25 2.ª SECCIÓN: primeras horas: cables, tuberías, el vecino quejándose; a 30 m, un túnel de metro",
+    "1:31 ESCALADA: día 3: acuífero, el pozo se inunda; bombas",
+    "2:32 ESCALADA: día 15 (360 m): fósiles marinos en pleno interior",
+    "3:32 ESCALADA: día 83 (≈2 km): la roca está a 60 °C; ropa de refrigeración",
+    "4:49 GIRO (~37 %): día 170 (≈4 km): la mina más profunda del mundo; aquí ya no es la pala, es el calor el que te frena",
+    "6:46 SUBIDA: día 250: la roca fluye lentamente y cierra el agujero detrás de ti",
+    "8:35 CLÍMAX (~66 %): día 365 (8.760 m): 230 °C; aún por encima del récord de 12 km… y no has rascado ni el 0,2 % del camino al centro",
+    "11:26 FINAL: reflexión: conocemos mejor la superficie de Marte que lo que hay 10 km bajo tus pies"
+   ],
+   "giro_o_final": "Giro: a partir de ~4 km el enemigo no es la profundidad sino el calor y la roca que se cierra. Final reflexivo: el 0,2 %.",
+   "tipo_final": "reflexivo",
+   "duracion_min": 13,
+   "propuesta_visual": "Corte en sección 3D (diorama) con capas de colores, cámara que baja en vertical; HUD con profundidad, temperatura y '% hasta el núcleo'; comparativas con edificios invertidos (Torre Picasso, Everest al revés). Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Pozo vertical con el protagonista diminuto al fondo y brillo naranja; texto '8.760 m'.",
+   "serie": "",
+   "episodios_serie": [],
+   "patrones_que_usa": [
+    "Premisa de escalada continua: 22/53 outliers con mediana x17 frente a 3/12 controles; '…y no paraba' es el 28 % de la cola x≥5 pero mediana x0,7 (alta varianza)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "2.ª sección antes de 30 s (53 % del top-15 frente a 24 % de los vídeos ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final reflexivo (55 % de outliers, 11/15 del top-15)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras",
+    "3D low-poly 'simulador' con HUD: 50 % de los x≥10 y solo 3/25 en ES (editing-analyst H3)",
+    "HUD persistente en esquinas (50 % de x≥10; solo 8 % de vídeos ES)"
+   ],
+   "riesgo": "Bajo-medio: el tema 'cavar hacia el centro' existe en EN; diferenciar con el lapso de un año y la escala humana.",
+   "potencial": "Medio-alto: contador vertical muy hipnótico, encaja con el estilo 3D por código."
+  },
+  {
+   "titulo": "¿Y si tu casa ganara una habitación cada día?",
+   "titulos_alternativos": [
+    "Cada mañana tu piso tiene una habitación más",
+    "Día 365: tu piso de 50 m² ocupa el barrio"
+   ],
+   "tipo": "a) escalada continua + c) personaje",
+   "concepto": "Vives en un piso de 50 m². Cada mañana aparece una puerta nueva con una habitación detrás. Al principio es el sueño de cualquier inquilino; luego tu piso invade al vecino, al edificio y al barrio, y cada habitación nueva es una habitación de tu pasado.",
+   "gancho_inicial": [
+    "Tu piso mide 50 metros cuadrados.",
+    "Esta mañana tiene una habitación más. Mañana tendrá otra.",
+    "Dentro de un año tu casa ocupará el barrio entero."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: puerta que no estaba ayer; el protagonista se frota los ojos (emote ❗)",
+    "0:10-0:14 CONTADOR en pantalla: HABITACIONES 3 · SUPERFICIE 50 m² · DÍA 1",
+    "0:25 2.ª SECCIÓN: días 1-7: despacho, gimnasio, vestidor; invitas a todos tus amigos",
+    "1:20 ESCALADA: día 15: la casa empuja las paredes del vecino; reunión de comunidad (gag)",
+    "2:10 ESCALADA: día 40: el ayuntamiento quiere cobrarte el IBI de 800 m²",
+    "3:01 ESCALADA: día 80: te pierdes en tu propia casa; mapa a mano en la nevera",
+    "4:04 GIRO (~37 %): las nuevas habitaciones son copias exactas de cuartos de tu vida: tu cuarto de niño, el piso de estudiante, el hospital donde naciste",
+    "5:43 SUBIDA: día 200: la casa es un laberinto de recuerdos; encuentras habitaciones que no recuerdas haber vivido",
+    "7:16 CLÍMAX (~66 %): día 365: la última puerta da… a la entrada de tu piso de 50 m², el día 1",
+    "9:41 FINAL: LOOP: 'Tu piso mide 50 metros cuadrados'"
+   ],
+   "giro_o_final": "Giro: cada habitación es un recuerdo tuyo. Final en LOOP: la habitación 365 es tu propio piso del día 1.",
+   "tipo_final": "loop (experimento)",
+   "duracion_min": 11,
+   "propuesta_visual": "Plano cenital de la planta que se expande (tipo plano de arquitecto que se dibuja solo); interiores toon distintos por época (paletas de color por recuerdo); contador de m² y habitaciones. Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Edificio con una puerta que lleva a un pasillo infinito; texto '365 habitaciones'.",
+   "serie": "",
+   "episodios_serie": [],
+   "patrones_que_usa": [
+    "Premisa de escalada continua: 22/53 outliers con mediana x17 frente a 3/12 controles; '…y no paraba' es el 28 % de la cola x≥5 pero mediana x0,7 (alta varianza)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final en loop como experimento (EN 7 loops, ES 0: oportunidad señalada en patrones)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras",
+    "Narrador cálido-cómplice con tensión contenida, no burlón (ES outliers 48 % cálido; 3/4 controles ES irónicos)"
+   ],
+   "riesgo": "Alto: mezcla fantasía y emoción, menos 'científica'; el loop puede confundir. Tocar vivienda sin opinión política.",
+   "potencial": "Medio: premisa muy relatable en España (pisos pequeños), pero el giro emocional es una apuesta."
+  },
+  {
+   "titulo": "¿Y si cada día olvidaras 100 palabras?",
+   "titulos_alternativos": [
+    "Te quedan 10.000 palabras. Cada día, 100 menos",
+    "Día 100: no te quedan palabras"
+   ],
+   "tipo": "a) escalada continua + c) personaje",
+   "concepto": "Usas unas 10.000 palabras. Desde hoy olvidas 100 cada día, al azar. Un contador sobre tu cabeza marca las que te quedan. Ves cómo cambian tu trabajo, tus amistades y tu pareja cuando el lenguaje se va apagando.",
+   "gancho_inicial": [
+    "Ahora mismo usas unas diez mil palabras.",
+    "Desde hoy olvidarás cien cada día.",
+    "Dentro de cien días no te quedará ninguna. Y la última será la que más te duela."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: el protagonista abre la boca y le sale un hueco en blanco; tachones en el aire",
+    "0:10-0:14 CONTADOR en pantalla: PALABRAS 10.000 · DÍA 1 (contador sobre la cabeza)",
+    "0:25 2.ª SECCIÓN: días 1-10: olvidas palabras raras (nadie lo nota); 'paraguas' desaparece un día de lluvia",
+    "1:26 ESCALADA: día 20: en el trabajo describes las cosas ('la caja que enfría')",
+    "2:21 ESCALADA: día 40: dejas de poder leer libros; solo frases cortas",
+    "3:16 ESCALADA: día 55: olvidas el nombre de tu mejor amigo",
+    "4:26 GIRO (~37 %): descubres que con 1.000 palabras te entiendes perfectamente; la gente te escucha más porque hablas menos",
+    "6:14 SUBIDA: día 80: pasas a gestos, dibujos y miradas; tu pareja aprende tu lenguaje",
+    "7:55 CLÍMAX (~66 %): día 99: te queda una sola palabra y tienes que elegir cuándo usarla",
+    "10:34 FINAL: reflexión: la mayoría de lo importante se dice con muy pocas palabras"
+   ],
+   "giro_o_final": "Giro: con muy pocas palabras te comunicas mejor. Final reflexivo: la última palabra.",
+   "tipo_final": "reflexivo",
+   "duracion_min": 12,
+   "propuesta_visual": "Palabras 3D que flotan sobre los objetos y se desintegran en partículas; bocadillos que se vacían; contador con dígitos tipo marcador de estadio. Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Protagonista con la boca abierta y letras cayéndose; texto '1 palabra'.",
+   "serie": "",
+   "episodios_serie": [],
+   "patrones_que_usa": [
+    "Premisa de escalada continua: 22/53 outliers con mediana x17 frente a 3/12 controles; '…y no paraba' es el 28 % de la cola x≥5 pero mediana x0,7 (alta varianza)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final reflexivo (55 % de outliers, 11/15 del top-15)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras",
+    "Narrador cálido-cómplice con tensión contenida, no burlón (ES outliers 48 % cálido; 3/4 controles ES irónicos)",
+    "Contraste de dos cifras en premisa social (Primer Nivel x54 '3% 97%', '25 AÑOS 5 AÑOS' x7)"
+   ],
+   "riesgo": "Medio: puede recordar a enfermedades reales (afasia, demencia); tratarlo con cuidado y sin mencionarlas como chiste.",
+   "potencial": "Medio: emotivo y original, menos visual que las de escala."
+  },
+  {
+   "titulo": "¿Y si cada día desaparecieran 10.000 colores?",
+   "titulos_alternativos": [
+    "Ves un millón de colores. Cada día, 10.000 menos",
+    "Día 100: el mundo en gris"
+   ],
+   "tipo": "a) escalada continua + b) ciencia de la percepción",
+   "concepto": "El ojo humano distingue alrededor de un millón de colores. Desde hoy desaparecen 10.000 cada día. Los semáforos fallan, la comida deja de apetecer, los artistas se rebelan… y al final el mundo es una escala de grises.",
+   "gancho_inicial": [
+    "Tus ojos distinguen un millón de colores.",
+    "Cada día desaparecen diez mil.",
+    "En cien días el mundo será gris. Y el primero en irse será el rojo."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: tomate que se vuelve gris en tu mano",
+    "0:10-0:14 CONTADOR en pantalla: COLORES 1.000.000 · DÍA 1 + paleta en la esquina que se vacía",
+    "0:25 2.ª SECCIÓN: días 1-15: tonos raros desaparecen; nadie lo nota salvo diseñadores y pintores",
+    "1:15 ESCALADA: día 20: se va el rojo: semáforos y señales inútiles; caos en los cruces (gag)",
+    "2:00 ESCALADA: día 40: la comida gris quita el hambre; los restaurantes se vacían",
+    "2:45 ESCALADA: día 55: las abejas siguen viendo ultravioleta: las flores 'brillan' solo para ellas",
+    "3:42 GIRO (~37 %): la ciudad inventa un lenguaje de sonidos y formas para todo lo que antes era color",
+    "5:12 SUBIDA: día 80: solo quedan azules y grises; un último atardecer en tonos fríos",
+    "6:36 CLÍMAX (~66 %): día 100: el mundo en blanco y negro; buscas el último color",
+    "8:48 FINAL: reflexión: el color no está en las cosas, está en tu cerebro; plano final que vuelve a saturarse"
+   ],
+   "giro_o_final": "Giro: sin rojo el mundo práctico se rompe y la sociedad sustituye el color por sonido y forma. Final reflexivo sobre la percepción.",
+   "tipo_final": "reflexivo",
+   "duracion_min": 10,
+   "propuesta_visual": "Shader de post-proceso que elimina rangos de tono progresivamente (muy barato en three.js); paleta-HUD que se apaga; insertos de ciencia (conos del ojo) en estilo toon. Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Mitad del protagonista en color, mitad en gris; texto 'DÍA 100' en el único color que queda.",
+   "serie": "",
+   "episodios_serie": [],
+   "patrones_que_usa": [
+    "Premisa de escalada continua: 22/53 outliers con mediana x17 frente a 3/12 controles; '…y no paraba' es el 28 % de la cola x≥5 pero mediana x0,7 (alta varianza)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final reflexivo (55 % de outliers, 11/15 del top-15)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras"
+   ],
+   "riesgo": "Medio: a cifras de colores visibles son estimaciones (≈1 millón); la parte final en gris puede bajar la retención visual.",
+   "potencial": "Medio: original y técnicamente barata; el gancho visual en miniatura es fuerte."
+  },
+  {
+   "titulo": "¿Y si todos vieran tu sueldo sobre tu cabeza?",
+   "titulos_alternativos": [
+    "Tu sueldo flota sobre tu cabeza y todos lo ven",
+    "Tú: 1.450 €. Tu compañero: 2.100 €"
+   ],
+   "tipo": "c) personaje con premisa social y dos cifras",
+   "concepto": "Una mañana, sobre la cabeza de cada persona aparece su sueldo neto mensual. Descubres que tu compañero, con el mismo puesto, cobra 650 € más. La oficina, la familia y las citas cambian en una semana.",
+   "gancho_inicial": [
+    "Encima de tu cabeza pone 1.450 euros.",
+    "Encima de la de tu compañero, que hace lo mismo que tú, pone 2.100.",
+    "Y a partir de hoy, todo el mundo puede verlo."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: oficina toon, números flotando sobre las cabezas; zoom a los dos números",
+    "0:10-0:14 CONTADOR en pantalla: DÍA 1/7 + tu número y el de tu compañero en las esquinas",
+    "0:25 2.ª SECCIÓN: lunes: miradas, silencio en la máquina de café, el jefe con la cifra difuminada",
+    "1:26 ESCALADA: martes: cita de Tinder donde ambos miráis primero la cifra (gag)",
+    "2:21 ESCALADA: miércoles: comida familiar: el primo 'emprendedor' tiene 0 €",
+    "3:16 ESCALADA: jueves: negocias con el número delante; el de RR. HH. suda",
+    "4:26 GIRO (~37 %): descubres el sueldo de quien menos te esperas: la persona que más admirabas cobra muy poco, y el más pesado de la oficina, una fortuna",
+    "6:14 SUBIDA: viernes: la empresa iguala sueldos… a la baja",
+    "7:55 CLÍMAX (~66 %): sábado-domingo: el número cambia por primera vez y no por lo que esperabas",
+    "10:34 FINAL: reflexión: dos cifras, la que cobras y la que vales para la gente que te quiere, no son la misma"
+   ],
+   "giro_o_final": "Giro: la cifra de las personas que admiras no coincide con su valor. Final reflexivo sobre el dinero y la valía.",
+   "tipo_final": "reflexivo",
+   "duracion_min": 11,
+   "propuesta_visual": "Personajes toon sin rasgos reales con hologramas de cifras sobre la cabeza (color según rango), oficina y bar típicos españoles sin marcas; emotes 💢💧 en cada revelación. Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Dos personajes lado a lado con '1.450 €' y '2.100 €' sobre sus cabezas, uno enfadado.",
+   "serie": "Números a la vista",
+   "episodios_serie": [
+    "¿Y si todos vieran tu sueldo sobre tu cabeza?",
+    "¿Y si vieras cuántos días te quedan con cada persona?",
+    "¿Y si todos vieran tu tiempo de pantalla?",
+    "¿Y si vieras cuántos amigos de verdad tienes?",
+    "(futuro) ¿Y si vieras cuántas horas te quedan de sueño esta semana?",
+    "(futuro) ¿Y si vieras cuántos kilómetros has andado en tu vida?"
+   ],
+   "patrones_que_usa": [
+    "Formato 'ves un número sobre cada persona' (Primer Nivel x54/x6,9, Miko), con tema nuevo",
+    "Contraste de dos cifras en premisa social (Primer Nivel x54 '3% 97%', '25 AÑOS 5 AÑOS' x7)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final reflexivo (55 % de outliers, 11/15 del top-15)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras",
+    "Narrador cálido-cómplice con tensión contenida, no burlón (ES outliers 48 % cálido; 3/4 controles ES irónicos)",
+    "Título ES ≤10 palabras y pocas mayúsculas (cuartil superior ES: 9,7 palabras y menos MAYÚSCULAS)"
+   ],
+   "riesgo": "Medio: el salario puede derivar en debate político (brecha, sindicatos); mantenerlo en lo personal y sin cifras oficiales discutibles.",
+   "potencial": "Alto: formato 'número sobre la cabeza' probado (Primer Nivel x54) + tema muy español y discutido en comentarios."
+  },
+  {
+   "titulo": "¿Y si vieras cuántos días te quedan con cada persona?",
+   "titulos_alternativos": [
+    "Con tu madre te quedan 211 días",
+    "Un número sobre cada persona: los días que os quedan"
+   ],
+   "tipo": "c) personaje con premisa social y dos cifras",
+   "concepto": "Tienes 30 años y un día empiezas a ver sobre cada persona cuántos días de vida en común os quedan. Tu compañero de trabajo: 2.900. Tu madre: 211. Pasas una semana intentando cambiar esos números.",
+   "gancho_inicial": [
+    "Sobre tu compañero de trabajo pone 2.900 días.",
+    "Sobre tu madre, 211.",
+    "No es lo que les queda de vida. Es lo que te queda a ti con ellos."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: cena familiar; el número de la madre aparece en grande; silencio",
+    "0:10-0:14 CONTADOR en pantalla: DÍAS JUNTOS: madre 211 · móvil 4.000 (dos cifras en el HUD)",
+    "0:25 2.ª SECCIÓN: explicas la cuenta: si ves a tus padres 10 días al año durante 20 años, son 200 días; ya has gastado más del 90 % del tiempo con ellos",
+    "1:26 ESCALADA: tu mejor amigo de la infancia: 14 días",
+    "2:21 ESCALADA: tu jefe: 3.100; tu móvil: más que nadie",
+    "3:16 ESCALADA: tu abuela: 6; vas a verla el mismo día",
+    "4:26 GIRO (~37 %): si cambias tus hábitos, los números cambian: llamas, visitas, vuelves al pueblo… y suben",
+    "6:14 SUBIDA: el número de alguien baja de golpe sin motivo aparente; descubres que no depende solo de ti",
+    "7:55 CLÍMAX (~66 %): haces una lista de las 5 personas que importan; reordenas tu semana",
+    "10:34 FINAL: reflexión: el número que realmente puedes cambiar es el tuyo"
+   ],
+   "giro_o_final": "Giro: los números se pueden cambiar con tus decisiones. Final reflexivo sobre a quién dedicas el tiempo.",
+   "tipo_final": "reflexivo",
+   "duracion_min": 11,
+   "propuesta_visual": "Contadores 3D tipo marcador flip sobre cada personaje; paleta cálida en casa y fría en oficina; timelapses de calendarios; inserto de gráfico de puntos (cada punto un día). Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Madre e hijo toon de espaldas con '211 DÍAS' sobre la madre; detrás, un móvil con '4.000'.",
+   "serie": "Números a la vista",
+   "episodios_serie": [
+    "¿Y si todos vieran tu sueldo sobre tu cabeza?",
+    "¿Y si vieras cuántos días te quedan con cada persona?",
+    "¿Y si todos vieran tu tiempo de pantalla?",
+    "¿Y si vieras cuántos amigos de verdad tienes?",
+    "(futuro) ¿Y si vieras cuántas horas te quedan de sueño esta semana?",
+    "(futuro) ¿Y si vieras cuántos kilómetros has andado en tu vida?"
+   ],
+   "patrones_que_usa": [
+    "Formato 'ves un número sobre cada persona' (Primer Nivel x54/x6,9, Miko), con tema nuevo",
+    "Contraste de dos cifras en premisa social (Primer Nivel x54 '3% 97%', '25 AÑOS 5 AÑOS' x7)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final reflexivo (55 % de outliers, 11/15 del top-15)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras",
+    "Narrador cálido-cómplice con tensión contenida, no burlón (ES outliers 48 % cálido; 3/4 controles ES irónicos)"
+   ],
+   "riesgo": "Bajo-medio: emoción fuerte; hay que evitar sensacionalismo con la muerte; la estadística de ~90 % es una estimación popular, presentarla como tal.",
+   "potencial": "Alto: muy compartible, cercano al tono 'cálido-cómplice' que gana en ES (Primer Nivel)."
+  },
+  {
+   "titulo": "¿Y si todos vieran tu tiempo de pantalla?",
+   "titulos_alternativos": [
+    "6 h 12 min: tu tiempo de pantalla, en tu frente",
+    "Tú: 6 horas al día. Tu abuela: 38 minutos"
+   ],
+   "tipo": "c) personaje con premisa social y dos cifras",
+   "concepto": "Desde hoy, en la frente de cada persona aparece su tiempo de pantalla del día, en directo. El tuyo marca 6 h 12 min; el de tu abuela, 38 min. Una semana en la que todo el mundo se vigila… y se ve.",
+   "gancho_inicial": [
+    "En tu frente pone 6 horas y 12 minutos.",
+    "En la de tu abuela, 38 minutos.",
+    "Y la cifra sube cada vez que miras el móvil. Delante de todos."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: metro lleno de cabezas agachadas con relojes brillando",
+    "0:10-0:14 CONTADOR en pantalla: PANTALLA HOY 0:00 en tu frente + 'EN TU VIDA: 11 AÑOS' en la esquina",
+    "0:25 2.ª SECCIÓN: día 1: escondes el móvil, la cifra sube igual con el portátil",
+    "1:15 ESCALADA: día 2: concursos en el instituto por la cifra más baja",
+    "2:00 ESCALADA: día 3: cita en la que ambos tenéis 7 h; os reís",
+    "2:45 ESCALADA: día 4: el jefe, 9 h: todo era mensajes del trabajo",
+    "3:42 GIRO (~37 %): la abuela de 38 min tiene la vida social más llena del barrio; te invita a su vida",
+    "5:12 SUBIDA: día 5: te quedas sin móvil 24 h; aburrimiento, después ideas",
+    "6:36 CLÍMAX (~66 %): día 7: la cifra baja a 2 h, pero algo se pierde: amigos lejanos, mapas, fotos",
+    "8:48 FINAL: reflexión: a 6 horas al día, serían 11 años de tu vida en una pantalla; tú decides cuáles"
+   ],
+   "giro_o_final": "Giro: la persona con menos pantalla es la más conectada. Final reflexivo sobre los 11 años.",
+   "tipo_final": "reflexivo",
+   "duracion_min": 10,
+   "propuesta_visual": "Relojes digitales en la frente de personajes toon; plaza y metro españoles genéricos sin marcas; pantallas sin logotipos reales; gráfico de vida en bloques de años. Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Personaje con '6:12' en la frente frente a una abuela con '0:38'.",
+   "serie": "Números a la vista",
+   "episodios_serie": [
+    "¿Y si todos vieran tu sueldo sobre tu cabeza?",
+    "¿Y si vieras cuántos días te quedan con cada persona?",
+    "¿Y si todos vieran tu tiempo de pantalla?",
+    "¿Y si vieras cuántos amigos de verdad tienes?",
+    "(futuro) ¿Y si vieras cuántas horas te quedan de sueño esta semana?",
+    "(futuro) ¿Y si vieras cuántos kilómetros has andado en tu vida?"
+   ],
+   "patrones_que_usa": [
+    "Formato 'ves un número sobre cada persona' (Primer Nivel x54/x6,9, Miko), con tema nuevo",
+    "Contraste de dos cifras en premisa social (Primer Nivel x54 '3% 97%', '25 AÑOS 5 AÑOS' x7)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final reflexivo (55 % de outliers, 11/15 del top-15)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras"
+   ],
+   "riesgo": "Medio: puede sonar a sermón; el tono debe ser cómplice, no moralista. Cifras medias de uso de móvil en España son variables: usar ejemplo personal.",
+   "potencial": "Medio: tema universal y relatable; menos sorprendente que sueldo o días restantes."
+  },
+  {
+   "titulo": "¿Y si vieras cuántos amigos de verdad tienes?",
+   "titulos_alternativos": [
+    "847 contactos. Amigos de verdad: 4",
+    "Un número sobre tu cabeza: tus amigos reales"
+   ],
+   "tipo": "c) personaje con premisa social y dos cifras",
+   "concepto": "Una app imposible muestra sobre tu cabeza dos números: tus contactos (847) y tus amigos de verdad (4). Durante una semana intentas averiguar quiénes son esos 4… y subir la cifra.",
+   "gancho_inicial": [
+    "Tienes 847 contactos.",
+    "Amigos de verdad: 4.",
+    "Y no sabes quiénes son."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: notificación imposible; dos números brillan sobre la cabeza",
+    "0:10-0:14 CONTADOR en pantalla: CONTACTOS 847 · AMIGOS 4 · DÍA 1/7",
+    "0:25 2.ª SECCIÓN: explicas el número de Dunbar: el cerebro mantiene unas 150 relaciones y solo unas 5 íntimas",
+    "1:20 ESCALADA: día 2: pruebas: pides ayuda para una mudanza a 30 personas",
+    "2:10 ESCALADA: día 3: tu 'mejor amigo' no aparece; un compañero callado sí",
+    "3:01 ESCALADA: día 4: el número baja a 3 después de una discusión",
+    "4:04 GIRO (~37 %): uno de los 4 es alguien a quien llevas años sin escribir",
+    "5:43 SUBIDA: día 5: viaje para verle; el número no sube por estar, sube por lo que haces",
+    "7:16 CLÍMAX (~66 %): día 7: el número de OTRA persona dice que tú eres uno de sus 4… y no lo sabías",
+    "9:41 FINAL: reflexión: no se trata de cuántos te tienen a ti, sino a cuántos tienes tú"
+   ],
+   "giro_o_final": "Giro: eres el amigo de verdad de alguien en quien no pensabas. Final reflexivo.",
+   "tipo_final": "reflexivo",
+   "duracion_min": 10,
+   "propuesta_visual": "Grafo 3D de contactos (bolitas conectadas) que se poda hasta 4 luces; escenas cotidianas (mudanza, bar, tren) con cifras flotantes; emotes 💧✨. Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Personaje rodeado de muchas siluetas grises y solo 4 de color; texto '847 vs 4'.",
+   "serie": "Números a la vista",
+   "episodios_serie": [
+    "¿Y si todos vieran tu sueldo sobre tu cabeza?",
+    "¿Y si vieras cuántos días te quedan con cada persona?",
+    "¿Y si todos vieran tu tiempo de pantalla?",
+    "¿Y si vieras cuántos amigos de verdad tienes?",
+    "(futuro) ¿Y si vieras cuántas horas te quedan de sueño esta semana?",
+    "(futuro) ¿Y si vieras cuántos kilómetros has andado en tu vida?"
+   ],
+   "patrones_que_usa": [
+    "Formato 'ves un número sobre cada persona' (Primer Nivel x54/x6,9, Miko), con tema nuevo",
+    "Contraste de dos cifras en premisa social (Primer Nivel x54 '3% 97%', '25 AÑOS 5 AÑOS' x7)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final reflexivo (55 % de outliers, 11/15 del top-15)",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras",
+    "Narrador cálido-cómplice con tensión contenida, no burlón (ES outliers 48 % cálido; 3/4 controles ES irónicos)"
+   ],
+   "riesgo": "Medio: el título no lleva número (penaliza según datos); compensar con miniatura '847 vs 4'.",
+   "potencial": "Medio-alto: emocional y muy compartible; cifra de Dunbar como base científica."
+  },
+  {
+   "titulo": "¿Y si tu perro pudiera hablarte solo 24 horas?",
+   "titulos_alternativos": [
+    "Tu perro habla 24 horas y te cuenta 11 años",
+    "24 horas para escuchar a tu perro"
+   ],
+   "tipo": "c) personaje con premisa social y dos cifras",
+   "concepto": "Tu perro tiene 11 años; tú, 29. Una mañana empieza a hablar y un reloj sobre su cabeza marca 24:00:00. Tienes un día para preguntarle todo lo que nunca supiste… y él tiene un día para contarte lo que siempre quiso.",
+   "gancho_inicial": [
+    "Tu perro tiene once años. Tú tienes veintinueve.",
+    "Esta mañana te ha dicho 'buenos días'.",
+    "Y sobre su cabeza hay una cuenta atrás: 24 horas."
+   ],
+   "desarrollo": [
+    "0:00-0:10 GANCHO: perro toon que habla con voz grave (gag), el protagonista tira el café",
+    "0:10-0:14 CONTADOR en pantalla: CUENTA ATRÁS 24:00:00 · 'Edad en años humanos: ≈62'",
+    "0:25 2.ª SECCIÓN: primeras horas: preguntas tontas (¿por qué ladras al cartero?), respuestas aún más tontas",
+    "1:20 ESCALADA: hora 4: te cuenta cómo huele tu casa cuando estás triste",
+    "2:10 ESCALADA: hora 8: paseo largo al sitio donde le adoptaste",
+    "3:01 ESCALADA: hora 12: te explica qué significa cada vez que te espera en la puerta",
+    "4:04 GIRO (~37 %): él no quiere hablar de su pasado, quiere saber de ti: por qué llegas tarde, por qué a veces lloras",
+    "5:43 SUBIDA: hora 18: hacéis la lista de cosas pendientes y la cumplís a toda prisa",
+    "7:16 CLÍMAX (~66 %): hora 23: la última hora; ya no hay preguntas, solo sofá",
+    "9:41 FINAL: reflexión: él siempre supo lo que querías decir; la cuenta atrás de verdad es su edad"
+   ],
+   "giro_o_final": "Giro: el perro usa su tiempo para preguntarte a ti. Final reflexivo (sin muerte explícita).",
+   "tipo_final": "reflexivo",
+   "duracion_min": 11,
+   "propuesta_visual": "Perro toon expresivo con animación de boca; cuenta atrás grande flotante; paleta que pasa de mañana a noche; flashbacks en polaroids congeladas. Montaje: corte cada 1,5-3 s, cámara siempre en deriva con punch-ins y shake en impactos, emotes sobre cabezas (💢❗😱💧), líneas manga y flashes; el HUD cambia de dato cada ≤4 s para que la novedad no dependa solo del corte.",
+   "miniatura": "Perro toon con bocadillo y reloj '0:59' encima; protagonista con lágrima.",
+   "serie": "",
+   "episodios_serie": [],
+   "patrones_que_usa": [
+    "Contraste de dos cifras en premisa social (Primer Nivel x54 '3% 97%', '25 AÑOS 5 AÑOS' x7)",
+    "Gancho que cuantifica el destino en ≤10 s (script-analyst H1: los mejores outliers anticipan el final, p. ej. 'In 7 minutes, this is Earth'; in_media_res es el 58 % de los controles y el 28 % de los outliers)",
+    "Contador/HUD antes de 15 s (top-15: 1.ª técnica a los 14 s frente a 26,5 s en control y 48 s en ES)",
+    "Giro hacia el 35-40 % (sección giro: outliers 0,36 frente a control 0,55)",
+    "Clímax ~66 % (mediana 0,66 en outliers)",
+    "Final reflexivo (55 % de outliers, 11/15 del top-15)",
+    "Número/lapso en el título: número ×1,32 y lapso temporal ×1,65 dentro del mismo canal; en ES el cuartil superior lleva número el 40 % frente al 17 %",
+    "Cifra concreta en miniatura (60 % de outliers frente a 33 % de control) con 1-3 palabras",
+    "Narrador cálido-cómplice con tensión contenida, no burlón (ES outliers 48 % cálido; 3/4 controles ES irónicos)"
+   ],
+   "riesgo": "Medio: tono emocional fuerte; la animación del perro debe ser muy expresiva para sostener 11 min.",
+   "potencial": "Medio-alto: mascotas + emoción tienen público enorme; premisa no vista en ES."
+  }
+ ]
+}
