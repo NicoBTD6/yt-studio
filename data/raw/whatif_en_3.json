@@ -1,0 +1,358 @@
+{
+"niche": "what-if",
+"channels": [
+{
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "Kurzgesagt – In a Nutshell",
+"handle": "@kurzgesagt",
+"lang": "en",
+"subs": 25900000,
+"style": "2D vectorial flat animado, narrador humano",
+"notes": "Referente de calidad; what-if científicos (nukes, agujeros negros) y escalas (size comparison)"
+},
+{
+"channel_id": "UCwr_IgjA08oz3afYyYYQD0A",
+"title": "Δ Delta",
+"handle": "@the-delta-channel",
+"lang": "en",
+"subs": 7320,
+"style": "simulación 3D física, sin presentador, 'one rule changes'",
+"notes": "Clon directo de formato Minute Zero ('...and Couldn't Stop', '1% every second'); 2 vídeos >1M"
+},
+{
+"channel_id": "UChebXuM-1UHT0GLryeEdreA",
+"title": "What If Sim",
+"handle": "@WhatIfSim3D",
+"lang": "en",
+"subs": 5920,
+"style": "simulación 3D, POV, sin presentador",
+"notes": "Copia el formato '...and Couldn't Stop' de Minute Zero; 1 hit de 2M y el resto <150K"
+}
+],
+"videos": [
+{
+"video_id": "BtN-goy9VOY",
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "The Coronavirus Explained & What You Should Do",
+"views": 89000000,
+"published_at": "2020-12-10",
+"duration": "8:35",
+"lang": "en"
+},
+{
+"video_id": "9tbxDgcv74c",
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "What If You Detonated a Nuclear Bomb In The Marianas Trench? (Science not Fantasy)",
+"views": 36000000,
+"published_at": "2018-12-10",
+"duration": "6:03",
+"lang": "en"
+},
+{
+"video_id": "h6fcK_fRYaI",
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "The Egg - A Short Story",
+"views": 36000000,
+"published_at": "2019-12-10",
+"duration": "8:06",
+"lang": "en"
+},
+{
+"video_id": "3mnSDifDSxQ",
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "The Largest Star in the Universe – Size Comparison",
+"views": 35000000,
+"published_at": "2020-12-10",
+"duration": "11:59",
+"lang": "en"
+},
+{
+"video_id": "sNhhvQGsMEc",
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "The Fermi Paradox — Where Are All The Aliens? (1/2)",
+"views": 35000000,
+"published_at": "2015-12-10",
+"duration": "6:21",
+"lang": "en"
+},
+{
+"video_id": "0FH9cgRhQ-k",
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "The Largest Black Hole in the Universe - Size Comparison",
+"views": 33000000,
+"published_at": "2021-12-10",
+"duration": "13:44",
+"lang": "en"
+},
+{
+"video_id": "JyECrGp-Sw8",
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "What If We Detonated All Nuclear Bombs at Once?",
+"views": 32000000,
+"published_at": "2019-12-10",
+"duration": "7:06",
+"lang": "en"
+},
+{
+"video_id": "yWO-cvGETRQ",
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "Why Black Holes Could Delete The Universe – The Information Paradox",
+"views": 32000000,
+"published_at": "2017-12-10",
+"duration": "10:13",
+"lang": "en"
+},
+{
+"video_id": "5iPH-br_eJQ",
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "What if We Nuke a City?",
+"views": 29000000,
+"published_at": "2019-12-10",
+"duration": "8:56",
+"lang": "en"
+},
+{
+"video_id": "4_aOIA-vyBo",
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "Three Ways to Destroy the Universe",
+"views": 28000000,
+"published_at": "2014-12-10",
+"duration": "6:17",
+"lang": "en"
+},
+{
+"video_id": "pP44EPBMb8A",
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "How to Build a Dyson Sphere - The Ultimate Megastructure",
+"views": 24000000,
+"published_at": "2019-12-10",
+"duration": "7:49",
+"lang": "en"
+},
+{
+"video_id": "ujkD4SxPKOI",
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "AI Just Crossed the Terrifying Line - Now What?",
+"views": 24000000,
+"published_at": "2026-10-10",
+"duration": "21:44",
+"lang": "en"
+},
+{
+"video_id": "uzkD5SeuwzM",
+"channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+"title": "TRUE Limits Of Humanity – The Final Border We Will Never Cross",
+"views": 23000000,
+"published_at": "2021-12-10",
+"duration": "11:41",
+"lang": "en"
+},
+{
+"video_id": "0Ei7uVIEfQg",
+"channel_id": "UCwr_IgjA08oz3afYyYYQD0A",
+"title": "What If the Human Population Kept Growing and Couldn't Stop?",
+"views": 1100000,
+"published_at": "2026-11-10",
+"duration": "8:28",
+"lang": "en"
+},
+{
+"video_id": "l10gi_U-6rQ",
+"channel_id": "UCwr_IgjA08oz3afYyYYQD0A",
+"title": "What If You Became 1% More Radioactive Every Second?",
+"views": 1000000,
+"published_at": "2026-11-10",
+"duration": "11:24",
+"lang": "en"
+},
+{
+"video_id": "seGAdDGd6cc",
+"channel_id": "UCwr_IgjA08oz3afYyYYQD0A",
+"title": "What If GTA 6 Kept Getting Delayed?",
+"views": 217000,
+"published_at": "2026-11-19",
+"duration": "9:00",
+"lang": "en"
+},
+{
+"video_id": "0qCZKwgSqFs",
+"channel_id": "UCwr_IgjA08oz3afYyYYQD0A",
+"title": "What If Every Step You Took Skipped 2x More Time?",
+"views": 90000,
+"published_at": "2026-11-10",
+"duration": "8:07",
+"lang": "en"
+},
+{
+"video_id": "O1vAFnaPIdw",
+"channel_id": "UCwr_IgjA08oz3afYyYYQD0A",
+"title": "What If Earth Shrank 1% Every Hour?",
+"views": 53000,
+"published_at": "2026-11-26",
+"duration": "9:27",
+"lang": "en"
+},
+{
+"video_id": "JRUY-cZHZvk",
+"channel_id": "UCwr_IgjA08oz3afYyYYQD0A",
+"title": "What If Earth Suddenly Went Flat for 1 Hour?",
+"views": 52000,
+"published_at": "2026-11-10",
+"duration": "8:01",
+"lang": "en"
+},
+{
+"video_id": "sMU4O-TCSNE",
+"channel_id": "UCwr_IgjA08oz3afYyYYQD0A",
+"title": "What If Earth Kept Growing and Couldn't Stop?",
+"views": 30000,
+"published_at": "2026-11-10",
+"duration": "8:14",
+"lang": "en"
+},
+{
+"video_id": "2bSoipFFflw",
+"channel_id": "UCwr_IgjA08oz3afYyYYQD0A",
+"title": "What If Earth Spins Faster Every Second. Here’s What Happens.",
+"views": 22000,
+"published_at": "2026-11-10",
+"duration": "10:45",
+"lang": "en"
+},
+{
+"video_id": "-WHDSeyeplg",
+"channel_id": "UCwr_IgjA08oz3afYyYYQD0A",
+"title": "What If Gravity Increased 1% Every Second?",
+"views": 16000,
+"published_at": "2026-11-10",
+"duration": "12:13",
+"lang": "en"
+},
+{
+"video_id": "MkS6zHOA7sc",
+"channel_id": "UCwr_IgjA08oz3afYyYYQD0A",
+"title": "What If the Sun Shrank 1% Every Day?",
+"views": 13000,
+"published_at": "2026-11-10",
+"duration": "6:24",
+"lang": "en"
+},
+{
+"video_id": "QeslCx8ri8k",
+"channel_id": "UCwr_IgjA08oz3afYyYYQD0A",
+"title": "What If Every Mile Took You 2x Farther Into the Past?",
+"views": 10000,
+"published_at": "2026-11-12",
+"duration": "8:24",
+"lang": "en"
+},
+{
+"video_id": "cqlHrns32sg",
+"channel_id": "UChebXuM-1UHT0GLryeEdreA",
+"title": "What If Earth Spun Faster and Couldn’t Stop?",
+"views": 2000000,
+"published_at": "2026-11-10",
+"duration": "7:38",
+"lang": "en"
+},
+{
+"video_id": "5pF8dkImOGw",
+"channel_id": "UChebXuM-1UHT0GLryeEdreA",
+"title": "What If You Got Hotter and Couldn't Stop?",
+"views": 146000,
+"published_at": "2026-11-10",
+"duration": "7:40",
+"lang": "en"
+},
+{
+"video_id": "qPUNknFHF8Q",
+"channel_id": "UChebXuM-1UHT0GLryeEdreA",
+"title": "What If Earth Spun Slower and Couldn’t Stop?",
+"views": 105000,
+"published_at": "2026-11-10",
+"duration": "6:53",
+"lang": "en"
+},
+{
+"video_id": "yFwQ3ZazEcY",
+"channel_id": "UChebXuM-1UHT0GLryeEdreA",
+"title": "What if Earth kept getting hotter and couldn't stop?",
+"views": 81000,
+"published_at": "2026-11-10",
+"duration": "6:46",
+"lang": "en"
+},
+{
+"video_id": "5m7vY7EtBt0",
+"channel_id": "UChebXuM-1UHT0GLryeEdreA",
+"title": "What If You Got Heavier and Couldn't Stop?",
+"views": 62000,
+"published_at": "2026-11-10",
+"duration": "6:30",
+"lang": "en"
+},
+{
+"video_id": "tfYuo4ZRM_8",
+"channel_id": "UChebXuM-1UHT0GLryeEdreA",
+"title": "What If You Got Colder and Couldn’t Stop?",
+"views": 61000,
+"published_at": "2026-11-10",
+"duration": "7:10",
+"lang": "en"
+},
+{
+"video_id": "cMOa8ST0ZJo",
+"channel_id": "UChebXuM-1UHT0GLryeEdreA",
+"title": "What if the Moon kept getting closer and couldn't stop?",
+"views": 28000,
+"published_at": "2026-11-10",
+"duration": "6:41",
+"lang": "en"
+},
+{
+"video_id": "OPD3nC0DS-Y",
+"channel_id": "UChebXuM-1UHT0GLryeEdreA",
+"title": "What if Earth kept getting colder and couldn't stop?",
+"views": 25000,
+"published_at": "2026-11-10",
+"duration": "6:44",
+"lang": "en"
+},
+{
+"video_id": "wxTwrYiej4c",
+"channel_id": "UChebXuM-1UHT0GLryeEdreA",
+"title": "What If Earth Grew and Couldn't Stop?",
+"views": 18000,
+"published_at": "2026-11-10",
+"duration": "7:04",
+"lang": "en"
+},
+{
+"video_id": "Ye0Hg8EvV18",
+"channel_id": "UChebXuM-1UHT0GLryeEdreA",
+"title": "What If You Got Louder and Couldn't Stop?",
+"views": 17000,
+"published_at": "2026-11-10",
+"duration": "6:13",
+"lang": "en"
+},
+{
+"video_id": "xshdijyz9YY",
+"channel_id": "UChebXuM-1UHT0GLryeEdreA",
+"title": "What If Earth Tilted and Couldn't Stop?",
+"views": 7500,
+"published_at": "2026-11-10",
+"duration": "8:01",
+"lang": "en"
+},
+{
+"video_id": "5Sjhzw3MSVA",
+"channel_id": "UChebXuM-1UHT0GLryeEdreA",
+"title": "Crushing Earth in Half Until It Becomes a Black Hole",
+"views": 720,
+"published_at": "2026-12-04",
+"duration": "8:46",
+"lang": "en"
+}
+]
+}

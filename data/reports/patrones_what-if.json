@@ -1,0 +1,543 @@
+{
+ "nicho": "what-if",
+ "aviso": "OBSERVADO = recuento sobre vídeos analizados; no implica causalidad. Muestras pequeñas = poca fiabilidad.",
+ "observado": {
+  "todos": {
+   "grupo": "todos los analizados",
+   "n_videos": 12,
+   "metricas": {
+    "vistas": {
+     "n": 12,
+     "mediana": 2000000.0,
+     "min": 286000,
+     "max": 6800000
+    },
+    "outlier": {
+     "n": 12,
+     "mediana": 39.38,
+     "min": 19.23,
+     "max": 210.53
+    },
+    "duracion_min": {
+     "n": 12,
+     "mediana": 9.48,
+     "min": 7.22,
+     "max": 25.6
+    },
+    "engagement": null
+   },
+   "formato": [
+    "pov_segunda_persona 42% (5)",
+    "historia_personaje 25% (3)",
+    "narrador_explicativo 17% (2)",
+    "documental 8% (1)",
+    "comparacion_escala 8% (1)"
+   ],
+   "gancho_tipo": [
+    "pregunta_hipotetica 50% (6)",
+    "in_media_res 17% (2)",
+    "amenaza_o_peligro 17% (2)",
+    "cifra_extrema 8% (1)",
+    "afirmacion_impactante 8% (1)"
+   ],
+   "gancho_duracion_s": {
+    "n": 12,
+    "mediana": 10.0,
+    "min": 4,
+    "max": 35
+   },
+   "final_tipo": [
+    "conclusion_reflexiva 67% (8)",
+    "giro 8% (1)",
+    "loop 8% (1)",
+    "cliffhanger_parte2 8% (1)",
+    "cta_siguiente_video 8% (1)"
+   ],
+   "tecnicas_retencion": [
+    "escalada_de_apuestas 23% (11)",
+    "contador_creciente 19% (9)",
+    "revelacion_gradual 17% (8)",
+    "interrupcion_de_patron 15% (7)",
+    "cliffhanger 9% (4)",
+    "cuenta_atras 6% (3)",
+    "anticipacion 4% (2)",
+    "misterio 2% (1)",
+    "humor 2% (1)",
+    "bucle_abierto 2% (1)"
+   ],
+   "voz_tipo": [
+    "humana 58% (7)",
+    "sin_voz 25% (3)",
+    "mixta 8% (1)",
+    "ia_tts 8% (1)"
+   ],
+   "voz_genero": [
+    "masculina 75% (9)",
+    "no_aplica 25% (3)"
+   ],
+   "voz_velocidad": [
+    "media 58% (7)",
+    "no_aplica 25% (3)",
+    "lenta 17% (2)"
+   ],
+   "ppm": {
+    "n": 11,
+    "mediana": 115,
+    "min": 15,
+    "max": 145
+   },
+   "animacion": [
+    "3d_low_poly 50% (6)",
+    "2d_vectorial 25% (3)",
+    "2d_ilustrada 8% (1)",
+    "3d_toon 8% (1)",
+    "motion_graphics 8% (1)"
+   ],
+   "ritmo": [
+    "variable 58% (7)",
+    "medio 33% (4)",
+    "rapido 8% (1)"
+   ],
+   "plano_medio_s_estimado": {
+    "n": 12,
+    "mediana": 5.25,
+    "min": 2.5,
+    "max": 541
+   },
+   "cambios_visuales_min": {
+    "n": 12,
+    "mediana": 14.5,
+    "min": 6,
+    "max": 26
+   },
+   "plano_medio_gancho_s_medido": {
+    "n": 11,
+    "mediana": 5.45,
+    "min": 1.36,
+    "max": 60.0
+   },
+   "titulo_tipo": [
+    "pregunta_what_if 100% (9)"
+   ],
+   "titulo_palabras": {
+    "n": 9,
+    "mediana": 9,
+    "min": 6,
+    "max": 12
+   },
+   "miniatura_palabras": {
+    "n": 9,
+    "mediana": 4,
+    "min": 1,
+    "max": 12
+   },
+   "miniatura_estilo": [
+    "ilustracion_dedicada 67% (6)",
+    "captura_del_video 33% (3)"
+   ],
+   "ejemplos": [
+    "What If You Were Born With Infinite IQ? (What If Effect, 2,000,000 vistas, x210.53)",
+    "What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 796,000 vistas, x79.6)",
+    "What If You Sped Up and Couldn’t Stop? (Minute Zero, 2,500,000 vistas, x56.18)",
+    "What If You Could See How Much Everyone Loves You? (Primer Nivel, 3,100,000 vistas, x53.91)",
+    "What If Time Sped Up and Couldn't Stop? (Minute Zero, 2,100,000 vistas, x47.19)",
+    "What If Earth Spun Faster and Couldn’t Stop? (What If Sim, 2,000,000 vistas, x44.94)"
+   ]
+  },
+  "outliers_x2": {
+   "grupo": "outlier >= 2x la mediana del canal",
+   "n_videos": 12,
+   "metricas": {
+    "vistas": {
+     "n": 12,
+     "mediana": 2000000.0,
+     "min": 286000,
+     "max": 6800000
+    },
+    "outlier": {
+     "n": 12,
+     "mediana": 39.38,
+     "min": 19.23,
+     "max": 210.53
+    },
+    "duracion_min": {
+     "n": 12,
+     "mediana": 9.48,
+     "min": 7.22,
+     "max": 25.6
+    },
+    "engagement": null
+   },
+   "formato": [
+    "pov_segunda_persona 42% (5)",
+    "historia_personaje 25% (3)",
+    "narrador_explicativo 17% (2)",
+    "documental 8% (1)",
+    "comparacion_escala 8% (1)"
+   ],
+   "gancho_tipo": [
+    "pregunta_hipotetica 50% (6)",
+    "in_media_res 17% (2)",
+    "amenaza_o_peligro 17% (2)",
+    "cifra_extrema 8% (1)",
+    "afirmacion_impactante 8% (1)"
+   ],
+   "gancho_duracion_s": {
+    "n": 12,
+    "mediana": 10.0,
+    "min": 4,
+    "max": 35
+   },
+   "final_tipo": [
+    "conclusion_reflexiva 67% (8)",
+    "giro 8% (1)",
+    "loop 8% (1)",
+    "cliffhanger_parte2 8% (1)",
+    "cta_siguiente_video 8% (1)"
+   ],
+   "tecnicas_retencion": [
+    "escalada_de_apuestas 23% (11)",
+    "contador_creciente 19% (9)",
+    "revelacion_gradual 17% (8)",
+    "interrupcion_de_patron 15% (7)",
+    "cliffhanger 9% (4)",
+    "cuenta_atras 6% (3)",
+    "anticipacion 4% (2)",
+    "misterio 2% (1)",
+    "humor 2% (1)",
+    "bucle_abierto 2% (1)"
+   ],
+   "voz_tipo": [
+    "humana 58% (7)",
+    "sin_voz 25% (3)",
+    "mixta 8% (1)",
+    "ia_tts 8% (1)"
+   ],
+   "voz_genero": [
+    "masculina 75% (9)",
+    "no_aplica 25% (3)"
+   ],
+   "voz_velocidad": [
+    "media 58% (7)",
+    "no_aplica 25% (3)",
+    "lenta 17% (2)"
+   ],
+   "ppm": {
+    "n": 11,
+    "mediana": 115,
+    "min": 15,
+    "max": 145
+   },
+   "animacion": [
+    "3d_low_poly 50% (6)",
+    "2d_vectorial 25% (3)",
+    "2d_ilustrada 8% (1)",
+    "3d_toon 8% (1)",
+    "motion_graphics 8% (1)"
+   ],
+   "ritmo": [
+    "variable 58% (7)",
+    "medio 33% (4)",
+    "rapido 8% (1)"
+   ],
+   "plano_medio_s_estimado": {
+    "n": 12,
+    "mediana": 5.25,
+    "min": 2.5,
+    "max": 541
+   },
+   "cambios_visuales_min": {
+    "n": 12,
+    "mediana": 14.5,
+    "min": 6,
+    "max": 26
+   },
+   "plano_medio_gancho_s_medido": {
+    "n": 11,
+    "mediana": 5.45,
+    "min": 1.36,
+    "max": 60.0
+   },
+   "titulo_tipo": [
+    "pregunta_what_if 100% (9)"
+   ],
+   "titulo_palabras": {
+    "n": 9,
+    "mediana": 9,
+    "min": 6,
+    "max": 12
+   },
+   "miniatura_palabras": {
+    "n": 9,
+    "mediana": 4,
+    "min": 1,
+    "max": 12
+   },
+   "miniatura_estilo": [
+    "ilustracion_dedicada 67% (6)",
+    "captura_del_video 33% (3)"
+   ],
+   "ejemplos": [
+    "What If You Were Born With Infinite IQ? (What If Effect, 2,000,000 vistas, x210.53)",
+    "What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 796,000 vistas, x79.6)",
+    "What If You Sped Up and Couldn’t Stop? (Minute Zero, 2,500,000 vistas, x56.18)",
+    "What If You Could See How Much Everyone Loves You? (Primer Nivel, 3,100,000 vistas, x53.91)",
+    "What If Time Sped Up and Couldn't Stop? (Minute Zero, 2,100,000 vistas, x47.19)",
+    "What If Earth Spun Faster and Couldn’t Stop? (What If Sim, 2,000,000 vistas, x44.94)"
+   ]
+  },
+  "resto": {
+   "grupo": "outlier < 2x",
+   "n_videos": 0
+  },
+  "es": {
+   "grupo": "canales en español",
+   "n_videos": 2,
+   "metricas": {
+    "vistas": {
+     "n": 2,
+     "mediana": 1693000.0,
+     "min": 286000,
+     "max": 3100000
+    },
+    "outlier": {
+     "n": 2,
+     "mediana": 39.95,
+     "min": 26.0,
+     "max": 53.91
+    },
+    "duracion_min": {
+     "n": 2,
+     "mediana": 18.59,
+     "min": 11.58,
+     "max": 25.6
+    },
+    "engagement": null
+   },
+   "formato": [
+    "historia_personaje 50% (1)",
+    "documental 50% (1)"
+   ],
+   "gancho_tipo": [
+    "cifra_extrema 50% (1)",
+    "afirmacion_impactante 50% (1)"
+   ],
+   "gancho_duracion_s": {
+    "n": 2,
+    "mediana": 15.0,
+    "min": 14,
+    "max": 16
+   },
+   "final_tipo": [
+    "conclusion_reflexiva 100% (2)"
+   ],
+   "tecnicas_retencion": [
+    "escalada_de_apuestas 20% (2)",
+    "cuenta_atras 20% (2)",
+    "misterio 10% (1)",
+    "humor 10% (1)",
+    "revelacion_gradual 10% (1)",
+    "anticipacion 10% (1)",
+    "interrupcion_de_patron 10% (1)",
+    "cliffhanger 10% (1)"
+   ],
+   "voz_tipo": [
+    "humana 50% (1)",
+    "ia_tts 50% (1)"
+   ],
+   "voz_genero": [
+    "masculina 100% (2)"
+   ],
+   "voz_velocidad": [
+    "media 100% (2)"
+   ],
+   "ppm": {
+    "n": 2,
+    "mediana": 131.5,
+    "min": 125,
+    "max": 138
+   },
+   "animacion": [
+    "2d_ilustrada 50% (1)",
+    "motion_graphics 50% (1)"
+   ],
+   "ritmo": [
+    "medio 100% (2)"
+   ],
+   "plano_medio_s_estimado": {
+    "n": 2,
+    "mediana": 4.0,
+    "min": 3.5,
+    "max": 4.5
+   },
+   "cambios_visuales_min": {
+    "n": 2,
+    "mediana": 16.0,
+    "min": 14,
+    "max": 18
+   },
+   "plano_medio_gancho_s_medido": {
+    "n": 1,
+    "mediana": 4.29,
+    "min": 4.29,
+    "max": 4.29
+   },
+   "titulo_tipo": [
+    "pregunta_what_if 100% (1)"
+   ],
+   "titulo_palabras": {
+    "n": 1,
+    "mediana": 9,
+    "min": 9,
+    "max": 9
+   },
+   "miniatura_palabras": {
+    "n": 1,
+    "mediana": 2,
+    "min": 2,
+    "max": 2
+   },
+   "miniatura_estilo": [
+    "ilustracion_dedicada 100% (1)"
+   ],
+   "ejemplos": [
+    "What If You Could See How Much Everyone Loves You? (Primer Nivel, 3,100,000 vistas, x53.91)",
+    "Los primeros 365 días de una toma de control por la IA (Escenario Oscuro, 286,000 vistas, x26.0)"
+   ]
+  },
+  "en": {
+   "grupo": "canales en inglés",
+   "n_videos": 10,
+   "metricas": {
+    "vistas": {
+     "n": 10,
+     "mediana": 2000000.0,
+     "min": 756000,
+     "max": 6800000
+    },
+    "outlier": {
+     "n": 10,
+     "mediana": 39.38,
+     "min": 19.23,
+     "max": 210.53
+    },
+    "duracion_min": {
+     "n": 10,
+     "mediana": 8.99,
+     "min": 7.22,
+     "max": 14.87
+    },
+    "engagement": null
+   },
+   "formato": [
+    "pov_segunda_persona 50% (5)",
+    "historia_personaje 20% (2)",
+    "narrador_explicativo 20% (2)",
+    "comparacion_escala 10% (1)"
+   ],
+   "gancho_tipo": [
+    "pregunta_hipotetica 60% (6)",
+    "in_media_res 20% (2)",
+    "amenaza_o_peligro 20% (2)"
+   ],
+   "gancho_duracion_s": {
+    "n": 10,
+    "mediana": 9.5,
+    "min": 4,
+    "max": 35
+   },
+   "final_tipo": [
+    "conclusion_reflexiva 60% (6)",
+    "giro 10% (1)",
+    "loop 10% (1)",
+    "cliffhanger_parte2 10% (1)",
+    "cta_siguiente_video 10% (1)"
+   ],
+   "tecnicas_retencion": [
+    "contador_creciente 24% (9)",
+    "escalada_de_apuestas 24% (9)",
+    "revelacion_gradual 19% (7)",
+    "interrupcion_de_patron 16% (6)",
+    "cliffhanger 8% (3)",
+    "anticipacion 3% (1)",
+    "bucle_abierto 3% (1)",
+    "cuenta_atras 3% (1)"
+   ],
+   "voz_tipo": [
+    "humana 60% (6)",
+    "sin_voz 30% (3)",
+    "mixta 10% (1)"
+   ],
+   "voz_genero": [
+    "masculina 70% (7)",
+    "no_aplica 30% (3)"
+   ],
+   "voz_velocidad": [
+    "media 50% (5)",
+    "no_aplica 30% (3)",
+    "lenta 20% (2)"
+   ],
+   "ppm": {
+    "n": 9,
+    "mediana": 110,
+    "min": 15,
+    "max": 145
+   },
+   "animacion": [
+    "3d_low_poly 60% (6)",
+    "2d_vectorial 30% (3)",
+    "3d_toon 10% (1)"
+   ],
+   "ritmo": [
+    "variable 70% (7)",
+    "medio 20% (2)",
+    "rapido 10% (1)"
+   ],
+   "plano_medio_s_estimado": {
+    "n": 10,
+    "mediana": 7.0,
+    "min": 2.5,
+    "max": 541
+   },
+   "cambios_visuales_min": {
+    "n": 10,
+    "mediana": 13.5,
+    "min": 6,
+    "max": 26
+   },
+   "plano_medio_gancho_s_medido": {
+    "n": 10,
+    "mediana": 7.72,
+    "min": 1.36,
+    "max": 60.0
+   },
+   "titulo_tipo": [
+    "pregunta_what_if 100% (8)"
+   ],
+   "titulo_palabras": {
+    "n": 8,
+    "mediana": 9.0,
+    "min": 6,
+    "max": 12
+   },
+   "miniatura_palabras": {
+    "n": 8,
+    "mediana": 5.0,
+    "min": 1,
+    "max": 12
+   },
+   "miniatura_estilo": [
+    "ilustracion_dedicada 62% (5)",
+    "captura_del_video 38% (3)"
+   ],
+   "ejemplos": [
+    "What If You Were Born With Infinite IQ? (What If Effect, 2,000,000 vistas, x210.53)",
+    "What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 796,000 vistas, x79.6)",
+    "What If You Sped Up and Couldn’t Stop? (Minute Zero, 2,500,000 vistas, x56.18)",
+    "What If Time Sped Up and Couldn't Stop? (Minute Zero, 2,100,000 vistas, x47.19)",
+    "What If Earth Spun Faster and Couldn’t Stop? (What If Sim, 2,000,000 vistas, x44.94)",
+    "What If Your Reaction Time Was 10x Faster? (Ifverse, 4,700,000 vistas, x33.81)"
+   ]
+  }
+ }
+}

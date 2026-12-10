@@ -72,6 +72,21 @@ def cmd_analyze(con, a):
                     seen[r["channel_id"]] = seen.get(r["channel_id"], 0) + 1
             pend = sel
         vids += pend[:a.top]
+    if a.controls:
+        # grupo de control: por cada canal con un outlier analizado, su vídeo más "normal" (x≈1)
+        rows = metrics.ranked(con, a.niche, a.lang, a.min_dur, None, 100000)
+        done = {r[0] for r in con.execute("SELECT DISTINCT video_id FROM analyses WHERE kind='full'")}
+        chans = {r["channel_id"] for r in rows if r["video_id"] in done and (r["outlier"] or 0) >= 2}
+        best = {}
+        for r in rows:
+            if r["channel_id"] in chans and r["video_id"] not in done and r["outlier"]:
+                d = abs(r["outlier"] - 1)
+                if d < 0.6 and (r["channel_id"] not in best or d < best[r["channel_id"]][0]):
+                    best[r["channel_id"]] = (d, r["video_id"])
+        vids += [v for _, v in best.values()][:a.controls]
+    if a.shard:
+        i, n = (int(x) for x in a.shard.split("/"))
+        vids = vids[i - 1::n]
     for v in vids:
         res = analyze.analyze(con, v, a.kinds.split(","), a.force)
         print(v, " | ".join(f"{k}: {s}" for k, s in res.items()), flush=True)
@@ -174,6 +189,8 @@ def main(argv=None):
     s.add_argument("--per-channel", type=int, help="máximo de vídeos por canal al usar --top")
     filt(s)
     s.add_argument("--kinds", default="full,hook,thumb")
+    s.add_argument("--controls", type=int, help="analizar N vídeos de control (rendimiento normal) de los canales con outliers")
+    s.add_argument("--shard", help="i/n: procesa solo la parte i de n (para lanzar n procesos en paralelo)")
     s.add_argument("--force", action="store_true")
     s.set_defaults(f=cmd_analyze)
     s = sp.add_parser("brief", help="resumen compacto de vídeos analizados (bajo consumo de tokens)")

@@ -1,0 +1,146 @@
+{
+ "niche": "what-if",
+ "channels": [
+  {
+   "channel_id": "UCY2ZvudTKE0rovOHBZflbHQ",
+   "title": "Supongamos",
+   "handle": "@Supongamos4k",
+   "lang": "es",
+   "subs": 5250,
+   "style": "'¿Qué pasaría si...?' historia animada (disciplina, superpoderes)",
+   "notes": "Nexlev: avg 64837 / mediana 6400 vistas, 36 vídeos, 6/sem; vídeos = muestra reciente Nexlev"
+  },
+  {
+   "channel_id": "UC2HRV8BVMgQ9OYZPx-dR2dg",
+   "title": "Noah_Ketalsi",
+   "handle": "@Noah_Ketalsi",
+   "lang": "es",
+   "subs": 5800,
+   "style": "'¿Qué pasaría si...?' storytelling animado 20+ min",
+   "notes": "Nexlev: avg 56876 / mediana 18000 vistas, 27 vídeos, 2/sem; vídeos = muestra reciente Nexlev"
+  },
+  {
+   "channel_id": "UCUPsfuWLpBni9GKbAQfdckQ",
+   "title": "Zetta Data",
+   "handle": "@ZettaData16",
+   "lang": "es",
+   "subs": 15800,
+   "style": "'¿Qué pasaría si...?' animado corto (crush, religión)",
+   "notes": "Nexlev: avg 74744 / mediana 8800 vistas, 87 vídeos, 4.25/sem; vídeos = muestra reciente Nexlev"
+  }
+ ],
+ "videos": [
+  {
+   "video_id": "y7qNlAk6HwM",
+   "channel_id": "UCY2ZvudTKE0rovOHBZflbHQ",
+   "title": "¿Qué Pasaría si Volvieras al Kínder con la Mente de un Navy SEAL?",
+   "views": 849000,
+   "published_at": "2026-11-24",
+   "duration": "10:24"
+  },
+  {
+   "video_id": "R3Rtkte5ess",
+   "channel_id": "UCY2ZvudTKE0rovOHBZflbHQ",
+   "title": "¿Qué Pasaría si Ganaras 1 Dólar Cada Quectosegundo?",
+   "views": 444000,
+   "published_at": "2026-12-01",
+   "duration": "12:44"
+  },
+  {
+   "video_id": "hG0ruvLK67s",
+   "channel_id": "UCY2ZvudTKE0rovOHBZflbHQ",
+   "title": "¿Qué Pasaría si Supieras Quién Gusta de ti en Secreto?",
+   "views": 268000,
+   "published_at": "2026-11-08",
+   "duration": "14:16"
+  },
+  {
+   "video_id": "QelPsZve1ms",
+   "channel_id": "UCY2ZvudTKE0rovOHBZflbHQ",
+   "title": "¿Qué Pasaría si Volvieras al Kínder con la Mente de un Ingeniero?",
+   "views": 136000,
+   "published_at": "2026-11-17",
+   "duration": "7:33"
+  },
+  {
+   "video_id": "AU1V0pHMJKM",
+   "channel_id": "UCY2ZvudTKE0rovOHBZflbHQ",
+   "title": "¿Qué Pasaría si Volvieras al KÍNDER con la Mente de un Peleador de UFC?",
+   "views": 129000,
+   "published_at": "2026-11-28",
+   "duration": "16:11"
+  },
+  {
+   "video_id": "fOm0beG9iwg",
+   "channel_id": "UC2HRV8BVMgQ9OYZPx-dR2dg",
+   "title": "¿Qué pasaría si tuvieras un coeficiente intelectual de 500?",
+   "views": 451000,
+   "published_at": "2026-11-09",
+   "duration": "24:08"
+  },
+  {
+   "video_id": "glcYuhVgVhY",
+   "channel_id": "UC2HRV8BVMgQ9OYZPx-dR2dg",
+   "title": "¿Qué pasaría si reaccionaras 10 veces más rápido?",
+   "views": 358000,
+   "published_at": "2026-11-09",
+   "duration": "16:57"
+  },
+  {
+   "video_id": "6eQFUG-DBb8",
+   "channel_id": "UC2HRV8BVMgQ9OYZPx-dR2dg",
+   "title": "¿Qué pasaría si tuvieras modo creativo en la vida real?",
+   "views": 105000,
+   "published_at": "2026-11-09",
+   "duration": "23:04"
+  },
+  {
+   "video_id": "XftegzR_M64",
+   "channel_id": "UC2HRV8BVMgQ9OYZPx-dR2dg",
+   "title": "What if you could teleport?",
+   "views": 94000,
+   "published_at": "2026-11-09",
+   "duration": "23:36"
+  },
+  {
+   "video_id": "SeK21DZD2Ao",
+   "channel_id": "UC2HRV8BVMgQ9OYZPx-dR2dg",
+   "title": "¿Qué pasaría si vieras 10 segundos en el futuro?",
+   "views": 85000,
+   "published_at": "2026-11-09",
+   "duration": "23:20"
+  },
+  {
+   "video_id": "X9j8GDNoUT4",
+   "channel_id": "UCUPsfuWLpBni9GKbAQfdckQ",
+   "title": "What would happen if a medieval knight woke up in 2026?",
+   "views": 393000,
+   "published_at": "2026-11-23",
+   "duration": "5:06"
+  },
+  {
+   "video_id": "jEHErd2Cywk",
+   "channel_id": "UCUPsfuWLpBni9GKbAQfdckQ",
+   "title": "What if a samurai woke up in your house in 2026?",
+   "views": 116000,
+   "published_at": "2026-12-01",
+   "duration": "5:10"
+  },
+  {
+   "video_id": "MEGDFM7KoiM",
+   "channel_id": "UCUPsfuWLpBni9GKbAQfdckQ",
+   "title": "What if JESUS spent CHRISTMAS at your HOUSE?",
+   "views": 98000,
+   "published_at": "2026-12-04",
+   "duration": "9:22"
+  },
+  {
+   "video_id": "vRDgxa9qH_4",
+   "channel_id": "UCUPsfuWLpBni9GKbAQfdckQ",
+   "title": "What would happen if you got locked in a sauna with your crush?",
+   "views": 79000,
+   "published_at": "2026-11-23",
+   "duration": "7:54"
+  }
+ ]
+}
