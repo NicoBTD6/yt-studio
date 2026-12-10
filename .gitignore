@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/cache/
+data/*.db-wal
+data/*.db-shm
+data/analyze_log*.txt
