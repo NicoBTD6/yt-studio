@@ -88,7 +88,7 @@ def refresh_channel_stats(con, channel_id=None):
     ids = [channel_id] if channel_id else [r[0] for r in con.execute("SELECT channel_id FROM channels")]
     for cid in ids:
         views = [r[0] for r in con.execute(
-            "SELECT views FROM videos WHERE channel_id=? AND views IS NOT NULL AND is_short=0", (cid,))]
+            "SELECT views FROM videos WHERE channel_id=? AND views IS NOT NULL AND is_short=0 AND COALESCE(duration_s, 9999) >= 240", (cid,))]
         if views:
             con.execute("UPDATE channels SET median_views=?, mean_views=? WHERE channel_id=?",
                         (statistics.median(views), statistics.fmean(views), cid))

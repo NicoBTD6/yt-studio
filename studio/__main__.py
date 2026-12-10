@@ -39,6 +39,11 @@ def cmd_discover(con, a):
     print(f"{n} canales descubiertos/actualizados")
 
 
+def cmd_backfill(con, a):
+    nc, nv = ytapi.backfill(con, a.max_videos, a.niche)
+    print(f"{nc} canales completados, {nv} vídeos con estadísticas completas")
+
+
 def cmd_refresh(con, a):
     ids = [r[0] for r in con.execute("SELECT video_id FROM videos")]
     print(f"{ytapi.update_videos(con, ids)} vídeos actualizados (instantánea guardada)")
@@ -185,6 +190,10 @@ def main(argv=None):
     s.add_argument("--region")
     s.add_argument("--per-channel", type=int, default=60)
     s.set_defaults(f=cmd_discover)
+    s = sp.add_parser("backfill", help="completar todos los canales con la YouTube API (subidas + estadísticas)")
+    s.add_argument("--max-videos", type=int, default=150)
+    s.add_argument("--niche")
+    s.set_defaults(f=cmd_backfill)
     s = sp.add_parser("refresh", help="actualizar métricas (YouTube API) y guardar instantánea de crecimiento")
     s.set_defaults(f=cmd_refresh)
 

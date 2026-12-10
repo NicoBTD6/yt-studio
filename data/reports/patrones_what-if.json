@@ -8,15 +8,15 @@
    "metricas": {
     "vistas": {
      "n": 65,
-     "mediana": 756000,
-     "min": 51000,
-     "max": 6800000
+     "mediana": 770994,
+     "min": 51432,
+     "max": 6885942
     },
     "outlier": {
      "n": 65,
-     "mediana": 6.54,
-     "min": 0.93,
-     "max": 210.53
+     "mediana": 30.62,
+     "min": 1.0,
+     "max": 2417.32
     },
     "duracion_min": {
      "n": 65,
@@ -24,7 +24,12 @@
      "min": 5.1,
      "max": 25.6
     },
-    "engagement": null
+    "engagement": {
+     "n": 65,
+     "mediana": 0.01,
+     "min": 0.0,
+     "max": 0.02
+    }
    },
    "formato": [
     "historia_personaje 51% (33)",
@@ -53,8 +58,8 @@
    "final_tipo": [
     "conclusion_reflexiva 52% (34)",
     "cliffhanger_parte2 15% (10)",
-    "loop 11% (7)",
     "cta_siguiente_video 11% (7)",
+    "loop 11% (7)",
     "abierto 8% (5)",
     "giro 3% (2)"
    ],
@@ -65,12 +70,12 @@
     "cliffhanger 9% (21)",
     "bucle_abierto 8% (19)",
     "pregunta_al_espectador 8% (18)",
-    "interrupcion_de_patron 8% (18)",
     "cuenta_atras 8% (18)",
+    "interrupcion_de_patron 8% (18)",
     "anticipacion 3% (7)",
     "humor 2% (5)",
-    "misterio 1% (2)",
-    "recap 1% (2)"
+    "recap 1% (2)",
+    "misterio 1% (2)"
    ],
    "voz_tipo": [
     "humana 63% (41)",
@@ -152,307 +157,306 @@
     "captura_del_video 15% (10)"
    ],
    "ejemplos": [
-    "What If You Were Born With Infinite IQ? (What If Effect, 2,000,000 vistas, x210.53)",
-    "If all humans died, how long until Earth erased every trace of us? (What if | Science Questions, 837,000 vistas, x143.08)",
-    "A Black Hole Smaller Than an Atom Appears Over a City (Minute by Minute) (What If Calculated, 134,000 vistas, x134.0)",
-    "What if you shrank and couldn't stop? (What If Animations, 889,000 vistas, x80.82)",
-    "What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 796,000 vistas, x79.6)",
-    "What If You Sped Up and Couldn’t Stop? (Minute Zero, 2,500,000 vistas, x56.18)"
+    "If all humans died, how long until Earth erased every trace of us? (What if | Science Questions, 837,602 vistas, x2417.32)",
+    "What if you shrank and couldn't stop? (What If Animations, 892,964 vistas, x1672.22)",
+    "What If You Were Born With Infinite IQ? (What If Effect, 2,087,833 vistas, x874.3)",
+    "¿Y si volvieras al kínder con todos tus recuerdos? (Versión Extrema, 1,387,387 vistas, x393.42)",
+    "En la punta de tu dedo hay un mundo donde la física se rompe (Simetría Rota, 579,749 vistas, x377.81)",
+    "What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 799,008 vistas, x358.14)"
    ]
   },
   "outliers_x2": {
    "grupo": "outlier >= 2x la mediana del canal",
-   "n_videos": 53,
+   "n_videos": 61,
    "metricas": {
     "vistas": {
-     "n": 53,
-     "mediana": 885000,
-     "min": 73000,
-     "max": 6800000
+     "n": 61,
+     "mediana": 837602,
+     "min": 73623,
+     "max": 6885942
     },
     "outlier": {
-     "n": 53,
-     "mediana": 8.11,
-     "min": 2.95,
-     "max": 210.53
+     "n": 61,
+     "mediana": 33.28,
+     "min": 3.27,
+     "max": 2417.32
     },
     "duracion_min": {
-     "n": 53,
-     "mediana": 10.12,
+     "n": 61,
+     "mediana": 10.18,
      "min": 5.1,
      "max": 25.6
     },
-    "engagement": null
+    "engagement": {
+     "n": 61,
+     "mediana": 0.01,
+     "min": 0.0,
+     "max": 0.02
+    }
    },
    "formato": [
-    "historia_personaje 47% (25)",
-    "pov_segunda_persona 38% (20)",
-    "narrador_explicativo 8% (4)",
-    "comparacion_escala 6% (3)",
+    "historia_personaje 51% (31)",
+    "pov_segunda_persona 34% (21)",
+    "narrador_explicativo 8% (5)",
+    "comparacion_escala 5% (3)",
     "documental 2% (1)"
    ],
-   "modelo_lite_pct": 70,
+   "modelo_lite_pct": 74,
    "gancho_tipo": [
-    "pregunta_hipotetica 43% (23)",
-    "in_media_res 28% (15)",
-    "afirmacion_impactante 9% (5)",
-    "amenaza_o_peligro 8% (4)",
-    "cifra_extrema 4% (2)",
-    "misterio 4% (2)",
+    "pregunta_hipotetica 42% (25)",
+    "in_media_res 33% (20)",
+    "afirmacion_impactante 8% (5)",
+    "amenaza_o_peligro 7% (4)",
+    "cifra_extrema 3% (2)",
+    "misterio 3% (2)",
     "contraste 2% (1)",
     "presentacion 2% (1)"
    ],
    "gancho_duracion_s": {
-    "n": 53,
+    "n": 61,
     "mediana": 10,
     "min": 1,
     "max": 35
    },
    "final_tipo": [
-    "conclusion_reflexiva 55% (29)",
-    "cliffhanger_parte2 13% (7)",
-    "loop 11% (6)",
-    "cta_siguiente_video 9% (5)",
-    "abierto 8% (4)",
-    "giro 4% (2)"
+    "conclusion_reflexiva 52% (32)",
+    "cliffhanger_parte2 15% (9)",
+    "loop 11% (7)",
+    "cta_siguiente_video 10% (6)",
+    "abierto 8% (5)",
+    "giro 3% (2)"
    ],
    "tecnicas_retencion": [
-    "escalada_de_apuestas 23% (43)",
-    "revelacion_gradual 15% (29)",
-    "contador_creciente 14% (27)",
-    "cliffhanger 9% (18)",
-    "cuenta_atras 9% (17)",
-    "interrupcion_de_patron 8% (15)",
-    "pregunta_al_espectador 7% (14)",
-    "bucle_abierto 7% (14)",
-    "anticipacion 4% (7)",
-    "humor 2% (3)",
-    "misterio 1% (2)",
-    "recap 1% (2)"
+    "escalada_de_apuestas 23% (49)",
+    "revelacion_gradual 15% (32)",
+    "contador_creciente 14% (31)",
+    "cliffhanger 9% (20)",
+    "interrupcion_de_patron 8% (18)",
+    "pregunta_al_espectador 8% (17)",
+    "cuenta_atras 8% (17)",
+    "bucle_abierto 8% (17)",
+    "anticipacion 3% (7)",
+    "humor 2% (4)",
+    "recap 1% (2)",
+    "misterio 1% (2)"
    ],
    "voz_tipo": [
-    "humana 60% (32)",
-    "ia_tts 32% (17)",
-    "sin_voz 6% (3)",
+    "humana 61% (37)",
+    "ia_tts 33% (20)",
+    "sin_voz 5% (3)",
     "mixta 2% (1)"
    ],
    "voz_genero": [
-    "masculina 92% (49)",
-    "no_aplica 6% (3)",
+    "masculina 93% (57)",
+    "no_aplica 5% (3)",
     "femenina 2% (1)"
    ],
    "voz_velocidad": [
-    "media 85% (45)",
-    "lenta 8% (4)",
-    "no_aplica 6% (3)",
+    "media 87% (53)",
+    "lenta 7% (4)",
+    "no_aplica 5% (3)",
     "variable 2% (1)"
    ],
    "ppm": {
-    "n": 52,
-    "mediana": 140.0,
+    "n": 60,
+    "mediana": 142.5,
     "min": 15,
     "max": 155
    },
    "animacion": [
-    "2d_vectorial 40% (21)",
-    "3d_low_poly 32% (17)",
-    "2d_ilustrada 13% (7)",
-    "3d_toon 8% (4)",
-    "motion_graphics 4% (2)",
+    "2d_vectorial 44% (27)",
+    "3d_low_poly 28% (17)",
+    "2d_ilustrada 13% (8)",
+    "3d_toon 8% (5)",
+    "motion_graphics 3% (2)",
     "3d_realista 2% (1)",
     "imagenes_ia 2% (1)"
    ],
    "ritmo": [
-    "medio 47% (25)",
-    "variable 30% (16)",
-    "rapido 19% (10)",
-    "lento 4% (2)"
+    "medio 48% (29)",
+    "variable 28% (17)",
+    "rapido 21% (13)",
+    "lento 3% (2)"
    ],
    "plano_medio_s_estimado": {
-    "n": 53,
+    "n": 61,
     "mediana": 4,
     "min": 2.5,
     "max": 600
    },
    "cambios_visuales_min": {
-    "n": 53,
-    "mediana": 15,
+    "n": 60,
+    "mediana": 15.0,
     "min": 1,
     "max": 26
    },
    "plano_medio_gancho_s_medido": {
-    "n": 53,
-    "mediana": 3.75,
+    "n": 61,
+    "mediana": 3.33,
     "min": 1.0,
     "max": 60.0
    },
    "titulo_tipo": [
-    "pregunta_what_if 83% (44)",
-    "afirmacion 9% (5)",
-    "pregunta_otra 4% (2)",
+    "pregunta_what_if 82% (50)",
+    "afirmacion 10% (6)",
+    "pregunta_otra 5% (3)",
     "misterio 2% (1)",
     "numero_o_cifra 2% (1)"
    ],
    "titulo_palabras": {
-    "n": 53,
+    "n": 61,
     "mediana": 9,
-    "min": 6,
+    "min": 5,
     "max": 15
    },
    "miniatura_palabras": {
-    "n": 53,
+    "n": 61,
     "mediana": 3,
     "min": 0,
     "max": 14
    },
    "miniatura_estilo": [
-    "ilustracion_dedicada 85% (45)",
-    "captura_del_video 15% (8)"
+    "ilustracion_dedicada 87% (53)",
+    "captura_del_video 13% (8)"
    ],
    "ejemplos": [
-    "What If You Were Born With Infinite IQ? (What If Effect, 2,000,000 vistas, x210.53)",
-    "If all humans died, how long until Earth erased every trace of us? (What if | Science Questions, 837,000 vistas, x143.08)",
-    "A Black Hole Smaller Than an Atom Appears Over a City (Minute by Minute) (What If Calculated, 134,000 vistas, x134.0)",
-    "What if you shrank and couldn't stop? (What If Animations, 889,000 vistas, x80.82)",
-    "What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 796,000 vistas, x79.6)",
-    "What If You Sped Up and Couldn’t Stop? (Minute Zero, 2,500,000 vistas, x56.18)"
+    "If all humans died, how long until Earth erased every trace of us? (What if | Science Questions, 837,602 vistas, x2417.32)",
+    "What if you shrank and couldn't stop? (What If Animations, 892,964 vistas, x1672.22)",
+    "What If You Were Born With Infinite IQ? (What If Effect, 2,087,833 vistas, x874.3)",
+    "¿Y si volvieras al kínder con todos tus recuerdos? (Versión Extrema, 1,387,387 vistas, x393.42)",
+    "En la punta de tu dedo hay un mundo donde la física se rompe (Simetría Rota, 579,749 vistas, x377.81)",
+    "What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 799,008 vistas, x358.14)"
    ]
   },
   "resto": {
    "grupo": "outlier < 2x",
-   "n_videos": 12,
+   "n_videos": 4,
    "metricas": {
     "vistas": {
-     "n": 12,
-     "mediana": 176000.0,
-     "min": 51000,
-     "max": 916000
+     "n": 4,
+     "mediana": 139731.0,
+     "min": 51432,
+     "max": 222996
     },
     "outlier": {
-     "n": 12,
-     "mediana": 1.0,
-     "min": 0.93,
-     "max": 1.15
+     "n": 4,
+     "mediana": 1.33,
+     "min": 1.0,
+     "max": 1.79
     },
     "duracion_min": {
-     "n": 12,
-     "mediana": 9.85,
-     "min": 7.32,
-     "max": 23.53
+     "n": 4,
+     "mediana": 9.33,
+     "min": 7.8,
+     "max": 10.03
     },
-    "engagement": null
+    "engagement": {
+     "n": 4,
+     "mediana": 0.01,
+     "min": 0.0,
+     "max": 0.01
+    }
    },
    "formato": [
-    "historia_personaje 67% (8)",
-    "pov_segunda_persona 17% (2)",
-    "documental 8% (1)",
-    "narrador_explicativo 8% (1)"
+    "historia_personaje 50% (2)",
+    "pov_segunda_persona 25% (1)",
+    "documental 25% (1)"
    ],
    "modelo_lite_pct": 100,
    "gancho_tipo": [
-    "in_media_res 64% (7)",
-    "pregunta_hipotetica 27% (3)",
-    "misterio 9% (1)"
+    "in_media_res 50% (2)",
+    "pregunta_hipotetica 25% (1)",
+    "misterio 25% (1)"
    ],
    "gancho_duracion_s": {
-    "n": 12,
-    "mediana": 11.0,
+    "n": 4,
+    "mediana": 9.5,
     "min": 5,
-    "max": 35
+    "max": 12
    },
    "final_tipo": [
-    "conclusion_reflexiva 42% (5)",
-    "cliffhanger_parte2 25% (3)",
-    "cta_siguiente_video 17% (2)",
-    "loop 8% (1)",
-    "abierto 8% (1)"
+    "conclusion_reflexiva 50% (2)",
+    "cta_siguiente_video 25% (1)",
+    "cliffhanger_parte2 25% (1)"
    ],
    "tecnicas_retencion": [
-    "contador_creciente 21% (8)",
-    "escalada_de_apuestas 21% (8)",
-    "bucle_abierto 13% (5)",
-    "pregunta_al_espectador 11% (4)",
-    "revelacion_gradual 11% (4)",
-    "cliffhanger 8% (3)",
-    "interrupcion_de_patron 8% (3)",
-    "humor 5% (2)",
-    "cuenta_atras 3% (1)"
+    "contador_creciente 31% (4)",
+    "bucle_abierto 15% (2)",
+    "escalada_de_apuestas 15% (2)",
+    "humor 8% (1)",
+    "cuenta_atras 8% (1)",
+    "revelacion_gradual 8% (1)",
+    "cliffhanger 8% (1)",
+    "pregunta_al_espectador 8% (1)"
    ],
    "voz_tipo": [
-    "humana 75% (9)",
-    "ia_tts 25% (3)"
+    "humana 100% (4)"
    ],
    "voz_genero": [
-    "masculina 100% (12)"
+    "masculina 100% (4)"
    ],
    "voz_velocidad": [
-    "media 92% (11)",
-    "lenta 8% (1)"
+    "media 75% (3)",
+    "lenta 25% (1)"
    ],
    "ppm": {
-    "n": 12,
-    "mediana": 150.0,
+    "n": 4,
+    "mediana": 140.0,
     "min": 110,
     "max": 150
    },
    "animacion": [
-    "2d_vectorial 50% (6)",
-    "3d_low_poly 25% (3)",
-    "3d_toon 17% (2)",
-    "2d_ilustrada 8% (1)"
+    "3d_low_poly 75% (3)",
+    "3d_toon 25% (1)"
    ],
    "ritmo": [
-    "medio 50% (6)",
-    "rapido 33% (4)",
-    "lento 8% (1)",
-    "variable 8% (1)"
+    "medio 50% (2)",
+    "rapido 25% (1)",
+    "lento 25% (1)"
    ],
    "plano_medio_s_estimado": {
-    "n": 12,
-    "mediana": 3.5,
-    "min": 3,
+    "n": 4,
+    "mediana": 4.5,
+    "min": 3.5,
     "max": 540
    },
    "cambios_visuales_min": {
-    "n": 11,
-    "mediana": 17,
+    "n": 4,
+    "mediana": 13.5,
     "min": 2,
-    "max": 20
+    "max": 18
    },
    "plano_medio_gancho_s_medido": {
-    "n": 12,
-    "mediana": 3.0,
-    "min": 1.33,
+    "n": 4,
+    "mediana": 3.91,
+    "min": 2.61,
     "max": 20.0
    },
    "titulo_tipo": [
-    "pregunta_what_if 75% (9)",
-    "afirmacion 17% (2)",
-    "pregunta_otra 8% (1)"
+    "pregunta_what_if 75% (3)",
+    "afirmacion 25% (1)"
    ],
    "titulo_palabras": {
-    "n": 12,
-    "mediana": 8.0,
-    "min": 5,
+    "n": 4,
+    "mediana": 8.5,
+    "min": 6,
     "max": 11
    },
    "miniatura_palabras": {
-    "n": 12,
-    "mediana": 2.0,
-    "min": 0,
+    "n": 4,
+    "mediana": 4.5,
+    "min": 2,
     "max": 11
    },
    "miniatura_estilo": [
-    "ilustracion_dedicada 83% (10)",
-    "captura_del_video 17% (2)"
+    "ilustracion_dedicada 50% (2)",
+    "captura_del_video 50% (2)"
    ],
    "ejemplos": [
-    "What If Gravity Got Weaker and Couldn't Stop? (Minute Zero, 51,000 vistas, x1.15)",
-    "What If You Lived Rayo's Number Years? (Alternate You, 119,000 vistas, x1.06)",
-    "What If Saitama Trained You? (Miko, 243,000 vistas, x1.04)",
-    "What IF You Could Control Gravity? (IFOLOGY, 285,000 vistas, x1.02)",
-    "Part 2: 1,000,000 Years Later, the Island Dogs Went Back to the Sea (Simulation exe, 67,000 vistas, x1.0)",
-    "What If You Grew 1 Inch Every Time You Said Sorry? (IFNation, 916,000 vistas, x1.0)"
+    "¿Qué pasaría si te encogieras cada minuto? (Giro Imposible, 205,745 vistas, x1.79)",
+    "What If Gravity Got Weaker and Couldn't Stop? (Minute Zero, 51,432 vistas, x1.34)",
+    "Part 2: 1,000,000 Years Later, the Island Dogs Went Back to the Sea (Simulation exe, 73,717 vistas, x1.33)",
+    "¿Qué Pasaría si Fueras la Última Mujer de la Tierra? (YsiVerso, 222,996 vistas, x1.0)"
    ]
   },
   "es": {
@@ -461,15 +465,15 @@
    "metricas": {
     "vistas": {
      "n": 25,
-     "mediana": 577000,
-     "min": 132000,
-     "max": 3100000
+     "mediana": 579749,
+     "min": 132156,
+     "max": 3122600
     },
     "outlier": {
      "n": 25,
-     "mediana": 4.42,
-     "min": 0.93,
-     "max": 53.91
+     "mediana": 24.8,
+     "min": 1.0,
+     "max": 393.42
     },
     "duracion_min": {
      "n": 25,
@@ -477,7 +481,12 @@
      "min": 5.1,
      "max": 25.6
     },
-    "engagement": null
+    "engagement": {
+     "n": 25,
+     "mediana": 0.01,
+     "min": 0.0,
+     "max": 0.01
+    }
    },
    "formato": [
     "historia_personaje 60% (15)",
@@ -492,8 +501,8 @@
     "afirmacion_impactante 16% (4)",
     "cifra_extrema 4% (1)",
     "amenaza_o_peligro 4% (1)",
-    "contraste 4% (1)",
     "misterio 4% (1)",
+    "contraste 4% (1)",
     "presentacion 4% (1)"
    ],
    "gancho_duracion_s": {
@@ -504,9 +513,9 @@
    },
    "final_tipo": [
     "conclusion_reflexiva 64% (16)",
-    "abierto 12% (3)",
     "cliffhanger_parte2 12% (3)",
-    "cta_siguiente_video 12% (3)"
+    "cta_siguiente_video 12% (3)",
+    "abierto 12% (3)"
    ],
    "tecnicas_retencion": [
     "escalada_de_apuestas 20% (19)",
@@ -514,11 +523,11 @@
     "pregunta_al_espectador 13% (12)",
     "bucle_abierto 12% (11)",
     "cliffhanger 9% (9)",
-    "interrupcion_de_patron 8% (8)",
     "cuenta_atras 8% (8)",
+    "interrupcion_de_patron 8% (8)",
     "contador_creciente 7% (7)",
-    "humor 3% (3)",
     "anticipacion 3% (3)",
+    "humor 3% (3)",
     "misterio 1% (1)",
     "recap 1% (1)"
    ],
@@ -542,8 +551,8 @@
    "animacion": [
     "2d_vectorial 44% (11)",
     "2d_ilustrada 20% (5)",
-    "3d_toon 12% (3)",
     "3d_low_poly 12% (3)",
+    "3d_toon 12% (3)",
     "motion_graphics 8% (2)",
     "imagenes_ia 4% (1)"
    ],
@@ -594,215 +603,169 @@
     "ilustracion_dedicada 100% (25)"
    ],
    "ejemplos": [
-    "What If You Could See How Much Everyone Loves You? (Primer Nivel, 3,100,000 vistas, x53.91)",
-    "En la punta de tu dedo hay un mundo donde la física se rompe (Simetría Rota, 577,000 vistas, x41.21)",
-    "Los primeros 365 días de una toma de control por la IA (Escenario Oscuro, 286,000 vistas, x26.0)",
-    "Sobrevivir a un Apocalipsis Zombi: Los Primeros 7 Días del Colapso (Don Zombi, 1,700,000 vistas, x9.19)",
-    "Memoricé una cárcel ENTERA en 11 segundos (IQ infinito) (HUMANO 2.0, 1,200,000 vistas, x9.09)",
-    "¿Qué Pasaría si Estuvieras Esposado con tu CRUSH por 1 Semana? (YsiVerso, 1,800,000 vistas, x8.11)"
+    "¿Y si volvieras al kínder con todos tus recuerdos? (Versión Extrema, 1,387,387 vistas, x393.42)",
+    "En la punta de tu dedo hay un mundo donde la física se rompe (Simetría Rota, 579,749 vistas, x377.81)",
+    "¿Qué pasaría si pudieras ver cuánto te quieren de verdad? (Primer Nivel, 3,122,600 vistas, x140.99)",
+    "¿Qué Pasaría si Volvieras al Kínder con la Mente de un Navy SEAL? (Supongamos, 875,695 vistas, x122.07)",
+    "Memoricé una cárcel ENTERA en 11 segundos (IQ infinito) (HUMANO 2.0, 1,261,573 vistas, x102.67)",
+    "¿Por qué siempre te despiertas a las 3 de la mañana? (Homo Curioso, 885,555 vistas, x79.96)"
    ]
   },
   "en": {
    "grupo": "canales en inglés",
-   "n_videos": 40,
+   "n_videos": 39,
    "metricas": {
     "vistas": {
-     "n": 40,
-     "mediana": 854500.0,
-     "min": 51000,
-     "max": 6800000
+     "n": 39,
+     "mediana": 837602,
+     "min": 51432,
+     "max": 6885942
     },
     "outlier": {
-     "n": 40,
-     "mediana": 8.97,
-     "min": 1.0,
-     "max": 210.53
+     "n": 39,
+     "mediana": 31.32,
+     "min": 1.33,
+     "max": 2417.32
     },
     "duracion_min": {
-     "n": 40,
-     "mediana": 9.04,
+     "n": 39,
+     "mediana": 9.07,
      "min": 5.33,
      "max": 20.07
     },
-    "engagement": null
+    "engagement": {
+     "n": 39,
+     "mediana": 0.01,
+     "min": 0.0,
+     "max": 0.02
+    }
    },
    "formato": [
-    "historia_personaje 45% (18)",
-    "pov_segunda_persona 38% (15)",
+    "historia_personaje 46% (18)",
+    "pov_segunda_persona 36% (14)",
     "narrador_explicativo 8% (3)",
     "comparacion_escala 8% (3)",
-    "documental 2% (1)"
+    "documental 3% (1)"
    ],
-   "modelo_lite_pct": 75,
+   "modelo_lite_pct": 74,
    "gancho_tipo": [
-    "pregunta_hipotetica 54% (21)",
-    "in_media_res 28% (11)",
+    "pregunta_hipotetica 53% (20)",
+    "in_media_res 29% (11)",
     "amenaza_o_peligro 8% (3)",
     "misterio 5% (2)",
-    "cifra_extrema 3% (1)",
-    "afirmacion_impactante 3% (1)"
+    "afirmacion_impactante 3% (1)",
+    "cifra_extrema 3% (1)"
    ],
    "gancho_duracion_s": {
-    "n": 40,
-    "mediana": 10.0,
-    "min": 3,
+    "n": 39,
+    "mediana": 10,
+    "min": 4,
     "max": 35
    },
    "final_tipo": [
-    "conclusion_reflexiva 45% (18)",
-    "loop 18% (7)",
+    "conclusion_reflexiva 44% (17)",
     "cliffhanger_parte2 18% (7)",
+    "loop 18% (7)",
     "cta_siguiente_video 10% (4)",
     "giro 5% (2)",
     "abierto 5% (2)"
    ],
    "tecnicas_retencion": [
-    "escalada_de_apuestas 24% (32)",
-    "contador_creciente 21% (28)",
+    "escalada_de_apuestas 24% (31)",
+    "contador_creciente 21% (27)",
     "revelacion_gradual 15% (20)",
     "cliffhanger 9% (12)",
-    "interrupcion_de_patron 7% (10)",
-    "cuenta_atras 7% (10)",
+    "cuenta_atras 8% (10)",
+    "interrupcion_de_patron 8% (10)",
     "bucle_abierto 6% (8)",
-    "pregunta_al_espectador 4% (6)",
-    "anticipacion 3% (4)",
-    "humor 1% (2)",
+    "pregunta_al_espectador 5% (6)",
+    "anticipacion 2% (3)",
+    "humor 2% (2)",
     "recap 1% (1)",
     "misterio 1% (1)"
    ],
    "voz_tipo": [
-    "humana 60% (24)",
-    "ia_tts 30% (12)",
+    "humana 59% (23)",
+    "ia_tts 31% (12)",
     "sin_voz 8% (3)",
-    "mixta 2% (1)"
+    "mixta 3% (1)"
    ],
    "voz_genero": [
-    "masculina 90% (36)",
+    "masculina 90% (35)",
     "no_aplica 8% (3)",
-    "femenina 2% (1)"
+    "femenina 3% (1)"
    ],
    "voz_velocidad": [
-    "media 80% (32)",
-    "lenta 12% (5)",
+    "media 82% (32)",
+    "lenta 10% (4)",
     "no_aplica 8% (3)"
    ],
    "ppm": {
-    "n": 39,
-    "mediana": 140,
+    "n": 38,
+    "mediana": 142.5,
     "min": 15,
     "max": 150
    },
    "animacion": [
-    "3d_low_poly 42% (17)",
-    "2d_vectorial 40% (16)",
+    "2d_vectorial 41% (16)",
+    "3d_low_poly 41% (16)",
     "2d_ilustrada 8% (3)",
     "3d_toon 8% (3)",
-    "3d_realista 2% (1)"
+    "3d_realista 3% (1)"
    ],
    "ritmo": [
     "variable 38% (15)",
-    "medio 32% (13)",
-    "rapido 25% (10)",
-    "lento 5% (2)"
+    "medio 33% (13)",
+    "rapido 26% (10)",
+    "lento 3% (1)"
    ],
    "plano_medio_s_estimado": {
-    "n": 40,
-    "mediana": 4.0,
+    "n": 39,
+    "mediana": 4,
     "min": 2.5,
     "max": 600
    },
    "cambios_visuales_min": {
-    "n": 39,
-    "mediana": 15,
+    "n": 38,
+    "mediana": 15.0,
     "min": 1,
     "max": 26
    },
    "plano_medio_gancho_s_medido": {
-    "n": 40,
+    "n": 39,
     "mediana": 3.33,
     "min": 1.0,
     "max": 60.0
    },
    "titulo_tipo": [
-    "pregunta_what_if 92% (37)",
+    "pregunta_what_if 92% (36)",
     "afirmacion 5% (2)",
-    "pregunta_otra 2% (1)"
+    "pregunta_otra 3% (1)"
    ],
    "titulo_palabras": {
-    "n": 40,
-    "mediana": 8.0,
+    "n": 39,
+    "mediana": 8,
     "min": 5,
     "max": 15
    },
    "miniatura_palabras": {
-    "n": 40,
-    "mediana": 4.0,
+    "n": 39,
+    "mediana": 4,
     "min": 0,
     "max": 14
    },
    "miniatura_estilo": [
-    "ilustracion_dedicada 75% (30)",
-    "captura_del_video 25% (10)"
+    "ilustracion_dedicada 77% (30)",
+    "captura_del_video 23% (9)"
    ],
    "ejemplos": [
-    "What If You Were Born With Infinite IQ? (What If Effect, 2,000,000 vistas, x210.53)",
-    "If all humans died, how long until Earth erased every trace of us? (What if | Science Questions, 837,000 vistas, x143.08)",
-    "A Black Hole Smaller Than an Atom Appears Over a City (Minute by Minute) (What If Calculated, 134,000 vistas, x134.0)",
-    "What if you shrank and couldn't stop? (What If Animations, 889,000 vistas, x80.82)",
-    "What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 796,000 vistas, x79.6)",
-    "What If You Sped Up and Couldn’t Stop? (Minute Zero, 2,500,000 vistas, x56.18)"
+    "If all humans died, how long until Earth erased every trace of us? (What if | Science Questions, 837,602 vistas, x2417.32)",
+    "What If You Were Born With Infinite IQ? (What If Effect, 2,087,833 vistas, x874.3)",
+    "What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 799,008 vistas, x358.14)",
+    "What If You Were Reborn With All Your Memories? (OTHERWISE, 957,275 vistas, x159.04)",
+    "A Black Hole Smaller Than an Atom Appears Over a City (Minute by Minute) (What If Calculated, 134,867 vistas, x154.84)",
+    "What If Your Reaction Time Was 10x Faster? (Ifverse, 4,784,656 vistas, x111.94)"
    ]
   }
- },
- "hipotesis_modelo": "gemini-3.5-flash-lite",
- "HIPOTESIS": {
-  "hipotesis": [
-   {
-    "hipotesis": "Los ganchos basados en preguntas hipotéticas directas aumentan la retención inicial y el rendimiento general en comparación con otros enfoques.",
-    "evidencia": "El 41% de todos los vídeos analizados y el 43% de los outliers utilizan 'pregunta_hipotetica' como gancho principal.",
-    "confianza": "baja",
-    "como_probarla": "Publicar dos vídeos con la misma temática central: uno empezando con una pregunta hipotética directa y otro con un inicio 'in media res', midiendo la retención en el minuto 1."
-   },
-   {
-    "hipotesis": "El formato de historia de personaje combinada con técnicas de escalada de apuestas impulsa los vídeos a convertirse en outliers.",
-    "evidencia": "El formato 'historia_personaje' domina tanto en general (51%) como en los outliers (47%), acompañado de la técnica 'escalada_de_apuestas' (presente en el 22% de las técnicas).",
-    "confianza": "baja",
-    "como_probarla": "Crear una serie de vídeos donde la mitad sigan una estructura puramente informativa y la otra mitad sigan una narrativa centrada en un personaje que sufre una progresión extrema y acumulativa."
-   },
-   {
-    "hipotesis": "Las miniaturas con ilustraciones dedicadas y un número bajo de palabras (mediana de 3) generan mejores CTRs y superan la mediana de visualizaciones.",
-    "evidencia": "El 85% de los outliers utilizan miniaturas con ilustraciones dedicadas frente a capturas de vídeo.",
-    "confianza": "baja",
-    "como_probarla": "Realizar pruebas A/B de miniaturas en vídeos nuevos alternando entre una captura directa del vídeo y una ilustración personalizada con foco dramático."
-   }
-  ],
-  "oportunidades": [
-   {
-    "oportunidad": "Mayor uso de bucles (loops) al final del vídeo en el mercado hispanohablante.",
-    "por_que": "Mientras que en el mercado inglés el final tipo 'loop' o 'cliffhanger_parte2' tiene mucha presencia (18% cada uno), en español predominan fuertemente las conclusiones reflexivas (64%), desaprovechando la oportunidad de disparar las métricas de visualizaciones repetidas."
-   },
-   {
-    "oportunidad": "Experimentación con la animación 3D de bajo poligonaje (3d_low_poly) en canales en español.",
-    "por_que": "El mercado inglés utiliza 3D low poly en un 42% de sus vídeos (asociado a altos rendimientos), mientras que en español predomina la animación 2D vectorial e ilustrada, lo que deja un espacio visualmente diferenciador poco explotado."
-   },
-   {
-    "oportunidad": "Diversificación de los tipos de gancho inicial en el mercado anglosajón.",
-    "por_que": "El mercado en inglés confía mayoritariamente en la pregunta hipotética (54%), dejando un hueco claro para captar la atención mediante afirmaciones impactantes o cifras extremas al inicio, que funcionan bien en otros segmentos."
-   }
-  ],
-  "diferencias_es_en": [
-   {
-    "diferencia": "Duración de los vídeos",
-    "detalle": "Los canales en español tienden a hacer vídeos sustancialmente más largos, con una mediana de duración de 13.23 minutos, frente a los 9.04 minutos de mediana en el mercado inglés."
-   },
-   {
-    "diferencia": "Estilo de animación",
-    "detalle": "En inglés hay una fuerte inclinación hacia el 3D low poly (42%), mientras que el español prioriza la animación 2D vectorial (44%) e ilustrada (20%)."
-   },
-   {
-    "diferencia": "Estructura de cierre",
-    "detalle": "El mercado inglés utiliza más los bucles (18%) y cliffhangers de segunda parte para retener al usuario, en contraste con el mercado en español, donde la conclusión reflexiva acapara el 64% de los finales."
-   }
-  ]
  }
 }

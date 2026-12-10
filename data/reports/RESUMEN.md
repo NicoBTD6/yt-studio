@@ -6,7 +6,7 @@ Informes detallados: `patrones_what-if.md`, `what-if_script-analyst.md`, `what-i
 ## ⚠️ Fiabilidad de los datos
 - 49 de los 65 análisis los hizo un modelo **Lite** de Gemini (se agotó la cuota diaria de los modelos completos), **incluidos los 12 de control**. Los Lite fallan sobre todo en voz y edición. Por eso las comparaciones outlier/control están parcialmente confundidas por el modelo. Solución ya integrada: `python3 -m studio analyze --upgrade` (reanaliza con modelo completo cuando hay cuota).
 - Se corrigieron 355 tiempos mal escritos (MM:SS leído como segundos).
-- Unos 40 canales tienen solo sus ~5 vídeos recientes, porque se agotó la cuota semanal gratuita de Nexlev. Su mediana es menos fiable.
+- ~~Unos 40 canales tenían solo sus vídeos recientes~~ → **resuelto el mismo día con la YouTube Data API (`backfill`)**: ahora hay 4.136 vídeos con vistas, likes, comentarios y fechas exactas, y títulos en su idioma original. Las cifras de x de este resumen se calcularon antes del backfill; las actualizadas están en `patrones_what-if.md` e `informe_what-if.md`.
 - 1/3 de los títulos de canales en español llegan autotraducidos al inglés desde la fuente de datos.
 - "x" = vistas / mediana del canal. Todo lo de abajo es **correlación**.
 
@@ -41,6 +41,5 @@ Informes detallados: `patrones_what-if.md`, `what-if_script-analyst.md`, `what-i
 
 ## Próximos pasos recomendados
 1. **Mañana (con la cuota renovada):** `python3 -m studio analyze --upgrade --shard 1/3` (… 2/3, 3/3) para rehacer con modelo completo los 49 análisis Lite. Después, `patterns --hypotheses` y `report`.
-2. **16-dic (se renueva Nexlev):** completar la página "popular" de los ~40 canales con datos parciales (subagente `trend-researcher`).
-3. **Clave de YouTube Data API (gratis):** likes, comentarios, fechas exactas y crecimiento real con `refresh`, sin depender de Nexlev.
+2. ✅ Hecho: clave de YouTube Data API activa. Para el crecimiento real, ejecuta `python3 -m studio refresh` de vez en cuando (guarda instantáneas).
 4. Producir 1-2 ideas de la serie de escalada y medir CTR y retención como experimento.

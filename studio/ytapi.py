@@ -105,3 +105,32 @@ def discover(con, queries, niche, lang=None, region=None, videos_per_channel=60)
     for cid, up in pairs:
         channel_videos(con, cid, up, videos_per_channel, lang)
     return len(pairs)
+
+
+def backfill(con, max_videos=150, niche=None):
+    """Completa todos los canales de la BD: datos del canal + sus últimas `max_videos` subidas
+    con estadísticas completas. Coste aprox.: 1 u. por canal + 2 u. por cada 50 vídeos."""
+    q = "SELECT channel_id, lang FROM channels" + (" WHERE niche LIKE ?" if niche else "")
+    rows = con.execute(q, ([f"%{niche}%"] if niche else [])).fetchall()
+    langs = {r[0]: r[1] for r in rows}
+    ids = list(langs)
+    pairs = []
+    for i in range(0, len(ids), 50):
+        d = _get("channels", part="snippet,statistics,contentDetails", id=",".join(ids[i:i + 50]))
+        for it in d.get("items", []):
+            st, sn = it["statistics"], it["snippet"]
+            db.upsert_channel(con, {"channel_id": it["id"], "title": sn["title"], "handle": sn.get("customUrl"),
+                                    "country": sn.get("country"), "subs": int(st.get("subscriberCount", 0)),
+                                    "total_videos": int(st.get("videoCount", 0))})
+            pairs.append((it["id"], it["contentDetails"]["relatedPlaylists"]["uploads"]))
+    con.commit()
+    n = 0
+    for cid, up in pairs:
+        try:
+            n += channel_videos(con, cid, up, max_videos, langs.get(cid))
+        except requests.HTTPError as e:
+            print(f"  · {cid}: {e}")
+    # además, refrescar vídeos que no estén en las últimas subidas (p.ej. éxitos antiguos)
+    old = [r[0] for r in con.execute("SELECT video_id FROM videos WHERE source != 'ytapi' OR source IS NULL")]
+    n += update_videos(con, old)
+    return len(pairs), n

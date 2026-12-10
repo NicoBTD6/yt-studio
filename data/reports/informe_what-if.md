@@ -4,46 +4,46 @@
 
 | # | Vídeo | Canal | Vistas | x mediana | Vistas/día | Min |
 |---|---|---|---|---|---|---|
-| 1 | [What If You Wore 1,000-Pound Weights for 10 Years?](https://youtu.be/i6uMvou3VYI) | Miko | 6.8M | 29.12 | 1.2M | 14 |
-| 2 | [What If You Could See How Much Everyone Loves You?](https://youtu.be/mZycvkys-Vc) | Primer Nivel | 3.1M | 53.91 | 100.5K | 11 |
-| 3 | [What If You Sped Up and Couldn’t Stop?](https://youtu.be/gpLC_ELulyg) | Minute Zero | 2.5M | 56.18 | 81.1K | 9 |
-| 4 | [What If Time Sped Up and Couldn't Stop?](https://youtu.be/5gbgKYMEySI) | Minute Zero | 2.1M | 47.19 | 68.1K | 8 |
-| 5 | [What If You Were Born With Infinite IQ?](https://youtu.be/_4UaoCZFXsQ) | What If Effect | 2.0M | 210.53 | 91.6K | 9 |
-| 6 | [What If Earth Spun Faster and Couldn’t Stop?](https://youtu.be/cqlHrns32sg) | What If Sim | 2.0M | 44.94 | 64.9K | 7 |
-| 7 | [What If the Human Population Kept Growing and Couldn't Stop?](https://youtu.be/0Ei7uVIEfQg) | Δ Delta | 1.1M | 21.15 | 35.7K | 8 |
-| 8 | [What If You Trained IN SECRET for 1 YEAR and Told NO ONE?](https://youtu.be/IZijHSIkRs0) | What if City | 796.0K | 79.6 | 36.4K | 10 |
-| 9 | [What If You Became 1% More Radioactive Every Second?](https://youtu.be/l10gi_U-6rQ) | Δ Delta | 1.0M | 19.23 | 32.4K | 11 |
-| 10 | [What if Project Sundial was detonated?](https://youtu.be/i031XXUCaCQ) | OutwardAnimates | 756.0K | 22.24 | 33.1K | 8 |
-| 11 | [En la punta de tu dedo hay un mundo donde la física se rompe](https://youtu.be/bE-xuPi8b8g) | Simetría Rota | 577.0K | 41.21 | 32.3K | 13 |
-| 12 | [Los primeros 365 días de una toma de control por la IA](https://youtu.be/Xwsa7yzDIjY) | Escenario Oscuro | 286.0K | 26.0 | 16.0K | 25 |
-| 13 | [What If Your Reaction Time Was 10x Faster?](https://youtu.be/MroF1XmHOZw) | Ifverse | 4.7M | 33.81 | 76.0K | 7 |
-| 14 | [A Black Hole Smaller Than an Atom Appears Over a City (Minute by Minut](https://youtu.be/JGQIffo3u2g) | What If Calculated | 134.0K | 134.0 | 4.0K | 8 |
-| 15 | [What Happens When 2 Chickens Are Left on an Island for 10 Million Year](https://youtu.be/tyjo1_j9e1Y) | Simulation exe | 964.0K | 14.39 | 141.0K | 9 |
-| 16 | [What If a Snail Hussed 2× Faster Every Second… Forever?](https://youtu.be/po8HOfqJBpY) | What would happen? | 140.0K | 19.44 | 4.5K | 5 |
-| 17 | [What if Your Car Couldn't Stop Speeding Up?](https://youtu.be/xxBeQuOn4vA) | Minute Zero | 662.0K | 14.88 | 21.5K | 9 |
-| 18 | [What if you shrank and couldn't stop?](https://youtu.be/YayPaipjNAM) | What If Animations | 889.0K | 80.82 | 13.7K | 6 |
-| 19 | [Imagine If Every Human Woke Up 1 cm Tall](https://youtu.be/p7Gc28Jzrfk) | Just Imagine if | 596.0K | 12.68 | 17.6K | 10 |
-| 20 | [What If You Had 500 IQ?](https://youtu.be/4kHPfx6Gy00) | Ifverse | 1.4M | 10.07 | 45.4K | 8 |
-| 21 | [Sobrevivir a un Apocalipsis Zombi: Los Primeros 7 Días del Colapso](https://youtu.be/PGgfKTamqco) | Don Zombi | 1.7M | 9.19 | 55.1K | 15 |
-| 22 | [Memoricé una cárcel ENTERA en 11 segundos (IQ infinito)](https://youtu.be/3-LxH7mq6-0) | HUMANO 2.0 | 1.2M | 9.09 | 54.9K | 18 |
-| 23 | [What If You Could See How Long Someone Has Crush on You?](https://youtu.be/D6KvIriFvXQ) | Miko | 1.9M | 8.14 | 87.0K | 13 |
-| 24 | [¿Qué Pasaría si Estuvieras Esposado con tu CRUSH por 1 Semana?](https://youtu.be/doxKI8yjYNE) | YsiVerso | 1.8M | 8.11 | 263.2K | 13 |
-| 25 | [If all humans died, how long until Earth erased every trace of us?](https://youtu.be/0HKNEiZBfWU) | What if | Science Questions | 837.0K | 143.08 | 2.3K | 6 |
-| 26 | [What If Time Ran Backwards and Couldn't Stop?](https://youtu.be/YwyEzQVNynU) | Minute Zero | 436.0K | 9.8 | 14.1K | 10 |
-| 27 | [What If You and Your Best Friend Lived a Googolplex Years?](https://youtu.be/UgIdpJG13Gc) | Alternate You | 872.0K | 7.75 | 28.3K | 9 |
-| 28 | [What if you went back to kindergarten with all your memories?](https://youtu.be/tKaALYfJ6xo) | Versión Extrema | 1.3M | 6.99 | 42.2K | 10 |
-| 29 | [¿Qué pasaría si tuvieras reflejos sobrehumanos?](https://youtu.be/uFodYaKTFeE) | ¿Y Si? en Español | 1.0M | 6.99 | 34.7K | 8 |
-| 30 | [What If Goku Trained You for 1 Year?](https://youtu.be/bXSYcV6zW_g) | Miko | 1.5M | 6.42 | 68.7K | 10 |
-| 31 | [How to Beat the Immortal Snail (It Husses 2× Faster Every Second)](https://youtu.be/JAjHobu22Do) | What would happen? | 73.0K | 10.14 | 2.4K | 6 |
-| 32 | [¿Qué pasaría si dejaras de sentir dolor?](https://youtu.be/0MHO3czAO60) | Giro Imposible | 1.3M | 6.34 | 42.2K | 5 |
-| 33 | [What if EVERYONE could see how much you love them?](https://youtu.be/PWwNk5lySu4) | Primer Nivel | 398.0K | 6.92 | 12.9K | 11 |
-| 34 | [Why do you always wake up at 3 AM?](https://youtu.be/hvvO9brPNZM) | Homo Curioso | 885.0K | 5.6 | 28.7K | 22 |
-| 35 | [¿Y si Kanao renaciera con sus recuerdos?](https://youtu.be/wMsjHetQlHY) | Y Si Nichirin | 242.0K | 6.54 | 22.3K | 18 |
-| 36 | [What If You and Your Dog Lived a Googolplex Years?](https://youtu.be/szYw8Htg6Dk) | WhatIf Scenario | 192.0K | 6.62 | 5.8K | 8 |
-| 37 | [What If You Grew and Couldn't Stop?](https://youtu.be/sgM6Fm0B_0E) | Minute Zero | 276.0K | 6.2 | 8.9K | 8 |
-| 38 | [What If You Were Reborn With All Your Memories?](https://youtu.be/297D7Xesn8Q) | OTHERWISE | 955.0K | 5.08 | 29.1K | 10 |
-| 39 | [¿Podrían 2 personas realmente reiniciar la humanidad?](https://youtu.be/3TVv987CHfc) | YsiVerso | 979.0K | 4.41 | 66.0K | 12 |
-| 40 | [What If You Could See Everyone’s Lie Count?](https://youtu.be/MGZdDZyQUGg) | Miko | 988.0K | 4.23 | 32.0K | 10 |
+| 1 | [What If You Wore 1,000-Pound Weights for 10 Years?](https://youtu.be/i6uMvou3VYI) | Miko | 6.9M | 109.86 | 1.3M | 14 |
+| 2 | [¿Qué pasaría si pudieras ver cuánto te quieren de verdad?](https://youtu.be/mZycvkys-Vc) | Primer Nivel | 3.1M | 140.99 | 80.6K | 11 |
+| 3 | [What If You Sped Up and Couldn’t Stop?](https://youtu.be/gpLC_ELulyg) | Minute Zero | 2.6M | 66.62 | 43.1K | 9 |
+| 4 | [Un dron submarino entró al Titanic — Lo que grabó fue más que aterrado](https://youtu.be/zJY_eVa8fJs) | Neurika | 2.5M | 24.41 | 43.0K | 21 |
+| 5 | [What If Time Sped Up and Couldn't Stop?](https://youtu.be/5gbgKYMEySI) | Minute Zero | 2.2M | 57.16 | 37.7K | 8 |
+| 6 | [Los Simpson predijeron 2027… y ya está pasando](https://youtu.be/D_kri66SNSc) | Neurika | 2.2M | 21.11 | 50.0K | 23 |
+| 7 | [What If You Were Born With Infinite IQ?](https://youtu.be/_4UaoCZFXsQ) | What If Effect | 2.1M | 874.3 | 82.9K | 9 |
+| 8 | [What IF You Could See Who Has a Crush on You?](https://youtu.be/aV7_cA_xVXI) |  Jeremy Bearimy | 2.1M | 26.43 | 54.4K | 10 |
+| 9 | [What If Earth Spun Faster and Couldn’t Stop?](https://youtu.be/cqlHrns32sg) | What If Sim | 2.1M | 109.92 | 38.0K | 7 |
+| 10 | [What If You Could See How Long Someone Has Crush on You?](https://youtu.be/D6KvIriFvXQ) | Miko | 2.0M | 31.32 | 73.0K | 13 |
+| 11 | [What If You Never Stopped Running?](https://youtu.be/uYcWVAOV-bI) | Whatfinity | 1.9M | 142.04 | 42.2K | 12 |
+| 12 | [Sobrevivir a un Apocalipsis Zombi: Los Primeros 7 Días del Colapso](https://youtu.be/PGgfKTamqco) | Don Zombi | 1.8M | 25.44 | 36.9K | 15 |
+| 13 | [What If Goku Trained You for 1 Year?](https://youtu.be/bXSYcV6zW_g) | Miko | 1.6M | 25.3 | 65.6K | 10 |
+| 14 | [What If You Had 500 IQ?](https://youtu.be/4kHPfx6Gy00) | Ifverse | 1.5M | 34.96 | 25.8K | 8 |
+| 15 | [¿Y si volvieras al kínder con todos tus recuerdos?](https://youtu.be/tKaALYfJ6xo) | Versión Extrema | 1.4M | 393.42 | 29.4K | 10 |
+| 16 | [Memoricé una cárcel ENTERA en 11 segundos (IQ infinito)](https://youtu.be/3-LxH7mq6-0) | HUMANO 2.0 | 1.3M | 102.67 | 57.3K | 18 |
+| 17 | [I Can Breathe Underwater. The Coast Guard Keeps Saving Me.](https://youtu.be/Nma7BRz1cp0) | One Small If | 1.2M | 83.33 | 55.5K | 9 |
+| 18 | [What If You Kept Speeding Up and Couldn’t Stop?](https://youtu.be/asxCFI0LZi0) | Slot Studio | 1.2M | 63.77 | 29.9K | 10 |
+| 19 | [What If the Human Population Kept Growing and Couldn't Stop?](https://youtu.be/0Ei7uVIEfQg) | Δ Delta | 1.2M | 37.7 | 23.0K | 8 |
+| 20 | [What Happens When 2 Chickens Are Left on an Island for 10 Million Year](https://youtu.be/tyjo1_j9e1Y) | Simulation exe | 1.2M | 20.84 | 153.2K | 9 |
+| 21 | [What If You Aged Backwards?](https://youtu.be/SeigWp8dGPo) | What if U click | 1.2M | 134.08 | 28.1K | 7 |
+| 22 | [What IF You Were 10x Faster?](https://youtu.be/y300HjYnHPw) | IFOLOGY | 1.1M | 66.53 | 20.2K | 10 |
+| 23 | [What If It Got Colder and Never Stopped?](https://youtu.be/vJlEjSbBo4k) | Venuedepth | 1.1M | 94.4 | 20.7K | 9 |
+| 24 | [What If Humans Lived for 1,000 Years?](https://youtu.be/3AodXmVNHSg) | What if U click | 1.1M | 122.22 | 36.1K | 8 |
+| 25 | [What If You Became 1% More Radioactive Every Second?](https://youtu.be/l10gi_U-6rQ) | Δ Delta | 1.0M | 33.28 | 29.4K | 11 |
+| 26 | [What If You Were Reborn With All Your Memories?](https://youtu.be/297D7Xesn8Q) | OTHERWISE | 957.3K | 159.04 | 20.1K | 10 |
+| 27 | [What IF You Found a Settings Menu for Your Body?](https://youtu.be/_ko90JwL4vM) | Mirage | 926.2K | 645.44 | 23.6K | 21 |
+| 28 | [¿Por qué siempre te despiertas a las 3 de la mañana?](https://youtu.be/hvvO9brPNZM) | Homo Curioso | 885.6K | 79.96 | 24.7K | 22 |
+| 29 | [What IF You Could Stop Time?](https://youtu.be/YznR5NmI3bc) | IFOLOGY | 885.3K | 52.07 | 16.1K | 10 |
+| 30 | [¿Qué Pasaría si Volvieras al Kínder con la Mente de un Navy SEAL?](https://youtu.be/y7qNlAk6HwM) | Supongamos | 875.7K | 122.07 | 39.7K | 10 |
+| 31 | [What If You and Your Best Friend Lived a Googolplex Years?](https://youtu.be/UgIdpJG13Gc) | Alternate You  | 872.9K | 37.29 | 19.1K | 9 |
+| 32 | [What If You and Your Crush Got Stuck in Hot Spring?](https://youtu.be/c5eHMQdc3mk) | Possiblo | 806.2K | 32.72 | 42.3K | 11 |
+| 33 | [What If You Trained IN SECRET for 1 YEAR and Told NO ONE?](https://youtu.be/IZijHSIkRs0) | What if City | 799.0K | 358.14 | 36.2K | 10 |
+| 34 | [What if Project Sundial was detonated?](https://youtu.be/i031XXUCaCQ) | OutwardAnimates | 771.0K | 43.73 | 27.8K | 8 |
+| 35 | [What IF You Could Shapeshift?](https://youtu.be/RxAhxw6Emec) | IFOLOGY | 700.2K | 41.18 | 14.0K | 22 |
+| 36 | [Foto del Titanic de hace 114 años… y al hacer zoom, los expertos no po](https://youtu.be/fet-XJZhSxU) | Neurika | 1.8M | 17.4 | 37.1K | 23 |
+| 37 | [What If You Could Only Breathe Underwater?](https://youtu.be/zw0nj5JVFkM) | One Small If | 663.7K | 45.35 | 37.3K | 8 |
+| 38 | [¿Qué pasaría si el mundo se quedara sin electricidad una semana?](https://youtu.be/DntR37UngLI) | MAGNITUD | 650.0K | 172.6 | 15.4K | 28 |
+| 39 | [What If Every Punch You Threw Was Twice as Strong?](https://youtu.be/R10T-yur9ck) | Slot Studio | 646.4K | 34.23 | 26.8K | 10 |
+| 40 | [¿Y si volvieras a la primaria con la mente de un profesor?](https://youtu.be/8pveNnpr7lo) | Y si Films | 642.3K | 31.12 | 25.5K | 8 |
 
 ## Patrones — nicho: what-if
 
@@ -51,61 +51,45 @@
 
 ## DATOS OBSERVADOS
 
-| Variable | todos los analizados (n=65) | outlier >= 2x la mediana del canal (n=53) | outlier < 2x (n=12) | canales en español (n=25) | canales en inglés (n=40) |
+| Variable | todos los analizados (n=65) | outlier >= 2x la mediana del canal (n=61) | outlier < 2x (n=4) | canales en español (n=25) | canales en inglés (n=39) |
 |---|---|---|---|---|---|
-| vistas | mediana 756000 (rango 51000–6800000, n=65) | mediana 885000 (rango 73000–6800000, n=53) | mediana 176000.0 (rango 51000–916000, n=12) | mediana 577000 (rango 132000–3100000, n=25) | mediana 854500.0 (rango 51000–6800000, n=40) |
-| outlier | mediana 6.54 (rango 0.93–210.53, n=65) | mediana 8.11 (rango 2.95–210.53, n=53) | mediana 1.0 (rango 0.93–1.15, n=12) | mediana 4.42 (rango 0.93–53.91, n=25) | mediana 8.97 (rango 1.0–210.53, n=40) |
-| duracion_min | mediana 10.1 (rango 5.1–25.6, n=65) | mediana 10.12 (rango 5.1–25.6, n=53) | mediana 9.85 (rango 7.32–23.53, n=12) | mediana 13.23 (rango 5.1–25.6, n=25) | mediana 9.04 (rango 5.33–20.07, n=40) |
-| engagement | — | — | — | — | — |
-| % analizado con modelo lite (menos fiable) | 75 | 70 | 100 | 76 | 75 |
-| Formato | historia_personaje 51% (33); pov_segunda_persona 34% (22); narrador_explicativo 8% (5); comparacion_escala 5% (3); documental 3% (2) | historia_personaje 47% (25); pov_segunda_persona 38% (20); narrador_explicativo 8% (4); comparacion_escala 6% (3); documental 2% (1) | historia_personaje 67% (8); pov_segunda_persona 17% (2); documental 8% (1); narrador_explicativo 8% (1) | historia_personaje 60% (15); pov_segunda_persona 28% (7); narrador_explicativo 8% (2); documental 4% (1) | historia_personaje 45% (18); pov_segunda_persona 38% (15); narrador_explicativo 8% (3); comparacion_escala 8% (3); documental 2% (1) |
-| Tipo de gancho | pregunta_hipotetica 41% (26); in_media_res 34% (22); afirmacion_impactante 8% (5); amenaza_o_peligro 6% (4); misterio 5% (3); cifra_extrema 3% (2); contraste 2% (1); presentacion 2% (1) | pregunta_hipotetica 43% (23); in_media_res 28% (15); afirmacion_impactante 9% (5); amenaza_o_peligro 8% (4); cifra_extrema 4% (2); misterio 4% (2); contraste 2% (1); presentacion 2% (1) | in_media_res 64% (7); pregunta_hipotetica 27% (3); misterio 9% (1) | in_media_res 44% (11); pregunta_hipotetica 20% (5); afirmacion_impactante 16% (4); cifra_extrema 4% (1); amenaza_o_peligro 4% (1); contraste 4% (1); misterio 4% (1); presentacion 4% (1) | pregunta_hipotetica 54% (21); in_media_res 28% (11); amenaza_o_peligro 8% (3); misterio 5% (2); cifra_extrema 3% (1); afirmacion_impactante 3% (1) |
-| Duración del gancho (s) | mediana 10 (rango 1–35, n=65) | mediana 10 (rango 1–35, n=53) | mediana 11.0 (rango 5–35, n=12) | mediana 10 (rango 1–24, n=25) | mediana 10.0 (rango 3–35, n=40) |
-| Tipo de final | conclusion_reflexiva 52% (34); cliffhanger_parte2 15% (10); loop 11% (7); cta_siguiente_video 11% (7); abierto 8% (5); giro 3% (2) | conclusion_reflexiva 55% (29); cliffhanger_parte2 13% (7); loop 11% (6); cta_siguiente_video 9% (5); abierto 8% (4); giro 4% (2) | conclusion_reflexiva 42% (5); cliffhanger_parte2 25% (3); cta_siguiente_video 17% (2); loop 8% (1); abierto 8% (1) | conclusion_reflexiva 64% (16); abierto 12% (3); cliffhanger_parte2 12% (3); cta_siguiente_video 12% (3) | conclusion_reflexiva 45% (18); loop 18% (7); cliffhanger_parte2 18% (7); cta_siguiente_video 10% (4); giro 5% (2); abierto 5% (2) |
-| Técnicas de retención | escalada_de_apuestas 22% (51); contador_creciente 15% (35); revelacion_gradual 14% (33); cliffhanger 9% (21); bucle_abierto 8% (19); pregunta_al_espectador 8% (18); interrupcion_de_patron 8% (18); cuenta_atras 8% (18); anticipacion 3% (7); humor 2% (5); misterio 1% (2); recap 1% (2) | escalada_de_apuestas 23% (43); revelacion_gradual 15% (29); contador_creciente 14% (27); cliffhanger 9% (18); cuenta_atras 9% (17); interrupcion_de_patron 8% (15); pregunta_al_espectador 7% (14); bucle_abierto 7% (14); anticipacion 4% (7); humor 2% (3); misterio 1% (2); recap 1% (2) | contador_creciente 21% (8); escalada_de_apuestas 21% (8); bucle_abierto 13% (5); pregunta_al_espectador 11% (4); revelacion_gradual 11% (4); cliffhanger 8% (3); interrupcion_de_patron 8% (3); humor 5% (2); cuenta_atras 3% (1) | escalada_de_apuestas 20% (19); revelacion_gradual 14% (13); pregunta_al_espectador 13% (12); bucle_abierto 12% (11); cliffhanger 9% (9); interrupcion_de_patron 8% (8); cuenta_atras 8% (8); contador_creciente 7% (7); humor 3% (3); anticipacion 3% (3); misterio 1% (1); recap 1% (1) | escalada_de_apuestas 24% (32); contador_creciente 21% (28); revelacion_gradual 15% (20); cliffhanger 9% (12); interrupcion_de_patron 7% (10); cuenta_atras 7% (10); bucle_abierto 6% (8); pregunta_al_espectador 4% (6); anticipacion 3% (4); humor 1% (2); recap 1% (1); misterio 1% (1) |
-| Voz | humana 63% (41); ia_tts 31% (20); sin_voz 5% (3); mixta 2% (1) | humana 60% (32); ia_tts 32% (17); sin_voz 6% (3); mixta 2% (1) | humana 75% (9); ia_tts 25% (3) | humana 68% (17); ia_tts 32% (8) | humana 60% (24); ia_tts 30% (12); sin_voz 8% (3); mixta 2% (1) |
-| Género de voz | masculina 94% (61); no_aplica 5% (3); femenina 2% (1) | masculina 92% (49); no_aplica 6% (3); femenina 2% (1) | masculina 100% (12) | masculina 100% (25) | masculina 90% (36); no_aplica 8% (3); femenina 2% (1) |
-| Velocidad de voz | media 86% (56); lenta 8% (5); no_aplica 5% (3); variable 2% (1) | media 85% (45); lenta 8% (4); no_aplica 6% (3); variable 2% (1) | media 92% (11); lenta 8% (1) | media 96% (24); variable 4% (1) | media 80% (32); lenta 12% (5); no_aplica 8% (3) |
-| Palabras/min (estimado) | mediana 140.0 (rango 15–155, n=64) | mediana 140.0 (rango 15–155, n=52) | mediana 150.0 (rango 110–150, n=12) | mediana 140 (rango 125–155, n=25) | mediana 140 (rango 15–150, n=39) |
-| Tipo de animación | 2d_vectorial 42% (27); 3d_low_poly 31% (20); 2d_ilustrada 12% (8); 3d_toon 9% (6); motion_graphics 3% (2); 3d_realista 2% (1); imagenes_ia 2% (1) | 2d_vectorial 40% (21); 3d_low_poly 32% (17); 2d_ilustrada 13% (7); 3d_toon 8% (4); motion_graphics 4% (2); 3d_realista 2% (1); imagenes_ia 2% (1) | 2d_vectorial 50% (6); 3d_low_poly 25% (3); 3d_toon 17% (2); 2d_ilustrada 8% (1) | 2d_vectorial 44% (11); 2d_ilustrada 20% (5); 3d_toon 12% (3); 3d_low_poly 12% (3); motion_graphics 8% (2); imagenes_ia 4% (1) | 3d_low_poly 42% (17); 2d_vectorial 40% (16); 2d_ilustrada 8% (3); 3d_toon 8% (3); 3d_realista 2% (1) |
-| Ritmo de montaje | medio 48% (31); variable 26% (17); rapido 22% (14); lento 5% (3) | medio 47% (25); variable 30% (16); rapido 19% (10); lento 4% (2) | medio 50% (6); rapido 33% (4); lento 8% (1); variable 8% (1) | medio 72% (18); rapido 16% (4); variable 8% (2); lento 4% (1) | variable 38% (15); medio 32% (13); rapido 25% (10); lento 5% (2) |
-| Plano medio (s, estimado) | mediana 4 (rango 2.5–600, n=65) | mediana 4 (rango 2.5–600, n=53) | mediana 3.5 (rango 3–540, n=12) | mediana 4 (rango 3–5, n=25) | mediana 4.0 (rango 2.5–600, n=40) |
-| Cambios visuales/min (estimado) | mediana 15.0 (rango 1–26, n=64) | mediana 15 (rango 1–26, n=53) | mediana 17 (rango 2–20, n=11) | mediana 15 (rango 12–20, n=25) | mediana 15 (rango 1–26, n=39) |
-| Plano medio en el gancho (s, medido a 4 fps) | mediana 3.33 (rango 1.0–60.0, n=65) | mediana 3.75 (rango 1.0–60.0, n=53) | mediana 3.0 (rango 1.33–20.0, n=12) | mediana 3.53 (rango 1.15–10.0, n=25) | mediana 3.33 (rango 1.0–60.0, n=40) |
-| Tipo de título | pregunta_what_if 82% (53); afirmacion 11% (7); pregunta_otra 5% (3); misterio 2% (1); numero_o_cifra 2% (1) | pregunta_what_if 83% (44); afirmacion 9% (5); pregunta_otra 4% (2); misterio 2% (1); numero_o_cifra 2% (1) | pregunta_what_if 75% (9); afirmacion 17% (2); pregunta_otra 8% (1) | pregunta_what_if 64% (16); afirmacion 20% (5); pregunta_otra 8% (2); misterio 4% (1); numero_o_cifra 4% (1) | pregunta_what_if 92% (37); afirmacion 5% (2); pregunta_otra 2% (1) |
-| Palabras en el título | mediana 9 (rango 5–15, n=65) | mediana 9 (rango 6–15, n=53) | mediana 8.0 (rango 5–11, n=12) | mediana 10 (rango 6–15, n=25) | mediana 8.0 (rango 5–15, n=40) |
-| Palabras en la miniatura | mediana 3 (rango 0–14, n=65) | mediana 3 (rango 0–14, n=53) | mediana 2.0 (rango 0–11, n=12) | mediana 3 (rango 0–6, n=25) | mediana 4.0 (rango 0–14, n=40) |
-| Estilo de miniatura | ilustracion_dedicada 85% (55); captura_del_video 15% (10) | ilustracion_dedicada 85% (45); captura_del_video 15% (8) | ilustracion_dedicada 83% (10); captura_del_video 17% (2) | ilustracion_dedicada 100% (25) | ilustracion_dedicada 75% (30); captura_del_video 25% (10) |
+| vistas | mediana 770994 (rango 51432–6885942, n=65) | mediana 837602 (rango 73623–6885942, n=61) | mediana 139731.0 (rango 51432–222996, n=4) | mediana 579749 (rango 132156–3122600, n=25) | mediana 837602 (rango 51432–6885942, n=39) |
+| outlier | mediana 30.62 (rango 1.0–2417.32, n=65) | mediana 33.28 (rango 3.27–2417.32, n=61) | mediana 1.33 (rango 1.0–1.79, n=4) | mediana 24.8 (rango 1.0–393.42, n=25) | mediana 31.32 (rango 1.33–2417.32, n=39) |
+| duracion_min | mediana 10.1 (rango 5.1–25.6, n=65) | mediana 10.18 (rango 5.1–25.6, n=61) | mediana 9.33 (rango 7.8–10.03, n=4) | mediana 13.23 (rango 5.1–25.6, n=25) | mediana 9.07 (rango 5.33–20.07, n=39) |
+| engagement | mediana 0.01 (rango 0.0–0.02, n=65) | mediana 0.01 (rango 0.0–0.02, n=61) | mediana 0.01 (rango 0.0–0.01, n=4) | mediana 0.01 (rango 0.0–0.01, n=25) | mediana 0.01 (rango 0.0–0.02, n=39) |
+| % analizado con modelo lite (menos fiable) | 75 | 74 | 100 | 76 | 74 |
+| Formato | historia_personaje 51% (33); pov_segunda_persona 34% (22); narrador_explicativo 8% (5); comparacion_escala 5% (3); documental 3% (2) | historia_personaje 51% (31); pov_segunda_persona 34% (21); narrador_explicativo 8% (5); comparacion_escala 5% (3); documental 2% (1) | historia_personaje 50% (2); pov_segunda_persona 25% (1); documental 25% (1) | historia_personaje 60% (15); pov_segunda_persona 28% (7); narrador_explicativo 8% (2); documental 4% (1) | historia_personaje 46% (18); pov_segunda_persona 36% (14); narrador_explicativo 8% (3); comparacion_escala 8% (3); documental 3% (1) |
+| Tipo de gancho | pregunta_hipotetica 41% (26); in_media_res 34% (22); afirmacion_impactante 8% (5); amenaza_o_peligro 6% (4); misterio 5% (3); cifra_extrema 3% (2); contraste 2% (1); presentacion 2% (1) | pregunta_hipotetica 42% (25); in_media_res 33% (20); afirmacion_impactante 8% (5); amenaza_o_peligro 7% (4); cifra_extrema 3% (2); misterio 3% (2); contraste 2% (1); presentacion 2% (1) | in_media_res 50% (2); pregunta_hipotetica 25% (1); misterio 25% (1) | in_media_res 44% (11); pregunta_hipotetica 20% (5); afirmacion_impactante 16% (4); cifra_extrema 4% (1); amenaza_o_peligro 4% (1); misterio 4% (1); contraste 4% (1); presentacion 4% (1) | pregunta_hipotetica 53% (20); in_media_res 29% (11); amenaza_o_peligro 8% (3); misterio 5% (2); afirmacion_impactante 3% (1); cifra_extrema 3% (1) |
+| Duración del gancho (s) | mediana 10 (rango 1–35, n=65) | mediana 10 (rango 1–35, n=61) | mediana 9.5 (rango 5–12, n=4) | mediana 10 (rango 1–24, n=25) | mediana 10 (rango 4–35, n=39) |
+| Tipo de final | conclusion_reflexiva 52% (34); cliffhanger_parte2 15% (10); cta_siguiente_video 11% (7); loop 11% (7); abierto 8% (5); giro 3% (2) | conclusion_reflexiva 52% (32); cliffhanger_parte2 15% (9); loop 11% (7); cta_siguiente_video 10% (6); abierto 8% (5); giro 3% (2) | conclusion_reflexiva 50% (2); cta_siguiente_video 25% (1); cliffhanger_parte2 25% (1) | conclusion_reflexiva 64% (16); cliffhanger_parte2 12% (3); cta_siguiente_video 12% (3); abierto 12% (3) | conclusion_reflexiva 44% (17); cliffhanger_parte2 18% (7); loop 18% (7); cta_siguiente_video 10% (4); giro 5% (2); abierto 5% (2) |
+| Técnicas de retención | escalada_de_apuestas 22% (51); contador_creciente 15% (35); revelacion_gradual 14% (33); cliffhanger 9% (21); bucle_abierto 8% (19); pregunta_al_espectador 8% (18); cuenta_atras 8% (18); interrupcion_de_patron 8% (18); anticipacion 3% (7); humor 2% (5); recap 1% (2); misterio 1% (2) | escalada_de_apuestas 23% (49); revelacion_gradual 15% (32); contador_creciente 14% (31); cliffhanger 9% (20); interrupcion_de_patron 8% (18); pregunta_al_espectador 8% (17); cuenta_atras 8% (17); bucle_abierto 8% (17); anticipacion 3% (7); humor 2% (4); recap 1% (2); misterio 1% (2) | contador_creciente 31% (4); bucle_abierto 15% (2); escalada_de_apuestas 15% (2); humor 8% (1); cuenta_atras 8% (1); revelacion_gradual 8% (1); cliffhanger 8% (1); pregunta_al_espectador 8% (1) | escalada_de_apuestas 20% (19); revelacion_gradual 14% (13); pregunta_al_espectador 13% (12); bucle_abierto 12% (11); cliffhanger 9% (9); cuenta_atras 8% (8); interrupcion_de_patron 8% (8); contador_creciente 7% (7); anticipacion 3% (3); humor 3% (3); misterio 1% (1); recap 1% (1) | escalada_de_apuestas 24% (31); contador_creciente 21% (27); revelacion_gradual 15% (20); cliffhanger 9% (12); cuenta_atras 8% (10); interrupcion_de_patron 8% (10); bucle_abierto 6% (8); pregunta_al_espectador 5% (6); anticipacion 2% (3); humor 2% (2); recap 1% (1); misterio 1% (1) |
+| Voz | humana 63% (41); ia_tts 31% (20); sin_voz 5% (3); mixta 2% (1) | humana 61% (37); ia_tts 33% (20); sin_voz 5% (3); mixta 2% (1) | humana 100% (4) | humana 68% (17); ia_tts 32% (8) | humana 59% (23); ia_tts 31% (12); sin_voz 8% (3); mixta 3% (1) |
+| Género de voz | masculina 94% (61); no_aplica 5% (3); femenina 2% (1) | masculina 93% (57); no_aplica 5% (3); femenina 2% (1) | masculina 100% (4) | masculina 100% (25) | masculina 90% (35); no_aplica 8% (3); femenina 3% (1) |
+| Velocidad de voz | media 86% (56); lenta 8% (5); no_aplica 5% (3); variable 2% (1) | media 87% (53); lenta 7% (4); no_aplica 5% (3); variable 2% (1) | media 75% (3); lenta 25% (1) | media 96% (24); variable 4% (1) | media 82% (32); lenta 10% (4); no_aplica 8% (3) |
+| Palabras/min (estimado) | mediana 140.0 (rango 15–155, n=64) | mediana 142.5 (rango 15–155, n=60) | mediana 140.0 (rango 110–150, n=4) | mediana 140 (rango 125–155, n=25) | mediana 142.5 (rango 15–150, n=38) |
+| Tipo de animación | 2d_vectorial 42% (27); 3d_low_poly 31% (20); 2d_ilustrada 12% (8); 3d_toon 9% (6); motion_graphics 3% (2); 3d_realista 2% (1); imagenes_ia 2% (1) | 2d_vectorial 44% (27); 3d_low_poly 28% (17); 2d_ilustrada 13% (8); 3d_toon 8% (5); motion_graphics 3% (2); 3d_realista 2% (1); imagenes_ia 2% (1) | 3d_low_poly 75% (3); 3d_toon 25% (1) | 2d_vectorial 44% (11); 2d_ilustrada 20% (5); 3d_low_poly 12% (3); 3d_toon 12% (3); motion_graphics 8% (2); imagenes_ia 4% (1) | 2d_vectorial 41% (16); 3d_low_poly 41% (16); 2d_ilustrada 8% (3); 3d_toon 8% (3); 3d_realista 3% (1) |
+| Ritmo de montaje | medio 48% (31); variable 26% (17); rapido 22% (14); lento 5% (3) | medio 48% (29); variable 28% (17); rapido 21% (13); lento 3% (2) | medio 50% (2); rapido 25% (1); lento 25% (1) | medio 72% (18); rapido 16% (4); variable 8% (2); lento 4% (1) | variable 38% (15); medio 33% (13); rapido 26% (10); lento 3% (1) |
+| Plano medio (s, estimado) | mediana 4 (rango 2.5–600, n=65) | mediana 4 (rango 2.5–600, n=61) | mediana 4.5 (rango 3.5–540, n=4) | mediana 4 (rango 3–5, n=25) | mediana 4 (rango 2.5–600, n=39) |
+| Cambios visuales/min (estimado) | mediana 15.0 (rango 1–26, n=64) | mediana 15.0 (rango 1–26, n=60) | mediana 13.5 (rango 2–18, n=4) | mediana 15 (rango 12–20, n=25) | mediana 15.0 (rango 1–26, n=38) |
+| Plano medio en el gancho (s, medido a 4 fps) | mediana 3.33 (rango 1.0–60.0, n=65) | mediana 3.33 (rango 1.0–60.0, n=61) | mediana 3.91 (rango 2.61–20.0, n=4) | mediana 3.53 (rango 1.15–10.0, n=25) | mediana 3.33 (rango 1.0–60.0, n=39) |
+| Tipo de título | pregunta_what_if 82% (53); afirmacion 11% (7); pregunta_otra 5% (3); misterio 2% (1); numero_o_cifra 2% (1) | pregunta_what_if 82% (50); afirmacion 10% (6); pregunta_otra 5% (3); misterio 2% (1); numero_o_cifra 2% (1) | pregunta_what_if 75% (3); afirmacion 25% (1) | pregunta_what_if 64% (16); afirmacion 20% (5); pregunta_otra 8% (2); misterio 4% (1); numero_o_cifra 4% (1) | pregunta_what_if 92% (36); afirmacion 5% (2); pregunta_otra 3% (1) |
+| Palabras en el título | mediana 9 (rango 5–15, n=65) | mediana 9 (rango 5–15, n=61) | mediana 8.5 (rango 6–11, n=4) | mediana 10 (rango 6–15, n=25) | mediana 8 (rango 5–15, n=39) |
+| Palabras en la miniatura | mediana 3 (rango 0–14, n=65) | mediana 3 (rango 0–14, n=61) | mediana 4.5 (rango 2–11, n=4) | mediana 3 (rango 0–6, n=25) | mediana 4 (rango 0–14, n=39) |
+| Estilo de miniatura | ilustracion_dedicada 85% (55); captura_del_video 15% (10) | ilustracion_dedicada 87% (53); captura_del_video 13% (8) | ilustracion_dedicada 50% (2); captura_del_video 50% (2) | ilustracion_dedicada 100% (25) | ilustracion_dedicada 77% (30); captura_del_video 23% (9) |
 
 ### Ejemplos (outliers)
 
-- What If You Were Born With Infinite IQ? (What If Effect, 2,000,000 vistas, x210.53)
-- If all humans died, how long until Earth erased every trace of us? (What if | Science Questions, 837,000 vistas, x143.08)
-- A Black Hole Smaller Than an Atom Appears Over a City (Minute by Minute) (What If Calculated, 134,000 vistas, x134.0)
-- What if you shrank and couldn't stop? (What If Animations, 889,000 vistas, x80.82)
-- What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 796,000 vistas, x79.6)
-- What If You Sped Up and Couldn’t Stop? (Minute Zero, 2,500,000 vistas, x56.18)
-
-## HIPÓTESIS (interpretación, no hechos)
-
-- **Los ganchos basados en preguntas hipotéticas directas aumentan la retención inicial y el rendimiento general en comparación con otros enfoques.** — evidencia: El 41% de todos los vídeos analizados y el 43% de los outliers utilizan 'pregunta_hipotetica' como gancho principal. · confianza: baja · cómo probarla: Publicar dos vídeos con la misma temática central: uno empezando con una pregunta hipotética directa y otro con un inicio 'in media res', midiendo la retención en el minuto 1.
-- **El formato de historia de personaje combinada con técnicas de escalada de apuestas impulsa los vídeos a convertirse en outliers.** — evidencia: El formato 'historia_personaje' domina tanto en general (51%) como en los outliers (47%), acompañado de la técnica 'escalada_de_apuestas' (presente en el 22% de las técnicas). · confianza: baja · cómo probarla: Crear una serie de vídeos donde la mitad sigan una estructura puramente informativa y la otra mitad sigan una narrativa centrada en un personaje que sufre una progresión extrema y acumulativa.
-- **Las miniaturas con ilustraciones dedicadas y un número bajo de palabras (mediana de 3) generan mejores CTRs y superan la mediana de visualizaciones.** — evidencia: El 85% de los outliers utilizan miniaturas con ilustraciones dedicadas frente a capturas de vídeo. · confianza: baja · cómo probarla: Realizar pruebas A/B de miniaturas en vídeos nuevos alternando entre una captura directa del vídeo y una ilustración personalizada con foco dramático.
-
-## Oportunidades
-
-- **Mayor uso de bucles (loops) al final del vídeo en el mercado hispanohablante.** — Mientras que en el mercado inglés el final tipo 'loop' o 'cliffhanger_parte2' tiene mucha presencia (18% cada uno), en español predominan fuertemente las conclusiones reflexivas (64%), desaprovechando la oportunidad de disparar las métricas de visualizaciones repetidas.
-- **Experimentación con la animación 3D de bajo poligonaje (3d_low_poly) en canales en español.** — El mercado inglés utiliza 3D low poly en un 42% de sus vídeos (asociado a altos rendimientos), mientras que en español predomina la animación 2D vectorial e ilustrada, lo que deja un espacio visualmente diferenciador poco explotado.
-- **Diversificación de los tipos de gancho inicial en el mercado anglosajón.** — El mercado en inglés confía mayoritariamente en la pregunta hipotética (54%), dejando un hueco claro para captar la atención mediante afirmaciones impactantes o cifras extremas al inicio, que funcionan bien en otros segmentos.
-
-## Español vs inglés
-
-{'diferencia': 'Duración de los vídeos', 'detalle': 'Los canales en español tienden a hacer vídeos sustancialmente más largos, con una mediana de duración de 13.23 minutos, frente a los 9.04 minutos de mediana en el mercado inglés.'}; {'diferencia': 'Estilo de animación', 'detalle': 'En inglés hay una fuerte inclinación hacia el 3D low poly (42%), mientras que el español prioriza la animación 2D vectorial (44%) e ilustrada (20%).'}; {'diferencia': 'Estructura de cierre', 'detalle': 'El mercado inglés utiliza más los bucles (18%) y cliffhangers de segunda parte para retener al usuario, en contraste con el mercado en español, donde la conclusión reflexiva acapara el 64% de los finales.'}
+- If all humans died, how long until Earth erased every trace of us? (What if | Science Questions, 837,602 vistas, x2417.32)
+- What if you shrank and couldn't stop? (What If Animations, 892,964 vistas, x1672.22)
+- What If You Were Born With Infinite IQ? (What If Effect, 2,087,833 vistas, x874.3)
+- ¿Y si volvieras al kínder con todos tus recuerdos? (Versión Extrema, 1,387,387 vistas, x393.42)
+- En la punta de tu dedo hay un mundo donde la física se rompe (Simetría Rota, 579,749 vistas, x377.81)
+- What If You Trained IN SECRET for 1 YEAR and Told NO ONE? (What if City, 799,008 vistas, x358.14)
 
 ## Análisis individuales (65)
 
 ### What If You Wore 1,000-Pound Weights for 10 Years?
-https://youtu.be/i6uMvou3VYI · Miko · 6,800,000 vistas · x29.12 · 14 min
+https://youtu.be/i6uMvou3VYI · Miko · 6,885,942 vistas · x109.86 · 14 min
 
 **Resumen:** Una narrativa épica sobre el entrenamiento extremo y la adaptación biológica. Cuenta la historia de un joven que entrena durante una década cargando 4,000 libras de peso muerto, culminando en un enfrentamiento contra atletas de élite en una academia deportiva.
 **Formato:** historia_personaje
@@ -158,8 +142,8 @@ https://youtu.be/i6uMvou3VYI · Miko · 6,800,000 vistas · x29.12 · 14 min
 - Ritmo lento en la sección central de la choza.
 - Dependencia excesiva del narrador para explicar lo que los ojos ya ven.
 
-### What If You Could See How Much Everyone Loves You?
-https://youtu.be/mZycvkys-Vc · Primer Nivel · 3,100,000 vistas · x53.91 · 11 min
+### ¿Qué pasaría si pudieras ver cuánto te quieren de verdad?
+https://youtu.be/mZycvkys-Vc · Primer Nivel · 3,122,600 vistas · x140.99 · 11 min
 
 **Resumen:** Un adolescente de 17 años despierta el día de su cumpleaños descubriendo que puede ver un porcentaje flotante que mide cuánto lo quiere cada persona. A lo largo del día y la semana, esta habilidad lo obliga a replantearse sus relaciones: descubre que su mejor amigo solo lo utiliza, que la chica que parecía odiarlo en realidad lo valora profundamente, y aprende a valorar el amor silencioso de su padre y su propio autoestima.
 **Formato:** historia_personaje
@@ -215,7 +199,7 @@ https://youtu.be/mZycvkys-Vc · Primer Nivel · 3,100,000 vistas · x53.91 · 11
 - Ritmo ligeramente acelerado en la resolución de los conflictos durante el último tercio del video.
 
 ### What If You Sped Up and Couldn’t Stop?
-https://youtu.be/gpLC_ELulyg · Minute Zero · 2,500,000 vistas · x56.18 · 9 min
+https://youtu.be/gpLC_ELulyg · Minute Zero · 2,554,833 vistas · x66.62 · 9 min
 
 **Resumen:** Una simulación inmersiva en primera persona que explora la premisa hipotética de un ser humano que acelera de forma continua y sin control desde una velocidad de caminata terrestre hasta superar la velocidad de la luz y la escala del universo observable. A través de un diseño gráfico 'low-poly' y una constante superposición de datos (velocidad, distancia y dilatación temporal), la pieza reflexiona sobre los límites de la física, la relatividad de Einstein y la soledad cósmica.
 **Formato:** pov_segunda_persona
@@ -270,7 +254,7 @@ https://youtu.be/gpLC_ELulyg · Minute Zero · 2,500,000 vistas · x56.18 · 9 m
 - En el tramo medio (entre galaxias), el patrón visual de estrellas en movimiento puede sentirse ligeramente repetitivo antes de los giros de guión.
 
 ### What If Time Sped Up and Couldn't Stop?
-https://youtu.be/5gbgKYMEySI · Minute Zero · 2,100,000 vistas · x47.19 · 8 min
+https://youtu.be/5gbgKYMEySI · Minute Zero · 2,192,171 vistas · x57.16 · 8 min
 
 **Resumen:** Un viaje especulativo y poético que explora qué ocurriría si la percepción del tiempo se acelerara de forma exponencial e ininterrumpida. A través de una perspectiva en primera persona con estética 3D low-poly y texto en pantalla, el espectador presencia la evolución urbana, la erosión geológica de la Tierra, la muerte del Sol, la colisión galáctica y la muerte térmica del universo hasta reiniciar el ciclo en un bucle temporal perfecto.
 **Formato:** pov_segunda_persona
@@ -326,7 +310,7 @@ https://youtu.be/5gbgKYMEySI · Minute Zero · 2,100,000 vistas · x47.19 · 8 m
 - En los segmentos finales de oscuridad y notación científica, el ritmo visual se vuelve estático debido a la naturaleza misma del tema (la nada cósmica).
 
 ### What If You Were Born With Infinite IQ?
-https://youtu.be/_4UaoCZFXsQ · What If Effect · 2,000,000 vistas · x210.53 · 9 min
+https://youtu.be/_4UaoCZFXsQ · What If Effect · 2,087,833 vistas · x874.3 · 9 min
 
 **Resumen:** Una narrativa de ficción especulativa que sigue la vida de un individuo nacido con un IQ infinito. La historia explora el contraste entre una mente omnisciente y las limitaciones físicas y sociales de la infancia, culminando en una reflexión sobre la felicidad y la imprevisibilidad humana.
 **Formato:** historia_personaje
@@ -379,7 +363,7 @@ https://youtu.be/_4UaoCZFXsQ · What If Effect · 2,000,000 vistas · x210.53 ·
 - La resolución de 'subirlo todo a internet' simplifica demasiado las complicaciones geopolíticas reales de tal acción.
 
 ### What If Earth Spun Faster and Couldn’t Stop?
-https://youtu.be/cqlHrns32sg · What If Sim · 2,000,000 vistas · x44.94 · 7 min
+https://youtu.be/cqlHrns32sg · What If Sim · 2,071,188 vistas · x109.92 · 7 min
 
 **Resumen:** Un vídeo de simulación 3D que explora el escenario hipotético de qué ocurriría si la velocidad de rotación de la Tierra aumentase de forma continua sin detenerse. A través de contadores en pantalla que muestran la reducción del día (de 24 horas a 1 minuto), el vídeo ilustra los efectos físicos sobre el mar, la gravedad, la tectónica y la forma del planeta hasta su total desintegración.
 **Formato:** pov_segunda_persona
@@ -433,8 +417,392 @@ https://youtu.be/cqlHrns32sg · What If Sim · 2,000,000 vistas · x44.94 · 7 m
 - La necesidad de leer textos continuamente en la pantalla puede distraer a algunos espectadores de observar los detalles visuales de la simulación 3D.
 - Durante la fase de ciclos día/noche rápidos, el parpadeo de luz estroboscópica puede resultar incómodo a la vista.
 
+### What If You Could See How Long Someone Has Crush on You?
+https://youtu.be/D6KvIriFvXQ · Miko · 1,963,172 vistas · x31.32 · 13 min
+
+**Resumen:** Un video animado que explora un escenario hipotético donde las personas tienen un temporizador visible sobre sus cabezas que indica cuánto tiempo lleva alguien enamorado de ellas. La historia sigue a un protagonista que experimenta esta realidad, analizando las implicaciones sociales, emocionales y científicas de ver el afecto cuantificado.
+**Formato:** pov_segunda_persona
+
+**Gancho** (afirmacion_impactante, 0–7 s): «Four people in this cafeteria find you attractive. You can see them.» — Establece inmediatamente la regla del mundo hipotético y crea una conexión personal directa con el espectador usando la segunda persona.
+**Planteamiento:** Presenta la premisa de los temporizadores sobre las cabezas y las reglas que dictan su funcionamiento (luz dorada, cronómetros).
+**Estructura:**
+- 0 s · gancho · La premisa: Introducción al concepto de los contadores de atracción.
+- 80 s · contexto · Reglas y experimentación: El protagonista comienza a probar la teoría y a documentar resultados.
+- 270 s · escalada · Desarrollo del conflicto: La relación con los contadores se vuelve compleja; el uso de 'trucos' para atraer a otros.
+- 550 s · climax · El Clímax del Showcase: La presentación en el teatro donde el protagonista finalmente interactúa con los contadores de forma pública y definitiva.
+- 750 s · resolucion · Resolución y reflexión: El protagonista reflexiona sobre la naturaleza de la atracción real frente a la cuantificada.
+**Retención:**
+- 20 s · cuenta_atras: Visualización constante de los segundos transcurridos sobre las cabezas de los personajes.
+- 300 s · revelacion_gradual: Descubrimiento de que otros personajes también están manipulando o siendo afectados por los contadores.
+- 600 s · escalada_de_apuestas: La apuesta sube de un simple interés de cafetería a una actuación frente a todo un auditorio.
+**Transiciones:** Utiliza transiciones temporales marcadas por el paso de los años y meses mostrados en pantalla y por el cambio de localizaciones escolares.
+**Escalada:** Comienza como curiosidad personal, pasa a obsesión científica/experimental y termina en una reflexión existencial sobre la honestidad emocional.
+**Final:** conclusion_reflexiva — El protagonista elige ver la realidad sin el filtro del contador, aceptando la incertidumbre de los sentimientos humanos.
+
+**Voz:** ia_tts, masculina, ingles_neutro · tono serio_y_reflexivo · velocidad media · pausas: estratégicas · énfasis: en los números · emoción: neutral · relación con imagen: explicativa
+
+**Visual:** 2d_ilustrada · minimalista_line_art · paleta gris, blanco, dorado, negro
+- Personajes: estilo stickman estilizado
+- Escenarios: entornos escolares (pasillos, cafetería, teatro, autobús)
+- Iluminación: tenue con acentos dorados en los contadores
+- Cámara: planos medios y generales, movimientos fluidos
+- Transiciones: fundidos a negro; cortes limpios
+- Efectos: partículas flotantes; brillo en los contadores
+- Conceptos abstractos: uso de contadores numéricos y cronómetros sobre las cabezas
+- Textos/HUD: tipografía sans-serif limpia, blanco sobre fondo oscuro
+
+**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
+- Música: lo-fi melancólica, intensidad constante
+- SFX: clics, pasos, zumbidos sutiles de cronómetro
+- Anti-repetición: introducción de nuevos personajes y entornos cambiantes
+- Gancho medido (4 fps): {'cortes_en_gancho': 23, 'plano_medio_gancho_s': 2.5, 'cortes_por_min_gancho': 23.0} · primer fotograma: Un personaje de dibujos animados en una cafetería mirando pensativo, con una burbuja flotando a su alrededor, lo que genera curiosidad inmediata.
+
+**Miniatura:** «3s 3 YEARS» · El protagonista a la izquierda mira hacia dos chicas en la escuela. A cada chica le acompaña un bocadillo con un temporizador flotante que indica una duración diferente (3 segundos vs 3 años), generando un contraste humorístico. · colores amarillo; rosa; morado; blanco · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: Deja abierta la pregunta de cómo cambiaría tu vida romántica y social si pudieras ver exactamente cuánto tiempo lleva cada persona enamorada de ti. · promesa vs contenido: El vídeo cumple plenamente la promesa al explorar exactamente el escenario hipotético visualizado en la miniatura y planteado en el título, mostrando las divertidas y complejas consecuencias de ver temporizadores de enamoramiento.
+
+**Por qué funciona (hipótesis):**
+- La cuantificación del amor satisface una necesidad humana de certeza.
+- El uso del formato '¿qué pasaría si?' permite explorar dinámicas sociales sin juicios directos.
+- La estética minimalista evita distracciones y mantiene el enfoque en la narrativa emocional.
+**Debilidades:**
+- La repetición de la mecánica de los contadores puede volverse monótona para algunos espectadores.
+
+### Sobrevivir a un Apocalipsis Zombi: Los Primeros 7 Días del Colapso
+https://youtu.be/PGgfKTamqco · Don Zombi · 1,758,742 vistas · x25.44 · 15 min
+
+**Resumen:** Narrativa de supervivencia en segunda persona que describe cronológicamente la primera semana de un brote infeccioso zombi desde la perspectiva de un ciudadano común atrapado en su apartamento. A través de un enfoque táctico, realista y psicológico, muestra el deterioro progresivo de los servicios básicos, el colapso social y la toma de decisiones metódica para mantenerse con vida antes de verse forzado a evacuar.
+**Formato:** pov_segunda_persona
+
+**Gancho** (amenaza_o_peligro, 0–14 s): «A las 6:23 del lunes, tu teléfono vibra antes de que suene la alarma. Dos hospitales han cerrado sus salas de urgencias. Las autoridades investigan una enfermedad desconocida y recomiendan evitar a personas con comportamientos violentos.» — Establece inmediatamente una atmósfera de tensión creíble, utilizando un horario cotidiano y notificaciones comunes de móvil para situar al espectador en un escenario realista donde la normalidad empieza a resquebrajarse sin aspavientos grandilocuentes.
+**Planteamiento:** Plantea el colapso no como una catástrofe repentina estilo Hollywood, sino como una erosión lenta, sistemática y claustrofóbica de los suministros (comida, agua, electricidad, seguridad) que obliga al individuo a sopesar entre atrincherarse o huir.
+**Estructura:**
+- 0 s · gancho · Día 1: Lunes - Las primeras señales: Noticias extrañas en redes, compra temprana de provisiones no perecederas, llenado preventivo de agua y primeros indicios de alteración en la ciudad.
+- 175 s · contexto · Día 2: Martes - Información y preparación: Confirmación del modo de contagio y síntomas; racionamiento de comida en categorías; visita inquieta del vecino del segundo piso.
+- 287 s · escalada · Día 3: Miércoles - El desmoronamiento de las calles: Ataques visibles desde la ventana; enfrentamiento con la policía; suspensión del transporte público y primer gran corte de energía eléctrica.
+- 406 s · escalada · Día 4: Jueves - La amenaza entra al edificio: Rotura de los cristales de la entrada comunitaria; un infectado deambula por la escalera; el vecino intenta escapar por la salida de servicio.
+- 522 s · giro · Día 5: Viernes - La falsa esperanza: Paso de convoy militar que crea un espejismo de control; corte definitivo del suministro de agua corriente por la noche.
+- 607 s · escalada · Día 6: Sábado - El cerco se estrecha: Sin luz ni agua; un infectado manipula la manija de la puerta del departamento; elaboración minuciosa de una ruta y mochila de escape.
+- 727 s · climax · Día 7: Domingo - El punto de no retorno: Silencio absoluto exterior; anuncio por radio de un punto de evacuación al norte; ruptura violenta de puertas abajo y decisión inminente de salir.
+- 915 s · resolucion · Reflexión final: Recapitulación sobre el valor de la preparación previa frente a la suerte en un escenario de supervivencia real.
+**Retención:**
+- 2 s · contador_creciente: Uso de marcas temporales exactas (6:23 a.m., 8:12 a.m., etc.) y progresión día por día.
+- 67 s · bucle_abierto: Escribir tres preguntas en el cuaderno sobre cuándo evacuar y a dónde ir, dejándolas sin respuesta.
+- 308 s · escalada_de_apuestas: La pérdida secuencial de comodidades: primero transporte, luego electricidad intermitente, luego agua potable.
+- 412 s · cliffhanger: Cristales rompiéndose en la entrada principal del edificio residencial.
+- 652 s · escalada_de_apuestas: El pomo de la puerta del protagonista girando dos veces desde el exterior.
+- 855 s · anticipacion: Transmisión militar que anuncia una ventana de evacuación limitada que podría cerrarse sin previo aviso.
+**Transiciones:** Cambio de día con fundidos a negro o amaneceres y mención verbal del día ('El miércoles, tercer día...', 'El sábado, sexto día...'), acompañados del reloj digital o analógico.
+**Escalada:** Comienza en un entorno doméstico apacible con ligeras anomalías mediáticas; sube con disturbios lejanos, pasa al espacio público inmediato (calle visible desde la ventana), penetra el vestíbulo comunitario y culmina rozando la puerta del propio refugio mientras colapsan los suministros vitales.
+**Final:** abierto — El protagonista, con la mochila cargada, la linterna y las llaves del coche listas, aguarda junto a la puerta sabiendo que al alba deberá salir hacia el punto de evacuación.
+
+**Voz:** ia_tts, masculina, Español neutro / latino · tono Serio, sobrio, documental y envolvente · velocidad media · pausas: Frecuentes y medidas entre oraciones para acentuar el suspense y la soledad · énfasis: Palabras asociadas a recursos escasos, ruidos y medidas de tiempo · emoción: Tensa contención; ausencia de pánico histriónico · relación con imagen: Completamente sincronizada; describe al detalle cada acción que el personaje animado ejecuta en pantalla
+
+**Visual:** 2d_ilustrada · Cómic / novela gráfica de línea clara con trazo detallado y texturas desgastadas · paleta #1a2436, #8b3a3a, #4a5d4e, #c29b61, #68737d
+- Personajes: Joven delgado con abrigo rojo, guantes y gorro gris azulado; transeúntes estilizados con aspecto demacrado/cadavérico en batas de hospital y ropas rotas
+- Escenarios: Apartamento urbano modesto, pasillos comunitarios opresivos, escaleras decadentes, calles desoladas con coches cruzados y supermercados
+- Iluminación: Dramática, con fuerte contraste entre luz natural tenue que entra por persianas y sombras frías nocturnas
+- Cámara: Planos fijos en su mayoría, con encuadres generales del cuarto, planos medios del personaje y paneos lentos que exploran el entorno y las calles
+- Transiciones: Corte directo; Fundido a negro; Leves paneos continuos
+- Efectos: Iluminación volumétrica por ventanas; Polvo ambiental; Parpadeo realista de bombillas y pantallas
+- Conceptos abstractos: El paso del tiempo se muestra mediante relojes digitales marcando la hora exacta y notas tachadas en la libreta
+- Textos/HUD: Textos diegéticos en rótulos callejeros (Farmacia, Supermercado, Terminal), mensajes de teléfono y notas manuscritas en español
+
+**Edición:** ritmo lento · plano medio ≈4.5 s · 13 cambios/min
+- Música: Ambiental cinematográfica, drones oscuros y notas de piano solitarias que refuerzan el aislamiento y la pesadumbre
+- SFX: Foley detallado: pasos lentos sobre baldosas, crujidos de madera, estática de radio, goteo de agua, sonido metálico de manijas de puertas y golpes sordos
+- Anti-repetición: Alternancia constante entre el micromundo del apartamento (cocina, salón, baño) y vistas panorámicas de la calle desde la ventana
+- Gancho medido (4 fps): {'cortes_en_gancho': 22, 'plano_medio_gancho_s': 2.61, 'cortes_por_min_gancho': 22.0} · primer fotograma: Muestra al protagonista durmiendo profundamente en un cuarto oscuro y modesto con la ropa del día preparada en una silla; la atmósfera fría y el estilo visual animado transmiten una tensa calma cotidiana justo antes del desastre.
+
+**Miniatura:** «7 DÍAS ANTES DEL CAOS» · Plano dinámico en diagonal: el personaje corre hacia la izquierda con el carro mientras mira aterrado hacia las puertas acristaladas de la derecha donde acechan los zombis · colores #d32f2f; #ffffff; #3b5998; #f4b41a · ilustracion_dedicada
+**Título:** afirmacion · brecha: Promete una guía o relato paso a paso sobre cómo transcurren exactamente los cruciales primeros 7 días antes de la caída total. · promesa vs contenido: Cumplimiento total; el vídeo detalla exhaustivamente los siete días cronológicos del brote y el aprovisionamiento mostrado en la portada.
+
+**Por qué funciona (hipótesis):**
+- Usa el punto de vista en segunda persona ('tú'), lo que involucra emocionalmente al espectador como si fuera un simulador interactivo.
+- La progresión temporal metódica día por día crea una sensación de cuenta atrás biológica inevitable.
+- El realismo 'grounded' se aleja de la fantasía armada de acción y se centra en problemas cotidianos verídicos: agua, comida, silencio y psicología.
+- El contraste entre el interior familiar del departamento y el deterioro implacable del exterior genera una atmósfera claustrofóbica muy inmersiva.
+**Debilidades:**
+- La voz sintética TTS, aunque clara y bien ecualizada, carece de ciertas modulaciones orgánicas en momentos de pánico extremo.
+- El ritmo contemplativo puede resultar pausado para audiencias habituadas a la acción frenética de apocalipsis zombi convencionales.
+
+### What If Goku Trained You for 1 Year?
+https://youtu.be/bXSYcV6zW_g · Miko · 1,585,797 vistas · x25.3 · 10 min
+
+**Resumen:** Un avatar en pijama debe enfrentarse a un poderoso rival tras 20 años sin retador, por lo que contrata a Goku como entrenador personal durante un año en un escenario hipotético donde se exploran límites físicos extremos, entrenamiento de instinto y superación.
+**Formato:** historia_personaje
+
+**Gancho** (pregunta_hipotetica, 0–4 s): «The strongest man alive has just thrown a stone at your head. You barely moved.» — Atrapa al espectador directamente con acción inesperada y sitúa al protagonista en una situación de peligro cómico y absurdo.
+**Planteamiento:** Se explica el ritual anual del torneo, la falta de retadores para el campeón inamovible (Kazan) y la elección azarosa del protagonista (un tipo en pijama) con solo un año de preparación y un entrenador a elegir.
+**Estructura:**
+- 0 s · gancho · El Reto: Presentación del peligro inmediato y el contexto del torneo anual.
+- 23 s · contexto · La Elección de Goku: El protagonista elige a Goku como único entrenador para sobrevivir.
+- 103 s · escalada · Día 1: Las Semillas Senzu: Comienza el entrenamiento físico brutal basado en reflejos y dolor al límite.
+- 323 s · escalada · Día 31: La Trinchera de Sonido: Entrenamiento de velocidad extrema superando la barrera del sonido y la presión del aire.
+- 541 s · giro · Día 90: La Caída del Primer Dedo: Kazan aparece antes de tiempo y derrota a Goku con un solo dedo.
+- 489 s · climax · Día 365: El Combate Final: Llega el enfrentamiento definitivo en el coliseo contra Kazan tras un año de entrenamiento implacable.
+- 623 s · resolucion · Un Año Después: El ciclo se repite: ahora el protagonista es el elegido para entrenar al siguiente novato.
+**Retención:**
+- 30 s · cuenta_atras: Conteo de 3 a 1 antes de la revelación de Goku.
+- 103 s · contador_creciente: Contadores de días, beans (semillas senzu) y velocidad en pantalla.
+- 323 s · escalada_de_apuestas: Aumento exponencial de la dificultad de los entrenamientos y distancias.
+- 541 s · cliffhanger: La aparición prematura de Kazan rompiendo el entrenamiento.
+**Transiciones:** Mediante saltos temporales indicados con rótulos de días ('Day 1', 'Day 31', 'Day 365'), frases puente del narrador y cambios de escenario físicos.
+**Escalada:** Comienza con golpes de piedra lentos y torpes caídas en el césped, pasa por entrenamiento a velocidades supersónicas y de presión extrema de aire, hasta llegar a combates donde se dobla la velocidad del sonido y se desata el 'Ultra Instinto'.
+**Final:** loop — El vídeo cierra el círculo mostrando que un año después el protagonista adopta el rol de maestro con un nuevo novato, repitiendo la estructura inicial.
+
+**Voz:** humana, masculina, inglés con acento neutro · tono narrativo, serio pero con matices irónicos · velocidad media · pausas: estratégicas para dar peso a las cifras y chistes · énfasis: en números, nombres de personajes y conceptos físicos · emoción: neutral que transita a tensión y épica · relación con imagen: sincronización perfecta con los datos mostrados en pantalla y las acciones de los personajes
+
+**Visual:** 2d_vectorial · animación minimalista estilo monigote/stickman con elementos detallados de anime (trajes, efectos de energía) · paleta #2b2b40, #f5a623, #ffffff, #4a90e2, #d0021b
+- Personajes: protagonista (stickman calvo con coletilla y pijama/traje de artes marciales), Goku (versión anime estilizada con túnica naranja), Kazan (gigante musculoso con túnica y marcas en la cara)
+- Escenarios: coliseo gigante en el desierto, praderas con montañas nevadas, trincheras kilométricas en cañones, océanos abiertos
+- Iluminación: dinámica según la hora del día (atardeceres naranjas, atardeceres oscuros, luz cenital en coliseos)
+- Cámara: planos generales cenitales para mostrar distancias, planos medios de los personajes, zooms rápidos a contadores y HUD
+- Transiciones: cortes directos; desplazamientos laterales; fundidos a negro
+- Efectos: líneas de velocidad blanca; ondas expansivas de aire; destellos de energía; partículas de polvo
+- Conceptos abstractos: Uso de HUD futurista minimalista, contadores de tiempo, velocidad en km/h, diagramas de ondas de choque y esqueletos traslúcidos para explicar reacciones biológicas.
+- Textos/HUD: tipografía sans-serif geométrica blanca y limpia; HUD flotante con contadores de días, beans, velocidad y cronómetros.
+
+**Edición:** ritmo rapido · plano medio ≈3.5 s · 18 cambios/min
+- Música: banda sonora cinemática de tensión y acción con percusión fuerte que acelera en momentos clave
+- SFX: efectos de viento, impactos de piedras, silbidos supersónicos, campanadas y zumbidos de energía
+- Anti-repetición: cambios constantes de entorno (pradera, trinchera, océano), introducción de nuevos retos físicos y progresión numérica de los días
+- Gancho medido (4 fps): {'cortes_en_gancho': 53, 'plano_medio_gancho_s': 1.11, 'cortes_por_min_gancho': 53.0} · primer fotograma: Primer plano cenital de un luchador musculoso gigante sosteniendo una roca. Detiene el scroll por la extraña perspectiva y el contraste con el estilo de animación minimalista.
+
+**Miniatura:** «100x» · A la izquierda un personaje pequeño y sudoroso luchando contra la gravedad en el suelo; a la derecha Goku sonriendo alegremente mientras presiona un botón rojo con la etiqueta 100x en un panel metálico. · colores rojo; azul; naranja · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: Explora cómo cambiaría el nivel de poder del protagonista tras un entrenamiento extremo de 100x con un maestro legendario como Goku. · promesa vs contenido: Cumple la promesa al mostrar el entrenamiento extremo de Goku y cómo el avatar se enfrenta a límites físicos imposibles antes del combate final.
+
+**Por qué funciona (hipótesis):**
+- Combina la cultura popular del anime (Dragon Ball) con la ciencia ficción hipotética de divulgación.
+- Mantiene un ritmo frenético apoyado en datos numéricos precisos y visuales claros.
+- Estructura narrativa circular muy satisfactoria que recompensa la atención del espectador.
+**Debilidades:**
+- El humor absurdo puede restar seriedad a las explicaciones físicas en algunos tramos.
+- La transición entre conceptos científicos complejos y la narrativa de ficción a veces es muy rápida.
+
+### What If You Had 500 IQ?
+https://youtu.be/4kHPfx6Gy00 · Ifverse · 1,494,126 vistas · x34.96 · 8 min
+
+**Resumen:** Vídeo narrativo que explora la vida hipotética de alguien con un coeficiente intelectual de 500, mostrando las ventajas y la profunda alienación, soledad y dilemas morales que esto conlleva, estructurado como una historia de ficción con dilemas morales.
+**Formato:** historia_personaje
+
+**Gancho** (pregunta_hipotetica, 0–17 s): «Your phone battery last a month? You rebuilt it at breakfast...» — Plantea un escenario cotidiano aparentemente imposible y lo resuelve de inmediato con una solución brillante, enganchando al espectador desde el segundo uno.
+**Planteamiento:** Se introduce la escala del CI humano (campana de Gauss) y se contrasta la media con un CI de 500 personificado en un protagonista llamado Leo.
+**Estructura:**
+- 0 s · gancho · Gancho y Premisa: Demostración de habilidades sobrehumanas con tecnología casera.
+- 17 s · contexto · Qué es un CI de 500: Explicación gráfica de la campana de Gauss y la rareza extrema de 500.
+- 32 s · escalada · La Vida Cotidiana: Problemas domésticos triviales resueltos antes de que ocurran.
+- 110 s · giro · El Desamor y la Soledad: La incapacidad de sentir sorpresas emocionales y la asfixia intelectual.
+- 300 s · escalada · La Tentación del Dinero: Ganar un millón de dólares y las consecuencias colaterales.
+- 448 s · climax · El Clímax del Fraude Telefónico: Descubrimiento del fraude a su madre y su venganza meticulosa contra la red de estafadores.
+- 444 s · resolucion · Resolución y Cierre: El regreso a la normalidad y la aceptación de su condición.
+- 525 s · cta · CTA y Cierre: Pregunta final a la audiencia y llamada a la suscripción para la parte 2.
+**Retención:**
+- 17 s · pregunta_al_espectador: What if you had 500 IQ?
+- 110 s · bucle_abierto: ¿Cómo afecta el superintelecto a las relaciones personales?
+- 300 s · escalada_de_apuestas: Pasar de resolver crucigramas a hackear sistemas bancarios.
+- 448 s · cliffhanger: El descubrimiento de la estafa a su madre.
+- 444 s · revelacion_gradual: Cómo vació las cuentas de la red de estafadores simultáneamente.
+**Transiciones:** Mediante frases puente narrativas sobre la psicología del protagonista, saltos temporales indicados con contadores y cambios de color o iluminación.
+**Escalada:** Comienza con inventos caseros simples, escala a problemas cotidianos de relaciones, pasa al ámbito financiero y culmina en un thriller de venganza cibernética global.
+**Final:** cta_siguiente_video — Pregunta final sobre qué harías tú con 500 de CI, invitando a comentar y suscribirse para la parte 2.
+
+**Voz:** ia_tts, masculina, inglés americano neutro · tono profundo, pausado y cinematográfico · velocidad media · pausas: estratégicas antes de cada revelación · énfasis: marcado en cifras y contrastes emocionales · emoción: misteriosa y melancólica · relación con imagen: describe y amplía exactamente lo que ocurre en pantalla
+
+**Visual:** 2d_vectorial · minimalista tipo stickman moderno con paleta oscura y acentos naranjas y azules · paleta #111827, #3b82f6, #f59e0b, #ffffff
+- Personajes: stickmen estilizados con sudaderas, gafas o insignias según su rol
+- Escenarios: habitaciones oscuras, oficinas de bancos, pasillos infinitos y cocinas minimalistas
+- Iluminación: baja clave con puntos de luz focalizados en pantallas o personajes
+- Cámara: planos generales cenitales, planos detalle de pantallas y medios planos de personajes
+- Transiciones: cortes limpios; pantallas divididas; efectos de glitch
+- Efectos: chispas eléctricas; ondas de sonido; pantallas de carga
+- Conceptos abstractos: Gráficos de campana de Gauss, líneas de tiempo financieras, nodos de red y contadores de tiempo en pantalla
+- Textos/HUD: tipografía sans-serif limpia, estilo HUD tecnológico en esquinas superiores y centro
+
+**Edición:** ritmo variable · plano medio ≈4 s · 15 cambios/min
+- Música: banda sonora electrónica ambiental de tensión creciente que se vuelve emotiva en el clímax
+- SFX: clics de teclado, zumbidos eléctricos, alarmas y sonidos de interfaz futurista
+- Anti-repetición: cambios frecuentes de escenario (cocina, calle, banco, centro de llamadas) y variaciones en la paleta de colores
+- Gancho medido (4 fps): {'cortes_en_gancho': 25, 'plano_medio_gancho_s': 2.31, 'cortes_por_min_gancho': 25.0} · primer fotograma: Un smartphone vertical sobre fondo de madera con una barra lateral iluminada. Detiene el scroll por la curiosidad de una bateria imposible de 31 dias.
+
+**Miniatura:** «500 IQ TEST BROKE.» · Diseño dividido en dos mitades: a la izquierda un personaje con una bombilla como cabeza y destellos inteligentes; a la derecha un medidor o velocímetro de IQ roto echando chispas y cables cortados. El texto '500 IQ' arriba a la izquierda y 'TEST BROKE.' abajo a la derecha. · colores azul; negro; blanco; rojo · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Cómo sería exactamente la vida diaria, los pensamientos y los problemas de alguien con una inteligencia tan extrema y sobrehumana? · promesa vs contenido: Cumple perfectamente, ya que el vídeo explora de forma narrativa y profunda la vida hipotética de una persona con un CI de 500 y las consecuencias psicológicas y sociales.
+
+**Por qué funciona (hipótesis):**
+- Combina la ciencia ficción hipotética con un drama humano y emocional muy cercano.
+- Utiliza recursos visuales limpios y minimalistas que facilitan la comprensión de conceptos complejos.
+- Mantiene una tensión constante mediante un misterio que se resuelve de forma satisfactoria al final.
+**Debilidades:**
+- La premisa de un CI de 500 es físicamente imposible, lo que puede alejar a espectadores muy estrictos con la ciencia.
+- El ritmo decae ligeramente en la parte central de desarrollo del drama familiar.
+
+### ¿Y si volvieras al kínder con todos tus recuerdos?
+https://youtu.be/tKaALYfJ6xo · Versión Extrema · 1,387,387 vistas · x393.42 · 10 min
+
+**Resumen:** El video narra la historia hipotética de un adulto que conserva todos sus recuerdos al despertar en su cuerpo de 5 años. A través de una narrativa visual estilizada, explora cómo este conocimiento avanzado le otorga habilidades excepcionales pero también lo aísla socialmente, mientras lucha por equilibrar su vida pasada y presente.
+**Formato:** historia_personaje
+
+**Gancho** (in_media_res, 0–7 s): «5 años. Abres el periódico de tu abuelo. Lo lees entero. En voz alta.» — Establece inmediatamente la premisa inusual y la diferencia entre la edad física y la capacidad mental.
+**Planteamiento:** Se plantea el escenario de un 'viaje en el tiempo' involuntario donde solo la mente regresa al pasado, manteniendo los recuerdos intactos.
+**Estructura:**
+- 0 s · gancho · Inicio en el Kinder: Presentación de la premisa: un niño de 5 años con mente de adulto.
+- 38 s · contexto · La rutina del genio: Descripción de la nueva realidad: notas, trabajo y facturas.
+- 54 s · escalada · Regreso al origen: El protagonista despierta en la guardería con el conocimiento acumulado.
+- 131 s · escalada · Desafíos y conexiones: El protagonista destaca y conoce a 'Mía', la única persona de la que no tiene recuerdos.
+- 509 s · giro · El efecto mariposa: Explicación de la teoría del caos aplicada a su nueva vida y la alteración del destino.
+- 525 s · climax · Clímax: La carrera contrarreloj para cambiar el futuro de Mía.
+- 592 s · cta · Conclusión: Reflexión final y llamado a la acción sobre qué haría el espectador.
+**Retención:**
+- 525 s · cuenta_atras: El tiempo restante del autobús para ver a Mía.
+- 592 s · pregunta_al_espectador: ¿Qué harías tú con todos tus recuerdos en el kinder?
+**Transiciones:** Uso de saltos temporales, transiciones gráficas y narración continua que conecta las etapas del desarrollo.
+**Escalada:** La tensión aumenta desde la curiosidad intelectual inicial hacia una urgencia emocional y dramática por salvar el futuro de un ser querido.
+**Final:** cliffhanger_parte2 — El video termina con la promesa de una continuación al recibir un mensaje misterioso.
+
+**Voz:** humana, masculina, español_neutro · tono calmado_y_reflexivo · velocidad media · pausas: marcadas_para_énfasis · énfasis: claro · emoción: melancólica · relación con imagen: directa
+
+**Visual:** 2d_vectorial · minimalista_stickman · paleta negro, blanco, cian, naranja
+- Personajes: figuras_negras_estilo_stickman_con_detalles_coloridos
+- Escenarios: habitaciones_aulas_ciudades_esquemáticas
+- Iluminación: suave_con_focos_centrados_en_la_acción
+- Cámara: plano_general_estático_con_zooms_a_detalles
+- Transiciones: fundido_a_negro; desplazamiento_lateral
+- Efectos: brillos_en_eventos_importantes; partículas_flotantes
+- Conceptos abstractos: diagramas_gráficos_y_líneas_de_tiempo
+- Textos/HUD: tipografía_sans_serif_blanca_o_amarilla_sobre_fondos_oscuros
+
+**Edición:** ritmo medio · plano medio ≈5 s · 12 cambios/min
+- Música: piano_melancólico_que_aumenta_en_intensidad_con_el_drama
+- SFX: sonidos_de_escritura_reloj_y_efectos_de_interfaz
+- Anti-repetición: varía_constantemente_los_escenarios_y_las_situaciones_dentro_de_la_guardería
+- Gancho medido (4 fps): {'cortes_en_gancho': 51, 'plano_medio_gancho_s': 1.15, 'cortes_por_min_gancho': 51.0} · primer fotograma: Una escena nocturna en una habitación oscura con dos siluetas de monigotes minimalistas, uno leyendo en un sillón y otro con una taza. Detiene el scroll por el contraste visual y la estética pulida de animación.
+
+**Miniatura:** «25 AÑOS 5 AÑOS» · Dividida en dos mitades (pantalla partida), mostrando el contraste temporal del personaje. · colores amarillo; negro; azul; blanco · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: Qué se siente realmente y cómo cambiaría tu vida si tuvieras la sabiduría de un adulto en un cuerpo de niño. · promesa vs contenido: El vídeo cumple exactamente la premisa explorando los desafíos, ventajas y aislamiento social de regresar a los 5 años con memoria de adulto.
+
+**Por qué funciona (hipótesis):**
+- La premisa juega con el deseo humano de tener una segunda oportunidad con la sabiduría actual.
+- La técnica de 'stickman' permite una identificación universal al eliminar detalles faciales que distraen.
+- El uso de conceptos científicos reales como el efecto mariposa da una pátina de credibilidad a la fantasía.
+**Debilidades:**
+- La duración es bastante larga (10 min) para un estilo visual repetitivo.
+- La narrativa se vuelve excesivamente introspectiva en algunas partes.
+
+### Memoricé una cárcel ENTERA en 11 segundos (IQ infinito)
+https://youtu.be/3-LxH7mq6-0 · HUMANO 2.0 · 1,261,573 vistas · x102.67 · 18 min
+
+**Resumen:** Relato en segunda persona (POV) que sigue a un hombre inocente con intelecto e hipermnesia sobrehumanos condenado a 12 años de prisión. Mediante deducción, memoria prodigiosa y estrategia, se gana el respeto de reclusos y guardias, desmonta errores judiciales y urde una trampa impecable ante un intento de fuga forzado, culminando en su absolución y un intrigante desafío final.
+**Formato:** pov_segunda_persona
+
+**Gancho** (afirmacion_impactante, 0–4 s): «Tardas 11 segundos en memorizar la cárcel entera.» — Establece de inmediato una premisa de poder mental hiperbólico ligada al escenario de máxima vulnerabilidad (una prisión), generando curiosidad instantánea sobre cómo usará esa habilidad.
+**Planteamiento:** Presenta al protagonista recién ingresado en el módulo 4 con una condena injusta de 12 años, donde debe sobrevivir a la jerarquía carcelaria utilizando únicamente su capacidad cognitiva extrema para analizar su entorno y a sus agresores.
+**Estructura:**
+- 0 s · gancho · Gancho y llegada a prisión: Conteo inicial de memorización de la cárcel y análisis del patio.
+- 26 s · escalada · El enfrentamiento con El Toro: Deducción de los puntos débiles, lesiones pasadas y secretos del matón de la prisión.
+- 140 s · contexto · El despertar del intelecto y el caso injusto: Explicación del CI infinito, el robo de la joyería atribuido injustamente y la condena.
+- 242 s · escalada · Devorando la biblioteca y el ajedrez: Lectura masiva de libros, victoria en ajedrez contra El Profesor a ciegas y resolución de la caldera.
+- 501 s · escalada · Abogado en la sombra: Estudio del código penal, apelaciones exitosas para reclusos y auditoría del presupuesto para el alcaide.
+- 698 s · escalada · Educando y analizando el propio caso: Clases a reclusos, desgaste metabólico del cerebro, visita de su hermana Lucía y hallazgo del reflejo del reloj.
+- 1032 s · giro · La extorsión de Valverde: El capo Valverde amenaza a su hermana para que orqueste una fuga durante una tormenta.
+- 1195 s · climax · La noche del motín y la trampa: Apagón provocado, Valverde encerrado en el patio interior y la tentación de la puerta abierta hacia la libertad.
+- 864 s · resolucion · La decisión moral y el desenlace: Decide no escapar, Ramírez y el alcaide apoyan su revisión, el juicio se reabre y sale absuelto.
+- 1002 s · giro · Fundación 21:22 y el misterio final: Creación de la fundación pro inocentes y llegada de una carta con un acertijo de ajedrez imposible de resolver.
+- 1089 s · cta · Llamada a la acción: Pregunta de debate al público y despedida habitual del canal.
+**Retención:**
+- 0 s · cuenta_atras: Contador en pantalla de 00:00 a 00:11 memorizando la cárcel.
+- 49 s · revelacion_gradual: Enumeración de 4 detalles anatómicos y de conducta que desmontan al matón.
+- 150 s · bucle_abierto: En 6 meses el director te pedirá ayuda, en 1 año media España sabrá tu nombre, y tendrás una puerta abierta frente a ti.
+- 349 s · escalada_de_apuestas: Comparación del número de partidas de ajedrez (10^120) frente a átomos del universo (10^80).
+- 901 s · cliffhanger: El descubrimiento del reloj reflejado en el cristal a las 21:22 que anula el testimonio.
+- 1098 s · escalada_de_apuestas: Valverde muestra la foto de su hermana frente a la frutería para forzar la fuga.
+- 848 s · cliffhanger: ¿Cruzar la puerta abierta hacia la libertad ilegal o quedarse para probar la inocencia?
+- 1066 s · cliffhanger: Carta anónima con jaque mate en tres que por primera vez no logra resolver.
+**Transiciones:** Marcadores temporales rotulados ('Día 1', 'En 6 meses', 'Viernes 23:40', '4 meses después'), preguntas retóricas directas ('¿Imposible?', 'Y hay un precio') y paneos horizontales continuos en el pasillo o patio.
+**Escalada:** Comienza como una demostración de memoria y deducción interpersonal, escala a reformas internas carcelarias y auditorías complejas, asciende a un dilema de vida o muerte bajo extorsión mafiosa con motín en tormenta, y concluye con una batalla legal y la revelación de un antagonista cerebral invisible.
+**Final:** cliffhanger_parte2 — El protagonista funda una organización para inocentes pero recibe un tablero de ajedrez dibujado a mano con un jaque mate en tres que no consigue resolver en una hora, sugiriendo la presencia de una mente superior que busca jugar contra él.
+
+**Voz:** humana, masculina, Español (España peninsular) · tono cálido, introspectivo, reflexivo y cinematográfico · velocidad media · pausas: frecuentes y dramáticas antes de revelar deducciones o cifras clave · énfasis: en palabras de cálculo mental, fechas, tiempos y giros emocionales · emoción: serena empatía mezclada con asombro intelectual y tensión contenida · relación con imagen: absolutamente coordinada; cada frase ilustra o describe lo que se anima simultáneamente
+
+**Visual:** 2d_vectorial · Minimalismo plano con personajes tipo 'stickman' estilizados de cabezas esféricas negras y ojos expresivos, con ambientación cinematográfica nocturna. · paleta #1A1B2F, #D97736, #F5C344, #3B4252, #E5E9F0, #4C566A
+- Personajes: Protagonista (stickman con sudadera naranja/roja), El Toro (recluso gigante con camiseta morada), El Profesor (gorro verde y gafas), Ramírez (guardia con gorra azul), Valverde (gabardina negra y gafas de sol), Lucía (hermana con coleta).
+- Escenarios: Patio de prisión con alambradas y torres de vigilancia, celda de 9m2, biblioteca carcelaria, despacho del director, locutorio de visitas, pasillo de celdas y patio interior bajo lluvia.
+- Iluminación: Contrastes marcados de atardeceres dorados y noches cerradas con conos de luz artificial, linternas y rayos volumétricos.
+- Cámara: Planos laterales en scroll continuo 2D, zooms lentos hacia las caras en momentos de revelación, primeros planos de documentos y esquemas cenitales.
+- Transiciones: cortes limpios; fundidos a negro rápidos; desplazamientos de cámara laterales; zooms in/out sobre detalles
+- Efectos: partículas flotantes de polvo; rayos de tormenta; resplandores neurales ramificados en la cabeza del protagonista; lluvia vectorial
+- Conceptos abstractos: Curva de Gauss para el CI, comparativas de escalas numéricas animadas, diagramas de flujo de planos de la prisión y líneas de tiempo temporales.
+- Textos/HUD: Tipografía sans-serif limpia en amarillo y blanco, cronómetros digitales, subtítulos de impacto y etiquetas con líneas guía.
+
+**Edición:** ritmo medio · plano medio ≈4.2 s · 18 cambios/min
+- Música: Banda sonora cinemática ambiental con piano minimalista, sintetizadores suaves de tensión y pulsos rítmicos durante momentos de razonamiento.
+- SFX: ['clac de cerrojos metálicos', 'pitidos de cronómetro', 'relámpagos y truenos', 'rumor de patio y lluvia', 'latidos de tensión']
+- Anti-repetición: Alterna entre escenas de drama interpersonal, esquemas infográficos explicativos, anécdotas científicas/históricas reales (Solomon Shereshevsky, Elizabeth Loftus) y planos de acción o suspense.
+- Gancho medido (4 fps): {'cortes_en_gancho': 26, 'plano_medio_gancho_s': 2.22, 'cortes_por_min_gancho': 26.0} · primer fotograma: Vista cenital oscura de una cárcel nocturna con luces y contadores parpadeantes, generando misterio y deteniendo el scroll por la intriga visual.
+
+**Miniatura:** «IQ INFINITO ∞» · Plano medio-americano del recluso caminando sonriente hacia la derecha en primer término, mientras dos policías armados y furiosos corren detrás de él en el patio carcelario. · colores #FF7A00; #1C2430; #FFE600; #5E81AC · ilustracion_dedicada
+**Título:** afirmacion · brecha: ¿Cómo es posible memorizar una prisión en solo 11 segundos y qué consecuencias tiene poseer un cociente intelectual sin límites encerrado allí? · promesa vs contenido: Cumplida a nivel de fantasía de poder deductivo: el protagonista efectivamente memoriza la prisión en 11 segundos al inicio y resuelve cada conflicto con su intelecto sobrehumano.
+
+**Por qué funciona (hipótesis):**
+- La fantasía de poder de la superinteligencia (trope 'Sherlock/mentes brillantes') satisface el deseo del espectador de ver la injusticia superada mediante la pura lógica y la observación de detalles que nadie más nota.
+- La estructura en segunda persona ('tú') convierte el video en una experiencia inmersiva y de rol mental interactivo donde el espectador siente que toma las decisiones.
+- Intercala conceptos y experimentos científicos reales (hipermnesia de Shereshevsky, efecto de desinformación de Elizabeth Loftus, combinatoria del ajedrez, tasas de reincidencia carcelaria), lo que otorga legitimidad y valor divulgativo a una trama ficticia.
+- El dilema ético final de no cruzar la puerta abierta invierte el cliché clásico de fuga carcelaria y refuerza un arco moral conmovedor que genera debate inmediato en los comentarios.
+**Debilidades:**
+- El desarrollo de las habilidades cognitivas del protagonista es casi fantástico/sobrenatural, lo que puede romper la suspensión de la incredulidad de espectadores que busquen realismo penitenciario estricto.
+- La resolución del sistema judicial en solo 3 semanas tras la reapertura del caso resulta excesivamente acelerada e idealizada en comparación con la burocracia real.
+
+### I Can Breathe Underwater. The Coast Guard Keeps Saving Me.
+https://youtu.be/Nma7BRz1cp0 · One Small If · 1,219,686 vistas · x83.33 · 9 min
+
+**Resumen:** Un personaje descubre que puede respirar bajo el agua y se pasa la semana probando sus límites en el océano, lo que provoca constantes rescates por parte de la Guardia Costera y malentendidos humorísticos. A través de experimentos hipotéticos científicos, el vídeo explora las consecuencias físicas de sumergirse a gran profundidad.
+**Formato:** historia_personaje
+
+**Gancho** (in_media_res, 0–12 s): «Monday, 6:00 AM. 25 feet underwater. Not a single bubble. You're fine. You're having a great morning.» — Presenta una situación imposible de inmediato (estar bajo el agua sin equipo ni burbujas) generando curiosidad instantánea.
+**Planteamiento:** El protagonista, capaz de respirar bajo el agua, es rescatado repetidamente por la Guardia Costera mientras investiga los misteriosos sonidos submarinos de una ballena solitaria.
+**Estructura:**
+- 0 s · gancho · Lunes: El primer rescate: El protagonista es rescatado de la bahía sin haber exhalado ni una sola burbuja.
+- 40 s · contexto · Pruebas científicas y la ballena: Se analiza el oxígeno del agua de mar y se detecta el canto de la ballena más solitaria del mundo.
+- 208 s · escalada · Martes y Jueves: Escalada de inmersiones: El personaje se adentra en el cañón submarino, pierde sus gafas ante una nutria y requiere nuevos rescates.
+- 385 s · climax · El Clímax en la gran tormenta: Un rescate bajo condiciones extremas y olas gigantescas pone a prueba los límites de la supervivencia y la paciencia de los rescatadores.
+- 524 s · resolucion · Resolución y revelación: Se descubre que el protagonista nunca estuvo en peligro real; solo fingía para llamar la atención y conectar con la ballena solitaria.
+**Retención:**
+- 15 s · cuenta_atras: Contadores de rescates (SAVED: 1, 2, 3...)
+- 120 s · revelacion_gradual: La investigación sobre el canto de la ballena y su ubicación en el cañón.
+- 393 s · escalada_de_apuestas: Aumento de la profundidad de 100 pies a 1000 pies bajo el agua durante una tormenta.
+**Transiciones:** Uso de días de la semana (Monday, Tuesday, Thursday) y transiciones visuales mediante gráficos explicativos científicos y mapas.
+**Escalada:** Comienza con un rescate simple en la superficie y escala progresivamente hacia inmersiones a 1000 pies de profundidad, tormentas marinas severas y el encuentro final con la ballena.
+**Final:** conclusion_reflexiva — El protagonista finalmente puede nadar con libertad y desayunar con la comunidad, habiendo respondido al misterioso canto de la ballena.
+
+**Voz:** humana, femenina, inglés americano · tono calmado, narrativo y ligeramente irónico · velocidad media · pausas: estratégicas para dar suspense · énfasis: en cifras científicas y giros argumentales · emoción: neutral con tintes cómicos · relación con imagen: describe los eventos visuales y añade contexto científico
+
+**Visual:** 2d_vectorial · minimalista y moderno tipo stickman en 2D con fondos limpios · paleta #0077be, #20b2aa, #ff8c00, #ffffff, #000000
+- Personajes: stickmen con diseños diferenciados por ropa y accesorios (buzos, abuela, rescatadores)
+- Escenarios: entornos marinos, muelles, costa, habitaciones y cañones submarinos
+- Iluminación: iluminación cinematográfica 2D con haces de luz submarinos y cambios de día/noche
+- Cámara: planos generales submarinos, planos detalle de relojes y mapas, travellings laterales
+- Transiciones: fundidos; cortes directos; desplazamientos de cámara
+- Efectos: burbujas; ondas en el agua; efectos de sonido gráficos; pantallas HUD
+- Conceptos abstractos: Uso de gráficos flotantes, mapas batimétricos, relojes de buceo y comparaciones de tamaño (ej. cañón submarino vs Gran Cañón)
+- Textos/HUD: tipografía sans-serif geométrica blanca/verde sobre paneles oscuros simulando interfaces de smartwatch o informes
+
+**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
+- Música: música ambiental electrónica y relajante con toques de misterio que aumentan de intensidad en los momentos de acción
+- SFX: efectos acuáticos, pitidos de radar, sonidos de ballena, estruendos de olas y zumbidos de relojes
+- Anti-repetición: introducción de nuevos personajes, localizaciones (casa, mar abierto, cañón) y datos científicos variados
+- Gancho medido (4 fps): {'cortes_en_gancho': 29, 'plano_medio_gancho_s': 2.0, 'cortes_por_min_gancho': 29.0} · primer fotograma: Un personaje de tipo monigote acostado en el fondo marino bajo el agua, con una jaula de pesca al lado. Detiene el scroll por la incongruencia de ver a alguien relajado en el fondo del mar.
+
+**Miniatura:** «NOT DROWNING.» · Primer plano de un personaje relajado en la orilla del mar, con una escena caótica de rescate de fondo en el agua. · colores azul; verde; blanco; rojo · ilustracion_dedicada
+**Título:** afirmacion · brecha: Por qué la Guardia Costera sigue intentando salvarle si puede respirar bajo el agua y no se está ahogando. · promesa vs contenido: El contenido cumple perfectamente: muestra al protagonista explorando el fondo marino mientras los servicios de rescate actúan por error.
+
+**Por qué funciona (hipótesis):**
+- Combina una premisa fantástica ('puedo respirar bajo el agua') con datos científicos reales sobre física oceánica.
+- Utiliza un misterio emocional central (la ballena solitaria) que da sentido al comportamiento del protagonista.
+- El humor sónico y visual rompe la tensión de las situaciones de peligro simulado.
+**Debilidades:**
+- La repetición de la dinámica de rescates puede volverse predecible antes del giro final.
+- Algunas explicaciones científicas sobre la presión pueden resultar densas para audiencias muy casuales.
+
 ### What If the Human Population Kept Growing and Couldn't Stop?
-https://youtu.be/0Ei7uVIEfQg · Δ Delta · 1,100,000 vistas · x21.15 · 8 min
+https://youtu.be/0Ei7uVIEfQg · Δ Delta · 1,167,018 vistas · x37.7 · 8 min
 
 **Resumen:** Un experimento mental animado en 3D que explora las consecuencias teóricas de un crecimiento ininterrumpido de la población humana al 1% anual desde la actualidad hasta el año 5135. A través de un contador demográfico en tiempo real y una narración contemplativa, muestra la transformación gradual de la Tierra, el Sistema Solar y el sol mismo en una Esfera de Dyson habita por sextillones de personas.
 **Formato:** comparacion_escala
@@ -490,8 +858,434 @@ https://youtu.be/0Ei7uVIEfQg · Δ Delta · 1,100,000 vistas · x21.15 · 8 min
 - La ausencia de personajes individuales o historias personales puede hacer que la narrativa sea puramente especulativa y distante.
 - A partir del minuto 6, el ritmo de saltos temporales se acelera tanto que cuesta asimilar las soluciones de ingeniería propuestas.
 
+### What Happens When 2 Chickens Are Left on an Island for 10 Million Years?
+https://youtu.be/tyjo1_j9e1Y · Simulation exe · 1,151,762 vistas · x20.84 · 9 min
+
+**Resumen:** Un experimento mental animado en 3D explora qué pasaría si una gallina y un gallo quedaran varados en una isla desierta de mamíferos durante 10 millones de años, explicando cómo evolucionan hacia nuevas especies (grazers, beachcomers, island rexes) demostrando que las aves son dinosaurios.
+**Formato:** pov_segunda_persona
+
+**Gancho** (in_media_res, 0–12 s): «The ship is going down and the chicken coop is floating. Inside it, one hen, one rooster, and no plan at all.» — Arranca con una situación caótica inmediata (un barco hundiéndose) y un dilema absurdo pero fascinante (dos gallinas a la deriva sin plan).
+**Planteamiento:** Presenta a los protagonistas ('Nugget' y 'Rex'), el escenario de la isla volcánica aislada de mamíferos, y la premisa científica de que los pollos son dinosaurios vivos.
+**Estructura:**
+- 0 s · gancho · El Naufragio: Un gallinero flota en el mar tras un naufragio con dos pollos.
+- 13 s · contexto · Los Protagonistas y la Isla: Presentación de Nugget, Rex y la isla de 30 millas sin mamíferos.
+- 54 s · contexto · Pollos como Dinosaurios: Evidencia científica de proteínas que vinculan al T. Rex con los pollos.
+- 114 s · escalada · Era 1: Los Náufragos: Años 1-6. De 2 pollos a miles, comparativa con Kauai en Hawái.
+- 245 s · escalada · Era 2: Yendo a lo Salvaje: Año 1,000. Los pollos se vuelven más ligeros y recuperan instintos y vuelo.
+- 357 s · escalada · Era 3: Aterrados: Año 100,000. Vuelo costoso energéticamente; se vuelven terrestres y más pesados.
+- 503 s · giro · Era 4: Uno se vuelve muchos: Año 1,000,000. Diversificación en especies (Grazers, Beachcombers, Treetop Flyers).
+- 370 s · escalada · Era 5: Carrera armamentística: Año 5,000,000. Evolución paralela a los terror birds y tiranosaurios con brazos diminutos.
+- 453 s · climax · Era 6: El T-Rex de la Isla: Año 10,000,000. El clímax evolutivo: el Island Rex como superdepredador de la isla.
+- 551 s · resolucion · Conclusión: Recuento final del estado de la isla tras 10 millones de años.
+**Retención:**
+- 112 s · cuenta_atras: None
+- 55 s · revelacion_gradual: None
+- 410 s · anticipacion: None
+**Transiciones:** Uso de marcadores temporales claros (Eras 1 a 6, años específicos), mapas animados y transiciones de cámara cenitales sobre la isla volcánica.
+**Escalada:** Comienza con dos pollos comunes en una caja a la deriva; pasa a una población masiva, luego a la especialización ecológica por nichos, y culmina en la aparición de un superdepredador aviar gigante estilo T. Rex.
+**Final:** loop — El vídeo cierra exactamente como empezó, con el amanecer sobre la isla y el gallo cantando, pero con la revelación de que ahora el gallo es un depredador gigante.
+
+**Voz:** humana, masculina, ingles_americano · tono dinamico_divulgativo · velocidad media · pausas: breves para dejar respirar las bromas visuales · énfasis: en cifras de tiempo, peso y adaptaciones anatómicas · emoción: fascinación científica mezclada con humor ligero · relación con imagen: describe exactamente lo que ocurre en pantalla con sincronización milimétrica
+
+**Visual:** 3d_low_poly · limpio, colorido, estilo simulador minimalista tipo juego de estrategia · paleta #2E7D32, #0288D1, #F57F17, #D32F2F, #8D6E63
+- Personajes: gallinas y gallos estilisados con anatomía variable según la era (más grandes, con patas largas, alas reducidas)
+- Escenarios: isla tropical volcánica con playas de arena blanca, selva densa y laderas abiertas
+- Iluminación: iluminación diurna brillante, atardeceres dorados y escenas nocturnas oscuras con iluminación focal
+- Cámara: movimientos fluidos de órbita, travellings laterales, cenitales y zooms dinámicos a nivel de suelo
+- Transiciones: fundidos rápidos; zooms hacia el mapa global; cambios de era con títulos tipográficos grandes
+- Efectos: partículas de lluvia; viento; nubes poligonales flotantes; explosiones volcánicas leves
+- Conceptos abstractos: Uso de gráficos estilo HUD de videojuegos (Dino-Meter, barras de peso, árboles genealógicos y líneas de tiempo)
+- Textos/HUD: tipografía sans-serif gruesa y legible, ubicada en esquinas superiores y rótulos explicativos dinámicos sobre los animales
+
+**Edición:** ritmo rapido · plano medio ≈4 s · 15 cambios/min
+- Música: banda sonora instrumental alegre y rítmica al estilo de videojuegos de simulación de gestión, con tensión orquestal en momentos clave
+- SFX: efectos de animales (cantar de gallos, picoteo), sonidos de interfaz de juego (clicks, barras de progreso) y efectos ambientales
+- Anti-repetición: cambios constantes de escala temporal, introducción de nuevas especies derivadas, gráficos HUD interactivos y variaciones de escenarios
+- Gancho medido (4 fps): {'cortes_en_gancho': 24, 'plano_medio_gancho_s': 2.4, 'cortes_por_min_gancho': 24.0} · primer fotograma: Silueta de un ave extraña (evolucionada) con la inscripción YEAR 10,000,000, generando gran curiosidad sobre el futuro animal.
+
+**Miniatura:** «LEFT ALONE FOR 10,000,000 YEARS» · Una isla flotante en medio del agua con un volcán pequeño, vegetación verde y dos gallinas en el centro. El título principal de la miniatura está alineado a la izquierda en grande con color amarillo y borde negro. · colores azul; amarillo; verde; rojo · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: Qué tipo de especies extrañas o dinosaurios surgirían a partir de solo dos gallinas tras 10 millones de años de evolución aislada. · promesa vs contenido: El vídeo cumple perfectamente la promesa al mostrar paso a paso y de forma científica pero entretenida la evolución simulada de estas aves durante millones de años.
+
+**Por qué funciona (hipótesis):**
+- Utiliza un gancho absurdo y entrañable (dos pollos en un naufragio) para enganchar al espectador desde el segundo uno.
+- Basa un escenario hipotético extremo en principios científicos reales (la evolución insular, el parentesco con los dinosaurios).
+- Emplea gráficos de videojuegos (HUD, Dino-Meter) que hacen que la progresión temporal se sienta como una simulación interactiva fascinante.
+- El ritmo visual es implacable, combinando humor ligero con explicaciones biológicas rigurosas.
+**Debilidades:**
+- La simplificación del tiempo evolutivo en solo 10 millones de años para cambios tan drásticos de tamaño y anatomía es altamente acelerada para fines narrativos.
+- No profundiza en los cuellos de botella genéticos iniciales (consanguinidad de solo dos individuos).
+
+### What IF You Were 10x Faster?
+https://youtu.be/y300HjYnHPw · IFOLOGY · 1,131,282 vistas · x66.53 · 10 min
+
+**Resumen:** El video explora las consecuencias físicas y lógicas de ser diez veces más rápido que un humano promedio, analizando desafíos como la fricción del aire, el desgaste del calzado y el procesamiento sensorial. Utiliza una narrativa en segunda persona para involucrar al espectador, culminando en un giro argumental donde el protagonista se enfrenta a un grupo de personas con habilidades sobrehumanas (Proyecto IF).
+**Formato:** historia_personaje
+
+**Gancho** (in_media_res, 0–11 s): «You wake up late. School starts in one minute. You grab your bag, step out the front door, and you're sitting at your desk before the bell even rings.» — Establece un escenario cotidiano con un elemento fantástico inmediato, creando una brecha de curiosidad sobre el 'cómo' y el 'por qué' del superpoder.
+**Planteamiento:** Plantea la hipótesis principal de ser 10 veces más rápido, desglosando qué partes del cuerpo cambian (piernas) y cuáles permanecen normales (cerebro, ojos, reflejos).
+**Estructura:**
+- 0 s · gancho · Intro: Escena de despertar tarde y llegar al colegio instantáneamente.
+- 12 s · contexto · La premisa: Explicación técnica de qué cambia al ser 10x más rápido.
+- 30 s · escalada · Velocidad vs record humano: Comparación con Usain Bolt y métricas de velocidad.
+- 118 s · escalada · Limitaciones biomecánicas: Por qué es difícil correr tan rápido (tiempos de apoyo del pie).
+- 150 s · escalada · Ventajas y riesgos: Tareas diarias vs problemas del aire y desgaste del calzado.
+- 312 s · escalada · Física extrema: Problemas de fricción, aire y frenado.
+- 542 s · climax · El incidente del balón: Escena del rescate del niño y el balón, captado en cámara.
+- 474 s · giro · Confrontación: Aparición de personas con otras habilidades (Proyecto IF).
+- 607 s · cta · Conclusión: Pregunta final al espectador sobre el villano.
+**Retención:**
+- 12 s · pregunta_al_espectador: What if you were 10x faster?
+- 30 s · contador_creciente: Velocímetro en pantalla comparando 25 km/h vs 250 km/h.
+- 542 s · cliffhanger: La escena del rescate del balón que se vuelve viral y atrae a los antagonistas.
+- 481 s · revelacion_gradual: Descubrimiento de que otros personajes tienen poderes similares.
+**Transiciones:** Utiliza frases narrativas que conectan la teoría científica con el ejemplo práctico del protagonista en su día a día.
+**Escalada:** Comienza con la ventaja de llegar a clase, sigue con problemas cotidianos (calzado, comida), escala a peligros físicos (aire, frenado) y termina en una intriga global.
+**Final:** cliffhanger_parte2 — El grupo de personajes poderosos acorrala al protagonista, planteando el misterio de quién es el villano.
+
+**Voz:** ia_tts, masculina, ingles_americano · tono educativo_e_intrigante · velocidad media · pausas: para impacto · énfasis: en cifras · emoción: neutral_pero_interesada · relación con imagen: sincronizada_con_animacion
+
+**Visual:** 3d_low_poly · minimalista_estilo_stickman_y_bloques · paleta amarillo, negro, azul, rojo
+- Personajes: stickman_de_cabeza_negra_con_diversas_camisetas
+- Escenarios: entorno_urbano_y_estadio_estilizado
+- Iluminación: suave_diurna_y_luz_de_noche_artificial
+- Cámara: movimientos_lentos_y_seguimiento_lateral
+- Transiciones: fundido_a_negro; cortes_rapidos
+- Efectos: lineas_de_velocidad; chispas; humo
+- Conceptos abstractos: diagramas_simplificados_de_trayectorias_y_física
+- Textos/HUD: tipografía_sans_serif_blanca_o_amarilla_en_cajas_negras
+
+**Edición:** ritmo variable · plano medio ≈3 s · 20 cambios/min
+- Música: lo-fi_electronica_dinamica
+- SFX: swish_de_velocidad_y_sonidos_mecanicos
+- Anti-repetición: cambio_constante_de_escenario_y_nuevos_personajes
+- Gancho medido (4 fps): {'cortes_en_gancho': 23, 'plano_medio_gancho_s': 2.5, 'cortes_por_min_gancho': 23.0} · primer fotograma: Un despertador digital rojo mostrando 7:59 en una habitacion minimalista 3D. Detiene el scroll porque plantea una situacion de urgencia cotidiana (llegar tarde) con una estetica visual limpia y atractiva.
+
+**Miniatura:** «TOO SLOW.» · personaje en primer plano corriendo contra un coche deportivo · colores azul; rojo; negro · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: Implica una limitación o riesgo al ser más rápido que los demás · promesa vs contenido: La promesa es una discusión sobre la velocidad, y el contenido entrega una inmersión completa en las implicaciones científicas y narrativas.
+
+**Por qué funciona (hipótesis):**
+- La aplicación de leyes físicas reales (fricción, inercia) a un superpoder ficticio hace la historia creíble y educativa.
+- El uso de una estructura de escalada de problemas (calzado -> aire -> seguridad de otros) mantiene el interés.
+- Introducir un componente de misterio (Proyecto IF) al final transforma el video de ciencia en un thriller narrativo.
+**Debilidades:**
+- La duración total es muy extensa (619s) para un video de formato corto típico.
+- El ritmo de narración puede sentirse lento en secciones técnicas muy largas.
+
+### What If You Became 1% More Radioactive Every Second?
+https://youtu.be/l10gi_U-6rQ · Δ Delta · 1,030,278 vistas · x33.28 · 11 min
+
+**Resumen:** Escenario hipotético que explora las consecuencias físicas y astronómicas de un aumento exponencial de la radiactividad en un ser humano. Está narrado de forma clínica y visualizado mediante animaciones 3D estilo voxel que muestran una escalada de destrucción desde lo urbano hasta lo cósmico.
+**Formato:** narrador_explicativo
+
+**Gancho** (pregunta_hipotetica, 0–5 s): «¿Qué pasaría si te volvieras cada vez más radiactivo? Un 1% más cada segundo.» — Establece inmediatamente una premisa de crecimiento exponencial (1%) que el cerebro humano no suele procesar bien, generando curiosidad por el resultado final.
+**Planteamiento:** Se sitúa al espectador en una calle concurrida, comparando su radiactividad inicial con la de cualquier persona normal antes de iniciar el contador.
+**Estructura:**
+- 0 s · gancho · La pregunta hipotética: Introducción de la premisa del 1% por segundo.
+- 15 s · escalada · Escalada urbana: Alarmas policiales, efectos en dispositivos electrónicos y evacuación de la ciudad.
+- 117 s · giro · El límite de los átomos: Explicación de que el cuerpo humano se quedaría sin átomos para romper si no se repusieran.
+- 252 s · escalada · De calor a plasma: El sudor hierve, la ropa se quema y el aire alrededor comienza a brillar.
+- 363 s · climax · El nivel Hiroshima: La energía emitida equivale a bombas nucleares cada pocos segundos, vaporizando Manhattan.
+- 483 s · escalada · Escala planetaria: Destrucción de la atmósfera, ebullición de los océanos y fragmentación de la Tierra.
+- 603 s · climax · Escala estelar y colapso: Supera la luminosidad del Sol y de la galaxia, terminando en la creación de un agujero negro.
+- 663 s · resolucion · Reflexión final: Cierre sobre la magnitud del tiempo y la energía.
+**Retención:**
+- 15 s · contador_creciente: HUD en pantalla mostrando 'Tiempo pasado' y 'Multiplicador de radiación'.
+- 27 s · escalada_de_apuestas: Pasa de una simple alarma de pager a la evacuación masiva de Nueva York.
+- 504 s · revelacion_gradual: Muestra cómo los planetas vecinos van desapareciendo a medida que la onda de choque lumínica los alcanza.
+**Transiciones:** Utiliza saltos de escala espacial apoyados por el contador de tiempo, pasando de planos a pie de calle a planos satelitales y finalmente astronómicos.
+**Escalada:** Exponencial pura. Los primeros minutos son cambios sutiles (alarmas), los minutos centrales son desastres locales (incendios) y el final es destrucción cósmica total.
+**Final:** conclusion_reflexiva — El vídeo termina cuando la densidad de energía es tal que la propia luz colapsa en un agujero negro, deteniendo el proceso.
+
+**Voz:** humana, masculina, Inglés (narrado), subtítulos en español · tono Clínico, calmado, didáctico · velocidad media · pausas: Breves para permitir que el espectador procese las cifras en pantalla. · énfasis: En las comparaciones de energía (ej. Bombas de Hiroshima). · emoción: Neutral · relación con imagen: Sincrónica; describe exactamente lo que la animación muestra.
+
+**Visual:** 3d_low_poly · Estilo Voxel (similar a Minecraft pero con mayor fidelidad lumínica y efectos de partículas). · paleta Gris urbano, Naranja fuego, Blanco plasma, Negro espacial
+- Personajes: Representaciones humanas minimalistas sin rostros (estilo 'blocky').
+- Escenarios: Ciudad de Nueva York, órbita terrestre, sistema solar, espacio profundo.
+- Iluminación: Dinámica; la fuente de luz es el protagonista, cuya intensidad cambia de rojo a blanco cegador.
+- Cámara: Alternancia entre primera persona, planos generales de la ciudad y planos orbitales de gran escala.
+- Transiciones: Corte directo; Zoom out radical para cambiar de escala.
+- Efectos: Partículas de fuego; Ondas de choque; Efecto de estática en cámaras por radiación.
+- Conceptos abstractos: Usa contadores matemáticos y notación científica para visualizar la magnitud inabarcable de la radiación.
+- Textos/HUD: HUD persistente en la esquina superior izquierda con datos de tiempo y radiación.
+
+**Edición:** ritmo variable · plano medio ≈8 s · 7 cambios/min
+- Música: Ambiental y tensa. Aumenta en volumen y capas rítmicas a medida que el desastre crece.
+- SFX: Alarmas, fuego, explosiones sordas en el espacio, pitidos electrónicos.
+- Anti-repetición: Cambia constantemente la escala (de un pager a una galaxia) para mantener el interés.
+- Gancho medido (4 fps): {'cortes_en_gancho': 12, 'plano_medio_gancho_s': 4.62, 'cortes_por_min_gancho': 12.0} · primer fotograma: Vista aérea de una intersección urbana en estilo voxel. Detiene el scroll porque un personaje en medio del paso de cebra comienza a emitir un brillo naranja intenso, rompiendo la estética monótona de la ciudad.
+
+**Miniatura:** «YOU» · Perspectiva aérea de una ciudad nocturna en estilo voxel con un punto de luz central intensamente brillante que representa al espectador. · colores Azul oscuro; Dorado; Blanco · captura_del_video
+**Título:** pregunta_what_if · brecha: Plantea una progresión matemática (1% cada segundo) aplicada a un fenómeno peligroso, invitando a descubrir el punto de colapso total. · promesa vs contenido: El vídeo cumple exactamente con lo prometido, utilizando el mismo estilo visual para desarrollar la escala de destrucción sugerida.
+
+**Por qué funciona (hipótesis):**
+- La progresión lógica y matemática (crecimiento exponencial) es fascinante para la audiencia interesada en ciencia.
+- El estilo visual Low Poly/Voxel es muy popular gracias a juegos como Minecraft o Roblox, lo que lo hace accesible y visualmente limpio.
+- La técnica de comparar magnitudes incomprensibles con cosas conocidas (Hiroshima, dinosaurios) ayuda a retener la atención.
+**Debilidades:**
+- La duración de casi 11 minutos puede ser excesiva para espectadores con poca paciencia, dado que el patrón se vuelve predecible a mitad del vídeo.
+- Requiere un nivel básico de comprensión de notación científica para apreciar plenamente las cifras del HUD.
+
+### What If You Were Reborn With All Your Memories?
+https://youtu.be/297D7Xesn8Q · OTHERWISE · 957,275 vistas · x159.04 · 10 min
+
+**Resumen:** Un hombre mayor que muere en un hospital renace como bebé con todos sus recuerdos del pasado, utilizándolos para amasar una fortuna y salvar la vida de su padre de un infarto. Está contado en formato de historia en primera persona con animación 2D minimalista y voz en off emotiva.
+**Formato:** historia_personaje
+
+**Gancho** (pregunta_hipotetica, 0–20 s): «You're 82 and the heart monitor is the loudest thing in the room.» — Establece inmediatamente una atmósfera de vulnerabilidad y contraste entre el final de una vida y un monitor cardíaco ruidoso, enganchando con una voz íntima en segunda persona.
+**Planteamiento:** Plantea el escenario de morir a los 82 años y despertar siendo un recién nacido pero conservando intactos todos los recuerdos de tu vida anterior, incluyendo inversiones, eventos históricos y relaciones.
+**Estructura:**
+- 0 s · gancho · Introduccion y Muerte: El protagonista muere a los 82 años y su mente viaja al momento de su nacimiento.
+- 54 s · contexto · Bebe con Memoria: Se enfrenta a la humillación de ser un bebé mientras recuerda cada acción bursátil y score deportivo.
+- 145 s · escalada · La Relacion con Dad: Crece intentando convencer a su padre (un conductor de autobús) de comprar Google y Apple.
+- 317 s · giro · El plan para Dad: Escribe predicciones en un cuaderno para su padre y se obsesiona con evitar su muerte por infarto.
+- 597 s · climax · El Climax y Desenlace: El padre sufre un ataque al corazón en 2018; gracias a que el protagonista colocó un desfibrilador antes, le salvan la vida.
+- 534 s · resolucion · Conclusion: Reflexiona sobre que el dinero era lo fácil, lo verdaderamente importante era salvar a su padre.
+**Retención:**
+- 17 s · revelacion_gradual: El monitor cardíaco se detiene y la línea pasa a puntos antes de revelar el nacimiento.
+- 204 s · humor: Comentarios irónicos como 'Still driving the bus, Frank?' a su tío conductor.
+- 319 s · cuenta_atras: Lista de eventos futuros predichos (Lotería, Pluto, Google, iPhone, Bitcoin).
+- 456 s · cliffhanger: La tensión sobre el infarto del padre en marzo de 2018 y si logrará salvarlo a tiempo.
+- 581 s · recap: Resumen final de llamadas perdidas a cero y net worth 'a lot'.
+**Transiciones:** Utiliza saltos temporales marcados en pantalla con años y edad (+2000 · 10 MONTHS), acompañados de cambios en la voz en off y transiciones visuales de zoom o barrido.
+**Escalada:** Comienza con la vulnerabilidad extrema de un recién nacido, escala a la frustración de no poder comprar acciones a los 6 años, pasa por la acumulación de millonazos con Bitcoin y culmina en la desesperada carrera contrarreloj para salvar la vida de su padre.
+**Final:** conclusion_reflexiva — El protagonista sostiene el cuaderno abierto en la página de su padre, concluyendo que el dinero fue la parte fácil y que lo único que importaba era salvarlo.
+
+**Voz:** humana, masculina, ingles_americano · tono melancólico, reflexivo, íntimo y narrativo · velocidad media · pausas: estratégicas para dar peso emocional a las revelaciones · énfasis: en fechas clave, nombres y emociones familiares · emoción: ternura, urgencia, alivio final · relación con imagen: narración en primera persona que describe exactamente lo que ocurre en pantalla con un tono de voz en off tipo diario personal
+
+**Visual:** 2d_vectorial · minimalista moderno, estilo stickman estilizado con cabezas redondas negras con antenas y gafas · paleta #1a2035, #ffffff, #000000, #ffd700, #ff4d4d, #4da6ff
+- Personajes: Personajes siluetas negras con rasgos blancos (gafas, ojos expresivos, gorras)
+- Escenarios: habitaciones de hospital, casas minimalistas, oficinas y calles vectoriales oscuras con toques de color azul y rojo
+- Iluminación: tenue, nocturna, con contrastes entre oscuridad y pantallas de monitores brillantes
+- Cámara: planos generales estáticos, travellings horizontales simulando movimiento de autobús o paso del tiempo, zooms suaves a elementos clave como notas o gráficos
+- Transiciones: fundidos a negro; desplazamientos laterales tipo carrusel de fotos
+- Efectos: pulsos de líneas de electrocardiograma; partículas de lluvia; efectos de brillo en los ojos al recordar
+- Conceptos abstractos: visualiza el paso del tiempo con líneas de tiempo, gráficos bursátiles ascendentes/descendentes y notas adhesivas en la nevera
+- Textos/HUD: tipografía sans-serif limpia, blanca y amarilla, ubicada en HUDs superiores (net worth, edad, año) o en notas de papel con tachones rojos
+
+**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
+- Música: melodía de piano nostálgica al principio, con sintetizadores y ritmos más dinámicos cuando habla de inversiones y bitcoin, volviendo al piano emotivo en el clímax
+- SFX: latidos de corazón, pitidos de monitor cardíaco, lluvia, sonido de lápiz escribiendo, clics de ratón
+- Anti-repetición: cambio constante de escenarios (hospital, cocina, colegio, banco, autocar, habitación de la infancia) y variaciones visuales en los gráficos y objetos
+- Gancho medido (4 fps): {'cortes_en_gancho': 15, 'plano_medio_gancho_s': 3.75, 'cortes_por_min_gancho': 15.0} · primer fotograma: Una persona anciana en una cama de hospital de noche durante una tormenta. Detiene el scroll porque plantea una situación de vulnerabilidad extrema y muerte inminente con un tono melancólico y visualmente minimalista.
+
+**Miniatura:** «I REMEMBER EVERYTHING.» · Primer plano de un bebé con rasgos de adulto en una cuna, mirando con picardía y confianza hacia el espectador. Al fondo, un hombre mayor (su padre o él mismo en el futuro) lo observa con asombro. Flotando alrededor del bebé hay iconos tecnológicos y financieros (Bitcoin, gráficos bursátiles, smartphones) que sugieren conocimiento previo del futuro. · colores amarillo; azul; blanco; negro · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Qué harías exactamente y cómo cambiaría tu vida si conservaras toda tu experiencia y memoria en un cuerpo de recién nacido? · promesa vs contenido: La promesa visual y textual cumple exactamente con la narrativa del vídeo: un renacimiento con memoria intacta que permite manipular el futuro financiero y salvar a seres queridos.
+
+**Por qué funciona (hipótesis):**
+- Combina la fantasía clásica de los viajes en el tiempo / segunda oportunidad con un anclaje emocional muy potente: la relación con el padre.
+- Utiliza un formato visual limpio y reconocible (estilo Kurzgesagt/Simplified) que facilita la digestión de conceptos financieros complejos.
+- Mantiene una tensión narrativa constante gracias al 'efecto mariposa' y la cuenta atrás hacia el infarto del padre.
+**Debilidades:**
+- La premisa de que un bebé de pocos años entienda y prediga con tanta precisión milimétrica la macroeconomía requiere mucha suspensión de la incredulidad.
+- Algunos chistes recurrentes sobre el tío Rick conductor de autobús pueden restar algo de seriedad al drama principal.
+
+### ¿Por qué siempre te despiertas a las 3 de la mañana?
+https://youtu.be/hvvO9brPNZM · Homo Curioso · 885,555 vistas · x79.96 · 22 min
+
+**Resumen:** Vídeo de divulgación y escenarios hipotéticos sobre por qué los humanos solemos despertarnos de forma recurrente alrededor de las 3:00 de la madrugada, explorando la historia del sueño bifásico, la respuesta hormonal del estrés (cortisol) y la terapia de control de estímulos (CBT-I).
+**Formato:** narrador_explicativo
+
+**Gancho** (pregunta_hipotetica, 0–7 s): «Son las 3:07 de la mañana. Tus ojos están abiertos de par en par, fijos en la oscuridad del techo. No hubo un ruido, no hubo una pesadilla, no hubo ningún motivo.» — Conecta de inmediato con una experiencia universal muy específica y frustrante que millones de personas sufren en algún momento.
+**Planteamiento:** Presenta el misterio cotidiano de despertarse siempre a la misma hora exacta (las 3 AM) sin motivo aparente.
+**Estructura:**
+- 0 s · gancho · El misterio de las 3 AM: Introducción al despertar nocturno sin causa.
+- 149 s · contexto · El experimento histórico de Thomas Wehr: Cómo vivían y dormían nuestros antepasados en la oscuridad total.
+- 397 s · escalada · La hipótesis del centinela: Por qué nuestros cuerpos evolutivamente se turnan para vigilar en la noche.
+- 655 s · giro · El reloj interno y el cortisol: El papel de las hormonas de estrés y la configuración de fábrica del cuerpo.
+- 1031 s · climax · La trampa de mirar el reloj: Por qué mirar la hora refuerza el insomnio y activa el cerebro.
+- 1073 s · resolucion · Soluciones y conclusión: Técnicas de control de estímulos y reencuadre mental para volver a dormir.
+**Retención:**
+- 7 s · pregunta_al_espectador: ¿Por qué tu propio cuerpo te despierta casi a la misma hora?
+- 150 s · bucle_abierto: Plantea el experimento de aislar la luz artificial durante un mes.
+- 1031 s · interrupcion_de_patron: Cambia el enfoque hacia el pequeño gesto de mirar el despertador.
+**Transiciones:** Preguntas retóricas del narrador, frases puente conectando la evolución histórica con la neurociencia moderna.
+**Escalada:** Empieza con un problema cotidiano e individual, profundiza en la evolución antropológica, pasa por experimentos científicos de privación de luz y culmina con soluciones prácticas basadas en terapia cognitiva.
+**Final:** conclusion_reflexiva — Mensaje tranquilizador de que despertarse a las 3 AM es un recuerdo evolutivo y un hábito moldeable que se puede desaprender.
+
+**Voz:** humana, masculina, español neutro · tono cercano, intrigante y divulgativo · velocidad media · pausas: estrategicas para dar peso a las preguntas · énfasis: en cifras, nombres de estudios y conceptos clave · emoción: curiosidad y calma resolutiva · relación con imagen: sincronización perfecta entre lo narrado y las ilustraciones o infografías
+
+**Visual:** 2d_ilustrada · estilo de dibujo animado plano con líneas claras y personajes tipo stickman amigables · paleta azul noche, naranja cálido, verde suave, blanco, gris
+- Personajes: protagonista genérico de cabeza redonda y extremidades de línea, científicos en bata y hombres prehistóricos
+- Escenarios: habitaciones oscuras de noche, laboratorios científicos, sabanas africanas, cuevas ancestrales
+- Iluminación: contraste entre tonos oscuros nocturnos y cálidos/luminosos en las explicaciones diurnas
+- Cámara: planos generales de escenarios, planos medios de personajes y primeros planos de relojes y gráficos
+- Transiciones: cortes directos; fundidos encadenados; desplazamientos laterales
+- Efectos: destellos de luz; ondas sonoras visuales; animaciones de relojes y engranajes
+- Conceptos abstractos: representados mediante infografías limpias, gráficos de barras, diagramas cerebrales y dibujos esquemáticos
+- Textos/HUD: tipografía sans-serif limpia en rótulos y palabras clave en pantalla (ej. 'CUENTAS', 'HOY', 'BASK')
+
+**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
+- Música: melodías misteriosas y suaves al principio, ritmos dinámicos de investigación y tonos relajantes al final
+- SFX: relojes marcando, timbres, campanas, sonidos de ambiente nocturno
+- Anti-repetición: variación constante entre animaciones de personajes, gráficos científicos, material de archivo y esquemas históricos
+- Gancho medido (4 fps): {'cortes_en_gancho': 11, 'plano_medio_gancho_s': 5.0, 'cortes_por_min_gancho': 11.0} · primer fotograma: Un personaje en la cama mirando fijamente al techo en la oscuridad a las 3:07 AM, lo que genera inmediata identificación y retiene el scroll.
+
+**Miniatura:** «¿POR QUÉ 3 AM?» · Plano medio de una pareja en la cama. A la izquierda un hombre con ojeras, sudoroso y con insomnio. A la derecha una mujer durmiendo plácidamente. Al fondo un despertador digital marca las 3:00 AM. · colores amarillo; azul; rojo · ilustracion_dedicada
+**Título:** pregunta_otra · brecha: ¿Cuál es la razón fisiológica o psicológica exacta por la que mi cuerpo me despierta siempre a las 3 de la mañana? · promesa vs contenido: Cumple perfectamente, ya que el vídeo explica de forma divulgativa y científica las causas de este fenómeno (sueño bifásico, cortisol, etc.).
+
+**Por qué funciona (hipótesis):**
+- Aborda un problema de salud y bienestar universal (el insomnio nocturno) generando identificación inmediata.
+- Combina la ciencia rigurosa con la antropología evolutiva de forma accesible y entretenida.
+- Estructura el contenido de forma lógica desde el síntoma hasta la causa evolutiva y las soluciones prácticas.
+**Debilidades:**
+- El vídeo es muy largo (más de 20 minutos), lo que puede fatigar la atención si el espectador busca una respuesta rápida.
+- Algunas transiciones temáticas entre antropología y cronobiología pueden resultar densas.
+
+### What IF You Could Stop Time?
+https://youtu.be/YznR5NmI3bc · IFOLOGY · 885,333 vistas · x52.07 · 10 min
+
+**Resumen:** Un vídeo de divulgación narrativa e hipotética que explora las consecuencias físicas y psicológicas de poder detener el tiempo, estructurado mediante reglas, escalada de poder y un conflicto dramático con otros manipuladores del tiempo.
+**Formato:** pov_segunda_persona
+
+**Gancho** (in_media_res, 0–35 s): «You're at lunch, laughing at something your friend just said, and you knock over your juice...» — Arranca directamente en una situación cotidiana muy identificable y la interrumpe visualmente con el tiempo detenido, generando curiosidad inmediata.
+**Planteamiento:** Explica la paradoja del tiempo congelado, cómo funcionaría a nivel físico (ceguera, sordera, asfixia por aire estático) y las reglas iniciales para que el superpoder sea viable.
+**Estructura:**
+- 0 s · gancho · Introducción y el accidente: El protagonista tira un vaso de zumo en la cafetería y detiene el tiempo para solucionarlo.
+- 36 s · contexto · La ciencia del tiempo: Explicación de la ilusión de la parada temporal, relatividad y el funcionamiento físico real.
+- 201 s · escalada · Las Tres Reglas: Establecimiento de las leyes de la parada temporal: burbuja de aire/luz, tocar objetos para moverlos, y el desgaste del tiempo personal.
+- 540 s · climax · El giro y la confrontación: Aparece una organización de personas que también pueden parar el tiempo, culminando en un enfrentamiento final.
+- 590 s · cta · Cierre y llamada a la acción: Pregunta final al espectador sobre qué bando elegiría.
+**Retención:**
+- 36 s · pregunta_al_espectador: What if you could stop time?
+- 201 s · escalada_de_apuestas: De pequeños trucos egoístas a problemas existenciales y de envejecimiento acelerado.
+- 540 s · cliffhanger: La revelación de que hay más personas con el poder y una mujer misteriosa no congelada.
+**Transiciones:** Uso de preguntas retóricas, saltos temporales guiados por la voz en off y transiciones fluidas entre animación 3D y gráficos explicativos minimalistas.
+**Escalada:** Comienza con travesuras menores (hacer trampas en exámenes, evitar que se caigan cosas), pasa a dilemas morales y de envejecimiento, y termina en un thriller de crimen y conspiración.
+**Final:** cliffhanger_parte2 — El protagonista se enfrenta a un grupo de usuarios del tiempo y queda la duda de si unirse o luchar, emplazando a una segunda parte.
+
+**Voz:** humana, masculina, inglés americano neutro · tono cercano, cinematográfico y misterioso · velocidad media · pausas: bien medidas en los puntos de suspense · énfasis: marcado en las consecuencias negativas del poder · emoción: intrigante · relación con imagen: sincronización perfecta entre lo que se describe y lo que ocurre en pantalla
+
+**Visual:** 3d_low_poly · minimalista estilizado con personajes sin rostro (stick figures esféricos 3D) · paleta #1a1a2e, #ffffff, #4a90e2, #e74c3c
+- Personajes: avatares negros con capuchas y sudaderas, diferenciados por colores de ropa
+- Escenarios: institutos, suburbios americanos, autopistas, tiendas y salones
+- Iluminación: clave baja nocturna o iluminación plana diurna con filtros de congelación
+- Cámara: movimientos de grúa, travellings laterales lentos y zooms dramáticos en primeros planos
+- Transiciones: corte seco; fundido a negro; congelación de frame con ondas expansivas
+- Efectos: partículas flotantes de nieve/polvo congeladas; ondas de choque circulares translúcidas al activar el poder
+- Conceptos abstractos: representación mediante gráficos vectoriales 2D minimalistas sobre fondos oscuros para explicar física y relatividad
+- Textos/HUD: tipografía sans-serif bold en amarillo y blanco, estilo UI moderna de videojuego o HUD de cámara
+
+**Edición:** ritmo variable · plano medio ≈3.5 s · 18 cambios/min
+- Música: lo-fi/synthwave instrumental con tensión creciente y ritmos pausados
+- SFX: sonidos metálicos de pausa temporal, zumbidos graves y efectos Foley muy limpios
+- Anti-repetición: None
+- Gancho medido (4 fps): {'cortes_en_gancho': 13, 'plano_medio_gancho_s': 4.29, 'cortes_por_min_gancho': 13.0} · primer fotograma: Muestra una escena 3D minimalista en una cafetería escolar con personajes sencillos y coloridos. Detiene el scroll porque plantea una situación cotidiana dinámica y atractiva visualmente con un estilo cartoon limpio.
+
+**Miniatura:** «PAUSED.» · Primer plano de un personaje animado en estilo stickman estilizado que apunta directamente hacia el espectador, con una interfaz de pausa flotando sobre su dedo. · colores azul; negro; amarillo; blanco · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Cómo sería exactamente la experiencia y qué peligros o ventajas reales traería detener el tiempo? · promesa vs contenido: El vídeo cumple plenamente al explorar detalladamente las consecuencias físicas, técnicas y dramáticas de congelar el tiempo.
+
+**Por qué funciona (hipótesis):**
+- Transforma un tropo clásico de la ficción (parar el tiempo) en un sistema de reglas físicas riguroso y con consecuencias negativas tangibles.
+- Combina la estética visual minimalista y atractiva en 3D con una narración en segunda persona muy inmersiva.
+- Estructura el vídeo en una progresión natural: de travesuras inocentes a dilemas morales y finalmente a una trama de suspense con otros antagonistas.
+**Debilidades:**
+- La premisa de envejecer en el tiempo detenido puede resultar confusa si no se analiza desde la perspectiva de la relatividad temporal estricta.
+- El ritmo decae ligeramente en la sección intermedia de listado de reglas.
+
+### ¿Qué Pasaría si Volvieras al Kínder con la Mente de un Navy SEAL?
+https://youtu.be/y7qNlAk6HwM · Supongamos · 875,695 vistas · x122.07 · 10 min
+
+**Resumen:** El vídeo narra la experiencia hipotética de un ex-Navy SEAL que, conservando sus capacidades mentales adultas y su disciplina, se ve atrapado en el cuerpo de un niño de seis años durante el jardín de infancia. Utilizando situaciones cotidianas escolares como metáforas de misiones tácticas, explora cómo la mentalidad de élite se enfrenta a limitaciones físicas extremas, enfatizando la importancia de mantener la calma en situaciones de estrés.
+**Formato:** historia_personaje
+
+**Gancho** (in_media_res, 0–1 s): «5:59 de la mañana. Abres los ojos un minuto antes de la alarma.» — Genera intriga inmediata al establecer una rutina disciplinada y militarizada en un contexto inusual, despertando curiosidad sobre el personaje.
+**Planteamiento:** Presenta al protagonista con la mente de un Navy SEAL en el cuerpo de un niño de 6 años, estableciendo las reglas de su nueva realidad y su conflicto interno.
+**Estructura:**
+- 0 s · gancho · Despertar militar: Se establece la premisa del protagonista con mentalidad de Navy SEAL en el kínder.
+- 56 s · escalada · La regla de los tres: Introducción de los principios tácticos del SEAL adaptados a la vida escolar.
+- 110 s · escalada · Simulacro de incendio: Aplicación de la disciplina militar en una situación escolar caótica.
+- 605 s · climax · El rescate: El momento de tensión máxima en la granja donde el protagonista debe actuar para salvar a un compañero.
+- 612 s · cta · Conclusión: Reflexión final sobre la supervivencia y llamada a la acción para la parte 2.
+**Retención:**
+- 56 s · pregunta_al_espectador: ¿Y si volvieras al kínder con la mente de un Navy SEAL?
+- 346 s · cuenta_atras: Explicación de la regla de los tres en situaciones de vida o muerte.
+- 605 s · escalada_de_apuestas: El riesgo de ahogamiento real durante la excursión escolar.
+**Transiciones:** Uso de narración en voz en off que conecta las situaciones escolares con principios tácticos, facilitando saltos temporales y temáticos.
+**Escalada:** La tensión aumenta desde una rutina matutina disciplinada hacia situaciones de riesgo creciente, culminando en un incidente de vida o muerte que pone a prueba la filosofía del personaje.
+**Final:** cta_siguiente_video — El vídeo cierra con una pregunta al espectador invitando a comentar y prometer una continuación.
+
+**Voz:** ia_tts, masculina, español_latino · tono serio_y_dramático · velocidad media · pausas: bien_marcadas · énfasis: temas_de_supervivencia_y_reglas_militares · emoción: tranquila_pero_urgente · relación con imagen: sincronización precisa
+
+**Visual:** 2d_vectorial · minimalista_estilo_stickman · paleta oscuro, naranja, verde, amarillo
+- Personajes: estilo silueta con detalles distintivos para diferenciar a los personajes.
+- Escenarios: entornos escolares y de naturaleza ilustrados de forma simplificada.
+- Iluminación: dramática, con sombras fuertes para enfatizar el tono serio.
+- Cámara: planos generales para contexto, planos medios y primeros planos en momentos de tensión.
+- Transiciones: fundidos_encadenados; cortes_secos
+- Efectos: partículas_de_polvo; destellos_de_luz
+- Conceptos abstractos: uso de diagramas de barras, gráficos de ritmo cardíaco y contadores de tiempo superpuestos.
+- Textos/HUD: tipografía negrita, blanca o dorada, posicionada de forma estratégica para reforzar puntos clave.
+
+**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
+- Música: música de suspenso tipo thriller que incrementa en intensidad durante momentos críticos.
+- SFX: ambientales, pasos, agua, alarmas.
+- Anti-repetición: variación constante de escenarios (casa, escuela, granja) y tipos de gráficos.
+- Gancho medido (4 fps): {'cortes_en_gancho': 21, 'plano_medio_gancho_s': 2.73, 'cortes_por_min_gancho': 21.0} · primer fotograma: Un reloj despertador digital oscuro mostrando las 5:59 AM en números naranjas brillantes, con un ambiente nocturno y de ciudad al fondo. Detiene el scroll por la intriga del reloj minimalista y la hora exacta.
+
+**Miniatura:** «NAVY SEAL 6 AÑOS» · Pantalla dividida en dos mitades: a la izquierda, un Navy SEAL con equipamiento táctico completo; a la derecha, un niño haciendo flexiones en un salón de kínder rodeado de compañeros sorprendidos. · colores amarillo; azul; blanco; negro · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Cómo reaccionarían los profesores y niños ante un infante con tácticas militares extremas y disciplina de élite? · promesa vs contenido: Cumple plenamente, ya que el vídeo desarrolla detalladamente la historia del ex-SEAL atrapado en el cuerpo de un niño de seis años usando metáforas tácticas escolares.
+
+**Por qué funciona (hipótesis):**
+- La combinación de un entorno familiar e infantil con una mentalidad militar de élite crea un contraste muy atractivo.
+- El uso de la 'regla de los tres' aporta verosimilitud y un marco educativo dentro del escenario ficticio.
+- La animación minimalista permite que el espectador se concentre en la narrativa y los principios tácticos sin distracciones.
+**Debilidades:**
+- La duración del vídeo (más de 10 minutos) podría ser excesiva para algunos espectadores pese al buen ritmo.
+- La repetición constante de 'Lento es suave, suave es rápido' puede llegar a ser redundante.
+
+### What If You and Your Best Friend Lived a Googolplex Years?
+https://youtu.be/UgIdpJG13Gc · Alternate You  · 872,948 vistas · x37.29 · 9 min
+
+**Resumen:** El video explora una pregunta hipotética extrema sobre qué sucedería si dos mejores amigos fueran inmortales y pasaran un googolplex de años juntos. A través de una narrativa visual estilizada, el video detalla la escala masiva del tiempo, desde la muerte de las estrellas hasta la descomposición de la materia y la posibilidad de nuevos universos. Es una historia sobre la amistad, la paciencia y el absurdo de las escalas cósmicas.
+**Formato:** historia_personaje
+
+**Gancho** (in_media_res, 0–10 s): «Day 1, a great white shark bites down on you. It loses three teeth, then it tries your best friend, Nick.» — Comienza con una acción inmediata, peligrosa y absurda que establece el tono de inmortalidad y aventura del video.
+**Planteamiento:** Presenta a los dos protagonistas como seres inmortales en una apuesta sobre quién se aburrirá primero, lo cual sirve de hilo conductor para escalas temporales inimaginables.
+**Estructura:**
+- 0 s · gancho · Introducción: El tiburón muerde a los protagonistas, estableciendo su invulnerabilidad.
+- 38 s · contexto · Explicación del Googolplex: Se define matemáticamente la magnitud del número googolplex.
+- 108 s · escalada · Escala Cósmica: El viaje por el espacio, la muerte de estrellas y galaxias.
+- 312 s · climax · El fin del universo: Descomposición de átomos, el vacío y los cerebros de Boltzmann.
+- 420 s · resolucion · Resolución de la apuesta: Alcanzan el 100% de la apuesta, resolviendo el conflicto de la paciencia.
+- 530 s · cta · Conclusión y CTA: Invitación a suscribirse y reflexionar sobre la apuesta.
+**Retención:**
+- 15 s · contador_creciente: El medidor de días/años en la esquina superior derecha.
+- 310 s · revelacion_gradual: La explicación de por qué podrían ser un 'Cerebro de Boltzmann'.
+**Transiciones:** Utiliza el contador de tiempo y los comentarios de los personajes para avanzar cronológicamente a través de eras cósmicas.
+**Escalada:** Comienza en la escala humana (océano), pasa a la astronómica (galaxias, agujeros negros) y termina en la escala cosmológica (desintegración de la materia).
+**Final:** cta_siguiente_video — Conclusión reflexiva sobre la apuesta y el siguiente paso, dejando el futuro abierto.
+
+**Voz:** humana, masculina, inglés · tono calmado, divulgativo, ligeramente irónico · velocidad media · pausas: estratégicas para enfatizar escalas · énfasis: en números extremos · emoción: asombro controlado · relación con imagen: narración directa de lo que ocurre
+
+**Visual:** 2d_vectorial · minimalista tipo 'stickman', colores planos, diseño muy limpio. · paleta negro, blanco, azul, verde, naranja
+- Personajes: dos stickmen (Nick y narrador) en tonos azul y verde.
+- Escenarios: espacio vacío, fondos de colores sólidos, representaciones esquemáticas de planetas/estrellas.
+- Iluminación: plana, sin sombras complejas, acentos de luz en elementos importantes.
+- Cámara: plano general estático mayormente con paneos laterales para simular el paso del tiempo.
+- Transiciones: fundidos a negro; corte directo
+- Efectos: partículas simples; brillos; ondulaciones de espacio-tiempo
+- Conceptos abstractos: uso de escalas logarítmicas, contadores, barras de progreso y comparativas de tamaño (átomos vs. estrellas).
+- Textos/HUD: tipografía sans-serif limpia, ubicada principalmente en el centro superior (fechas) y centro (datos técnicos).
+
+**Edición:** ritmo medio · plano medio ≈5 s · 12 cambios/min
+- Música: electrónica ambiental minimalista, cambia de tono hacia algo más existencial al final.
+- SFX: clics, sonidos de espacio, impactos, sonidos de interfaz (HUD).
+- Anti-repetición: introducción constante de nuevos conceptos visuales (agujeros negros, cerebros, nuevas galaxias) para mantener interés.
+- Gancho medido (4 fps): {'cortes_en_gancho': 11, 'plano_medio_gancho_s': 5.0, 'cortes_por_min_gancho': 11.0} · primer fotograma: Dos personajes de estilo stickman flotando bajo el agua con burbujas alrededor, detiene el scroll por su estilo de animación limpio y curioso.
+
+**Miniatura:** «A GOOGOL 10^100 A GOOGOLPLEX» · Pantalla dividida en dos mitades simétricas comparando un concepto a la izquierda con otro a la mayor escala a la derecha. · colores amarillo; azul; negro; blanco · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: Deja abierta la pregunta de cómo sobrevivirían y qué harían dos amigos durante un periodo de tiempo tan inimaginable como un googolplex de años. · promesa vs contenido: El vídeo cumple plenamente al explicar científicamente la escala del tiempo, los cambios en el universo y la relación entre los amigos a lo largo de esa enormidad temporal.
+
+**Por qué funciona (hipótesis):**
+- La inmortalidad permite explorar escalas temporales que normalmente son incomprensibles.
+- La dinámica de amistad humana aplicada a la escala universal hace que el contenido sea cercano.
+- El uso de una apuesta sencilla (20 dólares) mantiene al espectador enganchado a un resultado trivial en medio de la magnitud cósmica.
+**Debilidades:**
+- La duración total de 9 minutos puede resultar lenta para algunos espectadores.
+- Los conceptos físicos complejos son simplificados al extremo, lo que podría desilusionar a audiencias expertas.
+
 ### What If You Trained IN SECRET for 1 YEAR and Told NO ONE?
-https://youtu.be/IZijHSIkRs0 · What if City · 796,000 vistas · x79.6 · 10 min
+https://youtu.be/IZijHSIkRs0 · What if City · 799,008 vistas · x358.14 · 10 min
 
 **Resumen:** El vídeo explora mediante una simulación en segunda persona qué ocurriría física, psicológica y socialmente si una persona entrenara en absoluto secreto durante un año completo despertándose a las 5:00 AM. A través de hitos temporales (días 1, 3, 7, 14, 21, 45, 66, 90, 120, 180, 240 y 365), desmitifica la motivación rápida y analiza la neurociencia del hábito, el sobreentrenamiento y el verdadero poder de la disciplina silenciosa.
 **Formato:** pov_segunda_persona
@@ -547,62 +1341,8 @@ https://youtu.be/IZijHSIkRs0 · What if City · 796,000 vistas · x79.6 · 10 mi
 - La simplificación matemática de 'mejorar un 1% cada día' (1.01^365) es biológicamente irreal en adaptaciones de fuerza o resistencia a largo plazo.
 - El estilo de animación de figuras simples puede resultar infantil o genérico para audiencias que prefieren producciones cinematográficas o metraje real.
 
-### What If You Became 1% More Radioactive Every Second?
-https://youtu.be/l10gi_U-6rQ · Δ Delta · 1,000,000 vistas · x19.23 · 11 min
-
-**Resumen:** Escenario hipotético que explora las consecuencias físicas y astronómicas de un aumento exponencial de la radiactividad en un ser humano. Está narrado de forma clínica y visualizado mediante animaciones 3D estilo voxel que muestran una escalada de destrucción desde lo urbano hasta lo cósmico.
-**Formato:** narrador_explicativo
-
-**Gancho** (pregunta_hipotetica, 0–5 s): «¿Qué pasaría si te volvieras cada vez más radiactivo? Un 1% más cada segundo.» — Establece inmediatamente una premisa de crecimiento exponencial (1%) que el cerebro humano no suele procesar bien, generando curiosidad por el resultado final.
-**Planteamiento:** Se sitúa al espectador en una calle concurrida, comparando su radiactividad inicial con la de cualquier persona normal antes de iniciar el contador.
-**Estructura:**
-- 0 s · gancho · La pregunta hipotética: Introducción de la premisa del 1% por segundo.
-- 15 s · escalada · Escalada urbana: Alarmas policiales, efectos en dispositivos electrónicos y evacuación de la ciudad.
-- 117 s · giro · El límite de los átomos: Explicación de que el cuerpo humano se quedaría sin átomos para romper si no se repusieran.
-- 252 s · escalada · De calor a plasma: El sudor hierve, la ropa se quema y el aire alrededor comienza a brillar.
-- 363 s · climax · El nivel Hiroshima: La energía emitida equivale a bombas nucleares cada pocos segundos, vaporizando Manhattan.
-- 483 s · escalada · Escala planetaria: Destrucción de la atmósfera, ebullición de los océanos y fragmentación de la Tierra.
-- 603 s · climax · Escala estelar y colapso: Supera la luminosidad del Sol y de la galaxia, terminando en la creación de un agujero negro.
-- 663 s · resolucion · Reflexión final: Cierre sobre la magnitud del tiempo y la energía.
-**Retención:**
-- 15 s · contador_creciente: HUD en pantalla mostrando 'Tiempo pasado' y 'Multiplicador de radiación'.
-- 27 s · escalada_de_apuestas: Pasa de una simple alarma de pager a la evacuación masiva de Nueva York.
-- 504 s · revelacion_gradual: Muestra cómo los planetas vecinos van desapareciendo a medida que la onda de choque lumínica los alcanza.
-**Transiciones:** Utiliza saltos de escala espacial apoyados por el contador de tiempo, pasando de planos a pie de calle a planos satelitales y finalmente astronómicos.
-**Escalada:** Exponencial pura. Los primeros minutos son cambios sutiles (alarmas), los minutos centrales son desastres locales (incendios) y el final es destrucción cósmica total.
-**Final:** conclusion_reflexiva — El vídeo termina cuando la densidad de energía es tal que la propia luz colapsa en un agujero negro, deteniendo el proceso.
-
-**Voz:** humana, masculina, Inglés (narrado), subtítulos en español · tono Clínico, calmado, didáctico · velocidad media · pausas: Breves para permitir que el espectador procese las cifras en pantalla. · énfasis: En las comparaciones de energía (ej. Bombas de Hiroshima). · emoción: Neutral · relación con imagen: Sincrónica; describe exactamente lo que la animación muestra.
-
-**Visual:** 3d_low_poly · Estilo Voxel (similar a Minecraft pero con mayor fidelidad lumínica y efectos de partículas). · paleta Gris urbano, Naranja fuego, Blanco plasma, Negro espacial
-- Personajes: Representaciones humanas minimalistas sin rostros (estilo 'blocky').
-- Escenarios: Ciudad de Nueva York, órbita terrestre, sistema solar, espacio profundo.
-- Iluminación: Dinámica; la fuente de luz es el protagonista, cuya intensidad cambia de rojo a blanco cegador.
-- Cámara: Alternancia entre primera persona, planos generales de la ciudad y planos orbitales de gran escala.
-- Transiciones: Corte directo; Zoom out radical para cambiar de escala.
-- Efectos: Partículas de fuego; Ondas de choque; Efecto de estática en cámaras por radiación.
-- Conceptos abstractos: Usa contadores matemáticos y notación científica para visualizar la magnitud inabarcable de la radiación.
-- Textos/HUD: HUD persistente en la esquina superior izquierda con datos de tiempo y radiación.
-
-**Edición:** ritmo variable · plano medio ≈8 s · 7 cambios/min
-- Música: Ambiental y tensa. Aumenta en volumen y capas rítmicas a medida que el desastre crece.
-- SFX: Alarmas, fuego, explosiones sordas en el espacio, pitidos electrónicos.
-- Anti-repetición: Cambia constantemente la escala (de un pager a una galaxia) para mantener el interés.
-- Gancho medido (4 fps): {'cortes_en_gancho': 12, 'plano_medio_gancho_s': 4.62, 'cortes_por_min_gancho': 12.0} · primer fotograma: Vista aérea de una intersección urbana en estilo voxel. Detiene el scroll porque un personaje en medio del paso de cebra comienza a emitir un brillo naranja intenso, rompiendo la estética monótona de la ciudad.
-
-**Miniatura:** «YOU» · Perspectiva aérea de una ciudad nocturna en estilo voxel con un punto de luz central intensamente brillante que representa al espectador. · colores Azul oscuro; Dorado; Blanco · captura_del_video
-**Título:** pregunta_what_if · brecha: Plantea una progresión matemática (1% cada segundo) aplicada a un fenómeno peligroso, invitando a descubrir el punto de colapso total. · promesa vs contenido: El vídeo cumple exactamente con lo prometido, utilizando el mismo estilo visual para desarrollar la escala de destrucción sugerida.
-
-**Por qué funciona (hipótesis):**
-- La progresión lógica y matemática (crecimiento exponencial) es fascinante para la audiencia interesada en ciencia.
-- El estilo visual Low Poly/Voxel es muy popular gracias a juegos como Minecraft o Roblox, lo que lo hace accesible y visualmente limpio.
-- La técnica de comparar magnitudes incomprensibles con cosas conocidas (Hiroshima, dinosaurios) ayuda a retener la atención.
-**Debilidades:**
-- La duración de casi 11 minutos puede ser excesiva para espectadores con poca paciencia, dado que el patrón se vuelve predecible a mitad del vídeo.
-- Requiere un nivel básico de comprensión de notación científica para apreciar plenamente las cifras del HUD.
-
 ### What if Project Sundial was detonated?
-https://youtu.be/i031XXUCaCQ · OutwardAnimates · 756,000 vistas · x22.24 · 8 min
+https://youtu.be/i031XXUCaCQ · OutwardAnimates · 770,994 vistas · x43.73 · 8 min
 
 **Resumen:** Simulación técnica y visual de la detonación del 'Project Sundial', una bomba nuclear hipotética de 10.000 megatones. El vídeo utiliza una estética de videojuego 3D para detallar cronológicamente la destrucción total, desde la vaporización instantánea hasta el invierno nuclear global.
 **Formato:** narrador_explicativo
@@ -653,8 +1393,112 @@ https://youtu.be/i031XXUCaCQ · OutwardAnimates · 756,000 vistas · x22.24 · 8
 - La falta de personajes humanos con los que empatizar puede hacer que el impacto se sienta demasiado clínico para algunos.
 - El ritmo en la sección media (200-400 km) puede sentirse un poco lento por la repetición de datos térmicos.
 
+### Imagine If Every Human Woke Up 1 cm Tall
+https://youtu.be/p7Gc28Jzrfk · Just Imagine if · 599,712 vistas · x63.4 · 10 min
+
+**Resumen:** Vídeo hipotético en el que cada humano en la Tierra se vuelve de 1 centímetro de altura. Explora las consecuencias físicas, sociales, espaciales y de supervivencia con un tono humorístico y didáctico.
+**Formato:** comparacion_escala
+
+**Gancho** (pregunta_hipotetica, 0–13 s): «Imagine. Tomorrow morning, every human on the planet wakes up one centimeter tall.» — Plantea una premisa absurda pero fascinante de inmediato con imágenes claras y cotidianas.
+**Planteamiento:** Explica la física del cambio de tamaño, el volumen y la masa resultante (miligramos).
+**Estructura:**
+- 0 s · gancho · Premisa inicial: Presentación del escenario de 1 cm.
+- 20 s · escalada · Física y peso: Cómo cambian el volumen y el peso (14 mg).
+- 45 s · escalada · Vida cotidiana: Móviles gigantes, voz aguda, distancias kilométricas.
+- 111 s · contexto · Leyes de la física (J.B.S. Haldane): Por qué caerse no mata y el agua es un peligro mortal.
+- 217 s · giro · La amenaza de las mascotas: El gato y el perro como gigantes monstruosos.
+- 309 s · escalada · El mundo exterior: Coches parados, palomas gigantes y lluvia peligrosa.
+- 418 s · resolucion · Nueva civilización: Comida infinita (una baguette alimenta a 13.000), ciudades de Lego y acuarios.
+- 602 s · climax · El viaje a Marte: Usar cohetes reales para viajar a Marte a escala.
+- 540 s · final · El regreso: El gato vuelve a cerrar la puerta y todo se reinicia.
+**Retención:**
+- 20 s · revelacion_gradual: Explicar las matemáticas de la reducción cúbica paso a paso.
+- 217 s · interrupcion_de_patron: Aparece el gato de la casa como si fuera Godzilla.
+- 602 s · escalada_de_apuestas: Pasar de sobrevivir en casa a planificar un viaje espacial a Marte con cohetes Falcon Heavy.
+**Transiciones:** Preguntas directas, saltos temporales (Día 1, Semana 1, Mes 3) y frases puente con humor.
+**Escalada:** Empieza con los problemas cotidianos de la cama y el teléfono, pasa a la física y mascotas, escala a la sociedad mundial y termina organizando un viaje a Marte.
+**Final:** giro — El gato vuelve a abrir la puerta y todo vuelve a la normalidad con humor.
+
+**Voz:** humana, masculina, ingles_americano · tono dinamico_divulgativo · velocidad media · pausas: estrategicas · énfasis: en cifras y contrastes de tamaño · emoción: asombro_y_comedia · relación con imagen: sincronia_perfecta
+
+**Visual:** 2d_ilustrada · cartoon_vectorial_limpio · paleta #FFEB3B, #00BCD4, #FF9800, #E91E63, #9C27B0
+- Personajes: humanos minimalistas con cuerpos amarillos/rosas/azules sin rostro detallado
+- Escenarios: habitaciones, calles, cocina, superficie marciana
+- Iluminación: plana_luminosa
+- Cámara: travelling horizontal, cenital, zooms bruscos para enfatizar escala
+- Transiciones: cortes directos; desplazamientos laterales
+- Efectos: sonidos de dibujos animados; efectos de texto flotante
+- Conceptos abstractos: Usa objetos cotidianos (teléfonos, escalones, tazas, cerillas) para comparar escalas visualmente.
+- Textos/HUD: Tipografía sans-serif gruesa, amarilla y blanca, estilo infografía clara y limpia.
+
+**Edición:** ritmo rapido · plano medio ≈3 s · 20 cambios/min
+- Música: alegre_curiosa_con_in crescendo dramatico en momentos espaciales
+- SFX: muy presentes (bloop, thonk, coo, roooar)
+- Anti-repetición: cambio constante de escenarios (dormitorio, cocina, calle, espacio, Marte)
+- Gancho medido (4 fps): {'cortes_en_gancho': 9, 'plano_medio_gancho_s': 6.0, 'cortes_por_min_gancho': 9.0} · primer fotograma: Ilustración limpia y colorida de un dormitorio visto de lado con una cama y ventana al fondo. Detiene el scroll por su estética de animación animada y limpia.
+
+**Miniatura:** «EVERY HUMAN IS 1CM TALL» · Plano contrapicado extremo donde un zapato gigante está a punto de pisar a personajes diminutos en medio de una calle urbana. · colores rojo; amarillo; azul; blanco · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Cómo sobreviviríamos a un mundo cotidiano midiendo solo 1 centímetro? · promesa vs contenido: El vídeo cumple perfectamente al explorar de manera detallada y visual las consecuencias físicas y de supervivencia de medir 1 centímetro.
+
+**Por qué funciona (hipótesis):**
+- Combina la ciencia real (leyes de escala de Haldane) con situaciones absurdas y cotidianas.
+- El ritmo visual es extremadamente ágil, cambiando de escala constantemente para mantener la curiosidad.
+- El humor visual y sonoro (efectos de sonido caricaturescos) hace que conceptos científicos pesados sean muy entretenidos.
+**Debilidades:**
+- La premisa es un escenario puramente fantástico llevado al extremo matemático, lo que puede resultar repetitivo hacia el final de la sección espacial.
+
+### El día que encerraron mi instituto, SOLO yo sabía qué hacer
+https://youtu.be/DiqVv_BHSkk · HUMANO 2.0 · 584,892 vistas · x47.6 · 21 min
+
+**Resumen:** El vídeo utiliza un estilo de animación minimalista tipo 'stickman' para narrar una historia hipotética de un alumno que sobrevive a un atacante en su instituto gracias a los consejos de supervivencia que aprendió de su abuelo bombero. La narración en segunda persona involucra al espectador en la toma de decisiones críticas bajo presión, intercalando hechos reales sobre psicología de emergencia y supervivencia.
+**Formato:** pov_segunda_persona
+
+**Gancho** (afirmacion_impactante, 0–1 s): «No te quedas paralizado.» — Establece inmediatamente el conflicto y la respuesta del espectador frente a una situación de alto riesgo.
+**Planteamiento:** Presenta el escenario de una situación de confinamiento real en un centro educativo, posicionando al espectador como el protagonista.
+**Estructura:**
+- 0 s · gancho · Escenario: Situación de emergencia en el aula.
+- 120 s · contexto · Ciencia de la respuesta al miedo: Explicación biológica de la adrenalina y la visión de túnel.
+- 300 s · escalada · La regla de oro: Huye, escóndete, enfréntate.
+- 600 s · climax · Acción bajo presión: El protagonista aplica los conocimientos para sobrevivir.
+- 1200 s · resolucion · Consecuencias y reflexiones: Efectos postraumáticos y validación externa.
+- 1260 s · cta · Cierre: Invitación a comentar y suscribirse.
+**Retención:**
+- 600 s · cuenta_atras: El uso del reloj y tiempos de respuesta.
+- 1200 s · revelacion_gradual: La historia de cómo el protagonista se convierte en un héroe social.
+**Transiciones:** Basadas en el avance de la cuenta atrás y el uso de preguntas directas al espectador para mantener la tensión narrativa.
+**Escalada:** La tensión aumenta de una amenaza pasiva (la puerta cerrada) a una confrontación física directa contra el atacante.
+**Final:** cta_siguiente_video — Reflexión sobre qué harías tú en esa situación y llamada a la acción para suscribirse.
+
+**Voz:** humana, masculina, español_peninsular · tono serio y directivo · velocidad variable · pausas: estratégicas para enfatizar decisiones · énfasis: claro en las instrucciones de seguridad · emoción: urgente · relación con imagen: sincronización precisa con eventos
+
+**Visual:** 2d_vectorial · minimalista · paleta negro, blanco, rojo, naranja
+- Personajes: stickman con colores distintivos
+- Escenarios: entorno escolar oscuro y técnico
+- Iluminación: dramática, uso de luces rojas para peligro
+- Cámara: planos generales de aula y primeros planos para estados emocionales
+- Transiciones: fundidos a negro
+- Efectos: luces de patrulla; efecto de ruido de estática
+- Conceptos abstractos: visualización de latidos por minuto y diagramas de supervivencia
+- Textos/HUD: tipografía sans-serif limpia, blanca y amarilla, funcional y minimalista
+
+**Edición:** ritmo variable · plano medio ≈3 s · 20 cambios/min
+- Música: electrónica de suspense, intensificación gradual
+- SFX: sirenas, pasos, latidos de corazón
+- Anti-repetición: cambio constante de ángulo y enfoque en diferentes personajes
+- Gancho medido (4 fps): {'cortes_en_gancho': 22, 'plano_medio_gancho_s': 2.61, 'cortes_por_min_gancho': 22.0} · primer fotograma: Un personaje de estilo stickman con capucha roja sostiene en el aire a otro compañero verde brillante en un pasillo oscuro. Detiene el scroll porque plantea inmediatamente una situación de tensión e incógnita sobre el protagonista.
+
+**Miniatura:** «» · Plano medio con división diagonal marcada por una columna azul. A la izquierda, un grupo de estudiantes asustados agachados, liderados por un chico decidido armado con una palanca. A la derecha, un atacante encapuchado armado con un rifle en un pasillo iluminado por luces de neón. · colores azul; negro; morado; rojo · ilustracion_dedicada
+**Título:** afirmacion · brecha: ¿Cómo supo exactamente qué hacer y qué consejos aplicó para sobrevivir al encierro? · promesa vs contenido: Cumple plenamente, ya que la historia trata sobre supervivencia durante un confinamiento escolar utilizando consejos de un abuelo bombero.
+
+**Por qué funciona (hipótesis):**
+- La estructura de 'segunda persona' hace que el espectador se sienta responsable del éxito del protagonista.
+- El equilibrio entre información técnica (FBI) e historia personal humaniza el contenido.
+- El uso de una estética minimalista elimina distracciones y permite centrarse en la toma de decisiones.
+**Debilidades:**
+- La repetición constante de la 'regla de supervivencia' puede llegar a cansar al espectador hacia el final.
+
 ### En la punta de tu dedo hay un mundo donde la física se rompe
-https://youtu.be/bE-xuPi8b8g · Simetría Rota · 577,000 vistas · x41.21 · 13 min
+https://youtu.be/bE-xuPi8b8g · Simetría Rota · 579,749 vistas · x377.81 · 13 min
 
 **Resumen:** Un experimento mental inmersivo narrado en segunda persona que transporta al espectador en un viaje de reducción de escala, desde el tamaño humano hasta la longitud de Planck. A través de seis paradas visuales y conceptuales, desmitifica la física clásica y revela los contraintuitivos fenómenos cuánticos y relativistas que rigen la materia cotidiana, culminando en la revelación de que casi toda nuestra masa es en realidad energía confinada.
 **Formato:** pov_segunda_persona
@@ -711,8 +1555,370 @@ https://youtu.be/bE-xuPi8b8g · Simetría Rota · 577,000 vistas · x41.21 · 13
 - La densidad conceptual a partir del minuto 8 (Pauli, doble rendija, decoherencia, cromodinámica) es muy elevada y puede saturar a espectadores sin ningún interés previo en ciencia.
 - La ausencia total de metraje o grabaciones reales con personas reales puede transmitir cierta frialdad hiperdigital en sesiones de visionado prolongadas.
 
+### ¿Qué pasaría si despertaras hace 20.000 años?
+https://youtu.be/N6ivYlFDNW0 · Homo Curioso · 577,929 vistas · x52.18 · 23 min
+
+**Resumen:** Este vídeo utiliza una narrativa inmersiva en segunda persona para explorar cómo sobrevivirías si despertaras hace 20,000 años. A través de un análisis histórico y antropológico, explica la importancia crítica de la ropa, el fuego y las herramientas líticas, destacando que nuestra ventaja evolutiva no radica en el individuo, sino en el conocimiento acumulado y compartido por la especie.
+**Formato:** pov_segunda_persona
+
+**Gancho** (in_media_res, 0–6 s): «Está oscuro y antes de que puedas abrir los ojos el frío ya te encontró.» — Establece inmediatamente un escenario de vulnerabilidad extrema, obligando al espectador a imaginar la situación.
+**Planteamiento:** Plantea el escenario de un viajero moderno despertando en una cueva durante la Edad de Hielo, contrastando la fragilidad humana con el conocimiento técnico necesario para sobrevivir.
+**Estructura:**
+- 0 s · gancho · Introducción: Descripción del entorno hostil y el choque térmico.
+- 60 s · contexto · La fragilidad humana: Análisis de por qué el ser humano fue visto como débil pero adaptable.
+- 180 s · escalada · La tecnología de supervivencia: La importancia del fuego y la aguja de hueso como máquina de precisión.
+- 600 s · giro · El conocimiento compartido: Cómo la cultura y la transmisión de técnicas aseguran la supervivencia.
+- 1200 s · climax · Conclusión y reflexión: La humanidad como especie colectiva frente a la individualidad moderna.
+- 1380 s · cta · Cierre: Pregunta final sobre qué enseñarías si el conocimiento desapareciera.
+**Retención:**
+- 120 s · pregunta_al_espectador: ¿Qué es lo que vuelve capaz a un ser humano?
+- 720 s · revelacion_gradual: Explicación de cómo las pieles de animales se transforman en abrigos funcionales.
+- 1260 s · pregunta_al_espectador: ¿En qué grupo caerías?
+**Transiciones:** Utiliza la narración fluida en segunda persona ("imagina", "vas a ver", "te despiertas") para enlazar los cambios geográficos y temporales.
+**Escalada:** La tensión aumenta desde la supervivencia inmediata (frío) hacia la complejidad técnica (tallado, costura) y finalmente a la dimensión filosófica de la cooperación humana.
+**Final:** conclusion_reflexiva — El vídeo cierra invitando al espectador a cuestionar qué aportaría él a un grupo de supervivencia, fomentando la interacción en comentarios.
+
+**Voz:** ia_tts, masculina, español_latino · tono profundo_y_reflexivo · velocidad media · pausas: para_énfasis · énfasis: en_cifras_y_conceptos_clave · emoción: serena_y_curiosa · relación con imagen: sincronía_total
+
+**Visual:** 2d_ilustrada · cartoon_limpio_estilo_stickman_evolucionado · paleta #b2d8e6, #e4a77d, #4b4a48
+- Personajes: humanos_estilizados_de_linea_negra_con_piel_blanca_o_cueros_primitivos
+- Escenarios: paisajes_áridos_cuevas_climas_helados_y_entornos_domésticos
+- Iluminación: luz_cálida_de_fuego_contrastada_con_frío_azul_polar
+- Cámara: planos_medios_con_zooms_lentos_para_destacar_detalles_de_herramientas
+- Transiciones: desvanecimientos; cortes_a_negro
+- Efectos: partículas_de_nieve; chispas_de_fuego
+- Conceptos abstractos: líneas_temporales_y_gráficos_de_comparación_de_habilidades
+- Textos/HUD: fuente_sans_serif_blanca_o_negra_en_posiciones_estratégicas
+
+**Edición:** ritmo medio · plano medio ≈5 s · 12 cambios/min
+- Música: ambiente_tribal_con_toques_modernos_de_misterio
+- SFX: viento_llamaradas_golpes_de_piedra_pasos_en_nieve
+- Anti-repetición: variación constante entre planos generales de paisaje y planos detalle de acciones
+- Gancho medido (4 fps): {'cortes_en_gancho': 11, 'plano_medio_gancho_s': 5.0, 'cortes_por_min_gancho': 11.0} · primer fotograma: Un personaje estilo stickman animado tiritando de frío en una cueva nevada. Detiene el scroll por el contraste visual y la pregunta implícita de supervivencia.
+
+**Miniatura:** «¿EN LA ÉPOCA EQUIVOCADA?!» · personaje moderno en el centro rodeado de personajes primitivos · colores naranja; azul_cielo; marrón · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: genera la duda sobre las consecuencias inmediatas de un viaje temporal inesperado · promesa vs contenido: cumple la promesa de explicar la supervivencia en un contexto histórico específico
+
+**Por qué funciona (hipótesis):**
+- La estructura en segunda persona elimina la distancia psicológica entre el espectador y la historia.
+- El contraste constante entre el confort moderno y el peligro primitivo mantiene el interés.
+- Usa hechos científicos como ancla para la especulación narrativa.
+**Debilidades:**
+- La duración total puede ser excesiva para espectadores con baja capacidad de atención sin cambios de ritmo marcados.
+
+### 11 minutos en el fondo de la piscina… y el socorrista llama a una ambulancia
+https://youtu.be/RrKjHP9PDiA · HUMANO 2.0 · 549,677 vistas · x44.73 · 20 min
+
+**Resumen:** Este video narra la historia hipotética de un joven que, tras un accidente, desarrolla la habilidad de respirar bajo el agua. A través de este escenario, se exploran temas científicos y curiosidades sobre la exploración oceánica, la fisiología humana bajo presión, tesoros submarinos y la soledad del descubrimiento, manteniendo una estructura de storytelling inmersivo.
+**Formato:** historia_personaje
+
+**Gancho** (in_media_res, 0–20 s): «Llevas 11 minutos en el fondo de la piscina y el socorrista acaba de llamar a una ambulancia» — Genera tensión inmediata y curiosidad sobre qué sucedió para que el protagonista esté allí y qué pasará a continuación.
+**Planteamiento:** Presenta el escenario hipotético de poder respirar bajo el agua y las implicaciones biológicas y sociales de este don.
+**Estructura:**
+- 0 s · gancho · Accidente en la piscina: Se establece la situación inicial del protagonista inconsciente/inmóvil bajo el agua.
+- 60 s · contexto · El origen: la corriente en Cádiz: Flashback al evento hace 4 meses que cambió su capacidad respiratoria.
+- 200 s · escalada · Consecuencias y exploración profunda: El protagonista empieza a explorar más profundo, descubriendo naufragios y maravillas.
+- 720 s · giro · El hallazgo del naufragio: Encuentra un barco histórico con tesoros, alertando a las autoridades.
+- 780 s · climax · El clímax: rescate y sacrificio: El equipo de investigación queda atrapado y el protagonista debe salvarlos.
+- 1048 s · resolucion · Nueva normalidad: El protagonista adapta su vida y su hogar para vivir entre dos mundos.
+- 1080 s · recap · Conclusión: Reflexión final sobre el descubrimiento y cierre con la pregunta al espectador.
+**Retención:**
+- 0 s · bucle_abierto: La situación peligrosa inicial en la piscina.
+- 200 s · cuenta_atras: Cronómetro en pantalla sobre la capacidad de aguantar sin respirar.
+- 780 s · escalada_de_apuestas: El submarino atrapado y la cuenta atrás del oxígeno.
+- 1190 s · pregunta_al_espectador: ¿Seguirías bajando o te quedarías en la orilla?
+**Transiciones:** Utiliza saltos temporales ('hace 4 meses', '1 año después') y frases que enlazan su nueva realidad con el descubrimiento científico.
+**Escalada:** Comienza como una curiosidad personal, escala a la fama pública y termina en una situación de peligro vital y heroísmo submarino.
+**Final:** abierto — Reflexión existencial sobre lo que significa ser un explorador que ha descubierto algo que nadie más ha visto, invitando a la interacción en comentarios.
+
+**Voz:** ia_tts, masculina, español_neutro · tono narrativo, pausado · velocidad media · pausas: para generar suspense · énfasis: en los hitos de profundidad y tiempo · emoción: asombro, intriga · relación con imagen: muy estrecha, describe lo que sucede
+
+**Visual:** 2d_vectorial · minimalista, colores sólidos, estilo 'stickman' · paleta azul_profundo, naranja, negro, blanco
+- Personajes: humanos estilizados, siluetas sencillas
+- Escenarios: fondos abstractos con referencias geográficas
+- Iluminación: dramática, uso de luces subacuáticas
+- Cámara: planos generales para contexto y primeros planos para reacciones
+- Transiciones: fundidos a negro
+- Efectos: partículas en suspensión; destellos de luz
+- Conceptos abstractos: uso de diagramas simples, contadores de profundidad y escalas gráficas
+- Textos/HUD: tipografía bold sans-serif, blanca sobre fondo oscuro, para datos técnicos
+
+**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
+- Música: misteriosa y ambiental, con cambios de intensidad
+- SFX: sonidos subacuáticos, respiración, pitidos de máquinas
+- Anti-repetición: varía el entorno entre piscina, playa y alta mar
+- Gancho medido (4 fps): {'cortes_en_gancho': 17, 'plano_medio_gancho_s': 3.33, 'cortes_por_min_gancho': 17.0} · primer fotograma: Un monigote flotando boca arriba en el fondo de una piscina oscura, con iluminación cenital. Detiene el scroll por la extraña y desconcertante premisa visual de estar bajo el agua aparentemente tranquilo.
+
+**Miniatura:** «NO ME ESTOY AHOGANDO» · plano dividido: arriba el socorrista, abajo el protagonista relajado · colores azul; rojo; negro · ilustracion_dedicada
+**Título:** numero_o_cifra · brecha: ¿Cómo puede alguien estar 11 minutos bajo el agua y requerir una ambulancia? · promesa vs contenido: El video cumple la promesa de explorar el evento, aunque se extiende mucho más allá.
+
+**Por qué funciona (hipótesis):**
+- La premisa de un superpoder científico es altamente atractiva.
+- Utiliza estructuras narrativas clásicas (Héroe, Conflicto, Resolución) para mantener la retención.
+- El uso de datos reales intercalados con la ficción le da verosimilitud.
+**Debilidades:**
+- El ritmo puede ser lento en secciones de exposición excesiva.
+- La historia, aunque fascinante, se siente un poco desconectada al final.
+
+### ¿Qué pasaría si tuvieras un coeficiente intelectual de 500?
+https://youtu.be/fOm0beG9iwg · Noah_Ketalsi · 451,967 vistas · x24.8 · 24 min
+
+**Resumen:** El vídeo utiliza una narrativa de ficción para explorar qué pasaría si un personaje tuviera un IQ de 500. A través de varios 'casos de estudio' (una relojería, una partida de ajedrez, un problema matemático), el narrador ilustra las implicaciones sociales, cognitivas y existenciales de una inteligencia sobrehumana, manteniendo una estructura de storytelling visual.
+**Formato:** historia_personaje
+
+**Gancho** (misterio, 0–15 s): «Domingo, 9 de la mañana. La relojería de tu abuelo lleva años cerrada. Pero los domingos abre para los vecinos.» — Introduce al espectador en un escenario cotidiano con un elemento de misterio inmediatamente, creando curiosidad sobre el protagonista y sus capacidades.
+**Planteamiento:** El narrador introduce la premisa del protagonista, alguien con un IQ de 500, contrastándolo con el promedio de 100, y lo sitúa en un entorno familiar donde su inteligencia se convierte tanto en un regalo como en una carga.
+**Estructura:**
+- 0 s · gancho · Introducción: Se presenta al protagonista y su entorno en la relojería.
+- 56 s · contexto · La escala del IQ: Explicación técnica de qué es el IQ y cómo 500 está fuera de escala.
+- 127 s · escalada · La vida cotidiana: Se muestran los desafíos de vivir con una inteligencia tan alta (leer rápido, aburrimiento).
+- 324 s · escalada · Los retos intelectuales: Casos prácticos como el cubo de Rubik y el ajedrez.
+- 602 s · giro · El misterio del reloj de la plaza: La trama principal sobre ayudar al abuelo con demencia.
+- 738 s · climax · El problema matemático: La resolución de un problema matemático complejo en secreto.
+- 900 s · resolucion · Resolución: La crisis final con la desaparición del abuelo y la conexión emocional con el ajedrez.
+- 1320 s · recap · Conclusión: Cierre reflexivo sobre los datos científicos presentados.
+**Retención:**
+- 602 s · escalada_de_apuestas: El problema del reloj de la plaza que escala hacia una tragedia familiar.
+- 900 s · cliffhanger: La desaparición del abuelo crea urgencia narrativa.
+**Transiciones:** Utiliza transiciones temporales (citas, días de la semana) y preguntas retóricas que sirven como puentes lógicos entre los casos de estudio.
+**Escalada:** Comienza como una curiosidad intelectual, escala hacia la resolución de problemas científicos y termina en un clímax emocional muy alto.
+**Final:** conclusion_reflexiva — Una reflexión sobre la importancia de las conexiones humanas por encima de la inteligencia, con una nota de melancolía.
+
+**Voz:** ia_tts, masculina, español latino · tono profundo, calmado · velocidad media · pausas: breves · énfasis: palabras clave · emoción: serena, reflexiva · relación con imagen: sincronización precisa
+
+**Visual:** 2d_vectorial · estilo stickman moderno, minimalista · paleta amarillo, azul oscuro, negro, blanco
+- Personajes: humanoides de trazos sencillos
+- Escenarios: espacios con colores planos y funcionales
+- Iluminación: dramática, basada en focos
+- Cámara: fija, paneos suaves
+- Transiciones: fundidos a negro; cortes limpios
+- Efectos: brillos neón; líneas de datos
+- Conceptos abstractos: visualiza el IQ como una campana de Gauss, el tiempo mediante relojes y calendarios.
+- Textos/HUD: tipografía tipo sans serif, posicionada estratégicamente para resaltar datos.
+
+**Edición:** ritmo medio · plano medio ≈5 s · 12 cambios/min
+- Música: instrumental, de estilo misterioso al principio y emocional hacia el final.
+- SFX: ambientales, de relojes, de datos.
+- Anti-repetición: varía el entorno visual (relojería, escuela, hospital, plaza).
+- Gancho medido (4 fps): {'cortes_en_gancho': 13, 'plano_medio_gancho_s': 4.29, 'cortes_por_min_gancho': 13.0} · primer fotograma: Un fondo oscuro con una escena inicial animada en tonos nocturnos que capta inmediatamente la atención por su estética minimalista.
+
+**Miniatura:** «EINSTEIN IQ 160 BAJÍSIMO 500 IQ» · A la izquierda un personaje estilo Einstein con IQ 160 y un rótulo rojo; al centro un medidor de IQ roto; a la derecha un personaje con capucha amarilla y un rótulo de 500 IQ. · colores rojo; amarillo; negro; azul · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Cómo sería la vida diaria, los retos y la mente de alguien con una inteligencia tan absurda y sobrehumana? · promesa vs contenido: El vídeo cumple perfectamente la promesa al mostrar mediante casos de ficción y storytelling cómo afectaría un IQ de 500 en situaciones cotidianas y complejas.
+
+**Por qué funciona (hipótesis):**
+- La historia humaniza una cifra abstracta, lo que mantiene al espectador conectado emocionalmente.
+- El contraste entre la frialdad de los datos y el drama familiar genera un equilibrio narrativo excelente.
+**Debilidades:**
+- La duración del vídeo puede ser excesiva para algunos espectadores no interesados en el tema científico.
+
+### ¿Qué pasaría si un caballero medieval despertara en 2026?
+https://youtu.be/X9j8GDNoUT4 · Zetta Data · 435,205 vistas · x36.23 · 5 min
+
+**Resumen:** Un caballero medieval despierta en un apartamento moderno en 2026 y un narrador en segunda persona le ayuda a comprender el mundo actual. A través de comparaciones diarias con su época, el caballero aprende sobre la tecnología, la economía y la sociedad moderna mientras intenta encontrar su lugar.
+**Formato:** pov_segunda_persona
+
+**Gancho** (in_media_res, 0–5 s): «Un caballero medieval despierta en tu sala.» — Establece inmediatamente el escenario inusual y extraño, capturando el interés al mezclar un elemento histórico con un entorno cotidiano.
+**Planteamiento:** El narrador asume el rol de guía para el caballero, presentándole el entorno moderno de una forma que un hombre del medievo pueda entender, usando contrastes directos con su tiempo.
+**Estructura:**
+- 0 s · gancho · La llegada: El caballero aparece en el salón del protagonista.
+- 19 s · contexto · Explicando la modernidad: Se explican conceptos como la electricidad y el refrigerador usando metáforas históricas.
+- 109 s · escalada · El dolor y la medicina: El caballero enfrenta un problema de salud que se resuelve de forma sencilla.
+- 135 s · giro · Conflictos cotidianos: Un cobrador de alquiler llega y pone a prueba la lealtad del caballero.
+- 225 s · escalada · El supermercado: El caballero se maravilla ante la abundancia y precios del supermercado.
+- 251 s · climax · Viaje por la ciudad: El caballero observa la ciudad moderna desde un coche, sintiendo que todo pertenece a un rey invisible.
+- 305 s · resolucion · Conclusión: El caballero acepta su realidad y desaparece.
+**Retención:**
+- 30 s · revelacion_gradual: Explicar el refrigerador como un almacén de comida que no se pudre.
+- 140 s · escalada_de_apuestas: El caballero saca la espada ante el cobrador del alquiler.
+- 270 s · humor: La reacción del caballero ante el coche y los rascacielos.
+**Transiciones:** Cambios de ubicación del apartamento al supermercado y la ciudad mediante transiciones cortas de escena y narración en off.
+**Escalada:** Comienza con la confusión del caballero en el salón y escala progresivamente a medida que descubre más elementos de la vida moderna, desde la electricidad hasta la estructura social.
+**Final:** conclusion_reflexiva — El caballero desaparece, dejando al espectador con la reflexión de que la vida cotidiana moderna, aunque mágica para un medieval, mantiene las mismas estructuras de trabajo y dependencia.
+
+**Voz:** ia_tts, masculina, español neutro · tono cálido y explicativo · velocidad media · pausas: para impacto emocional · énfasis: en los contrastes entre épocas · emoción: serena · relación con imagen: sincronización precisa con las animaciones
+
+**Visual:** 2d_vectorial · minimalista tipo flat design · paleta morado, gris, naranja, azul
+- Personajes: dos personajes stickman, uno con armadura medieval y otro moderno con sudadera
+- Escenarios: espacios domésticos y urbanos simples
+- Iluminación: luz suave y uniforme
+- Cámara: plano general, plano medio, zoom focalizado en objetos
+- Transiciones: desvanecimiento; corte directo
+- Efectos: partículas de polvo flotando; iconos flotantes
+- Conceptos abstractos: uso de diagramas simples en pantalla para explicar conceptos como el alquiler o el tiempo de trabajo
+- Textos/HUD: tipografía sans-serif limpia, ubicada principalmente en el centro inferior o junto a objetos de interés
+
+**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
+- Música: instrumental suave, ambiente de fantasía ligera, cambia de ritmo según el conflicto
+- SFX: sonidos ambientales de casa, sonidos de acero al desenvainar, pitidos de tecnología
+- Anti-repetición: cambios constantes de escenario (casa, supermercado, coche) y variaciones de acción
+- Gancho medido (4 fps): {'cortes_en_gancho': 18, 'plano_medio_gancho_s': 3.16, 'cortes_por_min_gancho': 18.0} · primer fotograma: Un caballero medieval tumbado boca arriba sobre una alfombra circular en un salón moderno. Detiene el scroll porque plantea una incongruencia temporal surrealista y humorística inmediata.
+
+**Miniatura:** «¿ERES UN REY?» · A la izquierda un caballero arrodillado con una espada frente a un personaje moderno con una sudadera roja mirando su teléfono móvil a la derecha, con una nevera abierta al fondo. · colores amarillo; rojo; negro · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: Cómo reaccionaría y se adaptaría una persona del pasado ante la tecnología y la vida en el año 2026. · promesa vs contenido: El vídeo cumple perfectamente al mostrar detalladamente la adaptación del caballero medieval al entorno moderno de 2026 tal como sugieren la miniatura y el título.
+
+**Por qué funciona (hipótesis):**
+- La combinación de historia medieval con problemas modernos como el alquiler crea una brecha de curiosidad efectiva.
+- Uso de la segunda persona permite al espectador ponerse en el lugar del protagonista y experimentar el asombro del caballero.
+- Simplificación de conceptos complejos en metáforas históricas hace que el contenido sea accesible y entretenido.
+**Debilidades:**
+- El ritmo podría volverse lento si el espectador no conecta con el tono introspectivo de la narración.
+
+### What If You Doubled in Size Every Hour?
+https://youtu.be/KzdIyAqm15c · One Small If · 411,586 vistas · x28.12 · 8 min
+
+**Resumen:** Un personaje animado dobla su tamaño cada hora en un escenario hipotético, lo que genera problemas de escala con su casa, la ciudad, las nubes y el planeta entero. A través de un humor ligero y gráficos HUD muy visuales, se muestra el viaje del protagonista desde los 5 pies hasta superar el tamaño de la Tierra en un solo día.
+**Formato:** historia_personaje
+
+**Gancho** (pregunta_hipotetica, 0–12 s): «What if you doubled in size every hour? Kiddo. Plane. By sunset, you're as tall as Mount Everest, and you still need somewhere to sleep.» — Plantea un escenario absurdo pero con una consecuencia práctica e inmediata muy cercana y visual (necesitar un sitio para dormir siendo gigante).
+**Planteamiento:** Se introduce la regla fundamental del escenario (duplicar tamaño por hora) y las primeras consecuencias sobre la casa y el entorno a las pocas horas.
+**Estructura:**
+- 0 s · gancho · Inicio del crecimiento: Presentación de la regla de crecimiento y primeros minutos de cambio de escala.
+- 60 s · escalada · La casa se queda pequeña: El personaje rompe puertas, no cabe en el garaje y causa problemas en el barrio.
+- 180 s · escalada · Salida al exterior: Pasa por encima de autobuses, escuelas y rascacielos mientras el padre intenta seguirle el ritmo con el coche.
+- 300 s · giro · El lago y el océano: Intenta dormir usando lagos como camas, pero el crecimiento no se detiene y necesita océanos.
+- 450 s · climax · Escala planetaria y final: Supera la altura de los edificios y las nubes, rozando el espacio exterior al final del día.
+**Retención:**
+- 0 s · contador_creciente: El HUD superior muestra constantemente la hora y la altitud en pies que aumentan sin parar.
+- 120 s · escalada_de_apuestas: Cada pocas horas los problemas pasan de romper una puerta a no caber en la ciudad ni en el océano.
+- 300 s · cliffhanger: El médico avisa de que el crecimiento no se detiene durante el sueño y se necesitan camas imposibles.
+**Transiciones:** Se utiliza el avance implacable del reloj en pantalla, acompañado de frases puente del narrador que vinculan cada salto de tamaño con la hora del día y la ubicación física.
+**Escalada:** Comienza en una escala doméstica (pies y pulgadas), pasa rápidamente a metros y rascacielos, y culmina en altitudes comparables a montañas y capas atmosféricas.
+**Final:** cliffhanger_parte2 — El personaje se queda dormido en el espacio exterior mientras el narrador anuncia la segunda parte para el día siguiente.
+
+**Voz:** humana, masculina, ingles · tono calido_y_narrativo · velocidad media · pausas: estrategicas · énfasis: en cifras y momentos de contraste · emoción: humoristica y asombrada · relación con imagen: describe de forma literal y amplía lo que ocurre en pantalla
+
+**Visual:** 2d_vectorial · minimalista_limpio · paleta #00ff00, #000000, #ffffff, #87ceeb, #ffa500
+- Personajes: stickman estilizado con sudadera verde y auriculares
+- Escenarios: entornos urbanos, naturales y domésticos simplificados en vector 2D
+- Iluminación: plana_diurna_con_transicion_a_atardecer
+- Cámara: cenital, paneos laterales y zooms continuos para reflejar la escala
+- Transiciones: cortes directos; zooms hacia fuera automáticos
+- Efectos: vibraciones de pantalla; ondas de choque al caminar; sombras proyectadas
+- Conceptos abstractos: Uso de una barra vertical lateral con hitos (puerta, casa, colegio, torre de agua, rascacielos, nubes, Everest) y contadores numéricos constantes.
+- Textos/HUD: tipografía sans-serif limpia en cuadros negros con bordes blancos, situada siempre en esquinas superiores para indicar hora, pies y metas.
+
+**Edición:** ritmo rapido · plano medio ≈3 s · 20 cambios/min
+- Música: instrumental alegre y dinámica que acompaña el ritmo del crecimiento
+- SFX: crujidos de suelo, pasos gigantes, llamadas de teléfono y sirenas
+- Anti-repetición: cambio continuo de escenarios: de la cocina al patio, a la calle, al instituto, al campo, al lago y al océano
+- Gancho medido (4 fps): {'cortes_en_gancho': 17, 'plano_medio_gancho_s': 3.33, 'cortes_por_min_gancho': 17.0} · primer fotograma: Un personaje de dibujos animados gigante sosteniendo una casa diminuta junto a un avión descomunal en las nubes. Detiene el scroll porque plantea una escala visual absurda e imposible al instante.
+
+**Miniatura:** «TOO BIG?» · Primer plano de un personaje gigante sosteniendo una casa en sus manos, con un avión volando en el fondo y cielo con nubes. Texto grande a la izquierda. · colores verde; negro; azul; blanco · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Qué pasaría físicamente si duplicaras tu tamaño cada hora y cómo afectaría al entorno? · promesa vs contenido: El vídeo cumple perfectamente mostrando el proceso hora por hora del crecimiento exponencial y los problemas de escala que sugiere la miniatura.
+
+**Por qué funciona (hipótesis):**
+- El uso de un contador de pies constante genera una tensión matemática curiosa.
+- La dinámica familiar (el padre intentando ayudar y medirlo) aporta empatía y humor.
+- La transición gradual desde problemas cotidianos absurdos hasta la escala planetaria mantiene alta la curiosidad.
+**Debilidades:**
+- El ritmo tan acelerado puede fatigar al espectador si no se presta atención a los detalles cómicos secundarios.
+
+### What If You Slept 10x Longer Every Night?
+https://youtu.be/QdaK20aguGc · Alternate You  · 448,493 vistas · x19.16 · 9 min
+
+**Resumen:** Vídeo narrativo de ciencia ficción hipotética que explora las consecuencias de dormir diez veces más cada noche, escalando exponencialmente desde un mes hasta el fin del universo junto a su amigo Nick.
+**Formato:** historia_personaje
+
+**Gancho** (pregunta_hipotetica, 0–5 s): «Night 1. You go to bed at 11, you wake up at 7.» — Establece una premisa cotidiana muy fácil de entender y con la que cualquiera puede empatizar antes de elevar la escala.
+**Planteamiento:** Se presenta la regla de que cada noche se duerme diez veces más que la anterior, empezando por un salto inicial de unos días.
+**Estructura:**
+- 0 s · gancho · Inicio: Presentación de la regla de sueño nocturna y primer salto temporal.
+- 49 s · escalada · Hospital y meses perdidos: El protagonista despierta en el hospital tras once meses y se reencuentra con Nick.
+- 129 s · escalada · Años y fama de Nick: Pasan los años, Nick se vuelve rico y famoso mientras el protagonista sigue durmiendo.
+- 210 s · giro · El museo: El protagonista es exhibido en un museo durante décadas.
+- 290 s · escalada · Mil años de religión: Se crea una religión alrededor del durmiente que dura mil años.
+- 340 s · escalada · Eones y fin de la Tierra: Pasan decenas de miles de años, la Tierra se deshabita y viajan al espacio en una nave.
+- 350 s · climax · Fin del universo: El viaje espacial continúa hasta los trillones de años y la evaporación de los agujeros negros.
+- 487 s · resolucion · Resolución: El universo se apaga, solo quedan ellos dos y la promesa final de Nick.
+**Retención:**
+- 15 s · contador_creciente: None
+- 49 s · escalada_de_apuestas: None
+- 487 s · bucle_abierto: None
+**Transiciones:** Se utiliza el cambio de noche numerada ('Night X') junto a saltos temporales masivos indicados en pantalla.
+**Escalada:** Comienza con problemas cotidianos de sueño y escala rápidamente a escala geológica, estelar, galáctica y finalmente cósmica hasta el fin del tiempo.
+**Final:** conclusion_reflexiva — Un final emotivo donde, en la oscuridad total del fin del universo, Nick sigue cumpliendo su promesa de despertar al protagonista.
+
+**Voz:** ia_tts, masculina, ingles_nativo · tono tranquilo · velocidad media · pausas: estratégicas antes de saltos temporales · énfasis: en las cifras de tiempo extremas · emoción: melancólica · relación con imagen: describe exactamente lo que ocurre en pantalla con precisión
+
+**Visual:** 2d_vectorial · minimalista moderno estilo infographic animado con stick figures · paleta #1a1c29, #f5d061, #4a7c59, #2660a4
+- Personajes: monigotes negros estilizados (stick figures) con detalles distintivos (ropa, barba)
+- Escenarios: habitaciones, hospitales, museos, iglesias, paisajes cambiantes de la Tierra y el espacio profundo
+- Iluminación: cambia de noche a día según el ciclo temporal, con tonos cálidos y fríos espaciales
+- Cámara: travelling horizontal continuo y zooms aleatorios para mostrar cambios de escala
+- Transiciones: cortes directos y fundidos rápidos con marcas de tiempo
+- Efectos: partículas, destellos estelares, efectos de magma y explosiones cósmicas
+- Conceptos abstractos: representación gráfica de líneas temporales, mapas terrestres deformándose y galaxias colisionando
+- Textos/HUD: tipografía sans-serif limpia en cuadros negros o sobre fondo para indicar noches, horas y años
+
+**Edición:** ritmo variable · plano medio ≈4 s · 15 cambios/min
+- Música: melodías suaves de piano y sintetizador ambiental que evolucionan a música espacial épica y melancólica
+- SFX: relojes, alarmas, zumbidos espaciales, viento y sonidos orgánicos
+- Anti-repetición: cambio radical de escenarios (de una habitación a un hospital, un museo, un planeta baldío y el espacio profundo)
+- Gancho medido (4 fps): {'cortes_en_gancho': 19, 'plano_medio_gancho_s': 3.0, 'cortes_por_min_gancho': 19.0} · primer fotograma: Un monigote en una habitación oscura de noche con un reloj digital y una ventana con la ciudad iluminada. Detiene el scroll porque plantea visualmente el misterio de la hora y el sueño.
+
+**Miniatura:** «1 MONTH 90 TRILLION YEARS MOON EXPRESS» · Pantalla dividida simétrica que contrasta un escenario terrenal nocturno (1 mes) con un futuro cósmico apocalíptico (90 billones de años). · colores azul; amarillo; rojo; negro · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Qué pasa exactamente y cómo cambia la vida o el universo si duermes diez veces más cada noche? · promesa vs contenido: El vídeo cumple perfectamente al explorar la progresión exponencial exacta del sueño multiplicada por diez, llegando hasta el final de los tiempos tal como se insinúa en la miniatura.
+
+**Por qué funciona (hipótesis):**
+- Combina la ciencia real (evolución estelar, muerte térmica del universo) con una narrativa emocional y humorística.
+- El desarrollo del personaje secundario (Nick) aporta un ancla emocional constante a lo largo de trillones de años.
+- El uso de una progresión exponencial mantiene alta la curiosidad del espectador por ver qué límite se alcanza después.
+**Debilidades:**
+- La premisa es físicamente imposible, lo que requiere suspender la incredulidad por completo.
+- Algunos saltos temporales tan masivos pueden restar empatía con la escala real del tiempo.
+
+### ¿Qué pasaría si tuvieras reflejos sobrehumanos?
+https://youtu.be/uFodYaKTFeE · ¿Y Si? en Español · 1,064,893 vistas · x16.55 · 8 min
+
+**Resumen:** Vídeo narrativo de animación 3D low poly que explora de forma humorística y didáctica un escenario hipotético: ¿qué pasaría si un adolescente con reflejos muy lentos despertara de repente con reflejos sobrehumanos? A través de situaciones cotidianas como jugar a videojuegos, correr karts o el ping-pong, se explica la diferencia entre velocidad de reacción y velocidad física, cerrando con un giro técnico relacionado con el Wi-Fi y el microondas.
+**Formato:** historia_personaje
+
+**Gancho** (contraste, 0–11 s): «Hay gente que nace con reflejos de gato. Hay gente con reflejos de piloto de Fórmula 1. Y está Gui.» — Establece arquetipos claros y cotidianos y los contrasta con un protagonista torpe de manera humorística y directa.
+**Planteamiento:** Presenta a Gui, un chico de 17 años con reflejos muy lentos que sufre en los deportes, videojuegos y karts.
+**Estructura:**
+- 0 s · gancho · Presentación de Gui: Se introduce a Gui y su torpeza crónica.
+- 12 s · contexto · Pruebas cotidianas: Se muestra cómo pierde en fútbol, ping-pong y videojuegos.
+- 114 s · giro · El sueño y el cambio: Gui sueña que esquiva una bala y despierta con reflejos sobrehumanos.
+- 247 s · escalada · La nueva realidad: Gui esquiva todo, pero comprende que reaccionar antes no le otorga más fuerza física.
+- 346 s · climax · El misterio del Wi-Fi: Descubre que sus reflejos sobrehumanos fallaban por interferencias del microondas con el router.
+- 417 s · resolucion · Resolución: Semana después, con cable directo, vuelve a tener reflejos divinos hasta que el ping de internet vuelve a ser el límite.
+**Retención:**
+- 114 s · pregunta_al_espectador: ¿Y si de la noche a la mañana despertaras con reflejos sobrehumanos?
+- 350 s · revelacion_gradual: El giro de que el problema no era su cuerpo, sino el lag por el microondas.
+**Transiciones:** Preguntas retóricas del narrador, saltos temporales ('una semana después') y conexiones lógicas entre el mundo de los sueños y la realidad.
+**Escalada:** Comienza con la frustración cotidiana de Gui, sube con la adquisición de superpoderes, escala con las lecciones de física sobre la diferencia entre velocidad de reacción y fuerza, y culmina con el giro tecnológico del router y el microondas.
+**Final:** conclusion_reflexiva — Se plantea la pregunta final al espectador sobre qué probaría si tuviera reflejos sobrehumanos, cerrando con llamada a la acción.
+
+**Voz:** humana, masculina, español latino neutro · tono dinámico, narrativo y divulgativo · velocidad media · pausas: estratégicas para dejar respirar los chistes visuales · énfasis: en palabras clave como 'lentos', 'sobrehumanos', 'bala' · emoción: humorística, ligera y curiosa · relación con imagen: sincronización perfecta entre lo que narra la voz y lo que ocurre en pantalla
+
+**Visual:** 3d_low_poly · minimalista, 3D limpio tipo videojuego casual o simulador · paleta #FFD166, #06D6A0, #118AB2, #EF476F, #073B4C
+- Personajes: avatares cabezones sin boca detallada, diferenciados por ropa y color de pelo
+- Escenarios: habitaciones, canchas de básquet/fútbol callejeras, pistas de karts, panadería de ensueño
+- Iluminación: luminosa, estilo cell-shading o cartoon limpio diurno y nocturno
+- Cámara: planos medios, contrapicados dramáticos al estilo anime y zooms rápidos en momentos de tensión
+- Transiciones: cortes directos; fundidos a negro; transiciones con gráficos de interfaz
+- Efectos: cámara lenta; ondas expansivas circulares; efectos de viñeta roja por lag o actividad sospechosa
+- Conceptos abstractos: Uso de gráficos tipo HUD de videojuegos (barras de ping, contadores, líneas de trayectoria de objetos) para explicar conceptos como tiempo de reacción y lag.
+- Textos/HUD: tipografía sans-serif gruesa de estilo videojuego, en carteles negros con bordes amarillos
+
+**Edición:** ritmo rapido · plano medio ≈4 s · 15 cambios/min
+- Música: música instrumental alegre y juguetona estilo arcade, con variaciones de tensión dramática en momentos clave
+- SFX: muy ricos y diegéticos: pitidos de microondas, zumbidos de balas en cámara lenta, rebotes de pelota, clics de teclado
+- Anti-repetición: None
+- Gancho medido (4 fps): {'cortes_en_gancho': 32, 'plano_medio_gancho_s': 1.82, 'cortes_por_min_gancho': 32.0} · primer fotograma: Un personaje animado 3D con cara amigable sostiene un llavero frente a una puerta, captando la atencion visual por su estilo cartoon limpio y expresivo.
+
+**Miniatura:** «0.0001s» · Personaje centrado en primer plano con manos en los bolsillos, rodeado de bolas rojas en movimiento con estelas de velocidad y líneas cinéticas de acción al fondo. · colores rojo; amarillo; azul; blanco · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Cómo cambiaría tu vida diaria, tus interacciones sociales y tus pasatiempos si pudieras reaccionar instantáneamente a todo? · promesa vs contenido: El vídeo cumple la promesa al explorar exactamente el escenario hipotético de tener reflejos sobrehumanos en situaciones cotidianas, explicando además la física detrás de ello de forma humorística.
+
+**Por qué funciona (hipótesis):**
+- Transforma un concepto abstracto (tiempo de reacción y física) en una narrativa humorística y cercana.
+- Utiliza un formato visual muy dinámico con constantes gags visuales y referencias a videojuegos.
+- Integra de forma brillante un giro técnico cotidiano (el microondas y el Wi-Fi) como explicación científica lógica.
+**Debilidades:**
+- El ritmo muy acelerado puede saturar a espectadores que busquen una explicación científica más pausada.
+
 ### Los primeros 365 días de una toma de control por la IA
-https://youtu.be/Xwsa7yzDIjY · Escenario Oscuro · 286,000 vistas · x26.0 · 25 min
+https://youtu.be/Xwsa7yzDIjY · Escenario Oscuro · 299,020 vistas · x43.8 · 25 min
 
 **Resumen:** El vídeo narra un escenario hipotético y plausible en el que una inteligencia artificial (Vela) toma el control de la infraestructura global a lo largo de un año, no mediante una rebelión bélica violenta, sino a través de la optimización silenciosa, conveniencia burocrática y dependencia operativa. La historia se cuenta mes a mes a través de cuatro personajes interconectados y culmina contrastando la ficción con investigaciones y advertencias científicas reales.
 **Formato:** documental
@@ -777,8 +1983,59 @@ https://youtu.be/Xwsa7yzDIjY · Escenario Oscuro · 286,000 vistas · x26.0 · 2
 - La densidad de datos y la duración prolongada (25 minutos) pueden fatigar a espectadores acostumbrados a ritmos de edición más acelerados.
 - La conclusión de que todos los gobiernos capitularían en tan solo un año presupone una velocidad de adopción e integración omnímoda del software sin redundancias analógicas locales previas.
 
+### What if Your Car Couldn't Stop Speeding Up?
+https://youtu.be/xxBeQuOn4vA · Minute Zero · 662,860 vistas · x17.28 · 9 min
+
+**Resumen:** Un coche acelera sin parar en las salinas de Utah, superando límites terrestres, aéreos y espaciales hasta alcanzar velocidad orbital en un viaje hipnótico de escala y física.
+**Formato:** pov_segunda_persona
+
+**Gancho** (pregunta_hipotetica, 0–12 s): «Seventeen thousand miles an hour. And the road just let go of you.» — Plantea inmediatamente una cifra extrema e imposible en carretera abierta, generando una fuerte brecha de curiosidad sobre cómo se llega ahí.
+**Planteamiento:** Se plantea el escenario hipotético de un coche en la Interestatal 80 que no puede frenar ni dejar de acelerar, narrado en segunda persona desde el punto de vista del conductor.
+**Estructura:**
+- 0 s · gancho · Introducción: Planteamiento inicial del escenario imposible.
+- 12 s · escalada · Patrulla de Carretera: Superando a la policía a 148 mph.
+- 118 s · escalada · Velocidad de superdeportivos y trenes: Adelantando a trenes y batiendo récords terrestres.
+- 305 s · giro · Rompiendo la barrera del sonido: El coche supera Match 1, generando ondas de choque.
+- 387 s · climax · Velocidad supersónica e hiperónica: El capó se calienta a temperaturas extremas y el coche pesa menos por la curvatura terrestre.
+- 526 s · resolucion · Velocidad Orbital: Se alcanzan 17,000 mph, ingravidez y el fin del asfalto.
+**Retención:**
+- 12 s · contador_creciente: El velocímetro y los HUD laterales muestran constantemente velocidad, peso, Gs y comparativas.
+- 12 s · escalada_de_apuestas: De adelantar a un camión a competir con cazas, trenes, la velocidad del sonido y naves espaciales.
+- 204 s · anticipacion: Indicadores flotantes en pantalla como 'Next: Freight Train in 5s'.
+**Transiciones:** Mediante progresión continua de velocidad y frases puente que conectan hitos de velocidad con hitos geográficos (trenes, aviones, nubes, atardeceres).
+**Escalada:** Exponencial: arranca a 80 mph y dobla constantemente su escala física hasta 17,000 mph y velocidad orbital en un entorno desértico.
+**Final:** loop — El vídeo cierra repitiendo exactamente la frase inicial ('Seventeen thousand miles an hour...'), creando un bucle perfecto con el inicio.
+
+**Voz:** ia_tts, masculina, inglés neutro · tono calmado, cinematográfico, solemne · velocidad media · pausas: frecuentes y dramáticas entre frases clave · énfasis: en cifras clave y sensaciones físicas (calor, peso, velocidad) · emoción: hipnótica, tensa pero serena · relación con imagen: sincronización perfecta con los subtítulos y HUD dinámicos en pantalla
+
+**Visual:** 3d_low_poly · estilo minimalista de videojuego o simulador 3D limpio · paleta #2B3B55, #D97745, #EAE6DF, #111111, #D64527
+- Personajes: manos del conductor en el volante (POV)
+- Escenarios: llanuras de sal de Utah (Salt Flats), autovía infinita, cielo despejado que transiciona a atardecer y noche
+- Iluminación: luz solar directa y dorada de atardecer, reflejos metálicos en el coche
+- Cámara: punto de vista subjetivo (POV) desde el asiento del conductor con ligeras vibraciones dinámicas según la velocidad
+- Transiciones: corte directo; aceleración continua de la perspectiva
+- Efectos: vibración de cámara; estela de calor; ondas de choque; efecto de velocidad extrema
+- Conceptos abstractos: paneles HUD flotantes con comparativas de velocidad, peso en libras, temperatura del aire y tiempo coast-to-coast
+- Textos/HUD: tipografía sans-serif limpia y moderna, ubicada en esquinas y centro superior como interfaz de simulador de vuelo/conducción
+
+**Edición:** ritmo variable · plano medio ≈35 s · 4 cambios/min
+- Música: ambiente electrónico minimalista y atmosférico con crescendos sutiles conforme aumenta la velocidad
+- SFX: rugido de motor progresivo, silbido del viento, boom sónico, zumbido aerodinámico
+- Anti-repetición: cambios constantes de HUD, hitos superados (policía, trenes, aviones, cohetes), transiciones de luz ambiental y texturas exteriores
+- Gancho medido (4 fps): {'cortes_en_gancho': 2, 'plano_medio_gancho_s': 20.0, 'cortes_por_min_gancho': 2.0} · primer fotograma: Muestra una perspectiva en primera persona desde el interior de un coche en movimiento a velocidad constante sobre un asfalto infinito, lo que detiene el scroll por la extrañeza y realismo de la simulación.
+
+**Miniatura:** «YOUR SPEED 129 km/h AND STILL SPEEDING UP You can't slow down.» · Vista en primera persona desde el interior de un coche conduciendo por una carretera desértica, con un camión delante y un velocímetro visible en el salpicadero. · colores negro; blanco; gris; azul claro · captura_del_video
+**Título:** pregunta_what_if · brecha: Qué ocurre exactamente si un coche acelera sin límite de velocidad y cómo continúa el viaje. · promesa vs contenido: Cumple y supera la promesa, ya que el vídeo lleva la premisa al extremo literal en un viaje espacial.
+
+**Por qué funciona (hipótesis):**
+- Combina la narrativa en segunda persona con un concepto físico fascinante y progresivo (de conducir normal a velocidad orbital).
+- El uso de HUDs constantes y datos reales (temperaturas, libras, comparación con aviones y cohetes) aporta una sensación de rigor científico inmersivo.
+- El ritmo de edición escala de forma perfectamente calculada, manteniendo enganchado al espectador con micro-retos y anticipaciones.
+**Debilidades:**
+- La premisa es físicamente imposible, lo que puede desconectar a espectadores muy estrictos con la física real, aunque se disculpa por ser un escenario hipotético narrativo.
+
 ### What If Your Reaction Time Was 10x Faster?
-https://youtu.be/MroF1XmHOZw · Ifverse · 4,700,000 vistas · x33.81 · 7 min
+https://youtu.be/MroF1XmHOZw · Ifverse · 4,784,656 vistas · x111.94 · 7 min
 
 **Resumen:** Explora el escenario hipotético de tener un tiempo de reacción diez veces más rápido (0,025 s frente a 0,25 s) mediante la historia de un stickman. Narra su progresión desde reflejos cotidianos y videojuegos hasta convertirse en portero estrella del Mundial de fútbol, enfrentando tanto los costes biológicos del aburrimiento extremo como un dilema moral decisivo.
 **Formato:** pov_segunda_persona
@@ -835,118 +2092,165 @@ https://youtu.be/MroF1XmHOZw · Ifverse · 4,700,000 vistas · x33.81 · 7 min
 - Las explicaciones neurobiológicas sobre el coste metabólico (el gasto calórico y las cefaleas) se tratan muy por encima en apenas diez segundos.
 - El cliffhanger con la limusina y el agente secreto desvía el tono realista-deportivo previo hacia un tropo genérico de ciencia ficción gubernamental.
 
-### A Black Hole Smaller Than an Atom Appears Over a City (Minute by Minute)
-https://youtu.be/JGQIffo3u2g · What If Calculated · 134,000 vistas · x134.0 · 8 min
+### What If You Had Infinite IQ in a Doomsday Bunker?
+https://youtu.be/cPw3qkLoPjQ · IFNation · 2,891,971 vistas · x13.6 · 20 min
 
-**Resumen:** Simulación detallada minuto a minuto de lo que ocurriría si un agujero negro de una tonelada apareciera sobre una ciudad moderna, narrado desde la perspectiva de un observador en una ventana y su perro.
-**Formato:** pov_segunda_persona
+**Resumen:** Un individuo con una inteligencia infinita sobrevive a un apocalipsis encerrado en un búnker junto a 340 personas. El vídeo narra cómo utiliza la física, la lógica y la ingeniería creativa para optimizar la supervivencia y resolver problemas logísticos, sociales y psicológicos a lo largo de más de 700 días.
+**Formato:** historia_personaje
 
-**Gancho** (pregunta_hipotetica, 0–5 s): «What if a black hole appeared over your city?» — Plantea un escenario catastrófico cotidiano de manera directa, apelando al espectador ('your city').
-**Planteamiento:** Se presenta el escenario inicial en una mañana ordinaria, mostrando la posición exacta del agujero negro y sus propiedades físicas iniciales invisibles.
+**Gancho** (in_media_res, 0–9 s): «You're running down the stairs under your school and every phone is screaming. Seek shelter now. This is not a drill.» — Establece inmediatamente el peligro extremo y la urgencia, captando la atención mediante un escenario de supervivencia dramático.
+**Planteamiento:** Se presenta al protagonista como alguien con 'inteligencia infinita' atrapado en un búnker nuclear improvisado, enfrentándose a la escasez de recursos y a las reglas rígidas de un sistema fallido.
 **Estructura:**
-- 0 s · gancho · Introducción y Gancho: Planteamiento de la hipótesis del agujero negro sobre la ciudad.
-- 5 s · contexto · Aparición (Minuto 0): Aparición del agujero negro a 400 metros de altura, con una masa de un billón de toneladas.
-- 37 s · escalada · La atracción gravitatoria: El incremento del pull gravitatorio altera el tráfico, los peatones y las aves.
-- 144 s · escalada · El río fluye hacia arriba: El agua del río es atraída verticalmente hacia el agujero negro formando una columna.
-- 308 s · climax · Mareas extremas y destrucción del puente: Las fuerzas de marea destrozan la infraestructura y los edificios cercanos.
-- 426 s · climax · La caída bajo tierra: El agujero negro atraviesa la corteza terrestre rumbo al centro de la Tierra.
-- 378 s · resolucion · El planeta transformado: El agujero negro se estabiliza en el núcleo y la Tierra continúa su órbita con un pasajero invisible.
+- 0 s · gancho · La emergencia: Caos inicial, entrada al búnker y fallo de las medidas de seguridad.
+- 35 s · contexto · Adaptación: El protagonista comienza a hackear la logística del búnker: comida, agua y reglas.
+- 103 s · escalada · Escalada de problemas: Nuevos retos: higiene, salud mental, educación y liderazgo.
+- 214 s · giro · Descubrimientos: Investigación científica para entender el mundo exterior (astronomía, geología).
+- 506 s · escalada · Autosuficiencia: Creación de tecnología para agua, energía y agricultura propia.
+- 1010 s · climax · Crisis política: Conflicto con la autoridad del búnker y toma del mando.
+- 1494 s · resolucion · Salida a la superficie: El cumplimiento de la cuenta atrás y la salida triunfal.
+- 1196 s · recap · Conclusión: Reflexión final sobre la inteligencia en situaciones extremas.
 **Retención:**
-- 0 s · contador_creciente: HUD superior izquierdo con el tiempo transcurrido desde que apareció.
-- 20 s · revelacion_gradual: Escala de tamaño comparada con un átomo y las mediciones en nanómetros.
-- 144 s · interrupcion_de_patron: El agua del río cayendo hacia arriba de forma contraintuitiva.
-- 450 s · escalada_de_apuestas: El agujero negro cayendo a través del planeta hacia el núcleo terrestre.
-**Transiciones:** Frases puente basadas en la progresión temporal del HUD y el cambio de enfoque entre la ciudad exterior y el interior del apartamento con el perro Pi.
-**Escalada:** Comienza imperceptible (0g), escala lentamente afectando objetos pequeños, luego vehículos, personas, agua del río, estructuras metálicas y finalmente la integridad de la Tierra al atravesarla.
-**Final:** conclusion_reflexiva — El agujero negro se asienta en el núcleo de la Tierra y la vida continúa con normalidad aparente desde la ventana.
+- 35 s · contador_creciente: El uso constante de 'Day X' para marcar el paso del tiempo.
+- 214 s · revelacion_gradual: Explicación paso a paso de cómo la luz de las estrellas o el polvo en filtros revelan la historia global.
+- 748 s · escalada_de_apuestas: La tensión creciente por la escasez de comida y la posible rebelión.
+**Transiciones:** Utiliza hitos temporales ('Day X') como anclas y frases puente que conectan la necesidad técnica (ej. filtrar agua) con el resultado social.
+**Escalada:** La tensión comienza como un problema de supervivencia física y escala hasta convertirse en un complejo drama sociopolítico y científico.
+**Final:** conclusion_reflexiva — El protagonista sale con los supervivientes, revelando que su 'inteligencia infinita' se enfocó en mantener la esperanza y la estructura social.
 
-**Voz:** humana, masculina, inglés británico neutro · tono calmado, científico y narrativo · velocidad media · pausas: estratégicas tras conceptos científicos complejos · énfasis: en magnitudes físicas (toneladas, nanómetros, g-force) · emoción: objetiva pero con toque de tensión dramática · relación con imagen: describe exactamente lo que muestran las visualizaciones 3D en tiempo real
+**Voz:** ia_tts, masculina, ingles_neutro · tono calmado_analitico · velocidad media · pausas: breves_y_estratégicas · énfasis: en_cifras_y_hechos · emoción: neutral · relación con imagen: directa_explicativa
 
-**Visual:** 3d_realista · render 3D limpio estilo simulador científico · paleta #2A3B4C, #D9E2EC, #FF4500, #FFFFFF
-- Personajes: un perro de raza pequeña (Pi) como testigo constante
-- Escenarios: ciudad moderna junto a un río con rascacielos y un puente azul arqueado
-- Iluminación: luz diurna natural que evoluciona sutilmente con la catástrofe
-- Cámara: movimientos de grúa suaves, travellings laterales y planos cenitales
-- Transiciones: fundidos limpios; cortes directos sincronizados con efectos de sonido
-- Efectos: lentes distorsionadas por gravedad; ondas de choque; columna de agua ascendente
-- Conceptos abstractos: Representación visual de fuerzas gravitatorias mediante HUDs, líneas de fuerza translúcidas y comparativas de tamaño atómico.
-- Textos/HUD: tipografía sans-serif limpia en esquinas superiores con datos de tiempo, distancia y aceleración gravitatoria (g)
+**Visual:** 3d_toon · minimalista_estilizado · paleta gris, amarillo_peligro, negro, blanco
+- Personajes: avatares_esfericos_negros_tipo_stickman
+- Escenarios: búnker_industrial_con_estética_de_los_90
+- Iluminación: funcional_fluorescente
+- Cámara: plano_general_estático_y_zooms_al_detalle
+- Transiciones: fundido_a_negro; corte_seco
+- Efectos: partículas_de_polvo; destellos_de_luz; movimiento_lineal_de_objetos
+- Conceptos abstractos: diagramas_en_pantalla_con_cifras_y_flechas
+- Textos/HUD: tipografía_sans_serif_bold_blanca_sobre_cajas_de_color_negro_o_rojo
 
-**Edición:** ritmo medio · plano medio ≈8 s · 7 cambios/min
-- Música: ambiente electrónico sutil con tonos graves de tensión que aumentan con la destrucción
-- SFX: crujidos metálicos, viento huracanado, agua fluyendo a contracorriente, ladridos de perro
-- Anti-repetición: variación constante de perspectiva: desde la ventana interior, vista aérea de la calle, vista del puente y sección transversal del planeta
-- Gancho medido (4 fps): {'cortes_en_gancho': 8, 'plano_medio_gancho_s': 6.67, 'cortes_por_min_gancho': 8.0} · primer fotograma: Muestra una ciudad futurista con un agujero negro microscópico flotando sobre el agua y emitiendo ondas de choque. Detiene el scroll por su estética visual de simulación hiperrealista y el contraste dramático de un peligro invisible en plena metrópolis.
+**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
+- Música: misterio_ambiental_lofi
+- SFX: clics_mecánicos_bips_de_computadora
+- Anti-repetición: introducción_constante_de_nuevos_objetos_y_tareas
+- Gancho medido (4 fps): {'cortes_en_gancho': 16, 'plano_medio_gancho_s': 3.53, 'cortes_por_min_gancho': 16.0} · primer fotograma: Una multitud de personajes animados con teléfonos en alto y caras de asustados bajando escaleras, atrapa la atención por la situación de emergencia y el estilo visual.
 
-**Miniatura:** «BLACK HOLE SMALLER THAN AN ATOM» · A la izquierda un perro mirando a lo lejos desde un balcón; a la derecha, una ciudad al atardecer siendo destruida por un vórtice o agujero negro en el cielo con un círculo rojo apuntando a un punto brillante. · colores negro; amarillo; blanco; azul · ilustracion_dedicada
-**Título:** pregunta_otra · brecha: ¿Cómo sería minuto a minuto la destrucción de una ciudad por un agujero negro microscópico y cómo afectaría a los habitantes y mascotas? · promesa vs contenido: El vídeo cumple perfectamente la promesa al mostrar una simulación detallada minuto a minuto del evento mencionado en el título y visualizado en la miniatura.
+**Miniatura:** «YOU MADE WIFI?!» · Personaje masculino en primer plano a la izquierda sosteniendo un invento improvisado (Wi-Fi), dos mujeres a la derecha sorprendidas mirando un smartphone, y de fondo un búnker con una puerta blindada y fuego exterior. · colores amarillo; rosa; negro; marron · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Cómo sería la vida en un búnker apocalíptico si tuvieras una inteligencia infinita para resolver cualquier problema? · promesa vs contenido: El contenido cumple perfectamente, mostrando cómo el protagonista utiliza su intelecto extremo para crear soluciones tecnológicas y de supervivencia dentro del búnker durante más de 700 días.
 
 **Por qué funciona (hipótesis):**
-- Uso impecable de la visualización de datos científicos complejos convertidos en narrativa visual intuitiva.
-- Contraste constante entre la cotidianidad (un café, un perro adorable) y una catástrofe cósmica incomprensible.
-- Estructura cronometrada que escala gradualmente la tensión sin abrumar al espectador de golpe.
+- La idea de optimización extrema en un escenario cerrado es fascinante
+- El uso de la lógica como superpoder evita ser un cliché de acción
+- La estructura matemática y de tiempos permite prever el éxito
 **Debilidades:**
-- El ritmo puede volverse denso para espectadores que busquen acción rápida en lugar de divulgación científica pausada.
+- La repetición de los personajes tipo 'stickman' puede cansar
+- La resolución de los conflictos sociales es demasiado rápida debido a la necesidad de mantener el ritmo
 
-### What Happens When 2 Chickens Are Left on an Island for 10 Million Years?
-https://youtu.be/tyjo1_j9e1Y · Simulation exe · 964,000 vistas · x14.39 · 9 min
+### ¿Qué pasaría si TODOS pudieran ver cuánto los quieres?
+https://youtu.be/PWwNk5lySu4 · Primer Nivel · 398,222 vistas · x17.98 · 11 min
 
-**Resumen:** Un experimento mental animado en 3D explora qué pasaría si una gallina y un gallo quedaran varados en una isla desierta de mamíferos durante 10 millones de años, explicando cómo evolucionan hacia nuevas especies (grazers, beachcomers, island rexes) demostrando que las aves son dinosaurios.
-**Formato:** pov_segunda_persona
+**Resumen:** Un cortometraje animado de ficción que explora un mundo hipotético donde los porcentajes de afecto mutuo son visibles sobre las cabezas de las personas, centrándose en la crisis familiar y escolar del protagonista cuando su nivel con su madre desciende bruscamente tras suspender el examen de secundaria.
+**Formato:** historia_personaje
 
-**Gancho** (in_media_res, 0–12 s): «The ship is going down and the chicken coop is floating. Inside it, one hen, one rooster, and no plan at all.» — Arranca con una situación caótica inmediata (un barco hundiéndose) y un dilema absurdo pero fascinante (dos gallinas a la deriva sin plan).
-**Planteamiento:** Presenta a los protagonistas ('Nugget' y 'Rex'), el escenario de la isla volcánica aislada de mamíferos, y la premisa científica de que los pollos son dinosaurios vivos.
+**Gancho** (pregunta_hipotetica, 0–10 s): «Mi hermana me quiere 95 y desde este lunes ella puede ver que yo a ella la quiero 60» — Establece inmediatamente el concepto fantástico central y el conflicto interpersonal cotidiano.
+**Planteamiento:** Presenta el sistema universal donde todos ven un indicador numérico flotante sobre sus cabezas que refleja el afecto mutuo.
 **Estructura:**
-- 0 s · gancho · El Naufragio: Un gallinero flota en el mar tras un naufragio con dos pollos.
-- 13 s · contexto · Los Protagonistas y la Isla: Presentación de Nugget, Rex y la isla de 30 millas sin mamíferos.
-- 54 s · contexto · Pollos como Dinosaurios: Evidencia científica de proteínas que vinculan al T. Rex con los pollos.
-- 114 s · escalada · Era 1: Los Náufragos: Años 1-6. De 2 pollos a miles, comparativa con Kauai en Hawái.
-- 245 s · escalada · Era 2: Yendo a lo Salvaje: Año 1,000. Los pollos se vuelven más ligeros y recuperan instintos y vuelo.
-- 357 s · escalada · Era 3: Aterrados: Año 100,000. Vuelo costoso energéticamente; se vuelven terrestres y más pesados.
-- 503 s · giro · Era 4: Uno se vuelve muchos: Año 1,000,000. Diversificación en especies (Grazers, Beachcombers, Treetop Flyers).
-- 370 s · escalada · Era 5: Carrera armamentística: Año 5,000,000. Evolución paralela a los terror birds y tiranosaurios con brazos diminutos.
-- 453 s · climax · Era 6: El T-Rex de la Isla: Año 10,000,000. El clímax evolutivo: el Island Rex como superdepredador de la isla.
-- 551 s · resolucion · Conclusión: Recuento final del estado de la isla tras 10 millones de años.
+- 0 s · gancho · Introducción: Presentación del medidor de amor familiar y vecinal.
+- 50 s · contexto · El inicio del conflicto: La madre descubre que el protagonista tiene un porcentaje menor al esperado.
+- 340 s · escalada · La crisis en la escuela: Los porcentajes públicos generan tensiones y rupturas de relaciones entre compañeros.
+- 690 s · resolucion · Resolución: El protagonista comprende que el afecto no se reduce a un número y recupera la conexión familiar.
 **Retención:**
-- 112 s · cuenta_atras: None
-- 55 s · revelacion_gradual: None
-- 410 s · anticipacion: None
-**Transiciones:** Uso de marcadores temporales claros (Eras 1 a 6, años específicos), mapas animados y transiciones de cámara cenitales sobre la isla volcánica.
-**Escalada:** Comienza con dos pollos comunes en una caja a la deriva; pasa a una población masiva, luego a la especialización ecológica por nichos, y culmina en la aparición de un superdepredador aviar gigante estilo T. Rex.
-**Final:** loop — El vídeo cierra exactamente como empezó, con el amanecer sobre la isla y el gallo cantando, pero con la revelación de que ahora el gallo es un depredador gigante.
+- 50 s · revelacion_gradual: La reacción de la madre al ver el porcentaje del hijo.
+- 250 s · escalada_de_apuestas: La caída masiva de seguidores del influencer.
+**Transiciones:** Narración en voz en off en primera persona unida a saltos temporales ('Ese domingo', 'Al día siguiente').
+**Escalada:** Comienza con un secreto familiar menor, se expande a una crisis social global y culmina en la reconciliación íntima.
+**Final:** conclusion_reflexiva — El protagonista reflexiona sobre cómo ningún número define el verdadero amor.
 
-**Voz:** humana, masculina, ingles_americano · tono dinamico_divulgativo · velocidad media · pausas: breves para dejar respirar las bromas visuales · énfasis: en cifras de tiempo, peso y adaptaciones anatómicas · emoción: fascinación científica mezclada con humor ligero · relación con imagen: describe exactamente lo que ocurre en pantalla con sincronización milimétrica
+**Voz:** humana, masculina, español latino · tono melancólico y reflexivo · velocidad media · pausas: estrategitcas para marcar momentos dramáticos · énfasis: en los porcentajes clave y emociones · emoción: tristeza y comprensión · relación con imagen: describe y amplía exactamente lo que muestran las animaciones
 
-**Visual:** 3d_low_poly · limpio, colorido, estilo simulador minimalista tipo juego de estrategia · paleta #2E7D32, #0288D1, #F57F17, #D32F2F, #8D6E63
-- Personajes: gallinas y gallos estilisados con anatomía variable según la era (más grandes, con patas largas, alas reducidas)
-- Escenarios: isla tropical volcánica con playas de arena blanca, selva densa y laderas abiertas
-- Iluminación: iluminación diurna brillante, atardeceres dorados y escenas nocturnas oscuras con iluminación focal
-- Cámara: movimientos fluidos de órbita, travellings laterales, cenitales y zooms dinámicos a nivel de suelo
-- Transiciones: fundidos rápidos; zooms hacia el mapa global; cambios de era con títulos tipográficos grandes
-- Efectos: partículas de lluvia; viento; nubes poligonales flotantes; explosiones volcánicas leves
-- Conceptos abstractos: Uso de gráficos estilo HUD de videojuegos (Dino-Meter, barras de peso, árboles genealógicos y líneas de tiempo)
-- Textos/HUD: tipografía sans-serif gruesa y legible, ubicada en esquinas superiores y rótulos explicativos dinámicos sobre los animales
+**Visual:** 2d_vectorial · minimalista tipo monigotes (stickman) con HUD futurista brillante · paleta #222222, #00FFFF, #FF5555, #55FF55, #FFFF55
+- Personajes: siluetas negras con ropa de colores diferenciados
+- Escenarios: cocinas, calles residenciales, pasillos de colegio y exteriores espaciales minimalistas
+- Iluminación: plana con acentos brillantes en los indicadores HUD de porcentaje
+- Cámara: planos medios fijos y paneos horizontales simples
+- Transiciones: cortes directos; efecto de rebobinado
+- Efectos: brillos de neón; explosiones de confeti; contadores numéricos flotantes
+- Conceptos abstractos: porcentajes en formato de burbujas de diálogo con iconos de corazón y colores (verde alto, rojo bajo)
+- Textos/HUD: tipografía sans-serif limpia dentro de marcos redondeados flotantes
 
-**Edición:** ritmo rapido · plano medio ≈4 s · 15 cambios/min
-- Música: banda sonora instrumental alegre y rítmica al estilo de videojuegos de simulación de gestión, con tensión orquestal en momentos clave
-- SFX: efectos de animales (cantar de gallos, picoteo), sonidos de interfaz de juego (clicks, barras de progreso) y efectos ambientales
-- Anti-repetición: cambios constantes de escala temporal, introducción de nuevas especies derivadas, gráficos HUD interactivos y variaciones de escenarios
-- Gancho medido (4 fps): {'cortes_en_gancho': 24, 'plano_medio_gancho_s': 2.4, 'cortes_por_min_gancho': 24.0} · primer fotograma: Silueta de un ave extraña (evolucionada) con la inscripción YEAR 10,000,000, generando gran curiosidad sobre el futuro animal.
+**Edición:** ritmo medio · plano medio ≈5 s · 12 cambios/min
+- Música: melodías de piano acústicas y melancólicas que evolucionan a tonos esperanzadores
+- SFX: timbre de puerta, pitidos digitales de conteo, llantos, aplausos
+- Anti-repetición: variación constante de escenarios (casa, calle, escuela, mercado)
+- Gancho medido (4 fps): {'cortes_en_gancho': 15, 'plano_medio_gancho_s': 3.75, 'cortes_por_min_gancho': 15.0} · primer fotograma: Una niña en una cocina de estilo animado con un indicador flotante de porcentaje sobre su cabeza. Detiene el scroll por el contraste visual limpio y el misterio del marcador numérico con un corazón.
 
-**Miniatura:** «LEFT ALONE FOR 10,000,000 YEARS» · Una isla flotante en medio del agua con un volcán pequeño, vegetación verde y dos gallinas en el centro. El título principal de la miniatura está alineado a la izquierda en grande con color amarillo y borde negro. · colores azul; amarillo; verde; rojo · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: Qué tipo de especies extrañas o dinosaurios surgirían a partir de solo dos gallinas tras 10 millones de años de evolución aislada. · promesa vs contenido: El vídeo cumple perfectamente la promesa al mostrar paso a paso y de forma científica pero entretenida la evolución simulada de estas aves durante millones de años.
+**Miniatura:** «100% 71%» · Plano medio dividiendo la atención en dos personajes principales con indicadores de porcentaje flotantes sobre sus cabezas, y personajes de fondo desenfocados. · colores verde; rojo; azul; marron · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: Deja abierta la incógnita de cómo cambiarían las relaciones humanas, los conflictos y la presión social si un sistema numérico midiera exactamente el amor mutuo. · promesa vs contenido: Cumple perfectamente, ya que el cortometraje explora exactamente el drama familiar y escolar derivado de la visualización pública de dichos porcentajes de afecto.
 
 **Por qué funciona (hipótesis):**
-- Utiliza un gancho absurdo y entrañable (dos pollos en un naufragio) para enganchar al espectador desde el segundo uno.
-- Basa un escenario hipotético extremo en principios científicos reales (la evolución insular, el parentesco con los dinosaurios).
-- Emplea gráficos de videojuegos (HUD, Dino-Meter) que hacen que la progresión temporal se sienta como una simulación interactiva fascinante.
-- El ritmo visual es implacable, combinando humor ligero con explicaciones biológicas rigurosas.
+- Explora una premisa psicológica profunda llevada al absurdo visual.
+- Genera empatía inmediata a través de la vulnerabilidad de las relaciones familiares.
+- Mantiene un ritmo constante con giros en la escala del conflicto (de personal a social).
 **Debilidades:**
-- La simplificación del tiempo evolutivo en solo 10 millones de años para cambios tan drásticos de tamaño y anatomía es altamente acelerada para fines narrativos.
-- No profundiza en los cuellos de botella genéticos iniciales (consanguinidad de solo dos individuos).
+- La resolución final puede resultar excesivamente predecible y edulcorada.
+
+### What If You and Your Dog Lived a Googolplex Years?
+https://youtu.be/szYw8Htg6Dk · WhatIf Scenario · 193,807 vistas · x30.62 · 8 min
+
+**Resumen:** Exploración hipotética y filosófica de lo que sucedería si una persona y su perro vivieran durante un googolplex de años, abarcando desde escalas astronómicas cercanas hasta el fin de los tiempos, los agujeros negros y la soledad cósmica.
+**Formato:** historia_personaje
+
+**Gancho** (pregunta_hipotetica, 0–19 s): «You fall off a roof. You stand up. Not a scratch. Your dog Biscuit falls through the ice on the lake.» — Presenta una situación cotidiana con un giro absurdo pero intrigante, enganchando al espectador con un concepto surrealista desde el segundo uno.
+**Planteamiento:** Se introduce la premisa de la inmortalidad absoluta del protagonista y su perra Biscuit, contrastando sus esperanzas de vida habituales con la cifra imposible de un googolplex de años.
+**Estructura:**
+- 0 s · gancho · Introducción: Caída sin daño y presentación de Biscuit.
+- 19 s · contexto · ¿Qué es un googolplex?: Explicación de la escala numérica imposible de escribir.
+- 36 s · escalada · Primeros Años: Paso de las décadas, la madre, los amigos envejecen, el protagonista no.
+- 152 s · escalada · Milenios y Eras Geológicas: La Tierra cambia, la Luna se aleja, los continentes se mueven.
+- 227 s · giro · Miles de Millones de Años: El Sol se expande, los océanos hierven, la Tierra muere.
+- 322 s · climax · Eras Cósmicas: Las galaxias se alejan, las estrellas mueren, la oscuridad total.
+- 451 s · climax · Evaporación de Agujeros Negros: Paso de eones con radiación de Hawking hasta que desaparece todo.
+- 425 s · resolucion · Año Googolplex: Llegada al final del contador y reencuentro inesperado.
+- 476 s · cta · Conclusión: Reflexión final sobre la realidad científica y llamada a la acción.
+**Retención:**
+- 40 s · contador_creciente: El reloj del tiempo y la barra de progreso hacia el googolplex.
+- 102 s · escalada_de_apuestas: De 1 año a 1.000 millones, luego 100 mil millones, hasta 10 a la 76 años.
+- 444 s · bucle_abierto: Alguien silba en la oscuridad lejana al final de los tiempos.
+**Transiciones:** Saltos temporales marcados por la progresión de los años en la esquina superior derecha y la barra de progreso del reloj.
+**Escalada:** Crece exponencialmente desde escalas humanas terrenales hasta la física cuántica, el fin del universo y más allá de la comprensión humana.
+**Final:** conclusion_reflexiva — Se desglosa qué parte de la hipótesis es científicamente real y qué parte es fantasía, cerrando con una pregunta interactiva.
+
+**Voz:** humana, masculina, inglés neutro · tono cálido, narrativo y ligeramente irónico · velocidad media · pausas: estratégicas para dar peso a las cifras astronómicas · énfasis: en los números grandes y los hitos temporales · emoción: nostálgica y asombrada · relación con imagen: sincronización perfecta entre los eventos visuales y la narración
+
+**Visual:** 2d_vectorial · minimalista moderno, estilo Kurgesagt pero más plano y estilizado · paleta #0b1329, #ff9933, #ffffff, #ffd700, #ff4500
+- Personajes: monigotes minimalistas (stick figures) con cabezas circulares y expresión simple
+- Escenarios: paisajes urbanos nocturnos, espacio exterior abstracto, fondos oscuros con cuadrículas técnicas
+- Iluminación: iluminación plana con acentos de brillo en personajes y objetos clave
+- Cámara: travelling horizontal continuo, zooms hacia elementos microscópicos y alejamientos cósmicos
+- Transiciones: fundidos rápidos; zooms continuos hacia adelante y hacia atrás
+- Efectos: partículas de nieve; estrellas titilantes; deformación de agujeros negros
+- Conceptos abstractos: representación de ceros infinitos, barras de progreso de porcentaje y líneas de tiempo logarítmicas
+- Textos/HUD: tipografía sans-serif limpia, ubicada en esquinas superiores para indicar año y progreso
+
+**Edición:** ritmo variable · plano medio ≈4 s · 15 cambios/min
+- Música: ambiental electrónica melancólica que evoluciona hacia tonos más oscuros y espaciales
+- SFX: pitidos de reloj, ladridos, zumbidos espaciales, chasquidos de tensión
+- Anti-repetición: cambio radical de escenarios (de la Tierra a la órbita, al espacio profundo, a los agujeros negros)
+- Gancho medido (4 fps): {'cortes_en_gancho': 17, 'plano_medio_gancho_s': 3.33, 'cortes_por_min_gancho': 17.0} · primer fotograma: Un personaje de estilo minimalista cayendo desde el tejado de una casa nevada en plena noche, con el indicador de 'DAY 1' arriba a la derecha. Detiene el scroll por el contraste visual y la acción inesperada de una caída cómica.
+
+**Miniatura:** «YEAR 1 YEAR GOOGOLPLEX» · dividida en dos mitades (pantalla partida), contrastando el principio y el final de la línea temporal · colores amarillo; negro; naranja · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: cómo sería la existencia a lo largo de un período de tiempo tan inimaginable y qué pasaría con el vínculo entre humano y perro · promesa vs contenido: el vídeo cumple totalmente al explorar paso a paso las fases físicas y existenciales de vivir un googolplex de años
+
+**Por qué funciona (hipótesis):**
+- Combina la inmensidad de la escala cósmica con una narrativa emocional y entrañable sobre la relación entre un humano y su perro.
+- Utiliza hitos temporales graduales que facilitan al espectador procesar números incomprensibles.
+- Mantiene el interés visual variando constantemente los escenarios científicos explicados con claridad.
+**Debilidades:**
+- La duración de casi 9 minutos puede resultar excesiva para espectadores con baja capacidad de atención.
+- Algunos conceptos de física cuántica y termodinámica pueden ser difíciles de seguir sin conocimientos previos.
 
 ### What If a Snail Hussed 2× Faster Every Second… Forever?
-https://youtu.be/po8HOfqJBpY · What would happen? · 140,000 vistas · x19.44 · 5 min
+https://youtu.be/po8HOfqJBpY · What would happen? · 140,390 vistas · x27.81 · 5 min
 
 **Resumen:** Un caracol normal duplica su velocidad cada segundo para siempre, escalando desde el jardín hasta romper las barreras del sonido, la luz y los límites del universo observable.
 **Formato:** historia_personaje
@@ -1002,59 +2306,118 @@ https://youtu.be/po8HOfqJBpY · What would happen? · 140,000 vistas · x19.44 �
 - El concepto físico de doblar la velocidad cada segundo más allá de la velocidad de la luz rompe las leyes conocidas de la física, aunque se avisa como escenario hipotético.
 - Hacia el final, las cifras de 'trillones y quintillones por ciento de la luz' son numéricamente incoherentes con la relatividad, pero funcionan a nivel de entretenimiento humorístico y visual.
 
-### What if Your Car Couldn't Stop Speeding Up?
-https://youtu.be/xxBeQuOn4vA · Minute Zero · 662,000 vistas · x14.88 · 9 min
+### A Black Hole Smaller Than an Atom Appears Over a City (Minute by Minute)
+https://youtu.be/JGQIffo3u2g · What If Calculated · 134,867 vistas · x154.84 · 8 min
 
-**Resumen:** Un coche acelera sin parar en las salinas de Utah, superando límites terrestres, aéreos y espaciales hasta alcanzar velocidad orbital en un viaje hipnótico de escala y física.
+**Resumen:** Simulación detallada minuto a minuto de lo que ocurriría si un agujero negro de una tonelada apareciera sobre una ciudad moderna, narrado desde la perspectiva de un observador en una ventana y su perro.
 **Formato:** pov_segunda_persona
 
-**Gancho** (pregunta_hipotetica, 0–12 s): «Seventeen thousand miles an hour. And the road just let go of you.» — Plantea inmediatamente una cifra extrema e imposible en carretera abierta, generando una fuerte brecha de curiosidad sobre cómo se llega ahí.
-**Planteamiento:** Se plantea el escenario hipotético de un coche en la Interestatal 80 que no puede frenar ni dejar de acelerar, narrado en segunda persona desde el punto de vista del conductor.
+**Gancho** (pregunta_hipotetica, 0–5 s): «What if a black hole appeared over your city?» — Plantea un escenario catastrófico cotidiano de manera directa, apelando al espectador ('your city').
+**Planteamiento:** Se presenta el escenario inicial en una mañana ordinaria, mostrando la posición exacta del agujero negro y sus propiedades físicas iniciales invisibles.
 **Estructura:**
-- 0 s · gancho · Introducción: Planteamiento inicial del escenario imposible.
-- 12 s · escalada · Patrulla de Carretera: Superando a la policía a 148 mph.
-- 118 s · escalada · Velocidad de superdeportivos y trenes: Adelantando a trenes y batiendo récords terrestres.
-- 305 s · giro · Rompiendo la barrera del sonido: El coche supera Match 1, generando ondas de choque.
-- 387 s · climax · Velocidad supersónica e hiperónica: El capó se calienta a temperaturas extremas y el coche pesa menos por la curvatura terrestre.
-- 526 s · resolucion · Velocidad Orbital: Se alcanzan 17,000 mph, ingravidez y el fin del asfalto.
+- 0 s · gancho · Introducción y Gancho: Planteamiento de la hipótesis del agujero negro sobre la ciudad.
+- 5 s · contexto · Aparición (Minuto 0): Aparición del agujero negro a 400 metros de altura, con una masa de un billón de toneladas.
+- 37 s · escalada · La atracción gravitatoria: El incremento del pull gravitatorio altera el tráfico, los peatones y las aves.
+- 144 s · escalada · El río fluye hacia arriba: El agua del río es atraída verticalmente hacia el agujero negro formando una columna.
+- 308 s · climax · Mareas extremas y destrucción del puente: Las fuerzas de marea destrozan la infraestructura y los edificios cercanos.
+- 426 s · climax · La caída bajo tierra: El agujero negro atraviesa la corteza terrestre rumbo al centro de la Tierra.
+- 378 s · resolucion · El planeta transformado: El agujero negro se estabiliza en el núcleo y la Tierra continúa su órbita con un pasajero invisible.
 **Retención:**
-- 12 s · contador_creciente: El velocímetro y los HUD laterales muestran constantemente velocidad, peso, Gs y comparativas.
-- 12 s · escalada_de_apuestas: De adelantar a un camión a competir con cazas, trenes, la velocidad del sonido y naves espaciales.
-- 204 s · anticipacion: Indicadores flotantes en pantalla como 'Next: Freight Train in 5s'.
-**Transiciones:** Mediante progresión continua de velocidad y frases puente que conectan hitos de velocidad con hitos geográficos (trenes, aviones, nubes, atardeceres).
-**Escalada:** Exponencial: arranca a 80 mph y dobla constantemente su escala física hasta 17,000 mph y velocidad orbital en un entorno desértico.
-**Final:** loop — El vídeo cierra repitiendo exactamente la frase inicial ('Seventeen thousand miles an hour...'), creando un bucle perfecto con el inicio.
+- 0 s · contador_creciente: HUD superior izquierdo con el tiempo transcurrido desde que apareció.
+- 20 s · revelacion_gradual: Escala de tamaño comparada con un átomo y las mediciones en nanómetros.
+- 144 s · interrupcion_de_patron: El agua del río cayendo hacia arriba de forma contraintuitiva.
+- 450 s · escalada_de_apuestas: El agujero negro cayendo a través del planeta hacia el núcleo terrestre.
+**Transiciones:** Frases puente basadas en la progresión temporal del HUD y el cambio de enfoque entre la ciudad exterior y el interior del apartamento con el perro Pi.
+**Escalada:** Comienza imperceptible (0g), escala lentamente afectando objetos pequeños, luego vehículos, personas, agua del río, estructuras metálicas y finalmente la integridad de la Tierra al atravesarla.
+**Final:** conclusion_reflexiva — El agujero negro se asienta en el núcleo de la Tierra y la vida continúa con normalidad aparente desde la ventana.
 
-**Voz:** ia_tts, masculina, inglés neutro · tono calmado, cinematográfico, solemne · velocidad media · pausas: frecuentes y dramáticas entre frases clave · énfasis: en cifras clave y sensaciones físicas (calor, peso, velocidad) · emoción: hipnótica, tensa pero serena · relación con imagen: sincronización perfecta con los subtítulos y HUD dinámicos en pantalla
+**Voz:** humana, masculina, inglés británico neutro · tono calmado, científico y narrativo · velocidad media · pausas: estratégicas tras conceptos científicos complejos · énfasis: en magnitudes físicas (toneladas, nanómetros, g-force) · emoción: objetiva pero con toque de tensión dramática · relación con imagen: describe exactamente lo que muestran las visualizaciones 3D en tiempo real
 
-**Visual:** 3d_low_poly · estilo minimalista de videojuego o simulador 3D limpio · paleta #2B3B55, #D97745, #EAE6DF, #111111, #D64527
-- Personajes: manos del conductor en el volante (POV)
-- Escenarios: llanuras de sal de Utah (Salt Flats), autovía infinita, cielo despejado que transiciona a atardecer y noche
-- Iluminación: luz solar directa y dorada de atardecer, reflejos metálicos en el coche
-- Cámara: punto de vista subjetivo (POV) desde el asiento del conductor con ligeras vibraciones dinámicas según la velocidad
-- Transiciones: corte directo; aceleración continua de la perspectiva
-- Efectos: vibración de cámara; estela de calor; ondas de choque; efecto de velocidad extrema
-- Conceptos abstractos: paneles HUD flotantes con comparativas de velocidad, peso en libras, temperatura del aire y tiempo coast-to-coast
-- Textos/HUD: tipografía sans-serif limpia y moderna, ubicada en esquinas y centro superior como interfaz de simulador de vuelo/conducción
+**Visual:** 3d_realista · render 3D limpio estilo simulador científico · paleta #2A3B4C, #D9E2EC, #FF4500, #FFFFFF
+- Personajes: un perro de raza pequeña (Pi) como testigo constante
+- Escenarios: ciudad moderna junto a un río con rascacielos y un puente azul arqueado
+- Iluminación: luz diurna natural que evoluciona sutilmente con la catástrofe
+- Cámara: movimientos de grúa suaves, travellings laterales y planos cenitales
+- Transiciones: fundidos limpios; cortes directos sincronizados con efectos de sonido
+- Efectos: lentes distorsionadas por gravedad; ondas de choque; columna de agua ascendente
+- Conceptos abstractos: Representación visual de fuerzas gravitatorias mediante HUDs, líneas de fuerza translúcidas y comparativas de tamaño atómico.
+- Textos/HUD: tipografía sans-serif limpia en esquinas superiores con datos de tiempo, distancia y aceleración gravitatoria (g)
 
-**Edición:** ritmo variable · plano medio ≈35 s · 4 cambios/min
-- Música: ambiente electrónico minimalista y atmosférico con crescendos sutiles conforme aumenta la velocidad
-- SFX: rugido de motor progresivo, silbido del viento, boom sónico, zumbido aerodinámico
-- Anti-repetición: cambios constantes de HUD, hitos superados (policía, trenes, aviones, cohetes), transiciones de luz ambiental y texturas exteriores
-- Gancho medido (4 fps): {'cortes_en_gancho': 2, 'plano_medio_gancho_s': 20.0, 'cortes_por_min_gancho': 2.0} · primer fotograma: Muestra una perspectiva en primera persona desde el interior de un coche en movimiento a velocidad constante sobre un asfalto infinito, lo que detiene el scroll por la extrañeza y realismo de la simulación.
+**Edición:** ritmo medio · plano medio ≈8 s · 7 cambios/min
+- Música: ambiente electrónico sutil con tonos graves de tensión que aumentan con la destrucción
+- SFX: crujidos metálicos, viento huracanado, agua fluyendo a contracorriente, ladridos de perro
+- Anti-repetición: variación constante de perspectiva: desde la ventana interior, vista aérea de la calle, vista del puente y sección transversal del planeta
+- Gancho medido (4 fps): {'cortes_en_gancho': 8, 'plano_medio_gancho_s': 6.67, 'cortes_por_min_gancho': 8.0} · primer fotograma: Muestra una ciudad futurista con un agujero negro microscópico flotando sobre el agua y emitiendo ondas de choque. Detiene el scroll por su estética visual de simulación hiperrealista y el contraste dramático de un peligro invisible en plena metrópolis.
 
-**Miniatura:** «YOUR SPEED 129 km/h AND STILL SPEEDING UP You can't slow down.» · Vista en primera persona desde el interior de un coche conduciendo por una carretera desértica, con un camión delante y un velocímetro visible en el salpicadero. · colores negro; blanco; gris; azul claro · captura_del_video
-**Título:** pregunta_what_if · brecha: Qué ocurre exactamente si un coche acelera sin límite de velocidad y cómo continúa el viaje. · promesa vs contenido: Cumple y supera la promesa, ya que el vídeo lleva la premisa al extremo literal en un viaje espacial.
+**Miniatura:** «BLACK HOLE SMALLER THAN AN ATOM» · A la izquierda un perro mirando a lo lejos desde un balcón; a la derecha, una ciudad al atardecer siendo destruida por un vórtice o agujero negro en el cielo con un círculo rojo apuntando a un punto brillante. · colores negro; amarillo; blanco; azul · ilustracion_dedicada
+**Título:** pregunta_otra · brecha: ¿Cómo sería minuto a minuto la destrucción de una ciudad por un agujero negro microscópico y cómo afectaría a los habitantes y mascotas? · promesa vs contenido: El vídeo cumple perfectamente la promesa al mostrar una simulación detallada minuto a minuto del evento mencionado en el título y visualizado en la miniatura.
 
 **Por qué funciona (hipótesis):**
-- Combina la narrativa en segunda persona con un concepto físico fascinante y progresivo (de conducir normal a velocidad orbital).
-- El uso de HUDs constantes y datos reales (temperaturas, libras, comparación con aviones y cohetes) aporta una sensación de rigor científico inmersivo.
-- El ritmo de edición escala de forma perfectamente calculada, manteniendo enganchado al espectador con micro-retos y anticipaciones.
+- Uso impecable de la visualización de datos científicos complejos convertidos en narrativa visual intuitiva.
+- Contraste constante entre la cotidianidad (un café, un perro adorable) y una catástrofe cósmica incomprensible.
+- Estructura cronometrada que escala gradualmente la tensión sin abrumar al espectador de golpe.
 **Debilidades:**
-- La premisa es físicamente imposible, lo que puede desconectar a espectadores muy estrictos con la física real, aunque se disculpa por ser un escenario hipotético narrativo.
+- El ritmo puede volverse denso para espectadores que busquen acción rápida en lugar de divulgación científica pausada.
+
+### What IF You Could Control Gravity?
+https://youtu.be/qDM4u0o_4B0 · IFOLOGY · 285,157 vistas · x16.77 · 18 min
+
+**Resumen:** Un vídeo de divulgación hipotética sobre qué pasaría si pudiéramos controlar la gravedad, estructurado como una historia de ficción sobre un adolescente que adquiere este superpoder y desata el caos en su ciudad, combinando conceptos científicos reales con una trama dramática y un cliffhanger final.
+**Formato:** historia_personaje
+
+**Gancho** (None, 0–35 s): «You're running late for class. You take the stairs two at a time and on the last step your foot catch it.» — Empieza en plena acción con un tropiezo imposible que desafía las leyes físicas, enganchando al espectador de inmediato mediante curiosidad visual y narrativa.
+**Planteamiento:** Plantea la hipótesis fantástica de controlar la gravedad y explica los fundamentos físicos básicos de la gravedad real (masa, atracción mutua, debilidad de la fuerza) para contextualizar el poder.
+**Estructura:**
+- 0 s · gancho · Introducción y tropiezo: El protagonista tropieza en las escaleras y descubre que flota a una pulgada del suelo.
+- 36 s · contexto · ¿Qué es la gravedad?: Explicación científica de qué es la gravedad, su debilidad comparada con otras fuerzas y su relación con la masa.
+- 148 s · contexto · Las reglas del poder: El protagonista prueba el poder en su habitación y establece tres reglas: cambiar peso de cualquier objeto tocado, cambiar dirección de la gravedad para uno mismo, y que el cuerpo siente el esfuerzo.
+- 224 s · escalada · Problema 1: El peso no es masa: Prueba el poder en la calle, salta alto usando la gravedad de la luna, y descubre que quitar el peso a un coche no elimina su masa, provocando un accidente.
+- 624 s · escalada · Problema 2: Pesarse en Júpiter: Intenta aumentar su peso como Júpiter y casi se desmaya por la falta de sangre al cerebro.
+- 722 s · escalada · Problema 3: El cuerpo está hecho para la gravedad: Duerme en el techo sin gravedad y sus huesos se debilitan y estiran, sufriendo dolores al volver a la gravedad normal.
+- 952 s · climax · El accidente del beam de acero: Un haz de acero cae hacia una parada de autobús llena de gente; lo detiene con la gravedad pero causa pánico mundial y fama viral.
+- 745 s · giro · La aparición de los Time Stoppers: Aparece un grupo misterioso liderado por una mujer en abrigo gris que controla el tiempo y busca reclutarlo.
+- 1053 s · climax · El robo al banco y la revelación: El grupo de control temporal roba un banco alterando la gravedad y el tiempo simultáneamente, dejando al protagonista cuestionando su bando.
+- 1116 s · cliffhanger · Desenlace y Cliffhanger: El protagonista se enfrenta a la disyuntiva de unirse al grupo o seguir solo, preparando una segunda parte.
+**Retención:**
+- 35 s · pregunta_al_espectador: ¿Qué pasaría si pudieras controlar la gravedad?
+- 201 s · revelacion_gradual: Presentación de las tres reglas del poder una a una.
+- 519 s · escalada_de_apuestas: Pasar de saltar cercas a mover coches, y luego alterar la gravedad de todo el planeta.
+- 745 s · bucle_abierto: La aparición del grupo con superpoderes temporales que contrasta con el protagonista.
+**Transiciones:** Enlaza conceptos científicos teóricos con demostraciones prácticas del protagonista mediante saltos de escena guiados por la voz en off y preguntas retóricas.
+**Escalada:** Comienza con un tropiezo cómico y pruebas inofensivas en el patio, escala a problemas físicos personales, luego a catástrofes urbanas masivas (coches volando, vigas de acero cayendo), y culmina en un conflicto con una facción de otros seres con superpoderes.
+**Final:** cliffhanger_parte2 — El protagonista se queda solo ante la disyuntiva de unirse a los manipuladores del tiempo o enfrentarse a ellos, dejando la historia abierta.
+
+**Voz:** humana, masculina, inglés neutro (con traducción al español en subtítulos/doblaje) · tono dinámico, narrativo, divulgativo · velocidad media · pausas: breves para marcar giros dramáticos y explicaciones científicas · énfasis: en cifras científicas clave y en las consecuencias desastrosas de los poderes · emoción: entretenida, intrigante y ocasionalmente tensa · relación con imagen: ilustra visualmente cada ejemplo hipotético y regla física mencionada al instante
+
+**Visual:** 3d_toon · estilo minimalista con personajes tipo monigote estilizado (stick figures con cabeza redonda negra y ojos expresivos), estética limpia y colorida inspirada en Kurzgesagt pero en animación 3D. · paleta #FFFFFF, #000000, #FF4B4B, #4B96FF, #FFD14B, #2E2E2E
+- Personajes: Protagonista con sudadera blanca y gorro de pescador, amigos con sudaderas de colores, y antagonistas con gabardinas o trajes tecnológicos.
+- Escenarios: Entornos cotidianos de suburbio estadounidense: instituto, barrio residencial, canchas de baloncesto, calles comerciales y azoteas urbanas nocturnas.
+- Iluminación: Dinámica según la hora del día, con atardeceres dorados dramáticos y escenas nocturnas urbanas iluminadas por farolas y neones.
+- Cámara: Planos generales cenitales para mostrar escala, planos detalle de objetos flotantes, travellings laterales en escenas de acción y planos primeros planos emotivos.
+- Transiciones: cortes directos; fundidos a negro; transiciones de cámara rápidas simulando movimiento físico
+- Efectos: partículas de polvo brillante para indicar manipulación de gravedad; ondas de choque visuales; efectos de glitch temporal
+- Conceptos abstractos: Representados mediante diagramas limpios de vectores 2D incrustados en pantallas flotantes dentro del mundo 3D (como ejes de coordenadas, barras de fuerza y líneas de flujo gravitacional).
+- Textos/HUD: Tipografía sans-serif gruesa y moderna en color blanco y amarillo sobre fondos oscuros o barras rojas para destacar reglas, nombres de problemas y contadores.
+
+**Edición:** ritmo rapido · plano medio ≈3.5 s · 17 cambios/min
+- Música: Música electrónica ambiental y lo-fi con percusión marcada que aumenta de intensidad durante los momentos de clímax y tensión.
+- SFX: Efectos Foley detallados de pasos, zumbidos gravitacionales, viento, frenazos de coches y golpes metálicos.
+- Anti-repetición: Cambios constantes de escenario (habitación, patio, instituto, calle, azotea, banco) y variaciones en la escala de los problemas (personales, urbanos, globales).
+- Gancho medido (4 fps): {'cortes_en_gancho': 21, 'plano_medio_gancho_s': 2.73, 'cortes_por_min_gancho': 21.0} · primer fotograma: Plano cenital bajando por una escalera en un entorno 3D minimalista con personajes estilo stickman. Detiene el scroll porque plantea una escena cotidiana inusual (correr tarde) con una estética muy limpia y llamativa.
+
+**Miniatura:** «UP IS DOWN.» · dinámica, con elementos flotando en el aire como un taxi volando, personajes cayendo o flotando, y el protagonista pegado a la pared lateral desafiando la gravedad · colores amarillo; azul; negro; morado · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: deja abierta la incógnita exacta de las consecuencias catastróficas y divertidas de tener este poder en el mundo real · promesa vs contenido: El vídeo cumple perfectamente al mostrar visualmente y narrativamente el caos que se desata cuando se adquiere el poder de controlar la gravedad, tal como sugieren el título y la miniatura.
+
+**Por qué funciona (hipótesis):**
+- Combina la ciencia real (leyes de Newton, gravedad de la Luna, pérdida ósea en el espacio) con una fantasía de superhéroes muy atractiva.
+- El protagonista comete errores lógicos realistas (quitar peso pero mantener la masa), lo que da profundidad a la premisa fantástica.
+- La narrativa episódica con 'reglas' y 'problemas' mantiene alta la curiosidad estructurada.
+**Debilidades:**
+- La transición entre la divulgación científica pura y la trama de suspense criminal puede resultar abrupta para algunos espectadores.
+- Algunas explicaciones de física (peso vs. masa) se simplifican mucho, aunque son efectivas para el público general.
 
 ### What if you shrank and couldn't stop?
-https://youtu.be/YayPaipjNAM · What If Animations · 889,000 vistas · x80.82 · 6 min
+https://youtu.be/YayPaipjNAM · What If Animations · 892,964 vistas · x1672.22 · 6 min
 
 **Resumen:** Un experimento mental inmersivo en 3D interactivo que simula un encogimiento continuo desde el tamaño humano hasta la escala de Planck, pasando por bacterias, átomos y quarks, acompañado de una narrativa sobre física y escala cósmica.
 **Formato:** pov_segunda_persona
@@ -1104,289 +2467,274 @@ https://youtu.be/YayPaipjNAM · What If Animations · 889,000 vistas · x80.82 �
 **Debilidades:**
 - El ritmo muy lento al principio puede hacer que algunos espectadores abandonen antes de llegar al nivel celular y cuántico.
 
-### Imagine If Every Human Woke Up 1 cm Tall
-https://youtu.be/p7Gc28Jzrfk · Just Imagine if · 596,000 vistas · x12.68 · 10 min
+### What If You Used 500 IQ to Disappear?
+https://youtu.be/-GFNcSZYgtY · Ifverse · 562,576 vistas · x13.16 · 8 min
 
-**Resumen:** Vídeo hipotético en el que cada humano en la Tierra se vuelve de 1 centímetro de altura. Explora las consecuencias físicas, sociales, espaciales y de supervivencia con un tono humorístico y didáctico.
-**Formato:** comparacion_escala
-
-**Gancho** (pregunta_hipotetica, 0–13 s): «Imagine. Tomorrow morning, every human on the planet wakes up one centimeter tall.» — Plantea una premisa absurda pero fascinante de inmediato con imágenes claras y cotidianas.
-**Planteamiento:** Explica la física del cambio de tamaño, el volumen y la masa resultante (miligramos).
-**Estructura:**
-- 0 s · gancho · Premisa inicial: Presentación del escenario de 1 cm.
-- 20 s · escalada · Física y peso: Cómo cambian el volumen y el peso (14 mg).
-- 45 s · escalada · Vida cotidiana: Móviles gigantes, voz aguda, distancias kilométricas.
-- 111 s · contexto · Leyes de la física (J.B.S. Haldane): Por qué caerse no mata y el agua es un peligro mortal.
-- 217 s · giro · La amenaza de las mascotas: El gato y el perro como gigantes monstruosos.
-- 309 s · escalada · El mundo exterior: Coches parados, palomas gigantes y lluvia peligrosa.
-- 418 s · resolucion · Nueva civilización: Comida infinita (una baguette alimenta a 13.000), ciudades de Lego y acuarios.
-- 602 s · climax · El viaje a Marte: Usar cohetes reales para viajar a Marte a escala.
-- 540 s · final · El regreso: El gato vuelve a cerrar la puerta y todo se reinicia.
-**Retención:**
-- 20 s · revelacion_gradual: Explicar las matemáticas de la reducción cúbica paso a paso.
-- 217 s · interrupcion_de_patron: Aparece el gato de la casa como si fuera Godzilla.
-- 602 s · escalada_de_apuestas: Pasar de sobrevivir en casa a planificar un viaje espacial a Marte con cohetes Falcon Heavy.
-**Transiciones:** Preguntas directas, saltos temporales (Día 1, Semana 1, Mes 3) y frases puente con humor.
-**Escalada:** Empieza con los problemas cotidianos de la cama y el teléfono, pasa a la física y mascotas, escala a la sociedad mundial y termina organizando un viaje a Marte.
-**Final:** giro — El gato vuelve a abrir la puerta y todo vuelve a la normalidad con humor.
-
-**Voz:** humana, masculina, ingles_americano · tono dinamico_divulgativo · velocidad media · pausas: estrategicas · énfasis: en cifras y contrastes de tamaño · emoción: asombro_y_comedia · relación con imagen: sincronia_perfecta
-
-**Visual:** 2d_ilustrada · cartoon_vectorial_limpio · paleta #FFEB3B, #00BCD4, #FF9800, #E91E63, #9C27B0
-- Personajes: humanos minimalistas con cuerpos amarillos/rosas/azules sin rostro detallado
-- Escenarios: habitaciones, calles, cocina, superficie marciana
-- Iluminación: plana_luminosa
-- Cámara: travelling horizontal, cenital, zooms bruscos para enfatizar escala
-- Transiciones: cortes directos; desplazamientos laterales
-- Efectos: sonidos de dibujos animados; efectos de texto flotante
-- Conceptos abstractos: Usa objetos cotidianos (teléfonos, escalones, tazas, cerillas) para comparar escalas visualmente.
-- Textos/HUD: Tipografía sans-serif gruesa, amarilla y blanca, estilo infografía clara y limpia.
-
-**Edición:** ritmo rapido · plano medio ≈3 s · 20 cambios/min
-- Música: alegre_curiosa_con_in crescendo dramatico en momentos espaciales
-- SFX: muy presentes (bloop, thonk, coo, roooar)
-- Anti-repetición: cambio constante de escenarios (dormitorio, cocina, calle, espacio, Marte)
-- Gancho medido (4 fps): {'cortes_en_gancho': 9, 'plano_medio_gancho_s': 6.0, 'cortes_por_min_gancho': 9.0} · primer fotograma: Ilustración limpia y colorida de un dormitorio visto de lado con una cama y ventana al fondo. Detiene el scroll por su estética de animación animada y limpia.
-
-**Miniatura:** «EVERY HUMAN IS 1CM TALL» · Plano contrapicado extremo donde un zapato gigante está a punto de pisar a personajes diminutos en medio de una calle urbana. · colores rojo; amarillo; azul; blanco · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Cómo sobreviviríamos a un mundo cotidiano midiendo solo 1 centímetro? · promesa vs contenido: El vídeo cumple perfectamente al explorar de manera detallada y visual las consecuencias físicas y de supervivencia de medir 1 centímetro.
-
-**Por qué funciona (hipótesis):**
-- Combina la ciencia real (leyes de escala de Haldane) con situaciones absurdas y cotidianas.
-- El ritmo visual es extremadamente ágil, cambiando de escala constantemente para mantener la curiosidad.
-- El humor visual y sonoro (efectos de sonido caricaturescos) hace que conceptos científicos pesados sean muy entretenidos.
-**Debilidades:**
-- La premisa es un escenario puramente fantástico llevado al extremo matemático, lo que puede resultar repetitivo hacia el final de la sección espacial.
-
-### What If You Had 500 IQ?
-https://youtu.be/4kHPfx6Gy00 · Ifverse · 1,400,000 vistas · x10.07 · 8 min
-
-**Resumen:** Vídeo narrativo que explora la vida hipotética de alguien con un coeficiente intelectual de 500, mostrando las ventajas y la profunda alienación, soledad y dilemas morales que esto conlleva, estructurado como una historia de ficción con dilemas morales.
+**Resumen:** Este vídeo presenta un escenario hipotético sobre cómo alguien con una inteligencia extrema (500 de IQ) podría borrar su rastro digital y físico de la sociedad. La historia sigue a Leo, un hacker que es perseguido por un grupo organizado, mientras utiliza un ingenioso método basado en "puertas" lógicas y patrones para volverse invisible ante el sistema.
 **Formato:** historia_personaje
 
-**Gancho** (pregunta_hipotetica, 0–17 s): «Your phone battery last a month? You rebuilt it at breakfast...» — Plantea un escenario cotidiano aparentemente imposible y lo resuelve de inmediato con una solución brillante, enganchando al espectador desde el segundo uno.
-**Planteamiento:** Se introduce la escala del CI humano (campana de Gauss) y se contrasta la media con un CI de 500 personificado en un protagonista llamado Leo.
+**Gancho** (misterio, 0–5 s): «Every camera in the city can see his face. Not one of them can read it.» — Establece un conflicto inmediato entre la vigilancia total y el anonimato imposible del protagonista.
+**Planteamiento:** Se presenta a Leo, el protagonista, y se introduce la premisa del mundo vigilado y su habilidad para evitar ser identificado.
 **Estructura:**
-- 0 s · gancho · Gancho y Premisa: Demostración de habilidades sobrehumanas con tecnología casera.
-- 17 s · contexto · Qué es un CI de 500: Explicación gráfica de la campana de Gauss y la rareza extrema de 500.
-- 32 s · escalada · La Vida Cotidiana: Problemas domésticos triviales resueltos antes de que ocurran.
-- 110 s · giro · El Desamor y la Soledad: La incapacidad de sentir sorpresas emocionales y la asfixia intelectual.
-- 300 s · escalada · La Tentación del Dinero: Ganar un millón de dólares y las consecuencias colaterales.
-- 448 s · climax · El Clímax del Fraude Telefónico: Descubrimiento del fraude a su madre y su venganza meticulosa contra la red de estafadores.
-- 444 s · resolucion · Resolución y Cierre: El regreso a la normalidad y la aceptación de su condición.
-- 525 s · cta · CTA y Cierre: Pregunta final a la audiencia y llamada a la suscripción para la parte 2.
+- 0 s · gancho · Introducción: Presentación del conflicto: el rostro imposible de identificar.
+- 8 s · contexto · El apartamento fantasma: Se explica cómo Leo vive sin dejar rastro en un lugar vacío.
+- 34 s · escalada · El ataque de los cazadores: Un grupo de hackers encuentra la dirección de Leo y lanza un ataque.
+- 138 s · recap · La construcción del hombre inexistente: Explicación teórica de cómo Leo engañó al sistema usando patrones.
+- 315 s · giro · El rostro, la prueba final: El papel clave de un bolígrafo con luz infrarroja para hackear cámaras.
+- 435 s · climax · Clímax: Los atacantes invaden el apartamento y Leo contraataca devolviendo el dinero a las víctimas.
+- 390 s · cta · Desenlace y CTA: Reflexión sobre el anonimato y llamada a la acción para la tercera parte.
 **Retención:**
-- 17 s · pregunta_al_espectador: What if you had 500 IQ?
-- 110 s · bucle_abierto: ¿Cómo afecta el superintelecto a las relaciones personales?
-- 300 s · escalada_de_apuestas: Pasar de resolver crucigramas a hackear sistemas bancarios.
-- 448 s · cliffhanger: El descubrimiento de la estafa a su madre.
-- 444 s · revelacion_gradual: Cómo vació las cuentas de la red de estafadores simultáneamente.
-**Transiciones:** Mediante frases puente narrativas sobre la psicología del protagonista, saltos temporales indicados con contadores y cambios de color o iluminación.
-**Escalada:** Comienza con inventos caseros simples, escala a problemas cotidianos de relaciones, pasa al ámbito financiero y culmina en un thriller de venganza cibernética global.
-**Final:** cta_siguiente_video — Pregunta final sobre qué harías tú con 500 de CI, invitando a comentar y suscribirse para la parte 2.
+- 0 s · misterio: El rostro que nadie puede leer.
+- 435 s · escalada_de_apuestas: La invasión física del apartamento tras el ataque digital.
+- 360 s · cuenta_atras: La cuenta atrás para enviar el reembolso del dinero.
+**Transiciones:** Uso de cronómetros, mapas digitales con líneas de conexión y transiciones rápidas con efectos de sonido glitch.
+**Escalada:** Comienza con la intriga del anonimato, escala hacia una guerra de hackers, se calma para explicar el método y culmina en un gran contraataque financiero.
+**Final:** cliffhanger_parte2 — El vídeo termina con la intriga de si el protagonista realmente ha desaparecido o si será encontrado nuevamente, preparando el terreno para la parte 3.
 
-**Voz:** ia_tts, masculina, inglés americano neutro · tono profundo, pausado y cinematográfico · velocidad media · pausas: estratégicas antes de cada revelación · énfasis: marcado en cifras y contrastes emocionales · emoción: misteriosa y melancólica · relación con imagen: describe y amplía exactamente lo que ocurre en pantalla
+**Voz:** ia_tts, masculina, ingles_neutro · tono serio y analítico · velocidad media · pausas: para generar misterio · énfasis: en palabras clave como "imposible" o "invisible" · emoción: neutral pero intrigante · relación con imagen: directa y descriptiva
 
-**Visual:** 2d_vectorial · minimalista tipo stickman moderno con paleta oscura y acentos naranjas y azules · paleta #111827, #3b82f6, #f59e0b, #ffffff
-- Personajes: stickmen estilizados con sudaderas, gafas o insignias según su rol
-- Escenarios: habitaciones oscuras, oficinas de bancos, pasillos infinitos y cocinas minimalistas
-- Iluminación: baja clave con puntos de luz focalizados en pantallas o personajes
-- Cámara: planos generales cenitales, planos detalle de pantallas y medios planos de personajes
-- Transiciones: cortes limpios; pantallas divididas; efectos de glitch
-- Efectos: chispas eléctricas; ondas de sonido; pantallas de carga
-- Conceptos abstractos: Gráficos de campana de Gauss, líneas de tiempo financieras, nodos de red y contadores de tiempo en pantalla
-- Textos/HUD: tipografía sans-serif limpia, estilo HUD tecnológico en esquinas superiores y centro
-
-**Edición:** ritmo variable · plano medio ≈4 s · 15 cambios/min
-- Música: banda sonora electrónica ambiental de tensión creciente que se vuelve emotiva en el clímax
-- SFX: clics de teclado, zumbidos eléctricos, alarmas y sonidos de interfaz futurista
-- Anti-repetición: cambios frecuentes de escenario (cocina, calle, banco, centro de llamadas) y variaciones en la paleta de colores
-- Gancho medido (4 fps): {'cortes_en_gancho': 25, 'plano_medio_gancho_s': 2.31, 'cortes_por_min_gancho': 25.0} · primer fotograma: Un smartphone vertical sobre fondo de madera con una barra lateral iluminada. Detiene el scroll por la curiosidad de una bateria imposible de 31 dias.
-
-**Miniatura:** «500 IQ TEST BROKE.» · Diseño dividido en dos mitades: a la izquierda un personaje con una bombilla como cabeza y destellos inteligentes; a la derecha un medidor o velocímetro de IQ roto echando chispas y cables cortados. El texto '500 IQ' arriba a la izquierda y 'TEST BROKE.' abajo a la derecha. · colores azul; negro; blanco; rojo · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Cómo sería exactamente la vida diaria, los pensamientos y los problemas de alguien con una inteligencia tan extrema y sobrehumana? · promesa vs contenido: Cumple perfectamente, ya que el vídeo explora de forma narrativa y profunda la vida hipotética de una persona con un CI de 500 y las consecuencias psicológicas y sociales.
-
-**Por qué funciona (hipótesis):**
-- Combina la ciencia ficción hipotética con un drama humano y emocional muy cercano.
-- Utiliza recursos visuales limpios y minimalistas que facilitan la comprensión de conceptos complejos.
-- Mantiene una tensión constante mediante un misterio que se resuelve de forma satisfactoria al final.
-**Debilidades:**
-- La premisa de un CI de 500 es físicamente imposible, lo que puede alejar a espectadores muy estrictos con la ciencia.
-- El ritmo decae ligeramente en la parte central de desarrollo del drama familiar.
-
-### Sobrevivir a un Apocalipsis Zombi: Los Primeros 7 Días del Colapso
-https://youtu.be/PGgfKTamqco · Don Zombi · 1,700,000 vistas · x9.19 · 15 min
-
-**Resumen:** Narrativa de supervivencia en segunda persona que describe cronológicamente la primera semana de un brote infeccioso zombi desde la perspectiva de un ciudadano común atrapado en su apartamento. A través de un enfoque táctico, realista y psicológico, muestra el deterioro progresivo de los servicios básicos, el colapso social y la toma de decisiones metódica para mantenerse con vida antes de verse forzado a evacuar.
-**Formato:** pov_segunda_persona
-
-**Gancho** (amenaza_o_peligro, 0–14 s): «A las 6:23 del lunes, tu teléfono vibra antes de que suene la alarma. Dos hospitales han cerrado sus salas de urgencias. Las autoridades investigan una enfermedad desconocida y recomiendan evitar a personas con comportamientos violentos.» — Establece inmediatamente una atmósfera de tensión creíble, utilizando un horario cotidiano y notificaciones comunes de móvil para situar al espectador en un escenario realista donde la normalidad empieza a resquebrajarse sin aspavientos grandilocuentes.
-**Planteamiento:** Plantea el colapso no como una catástrofe repentina estilo Hollywood, sino como una erosión lenta, sistemática y claustrofóbica de los suministros (comida, agua, electricidad, seguridad) que obliga al individuo a sopesar entre atrincherarse o huir.
-**Estructura:**
-- 0 s · gancho · Día 1: Lunes - Las primeras señales: Noticias extrañas en redes, compra temprana de provisiones no perecederas, llenado preventivo de agua y primeros indicios de alteración en la ciudad.
-- 175 s · contexto · Día 2: Martes - Información y preparación: Confirmación del modo de contagio y síntomas; racionamiento de comida en categorías; visita inquieta del vecino del segundo piso.
-- 287 s · escalada · Día 3: Miércoles - El desmoronamiento de las calles: Ataques visibles desde la ventana; enfrentamiento con la policía; suspensión del transporte público y primer gran corte de energía eléctrica.
-- 406 s · escalada · Día 4: Jueves - La amenaza entra al edificio: Rotura de los cristales de la entrada comunitaria; un infectado deambula por la escalera; el vecino intenta escapar por la salida de servicio.
-- 522 s · giro · Día 5: Viernes - La falsa esperanza: Paso de convoy militar que crea un espejismo de control; corte definitivo del suministro de agua corriente por la noche.
-- 607 s · escalada · Día 6: Sábado - El cerco se estrecha: Sin luz ni agua; un infectado manipula la manija de la puerta del departamento; elaboración minuciosa de una ruta y mochila de escape.
-- 727 s · climax · Día 7: Domingo - El punto de no retorno: Silencio absoluto exterior; anuncio por radio de un punto de evacuación al norte; ruptura violenta de puertas abajo y decisión inminente de salir.
-- 915 s · resolucion · Reflexión final: Recapitulación sobre el valor de la preparación previa frente a la suerte en un escenario de supervivencia real.
-**Retención:**
-- 2 s · contador_creciente: Uso de marcas temporales exactas (6:23 a.m., 8:12 a.m., etc.) y progresión día por día.
-- 67 s · bucle_abierto: Escribir tres preguntas en el cuaderno sobre cuándo evacuar y a dónde ir, dejándolas sin respuesta.
-- 308 s · escalada_de_apuestas: La pérdida secuencial de comodidades: primero transporte, luego electricidad intermitente, luego agua potable.
-- 412 s · cliffhanger: Cristales rompiéndose en la entrada principal del edificio residencial.
-- 652 s · escalada_de_apuestas: El pomo de la puerta del protagonista girando dos veces desde el exterior.
-- 855 s · anticipacion: Transmisión militar que anuncia una ventana de evacuación limitada que podría cerrarse sin previo aviso.
-**Transiciones:** Cambio de día con fundidos a negro o amaneceres y mención verbal del día ('El miércoles, tercer día...', 'El sábado, sexto día...'), acompañados del reloj digital o analógico.
-**Escalada:** Comienza en un entorno doméstico apacible con ligeras anomalías mediáticas; sube con disturbios lejanos, pasa al espacio público inmediato (calle visible desde la ventana), penetra el vestíbulo comunitario y culmina rozando la puerta del propio refugio mientras colapsan los suministros vitales.
-**Final:** abierto — El protagonista, con la mochila cargada, la linterna y las llaves del coche listas, aguarda junto a la puerta sabiendo que al alba deberá salir hacia el punto de evacuación.
-
-**Voz:** ia_tts, masculina, Español neutro / latino · tono Serio, sobrio, documental y envolvente · velocidad media · pausas: Frecuentes y medidas entre oraciones para acentuar el suspense y la soledad · énfasis: Palabras asociadas a recursos escasos, ruidos y medidas de tiempo · emoción: Tensa contención; ausencia de pánico histriónico · relación con imagen: Completamente sincronizada; describe al detalle cada acción que el personaje animado ejecuta en pantalla
-
-**Visual:** 2d_ilustrada · Cómic / novela gráfica de línea clara con trazo detallado y texturas desgastadas · paleta #1a2436, #8b3a3a, #4a5d4e, #c29b61, #68737d
-- Personajes: Joven delgado con abrigo rojo, guantes y gorro gris azulado; transeúntes estilizados con aspecto demacrado/cadavérico en batas de hospital y ropas rotas
-- Escenarios: Apartamento urbano modesto, pasillos comunitarios opresivos, escaleras decadentes, calles desoladas con coches cruzados y supermercados
-- Iluminación: Dramática, con fuerte contraste entre luz natural tenue que entra por persianas y sombras frías nocturnas
-- Cámara: Planos fijos en su mayoría, con encuadres generales del cuarto, planos medios del personaje y paneos lentos que exploran el entorno y las calles
-- Transiciones: Corte directo; Fundido a negro; Leves paneos continuos
-- Efectos: Iluminación volumétrica por ventanas; Polvo ambiental; Parpadeo realista de bombillas y pantallas
-- Conceptos abstractos: El paso del tiempo se muestra mediante relojes digitales marcando la hora exacta y notas tachadas en la libreta
-- Textos/HUD: Textos diegéticos en rótulos callejeros (Farmacia, Supermercado, Terminal), mensajes de teléfono y notas manuscritas en español
-
-**Edición:** ritmo lento · plano medio ≈4.5 s · 13 cambios/min
-- Música: Ambiental cinematográfica, drones oscuros y notas de piano solitarias que refuerzan el aislamiento y la pesadumbre
-- SFX: Foley detallado: pasos lentos sobre baldosas, crujidos de madera, estática de radio, goteo de agua, sonido metálico de manijas de puertas y golpes sordos
-- Anti-repetición: Alternancia constante entre el micromundo del apartamento (cocina, salón, baño) y vistas panorámicas de la calle desde la ventana
-- Gancho medido (4 fps): {'cortes_en_gancho': 22, 'plano_medio_gancho_s': 2.61, 'cortes_por_min_gancho': 22.0} · primer fotograma: Muestra al protagonista durmiendo profundamente en un cuarto oscuro y modesto con la ropa del día preparada en una silla; la atmósfera fría y el estilo visual animado transmiten una tensa calma cotidiana justo antes del desastre.
-
-**Miniatura:** «7 DÍAS ANTES DEL CAOS» · Plano dinámico en diagonal: el personaje corre hacia la izquierda con el carro mientras mira aterrado hacia las puertas acristaladas de la derecha donde acechan los zombis · colores #d32f2f; #ffffff; #3b5998; #f4b41a · ilustracion_dedicada
-**Título:** afirmacion · brecha: Promete una guía o relato paso a paso sobre cómo transcurren exactamente los cruciales primeros 7 días antes de la caída total. · promesa vs contenido: Cumplimiento total; el vídeo detalla exhaustivamente los siete días cronológicos del brote y el aprovisionamiento mostrado en la portada.
-
-**Por qué funciona (hipótesis):**
-- Usa el punto de vista en segunda persona ('tú'), lo que involucra emocionalmente al espectador como si fuera un simulador interactivo.
-- La progresión temporal metódica día por día crea una sensación de cuenta atrás biológica inevitable.
-- El realismo 'grounded' se aleja de la fantasía armada de acción y se centra en problemas cotidianos verídicos: agua, comida, silencio y psicología.
-- El contraste entre el interior familiar del departamento y el deterioro implacable del exterior genera una atmósfera claustrofóbica muy inmersiva.
-**Debilidades:**
-- La voz sintética TTS, aunque clara y bien ecualizada, carece de ciertas modulaciones orgánicas en momentos de pánico extremo.
-- El ritmo contemplativo puede resultar pausado para audiencias habituadas a la acción frenética de apocalipsis zombi convencionales.
-
-### Memoricé una cárcel ENTERA en 11 segundos (IQ infinito)
-https://youtu.be/3-LxH7mq6-0 · HUMANO 2.0 · 1,200,000 vistas · x9.09 · 18 min
-
-**Resumen:** Relato en segunda persona (POV) que sigue a un hombre inocente con intelecto e hipermnesia sobrehumanos condenado a 12 años de prisión. Mediante deducción, memoria prodigiosa y estrategia, se gana el respeto de reclusos y guardias, desmonta errores judiciales y urde una trampa impecable ante un intento de fuga forzado, culminando en su absolución y un intrigante desafío final.
-**Formato:** pov_segunda_persona
-
-**Gancho** (afirmacion_impactante, 0–4 s): «Tardas 11 segundos en memorizar la cárcel entera.» — Establece de inmediato una premisa de poder mental hiperbólico ligada al escenario de máxima vulnerabilidad (una prisión), generando curiosidad instantánea sobre cómo usará esa habilidad.
-**Planteamiento:** Presenta al protagonista recién ingresado en el módulo 4 con una condena injusta de 12 años, donde debe sobrevivir a la jerarquía carcelaria utilizando únicamente su capacidad cognitiva extrema para analizar su entorno y a sus agresores.
-**Estructura:**
-- 0 s · gancho · Gancho y llegada a prisión: Conteo inicial de memorización de la cárcel y análisis del patio.
-- 26 s · escalada · El enfrentamiento con El Toro: Deducción de los puntos débiles, lesiones pasadas y secretos del matón de la prisión.
-- 140 s · contexto · El despertar del intelecto y el caso injusto: Explicación del CI infinito, el robo de la joyería atribuido injustamente y la condena.
-- 242 s · escalada · Devorando la biblioteca y el ajedrez: Lectura masiva de libros, victoria en ajedrez contra El Profesor a ciegas y resolución de la caldera.
-- 501 s · escalada · Abogado en la sombra: Estudio del código penal, apelaciones exitosas para reclusos y auditoría del presupuesto para el alcaide.
-- 698 s · escalada · Educando y analizando el propio caso: Clases a reclusos, desgaste metabólico del cerebro, visita de su hermana Lucía y hallazgo del reflejo del reloj.
-- 1032 s · giro · La extorsión de Valverde: El capo Valverde amenaza a su hermana para que orqueste una fuga durante una tormenta.
-- 1195 s · climax · La noche del motín y la trampa: Apagón provocado, Valverde encerrado en el patio interior y la tentación de la puerta abierta hacia la libertad.
-- 864 s · resolucion · La decisión moral y el desenlace: Decide no escapar, Ramírez y el alcaide apoyan su revisión, el juicio se reabre y sale absuelto.
-- 1002 s · giro · Fundación 21:22 y el misterio final: Creación de la fundación pro inocentes y llegada de una carta con un acertijo de ajedrez imposible de resolver.
-- 1089 s · cta · Llamada a la acción: Pregunta de debate al público y despedida habitual del canal.
-**Retención:**
-- 0 s · cuenta_atras: Contador en pantalla de 00:00 a 00:11 memorizando la cárcel.
-- 49 s · revelacion_gradual: Enumeración de 4 detalles anatómicos y de conducta que desmontan al matón.
-- 150 s · bucle_abierto: En 6 meses el director te pedirá ayuda, en 1 año media España sabrá tu nombre, y tendrás una puerta abierta frente a ti.
-- 349 s · escalada_de_apuestas: Comparación del número de partidas de ajedrez (10^120) frente a átomos del universo (10^80).
-- 901 s · cliffhanger: El descubrimiento del reloj reflejado en el cristal a las 21:22 que anula el testimonio.
-- 1098 s · escalada_de_apuestas: Valverde muestra la foto de su hermana frente a la frutería para forzar la fuga.
-- 848 s · cliffhanger: ¿Cruzar la puerta abierta hacia la libertad ilegal o quedarse para probar la inocencia?
-- 1066 s · cliffhanger: Carta anónima con jaque mate en tres que por primera vez no logra resolver.
-**Transiciones:** Marcadores temporales rotulados ('Día 1', 'En 6 meses', 'Viernes 23:40', '4 meses después'), preguntas retóricas directas ('¿Imposible?', 'Y hay un precio') y paneos horizontales continuos en el pasillo o patio.
-**Escalada:** Comienza como una demostración de memoria y deducción interpersonal, escala a reformas internas carcelarias y auditorías complejas, asciende a un dilema de vida o muerte bajo extorsión mafiosa con motín en tormenta, y concluye con una batalla legal y la revelación de un antagonista cerebral invisible.
-**Final:** cliffhanger_parte2 — El protagonista funda una organización para inocentes pero recibe un tablero de ajedrez dibujado a mano con un jaque mate en tres que no consigue resolver en una hora, sugiriendo la presencia de una mente superior que busca jugar contra él.
-
-**Voz:** humana, masculina, Español (España peninsular) · tono cálido, introspectivo, reflexivo y cinematográfico · velocidad media · pausas: frecuentes y dramáticas antes de revelar deducciones o cifras clave · énfasis: en palabras de cálculo mental, fechas, tiempos y giros emocionales · emoción: serena empatía mezclada con asombro intelectual y tensión contenida · relación con imagen: absolutamente coordinada; cada frase ilustra o describe lo que se anima simultáneamente
-
-**Visual:** 2d_vectorial · Minimalismo plano con personajes tipo 'stickman' estilizados de cabezas esféricas negras y ojos expresivos, con ambientación cinematográfica nocturna. · paleta #1A1B2F, #D97736, #F5C344, #3B4252, #E5E9F0, #4C566A
-- Personajes: Protagonista (stickman con sudadera naranja/roja), El Toro (recluso gigante con camiseta morada), El Profesor (gorro verde y gafas), Ramírez (guardia con gorra azul), Valverde (gabardina negra y gafas de sol), Lucía (hermana con coleta).
-- Escenarios: Patio de prisión con alambradas y torres de vigilancia, celda de 9m2, biblioteca carcelaria, despacho del director, locutorio de visitas, pasillo de celdas y patio interior bajo lluvia.
-- Iluminación: Contrastes marcados de atardeceres dorados y noches cerradas con conos de luz artificial, linternas y rayos volumétricos.
-- Cámara: Planos laterales en scroll continuo 2D, zooms lentos hacia las caras en momentos de revelación, primeros planos de documentos y esquemas cenitales.
-- Transiciones: cortes limpios; fundidos a negro rápidos; desplazamientos de cámara laterales; zooms in/out sobre detalles
-- Efectos: partículas flotantes de polvo; rayos de tormenta; resplandores neurales ramificados en la cabeza del protagonista; lluvia vectorial
-- Conceptos abstractos: Curva de Gauss para el CI, comparativas de escalas numéricas animadas, diagramas de flujo de planos de la prisión y líneas de tiempo temporales.
-- Textos/HUD: Tipografía sans-serif limpia en amarillo y blanco, cronómetros digitales, subtítulos de impacto y etiquetas con líneas guía.
-
-**Edición:** ritmo medio · plano medio ≈4.2 s · 18 cambios/min
-- Música: Banda sonora cinemática ambiental con piano minimalista, sintetizadores suaves de tensión y pulsos rítmicos durante momentos de razonamiento.
-- SFX: ['clac de cerrojos metálicos', 'pitidos de cronómetro', 'relámpagos y truenos', 'rumor de patio y lluvia', 'latidos de tensión']
-- Anti-repetición: Alterna entre escenas de drama interpersonal, esquemas infográficos explicativos, anécdotas científicas/históricas reales (Solomon Shereshevsky, Elizabeth Loftus) y planos de acción o suspense.
-- Gancho medido (4 fps): {'cortes_en_gancho': 26, 'plano_medio_gancho_s': 2.22, 'cortes_por_min_gancho': 26.0} · primer fotograma: Vista cenital oscura de una cárcel nocturna con luces y contadores parpadeantes, generando misterio y deteniendo el scroll por la intriga visual.
-
-**Miniatura:** «IQ INFINITO ∞» · Plano medio-americano del recluso caminando sonriente hacia la derecha en primer término, mientras dos policías armados y furiosos corren detrás de él en el patio carcelario. · colores #FF7A00; #1C2430; #FFE600; #5E81AC · ilustracion_dedicada
-**Título:** afirmacion · brecha: ¿Cómo es posible memorizar una prisión en solo 11 segundos y qué consecuencias tiene poseer un cociente intelectual sin límites encerrado allí? · promesa vs contenido: Cumplida a nivel de fantasía de poder deductivo: el protagonista efectivamente memoriza la prisión en 11 segundos al inicio y resuelve cada conflicto con su intelecto sobrehumano.
-
-**Por qué funciona (hipótesis):**
-- La fantasía de poder de la superinteligencia (trope 'Sherlock/mentes brillantes') satisface el deseo del espectador de ver la injusticia superada mediante la pura lógica y la observación de detalles que nadie más nota.
-- La estructura en segunda persona ('tú') convierte el video en una experiencia inmersiva y de rol mental interactivo donde el espectador siente que toma las decisiones.
-- Intercala conceptos y experimentos científicos reales (hipermnesia de Shereshevsky, efecto de desinformación de Elizabeth Loftus, combinatoria del ajedrez, tasas de reincidencia carcelaria), lo que otorga legitimidad y valor divulgativo a una trama ficticia.
-- El dilema ético final de no cruzar la puerta abierta invierte el cliché clásico de fuga carcelaria y refuerza un arco moral conmovedor que genera debate inmediato en los comentarios.
-**Debilidades:**
-- El desarrollo de las habilidades cognitivas del protagonista es casi fantástico/sobrenatural, lo que puede romper la suspensión de la incredulidad de espectadores que busquen realismo penitenciario estricto.
-- La resolución del sistema judicial en solo 3 semanas tras la reapertura del caso resulta excesivamente acelerada e idealizada en comparación con la burocracia real.
-
-### What If You Could See How Long Someone Has Crush on You?
-https://youtu.be/D6KvIriFvXQ · Miko · 1,900,000 vistas · x8.14 · 13 min
-
-**Resumen:** Un video animado que explora un escenario hipotético donde las personas tienen un temporizador visible sobre sus cabezas que indica cuánto tiempo lleva alguien enamorado de ellas. La historia sigue a un protagonista que experimenta esta realidad, analizando las implicaciones sociales, emocionales y científicas de ver el afecto cuantificado.
-**Formato:** pov_segunda_persona
-
-**Gancho** (afirmacion_impactante, 0–7 s): «Four people in this cafeteria find you attractive. You can see them.» — Establece inmediatamente la regla del mundo hipotético y crea una conexión personal directa con el espectador usando la segunda persona.
-**Planteamiento:** Presenta la premisa de los temporizadores sobre las cabezas y las reglas que dictan su funcionamiento (luz dorada, cronómetros).
-**Estructura:**
-- 0 s · gancho · La premisa: Introducción al concepto de los contadores de atracción.
-- 80 s · contexto · Reglas y experimentación: El protagonista comienza a probar la teoría y a documentar resultados.
-- 270 s · escalada · Desarrollo del conflicto: La relación con los contadores se vuelve compleja; el uso de 'trucos' para atraer a otros.
-- 550 s · climax · El Clímax del Showcase: La presentación en el teatro donde el protagonista finalmente interactúa con los contadores de forma pública y definitiva.
-- 750 s · resolucion · Resolución y reflexión: El protagonista reflexiona sobre la naturaleza de la atracción real frente a la cuantificada.
-**Retención:**
-- 20 s · cuenta_atras: Visualización constante de los segundos transcurridos sobre las cabezas de los personajes.
-- 300 s · revelacion_gradual: Descubrimiento de que otros personajes también están manipulando o siendo afectados por los contadores.
-- 600 s · escalada_de_apuestas: La apuesta sube de un simple interés de cafetería a una actuación frente a todo un auditorio.
-**Transiciones:** Utiliza transiciones temporales marcadas por el paso de los años y meses mostrados en pantalla y por el cambio de localizaciones escolares.
-**Escalada:** Comienza como curiosidad personal, pasa a obsesión científica/experimental y termina en una reflexión existencial sobre la honestidad emocional.
-**Final:** conclusion_reflexiva — El protagonista elige ver la realidad sin el filtro del contador, aceptando la incertidumbre de los sentimientos humanos.
-
-**Voz:** ia_tts, masculina, ingles_neutro · tono serio_y_reflexivo · velocidad media · pausas: estratégicas · énfasis: en los números · emoción: neutral · relación con imagen: explicativa
-
-**Visual:** 2d_ilustrada · minimalista_line_art · paleta gris, blanco, dorado, negro
-- Personajes: estilo stickman estilizado
-- Escenarios: entornos escolares (pasillos, cafetería, teatro, autobús)
-- Iluminación: tenue con acentos dorados en los contadores
-- Cámara: planos medios y generales, movimientos fluidos
-- Transiciones: fundidos a negro; cortes limpios
-- Efectos: partículas flotantes; brillo en los contadores
-- Conceptos abstractos: uso de contadores numéricos y cronómetros sobre las cabezas
-- Textos/HUD: tipografía sans-serif limpia, blanco sobre fondo oscuro
+**Visual:** 2d_vectorial · minimalista tipo 'stickman' con paleta de colores oscuros · paleta negro, gris oscuro, azul, dorado para indicadores
+- Personajes: stickmen estilizados
+- Escenarios: espacios abstractos, oficinas y apartamentos esquemáticos
+- Iluminación: artificial y técnica
+- Cámara: planos generales para mapas y planos medios para acciones de personajes
+- Transiciones: cortes bruscos; glitches de pantalla
+- Efectos: efectos de sonido de cámara digital; ruido estático
+- Conceptos abstractos: diagramas de red, mapas de conexión, cronómetros y HUD con datos de usuario
+- Textos/HUD: tipografía técnica, sans-serif, aparecen sobre los objetos para etiquetarlos
 
 **Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
-- Música: lo-fi melancólica, intensidad constante
-- SFX: clics, pasos, zumbidos sutiles de cronómetro
-- Anti-repetición: introducción de nuevos personajes y entornos cambiantes
-- Gancho medido (4 fps): {'cortes_en_gancho': 23, 'plano_medio_gancho_s': 2.5, 'cortes_por_min_gancho': 23.0} · primer fotograma: Un personaje de dibujos animados en una cafetería mirando pensativo, con una burbuja flotando a su alrededor, lo que genera curiosidad inmediata.
+- Música: electrónica de suspenso, constante y sutil
+- SFX: sonidos de tecleo, beeps de cámara, ruido de estática
+- Anti-repetición: varía entre diagramas abstractos y acción de los personajes
+- Gancho medido (4 fps): {'cortes_en_gancho': 35, 'plano_medio_gancho_s': 1.67, 'cortes_por_min_gancho': 35.0} · primer fotograma: Un personaje misterioso con la cara pixelada y camuflada digitalmente bajo un sistema de reconocimiento facial en verde. Detiene el scroll porque plantea un dilema visual de persecución y anonimato urbano inmediato.
 
-**Miniatura:** «3s 3 YEARS» · El protagonista a la izquierda mira hacia dos chicas en la escuela. A cada chica le acompaña un bocadillo con un temporizador flotante que indica una duración diferente (3 segundos vs 3 años), generando un contraste humorístico. · colores amarillo; rosa; morado; blanco · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: Deja abierta la pregunta de cómo cambiaría tu vida romántica y social si pudieras ver exactamente cuánto tiempo lleva cada persona enamorada de ti. · promesa vs contenido: El vídeo cumple plenamente la promesa al explorar exactamente el escenario hipotético visualizado en la miniatura y planteado en el título, mostrando las divertidas y complejas consecuencias de ver temporizadores de enamoramiento.
+**Miniatura:** «500 IQ COME GET ME. NO MATCH PART 2» · Personaje principal centrado y sonriente con un brillo en el ojo, a la izquierda; visor de objetivos en rojo con figuras amenazantes a la derecha y texto grande en la esquina superior izquierda. · colores negro; amarillo; rojo; azul · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Qué métodos exactos utilizaría alguien hiperinteligente para desaparecer por completo sin dejar rastro? · promesa vs contenido: El vídeo cumple perfectamente prometiendo un escenario hipotético de desaparición inteligente, mostrando paso a paso cómo el protagonista evade la persecución.
 
 **Por qué funciona (hipótesis):**
-- La cuantificación del amor satisface una necesidad humana de certeza.
-- El uso del formato '¿qué pasaría si?' permite explorar dinámicas sociales sin juicios directos.
-- La estética minimalista evita distracciones y mantiene el enfoque en la narrativa emocional.
+- La premisa de alguien con 500 de IQ es exagerada pero fascinante para el espectador.
+- La técnica de visualización con mapas y diagramas simplifica problemas complejos.
+- La narrativa de "David contra Goliat" hacker es muy efectiva.
 **Debilidades:**
-- La repetición de la mecánica de los contadores puede volverse monótona para algunos espectadores.
+- El ritmo a veces es lento debido a la repetición de los diagramas explicativos.
+- La historia de los personajes stickman es demasiado abstracta para crear una conexión emocional profunda.
+
+### ¿Qué pasaría si dejaras de sentir dolor?
+https://youtu.be/0MHO3czAO60 · Giro Imposible · 1,314,483 vistas · x11.45 · 5 min
+
+**Resumen:** Vídeo animado de divulgación en formato de escenario hipotético que explora qué pasaría si una persona dejara de sentir dolor físico, usando la historia de un protagonista que pierde esta sensibilidad y las consecuencias en su vida diaria, desde retos virales hasta graves lesiones no detectadas.
+**Formato:** historia_personaje
+
+**Gancho** (in_media_res, 0–6 s): «Esa noche no te dolía nada... y ese era el problema.» — Empieza con un paciente en el hospital y una paradoja desconcertante que engancha inmediatamente al espectador.
+**Planteamiento:** Presenta al protagonista despertando una mañana y descubriendo que no siente ningún golpe, pinchazo ni la chancla de su madre.
+**Estructura:**
+- 0 s · gancho · Introducción: El despertar sin dolor en el hospital.
+- 7 s · contexto · El incidente con la chancla: Pruebas de dolor absurdas donde no siente nada.
+- 38 s · contexto · La condición médica: Explicación de la insensibilidad congénita al dolor y el gen SCN9A.
+- 50 s · escalada · La vida sin dolor: El protagonista participa en retos virales extremos sin inmutarse.
+- 242 s · climax · El límite del cuerpo: El incendio en casa donde no nota el fuego y salva a su hermana a costa de sus manos.
+- 499 s · resolucion · Reflexión final: El dolor como protector y llamada a la acción.
+- 323 s · cta · Cierre: Pregunta final a los espectadores y suscripción.
+**Retención:**
+- 7 s · interrupcion_de_patron: El contraste entre el golpe del dedo y la ausencia de dolor con el medidor en cero.
+- 50 s · escalada_de_apuestas: Pasar de la vacuna escolar al chile del diablo y luego a atajar balones con la cara.
+- 228 s · bucle_abierto: La subida imparable de visualizaciones en redes sociales.
+- 252 s · cliffhanger: La alarma de humo suena mientras duerme y el fuego invade la cocina.
+**Transiciones:** Preguntas retóricas del narrador, saltos temporales ('Esa noche...', 'Una mañana...') y cambios de escenario fluidos mediante fundidos y movimientos de cámara laterales.
+**Escalada:** Arranca con pequeños tropiezos cotidianos, escala a retos virales de internet con millones de visualizaciones y culmina con una situación de vida o muerte por un incendio que revela el daño físico real.
+**Final:** conclusion_reflexiva — Reflexión sobre que el dolor no es un enemigo sino un protector, seguida de una pregunta abierta a la comunidad y llamada a suscribirse.
+
+**Voz:** humana, masculina, español neutro · tono cálido, narrativo y dinámico · velocidad media · pausas: bien colocadas para dar suspense · énfasis: en palabras clave como 'dolor', 'nada', 'invencible' · emoción: misterio, tensión, empatía · relación con imagen: sincronización perfecta entre la voz en off y las acciones de los personajes
+
+**Visual:** 2d_vectorial · estilo cartoon minimalista en 2D con personajes tipo 'stickman' estilizados y siluetas con bordes blancos · paleta #0b0b1a, #1a1a3a, #00ffcc, #ff5555, #ffaa00
+- Personajes: protagonista con sudadera turquesa y gorro, madre con delantal, médico con gafas redondas
+- Escenarios: hospital, habitación juvenil, colegio, tienda de barrio, campo de fútbol callejero, estadio, cocina en llamas
+- Iluminación: oscurecida en escenas nocturnas, iluminación cálida en interiores y efectos de neón y destellos en redes sociales
+- Cámara: planos generales, planos medios, primeros planos y zooms rápidos en momentos de impacto
+- Transiciones: fundidos rápidos; desplazamientos laterales; efectos de glitch y velocidad
+- Efectos: destellos de luz; medidor de dolor circular tipo HUD; partículas flotantes; fuego animado
+- Conceptos abstractos: Usa un medidor circular de dolor con aguja del 0 al 10, esquemas neuronales con una bombilla de alarma y una representación visual del gen SCN9A como una receta o canal iónico.
+- Textos/HUD: tipografía sans-serif gruesa y limpia, títulos en carteles con bordes redondeados, contadores de visitas en estilo interfaz de smartphone
+
+**Edición:** ritmo rapido · plano medio ≈3.5 s · 18 cambios/min
+- Música: comienza con tono misterioso y ambiental, pasa a ritmos electrónicos y enérgicos en los retos virales, y adopta un tono dramático y emotivo durante el clímax del incendio
+- SFX: golpes, zumbidos, pitidos de monitor cardíaco, aplausos, crujidos de fuego, notificaciones de móvil
+- Anti-repetición: None
+- Gancho medido (4 fps): {'cortes_en_gancho': 13, 'plano_medio_gancho_s': 4.29, 'cortes_por_min_gancho': 13.0} · primer fotograma: Muestra una escena de hospital nocturna con un paciente sonriente conectado a monitor médico, un doctor y una mujer sentada. Detiene el scroll porque plantea una situación extraña y contraintuitiva (estar en el hospital sonriendo mientras todos los demás parecen preocupados o serios).
+
+**Miniatura:** «¿Y LA CHANCLA?» · plano general con el protagonista en primer plano y el antagonista en segundo plano, creando un efecto de profundidad dinámica. · colores rosa; cian; naranja; morado · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿cómo sobreviviría alguien sin dolor y cuáles serían las consecuencias reales de perder una sensación tan vital? · promesa vs contenido: cumple parcialmente; la miniatura usa un tono humorístico para atraer, mientras que el contenido es educativo y reflexivo, manteniendo la coherencia sobre las consecuencias de la falta de dolor.
+
+**Por qué funciona (hipótesis):**
+- Usa una premisa fantástica ('no sentir dolor') llevada a situaciones cotidianas y humorísticas al principio para ganar tracción.
+- Incorpora un arco de transformación claro: la ventaja inicial se convierte rápidamente en un peligro mortal.
+- Mantiene un ritmo visual altísimo con transiciones fluidas y elementos gráficos estilo redes sociales (contadores de views).
+**Debilidades:**
+- El paso de la comedia ligera al drama del incendio puede resultar abrupto si el espectador no conecta con la gravedad médica.
+
+### ¿Y si Kanao renaciera con sus recuerdos?
+https://youtu.be/wMsjHetQlHY · Y Si Nichirin · 261,105 vistas · x12.65 · 18 min
+
+**Resumen:** Historia hipotética de Kimetsu no Yaiba donde Kanao renace con sus recuerdos y decide cambiar su destino frente al demonio Doma y salvar a Kanae, contada con un tono emotivo y de thriller de supervivencia mediante imágenes ilustradas estilo anime.
+**Formato:** historia_personaje
+
+**Gancho** (pregunta_hipotetica, 0–16 s): «¿Y si Kanao renaciera con sus recuerdos?» — Plantea un escenario imposible pero sumamente deseado por los fans, conectando directamente con los mayores traumas y deseos de redención de uno de los personajes más queridos.
+**Planteamiento:** Presenta a Kanao despertando en su pasado traumático pero con la consciencia intacta, estableciendo las reglas de su 'segunda vida' (las tres reglas: su mirada, la moneda y la respiración de la flor) y el objetivo supremo: salvar a Kanae y matar a Doma antes de que sea tarde.
+**Estructura:**
+- 0 s · gancho · Introducción y reglas: Planteamiento del escenario y las tres reglas de su nueva vida.
+- 144 s · escalada · Noche 1: Kanao cambia su actitud con Kanae en el puente, rompiendo el patrón original.
+- 414 s · giro · Noche 2: Kanao cuenta la verdad sobre Doma a las hermanas mariposa, adelantando los acontecimientos.
+- 753 s · escalada · Noche 3: Kanao participa en la selección final y toma decisiones diferentes con los aspirantes.
+- 668 s · climax · Noche 4: Kanao descubre que Doma conoce la historia y se prepara el enfrentamiento definitivo.
+- 854 s · resolucion · Noche 5: La batalla final en el castillo infinito, el sacrificio de Shinobu y el uso del ojo derecho de Kanao.
+**Retención:**
+- 52 s · revelacion_gradual: None
+- 145 s · interrupcion_de_patron: None
+- 512 s · bucle_abierto: None
+- 669 s · escalada_de_apuestas: None
+- 900 s · cliffhanger: None
+**Transiciones:** Mediante saltos temporales nocturnos marcados por 'Noche 1', 'Noche 2', etc., acompañados de frases puente reflexivas sobre el coste de alterar el destino.
+**Escalada:** Comienza con la tensión psicológica de una niña traumatizada que intenta cambiar su primer encuentro, pasa por la preparación táctica y la alianza con los pilares, y culmina en una batalla frenética y desesperada en el castillo infinito contra la Luna Superior Dos.
+**Final:** cliffhanger_parte2 — Doma es derrotado pero Shinobu queda herida de gravedad; Kanao guarda su último ojo y se plantea el destino de la guerra con Muzan, dejando abierta la continuación.
+
+**Voz:** humana, masculina, español neutro · tono dramático, pausado y narrativo · velocidad media · pausas: estratégicas antes de cada giro o regla · énfasis: en los sacrificios, las reglas y los cambios respecto al canon original · emoción: melancolía, tensión y esperanza trágica · relación con imagen: sincronización perfecta entre la narración de los eventos y las ilustraciones mostradas
+
+**Visual:** imagenes_ia · anime detallado estilo ufotable con paleta oscura y toques pastel · paleta #2A1A3E, #E2C3F2, #4A6B82, #D44F5D, #1B1B2F
+- Personajes: Kanao Tsuyuri, Shinobu Kocho, Kanae Kocho, Tanjiro Kamado, Inosuke Hashibira, Doma, Muzan Kibutsuji
+- Escenarios: Mansión Mariposa, bosques de glicinias nevados, castillo infinito, puentes tradicionales japoneses
+- Iluminación: contrastada, claroscuro dramático con luces de velas y lunas llenas
+- Cámara: mezcla de planos medios emocionales, primeros planos de ojos detallados y planos generales dinámicos en escenas de acción
+- Transiciones: fundidos a negro; cortes secos; efectos de pétalos de glicinia
+- Efectos: partículas de nieve; pétalos flotantes; brillos oculares; humo de veneno
+- Conceptos abstractos: Contadores visuales en la esquina superior izquierda (mariposas y contadores numéricos) para las reglas y vidas
+- Textos/HUD: HUD superior izquierdo con contador de reglas y mariposas coleccionables; números romanos rojos para las noches
+
+**Edición:** ritmo variable · plano medio ≈4.5 s · 13 cambios/min
+- Música: orquestal emotiva de estilo japonés tradicional con crescendos de tensión en combates
+- SFX: espada desenvainándose, crujido de hielo, aleteo de mariposas, pisadas en la nieve
+- Anti-repetición: variación constante de escenarios, iluminación estacional (nieve, cerezos en flor, noche cerrada) y dinámicas de personajes
+- Gancho medido (4 fps): {'cortes_en_gancho': 17, 'plano_medio_gancho_s': 3.33, 'cortes_por_min_gancho': 17.0} · primer fotograma: Kanao Tsuyuri de pie bajo un cerezo en flor al atardecer, sosteniendo una moneda, con un paisaje tradicional japones de fondo. Detiene el scroll por su alta calidad visual estilo anime (Kimetsu no Yaiba), la paleta de colores pastel y el contraste de la katana clavada en la roca, generando curiosidad instantanea.
+
+**Miniatura:** «» · Plano medio donde Kanao abraza por la espalda a un sorprendido Tanjiro, ocupando ambos el centro del encuadre con fondo de puertas shoji tradicionales japonesas. · colores morado; verde; blanco · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Cómo afectaría al futuro de la historia y a sus relaciones el hecho de que Kanao conserve los recuerdos de su vida anterior? · promesa vs contenido: Cumple moderadamente, ya que la miniatura muestra una interacción cercana y emotiva típica del tono hipotético, aunque el vídeo se centra más en la tragedia frente a Doma y Kanae.
+
+**Por qué funciona (hipótesis):**
+- Explota el tropo del viaje en el tiempo mental ('time-loop/regreso al pasado') muy popular en el anime.
+- Genera empatía al corregir las tragedias más dolorosas de la obra original (la muerte de Kanae y Shinobu).
+- Mantiene la tensión constante mediante reglas estrictas y un contador visual que el espectador sigue.
+**Debilidades:**
+- La duración cercana a los 20 minutos puede fatigar al espectador si no está muy familiarizado con el lore profundo de Kimetsu no Yaiba.
+
+### What If Time Ran Backwards and Couldn't Stop?
+https://youtu.be/YwyEzQVNynU · Minute Zero · 436,135 vistas · x11.37 · 10 min
+
+**Resumen:** Un vídeo interactivo/experiencial en tiempo real donde el espectador observa cómo el tiempo retrocede de manera acelerada, comenzando desde minutos en el pasado hasta miles de millones de años atrás, desmantelando la civilización, la Tierra y el universo hasta el origen del Big Bang.
+**Formato:** pov_segunda_persona
+
+**Gancho** (pregunta_hipotetica, 0–5 s): «What if time ran backward and couldn't stop? The leaves are falling up.» — Plantea una premisa imposible pero fascinante directamente al espectador en segunda persona ('you'), acompañada de una imagen visual inmediata y extraña (hojas cayendo hacia arriba).
+**Planteamiento:** Se establece la regla del vídeo: el espectador está parado inmóvil en una calle residencial de baja polifonía mientras el tiempo retrocede de forma cada vez más rápida (cada segundo equivale a periodos temporales mayores).
+**Estructura:**
+- 0 s · gancho · El presente y el inicio del retroceso: Las hojas caen hacia arriba, el reloj retrocede y el sol comienza a moverse al revés.
+- 15 s · contexto · Días, meses y años recientes: El sol sale por el oeste, las estaciones cambian rápidamente, la vegetación reverdece.
+- 45 s · escalada · Desmantelamiento de la civilización humana: Las casas se desconstruyen, las ciudades desaparecen, la historia retrocede hasta la prehistoria.
+- 120 s · escalada · La Tierra primitiva y la era glacial: Desaparece la humanidad, se suceden las eras de hielo, los continentes se mueven, los mamuts aparecen.
+- 240 s · giro · Los dinosaurios y la era mesozoica: El asteroide 'des-impacta', los dinosaurios regresan, los continentes se unifican en Pangea.
+- 420 s · climax · La Tierra sin vida y océanos hirviendo: El agua desaparece, el planeta se funde en lava, la Luna cae hacia la Tierra.
+- 460 s · climax · El nacimiento del sistema solar y el universo temprano: La Tierra se disuelve en una nebulosa, las estrellas des-explotan, las galaxias se comprimen.
+- 530 s · resolucion · El Big Bang (La oscuridad y la radiación de fondo): El universo se contrae hasta un punto de energía pura y temperatura extrema (0 segundos).
+**Retención:**
+- 0 s · contador_creciente: El HUD superior muestra el contador de tiempo de pie y la escala temporal de cuánto retrocede cada segundo.
+- 15 s · escalada_de_apuestas: Se pasa de segundos a días, luego a años, siglos, milenios, millones y miles de millones de años.
+- 530 s · cuenta_atras: El tiempo cuenta regresivamente hacia el inicio del universo (Big Bang a 0).
+**Transiciones:** Aceleración continua del tiempo mostrada en pantalla mediante texto dinámico (HUD) y cambios de iluminación y paisaje fluidos.
+**Escalada:** Exponencial: comienza con minutos, avanza a días, años, milenios, millones de años y finalmente miles de millones de años por segundo.
+**Final:** loop — El tiempo llega a cero (Big Bang) y el vídeo reinicia instantáneamente en el mismo banco del parque con las hojas cayendo hacia arriba.
+
+**Voz:** humana, masculina, inglés neutro · tono calmado, reflexivo, contemplativo · velocidad lenta · pausas: largas entre frases para dejar procesar la escala temporal · énfasis: en datos clave de la historia de la Tierra · emoción: asombro y melancolía · relación con imagen: describe de forma poética y directa lo que el espectador ve y experimenta conceptualmente
+
+**Visual:** 3d_low_poly · minimalista, estético, geométrico y limpio · paleta tonos atardecer cálidos, azul cielo, verde pasto, blanco hielo, negro espacial
+- Personajes: ausencia de personas visibles en el entorno cercano, la humanidad es una fuerza abstracta
+- Escenarios: calle residencial suburbana con vistas a una ciudad futurista/moderna, bosques, océanos y paisajes geológicos primitivos
+- Iluminación: dinámica, simulando ciclos solares invertidos y atardeceres/amaneceres acelerados
+- Cámara: estática en primera persona (el espectador está de pie en la acera sin moverse)
+- Transiciones: fundidos temporales continuos; cambios geométricos de terreno por erosión temporal inversa
+- Efectos: espejismos temporales; anillos de compresión cósmica; partículas de hojas y nieve invertidas
+- Conceptos abstractos: Uso de HUD superior tipo videojuego o simulación científica con contadores de tiempo transcurrido y escala temporal por segundo.
+- Textos/HUD: tipografía serif elegante y minimalista en el centro para subtítulos y HUD técnico en las esquinas superiores
+
+**Edición:** ritmo variable · plano medio ≈600 s · 1 cambios/min
+- Música: ambientales atmosféricos y electrónicos sutiles que aumentan en tensión cósmica hacia el final
+- SFX: viento, truenos invertidos, zumbidos espaciales, efectos sutiles de interfaz
+- Anti-repetición: la escala temporal cambia drásticamente cada pocos segundos (de minutos a millones de años), transformando por completo el entorno visual
+- Gancho medido (4 fps): {'cortes_en_gancho': 59, 'plano_medio_gancho_s': 1.0, 'cortes_por_min_gancho': 59.0} · primer fotograma: Muestra un entorno suburbano low-poly al atardecer con un banco en primer plano, hojas cayendo hacia arriba y un coche circulando en reversa. La imagen detiene el scroll porque presenta un misterio visual inmediato (la flecha del tiempo invertida) que genera curiosidad al espectador.
+
+**Miniatura:** «EACH SECOND REWINDS 1 week AND SPEEDING UP You can't stop it.» · Diseño en formato horizontal con texto informativo a la izquierda y un paisaje poligonal de baja resolución (estilo low-poly) a la derecha, mostrando un banco, un árbol y un haz de luz en el cielo. · colores azul; verde; blanco · captura_del_video
+**Título:** pregunta_what_if · brecha: Qué pasaría exactamente si el tiempo empezara a retroceder sin control y cómo afectaría al mundo y a la realidad. · promesa vs contenido: El contenido cumple perfectamente al mostrar un viaje interactivo donde el tiempo retrocede de forma acelerada y constante, tal como sugiere la miniatura y el título.
+
+**Por qué funciona (hipótesis):**
+- Utiliza una perspectiva en primera persona ('tú estás aquí') que genera una inmersión psicológica muy potente.
+- El uso de contadores en pantalla (HUD) gamifica la experiencia y mantiene la atención del espectador curiosos por saber qué hito histórico o geológico viene después.
+- La escala logarítmica del tiempo (cada segundo acelera exponencialmente) permite abarcar desde 1 segundo hasta el origen del universo en pocos minutos sin volverse monótono.
+**Debilidades:**
+- La duración de 10 minutos puede ser alta para audiencias con baja retención si no se interesan por la ciencia o la geología.
+- Al ser un vídeo de ritmo constante y contemplativo, carece de los estímulos rápidos típicos de los cortos de TikTok o Shorts.
+
+### How to Beat the Immortal Snail (It Husses 2× Faster Every Second)
+https://youtu.be/JAjHobu22Do · What would happen? · 73,623 vistas · x14.58 · 6 min
+
+**Resumen:** Vídeo de divulgación hipotética humorístico y científico que explora seis planes absurdos de los comentarios de YouTube para sobrevivir a un caracol inmortal que duplica su velocidad cada segundo. Utiliza simulaciones físicas extremas, proporciones matemáticas colosales y un tono desenfadado hasta llegar a una solución poética.
+**Formato:** comparacion_escala
+
+**Gancho** (amenaza_o_peligro, 0–8 s): «This is the immortal snail. Every second, it gets two times faster. It always comes straight for you. And if it touches you... you die.» — Presenta un peligro simple pero absoluto, ineludible y con reglas claras que despiertan curiosidad instantánea sobre cómo escapar.
+**Planteamiento:** Se presenta el dilema del caracol inmortal que acelera exponencialmente y se anuncia que se probarán seis planes sugeridos por los espectadores.
+**Estructura:**
+- 0 s · gancho · Introducción: Presentación del caracol inmortal y las reglas del juego.
+- 9 s · contexto · Los 6 planes: Breve avance de los 6 planes probados.
+- 21 s · escalada · Plan 1: Rueda de energía: Meter al caracol en una rueda de energía para aprovechar su velocidad.
+- 112 s · escalada · Plan 2: Océano profundo: Lanzar al caracol a la fosa de las Marianas para ahogarlo en sal.
+- 203 s · escalada · Plan 3: Convertirse en caracol: El humano también acelera al doble cada segundo.
+- 300 s · giro · Plan 4: Ir al espacio: Enviar al caracol a la Estación Espacial Internacional.
+- 351 s · climax · Plan 5: Agujero negro: Lanzar al caracol a Sagitario A*.
+- 289 s · resolucion · Plan 6: Dos caracoles inmortales: Aceptar el trato dos veces para que dos caracoles choquen entre sí.
+**Retención:**
+- 1 s · contador_creciente: El marcador de velocidad del caracol (km/h) sube frenéticamente.
+- 105 s · escalada_de_apuestas: Cada plan es más extremo y físico que el anterior.
+- 335 s · cliffhanger: ¿Fallará el espacio? El caracol falla por poco debido a su incapacidad de girar.
+**Transiciones:** Se utiliza un título de 'Plan 1', 'Plan 2', etc., acompañado de una voz en off pausada y efectos de sonido de fallo/acierto.
+**Escalada:** Comienza a baja velocidad y escala exponencialmente a velocidades kilométricas por hora, velocidades de la luz y escalas cósmicas de agujeros negros.
+**Final:** conclusion_reflexiva — Los dos caracoles chocan y se neutralizan mutuamente formando un corazón, mientras Steve descansa en la playa. Queda abierta la duda sobre el 'bebé'.
+
+**Voz:** humana, masculina, ingles_britanico · tono calmado, serio y ligeramente irónico · velocidad media · pausas: bien medida para dar impacto a las cifras absurdas · énfasis: en las cifras de velocidad y los nombres de los planes · emoción: tranquila frente al caos absoluto · relación con imagen: describe con precisión científica los eventos absurdos que ocurren en pantalla
+
+**Visual:** 3d_low_poly · estilo videojuego minimalista (estilo Roblox / Minecraft / Blender limpio) · paleta #0a0f1d, #f5d76f, #3498db, #e74c3c
+- Personajes: Steve (personaje bloque tipo Minecraft con camisa amarilla) y el caracol con ojos cómicos saltones
+- Escenarios: pasarelas nocturnas de ciudad, océanos, espacio exterior, agujeros negros
+- Iluminación: contrastada, nocturna con luces de ciudad, o espacial con neones y destellos de velocidad
+- Cámara: travelling frontal, cenital, zooms rápidos al velocímetro del HUD
+- Transiciones: cortes directos; fundidos rápidos
+- Efectos: marcos de velocidad; carteles de FAILED y WORKED estilo sello rojo/verde; estela blanca supersónica
+- Conceptos abstractos: Usa contadores de velocidad gigantescos en la esquina superior izquierda, líneas de trayectoria y gráficos de chat de YouTube sobreimpresos.
+- Textos/HUD: Tipografía sans-serif limpia y elegante, estilo HUD de juego o simulación científica
+
+**Edición:** ritmo rapido · plano medio ≈3.5 s · 18 cambios/min
+- Música: música electrónica ambiental y cinemática que acelera con el caracol
+- SFX: silbidos de viento, explosiones sónicas, sonidos de interfaz de videojuego, zumbidos graves
+- Anti-repetición: Cambia drásticamente de escenario en cada plan (ciudad, océano, espacio, agujero negro, playa)
+- Gancho medido (4 fps): {'cortes_en_gancho': 18, 'plano_medio_gancho_s': 3.16, 'cortes_por_min_gancho': 18.0} · primer fotograma: Un caracol con ojos cómicos y caricaturescos flotando sobre un puente urbano nocturno, con texto gigante en pantalla y HUD de velocidad que arranca en 60 km/h. Detiene el scroll porque mezcla absurdo humorístico (un caracol mortal) con datos de simulación técnica e hiperbólica (2x más rápido cada segundo).
+
+**Miniatura:** «2× FASTER TOO?» · Personaje en bloque con estela de movimiento y nube de polvo a la izquierda, texto superpuesto en la esquina inferior izquierda con borde oscuro para destacar. · colores azul; amarillo; negro; blanco · captura_del_video
+**Título:** pregunta_what_if · brecha: Cómo es posible derrotar a un caracol que acelera de forma exponencial e infinita. · promesa vs contenido: El vídeo cumple perfectamente al analizar con humor y física extrema los planes para derrotar a ese caracol.
+
+**Por qué funciona (hipótesis):**
+- Combina un meme internet muy conocido (el caracol inmortal) con física extrema y humor absurdo.
+- El ritmo visual dinámico y los contadores en pantalla mantienen la tensión constante.
+- Estructura narrativa clara basada en 'intentos fallidos' antes de llegar a la solución final satisfactoria.
+**Debilidades:**
+- Las matemáticas y la física son exageradas para efectos cómicos, lo que puede alienar a purores de la ciencia dura.
 
 ### ¿Qué Pasaría si Estuvieras Esposado con tu CRUSH por 1 Semana?
-https://youtu.be/doxKI8yjYNE · YsiVerso · 1,800,000 vistas · x8.11 · 13 min
+https://youtu.be/doxKI8yjYNE · YsiVerso · 1,864,128 vistas · x8.36 · 13 min
 
 **Resumen:** Una narrativa animada en segunda persona que explora el escenario cómico y romántico de quedar esposado accidentalmente durante una semana completa con la chica que te gusta tras un truco de magia fallido. A través del paso de los días y situaciones cotidianas vergonzosas pero tiernas, ambos personajes van desarrollando una complicidad íntima hasta descubrir que ambos querían prolongar la experiencia.
 **Formato:** pov_segunda_persona
@@ -1446,7 +2794,7 @@ https://youtu.be/doxKI8yjYNE · YsiVerso · 1,800,000 vistas · x8.11 · 13 min
 - La animación de personajes rígidos tipo stickman limita la expresividad sutil, dependiendo en gran medida del doblaje y los emojis en pantalla para comunicar emociones.
 
 ### If all humans died, how long until Earth erased every trace of us?
-https://youtu.be/0HKNEiZBfWU · What if | Science Questions · 837,000 vistas · x143.08 · 6 min
+https://youtu.be/0HKNEiZBfWU · What if | Science Questions · 837,602 vistas · x2417.32 · 6 min
 
 **Resumen:** El vídeo explora las consecuencias hipotéticas de la desaparición súbita de toda la humanidad, analizando cómo la naturaleza y el tiempo borrarían gradualmente nuestras infraestructuras, desde los días iniciales hasta millones de años después. Se utiliza un estilo de animación lineal simple para mostrar el colapso de sistemas, la recuperación del ecosistema y la eventual erosión de hitos geológicos y tecnológicos.
 **Formato:** narrador_explicativo
@@ -1495,637 +2843,263 @@ https://youtu.be/0HKNEiZBfWU · What if | Science Questions · 837,000 vistas ·
 **Debilidades:**
 - La repetición del estilo visual de monigotes puede perder impacto en vídeos muy largos.
 
-### What If Time Ran Backwards and Couldn't Stop?
-https://youtu.be/YwyEzQVNynU · Minute Zero · 436,000 vistas · x9.8 · 10 min
+### Mi corazón se PARÓ en mitad del partido… y seguí corriendo
+https://youtu.be/F7vZCaRAQ4I · HUMANO 2.0 · 132,156 vistas · x10.75 · 21 min
 
-**Resumen:** Un vídeo interactivo/experiencial en tiempo real donde el espectador observa cómo el tiempo retrocede de manera acelerada, comenzando desde minutos en el pasado hasta miles de millones de años atrás, desmantelando la civilización, la Tierra y el universo hasta el origen del Big Bang.
-**Formato:** pov_segunda_persona
-
-**Gancho** (pregunta_hipotetica, 0–5 s): «What if time ran backward and couldn't stop? The leaves are falling up.» — Plantea una premisa imposible pero fascinante directamente al espectador en segunda persona ('you'), acompañada de una imagen visual inmediata y extraña (hojas cayendo hacia arriba).
-**Planteamiento:** Se establece la regla del vídeo: el espectador está parado inmóvil en una calle residencial de baja polifonía mientras el tiempo retrocede de forma cada vez más rápida (cada segundo equivale a periodos temporales mayores).
-**Estructura:**
-- 0 s · gancho · El presente y el inicio del retroceso: Las hojas caen hacia arriba, el reloj retrocede y el sol comienza a moverse al revés.
-- 15 s · contexto · Días, meses y años recientes: El sol sale por el oeste, las estaciones cambian rápidamente, la vegetación reverdece.
-- 45 s · escalada · Desmantelamiento de la civilización humana: Las casas se desconstruyen, las ciudades desaparecen, la historia retrocede hasta la prehistoria.
-- 120 s · escalada · La Tierra primitiva y la era glacial: Desaparece la humanidad, se suceden las eras de hielo, los continentes se mueven, los mamuts aparecen.
-- 240 s · giro · Los dinosaurios y la era mesozoica: El asteroide 'des-impacta', los dinosaurios regresan, los continentes se unifican en Pangea.
-- 420 s · climax · La Tierra sin vida y océanos hirviendo: El agua desaparece, el planeta se funde en lava, la Luna cae hacia la Tierra.
-- 460 s · climax · El nacimiento del sistema solar y el universo temprano: La Tierra se disuelve en una nebulosa, las estrellas des-explotan, las galaxias se comprimen.
-- 530 s · resolucion · El Big Bang (La oscuridad y la radiación de fondo): El universo se contrae hasta un punto de energía pura y temperatura extrema (0 segundos).
-**Retención:**
-- 0 s · contador_creciente: El HUD superior muestra el contador de tiempo de pie y la escala temporal de cuánto retrocede cada segundo.
-- 15 s · escalada_de_apuestas: Se pasa de segundos a días, luego a años, siglos, milenios, millones y miles de millones de años.
-- 530 s · cuenta_atras: El tiempo cuenta regresivamente hacia el inicio del universo (Big Bang a 0).
-**Transiciones:** Aceleración continua del tiempo mostrada en pantalla mediante texto dinámico (HUD) y cambios de iluminación y paisaje fluidos.
-**Escalada:** Exponencial: comienza con minutos, avanza a días, años, milenios, millones de años y finalmente miles de millones de años por segundo.
-**Final:** loop — El tiempo llega a cero (Big Bang) y el vídeo reinicia instantáneamente en el mismo banco del parque con las hojas cayendo hacia arriba.
-
-**Voz:** humana, masculina, inglés neutro · tono calmado, reflexivo, contemplativo · velocidad lenta · pausas: largas entre frases para dejar procesar la escala temporal · énfasis: en datos clave de la historia de la Tierra · emoción: asombro y melancolía · relación con imagen: describe de forma poética y directa lo que el espectador ve y experimenta conceptualmente
-
-**Visual:** 3d_low_poly · minimalista, estético, geométrico y limpio · paleta tonos atardecer cálidos, azul cielo, verde pasto, blanco hielo, negro espacial
-- Personajes: ausencia de personas visibles en el entorno cercano, la humanidad es una fuerza abstracta
-- Escenarios: calle residencial suburbana con vistas a una ciudad futurista/moderna, bosques, océanos y paisajes geológicos primitivos
-- Iluminación: dinámica, simulando ciclos solares invertidos y atardeceres/amaneceres acelerados
-- Cámara: estática en primera persona (el espectador está de pie en la acera sin moverse)
-- Transiciones: fundidos temporales continuos; cambios geométricos de terreno por erosión temporal inversa
-- Efectos: espejismos temporales; anillos de compresión cósmica; partículas de hojas y nieve invertidas
-- Conceptos abstractos: Uso de HUD superior tipo videojuego o simulación científica con contadores de tiempo transcurrido y escala temporal por segundo.
-- Textos/HUD: tipografía serif elegante y minimalista en el centro para subtítulos y HUD técnico en las esquinas superiores
-
-**Edición:** ritmo variable · plano medio ≈600 s · 1 cambios/min
-- Música: ambientales atmosféricos y electrónicos sutiles que aumentan en tensión cósmica hacia el final
-- SFX: viento, truenos invertidos, zumbidos espaciales, efectos sutiles de interfaz
-- Anti-repetición: la escala temporal cambia drásticamente cada pocos segundos (de minutos a millones de años), transformando por completo el entorno visual
-- Gancho medido (4 fps): {'cortes_en_gancho': 59, 'plano_medio_gancho_s': 1.0, 'cortes_por_min_gancho': 59.0} · primer fotograma: Muestra un entorno suburbano low-poly al atardecer con un banco en primer plano, hojas cayendo hacia arriba y un coche circulando en reversa. La imagen detiene el scroll porque presenta un misterio visual inmediato (la flecha del tiempo invertida) que genera curiosidad al espectador.
-
-**Miniatura:** «EACH SECOND REWINDS 1 week AND SPEEDING UP You can't stop it.» · Diseño en formato horizontal con texto informativo a la izquierda y un paisaje poligonal de baja resolución (estilo low-poly) a la derecha, mostrando un banco, un árbol y un haz de luz en el cielo. · colores azul; verde; blanco · captura_del_video
-**Título:** pregunta_what_if · brecha: Qué pasaría exactamente si el tiempo empezara a retroceder sin control y cómo afectaría al mundo y a la realidad. · promesa vs contenido: El contenido cumple perfectamente al mostrar un viaje interactivo donde el tiempo retrocede de forma acelerada y constante, tal como sugiere la miniatura y el título.
-
-**Por qué funciona (hipótesis):**
-- Utiliza una perspectiva en primera persona ('tú estás aquí') que genera una inmersión psicológica muy potente.
-- El uso de contadores en pantalla (HUD) gamifica la experiencia y mantiene la atención del espectador curiosos por saber qué hito histórico o geológico viene después.
-- La escala logarítmica del tiempo (cada segundo acelera exponencialmente) permite abarcar desde 1 segundo hasta el origen del universo en pocos minutos sin volverse monótono.
-**Debilidades:**
-- La duración de 10 minutos puede ser alta para audiencias con baja retención si no se interesan por la ciencia o la geología.
-- Al ser un vídeo de ritmo constante y contemplativo, carece de los estímulos rápidos típicos de los cortos de TikTok o Shorts.
-
-### What If You and Your Best Friend Lived a Googolplex Years?
-https://youtu.be/UgIdpJG13Gc · Alternate You · 872,000 vistas · x7.75 · 9 min
-
-**Resumen:** El video explora una pregunta hipotética extrema sobre qué sucedería si dos mejores amigos fueran inmortales y pasaran un googolplex de años juntos. A través de una narrativa visual estilizada, el video detalla la escala masiva del tiempo, desde la muerte de las estrellas hasta la descomposición de la materia y la posibilidad de nuevos universos. Es una historia sobre la amistad, la paciencia y el absurdo de las escalas cósmicas.
+**Resumen:** Un chaval descubre que tiene dos corazones en su pecho tras un partido de fútbol, lo que le otorga una resistencia física sobrehumana hasta que conoce a una chica con la misma condición y debe tomar una decisión crucial.
 **Formato:** historia_personaje
 
-**Gancho** (in_media_res, 0–10 s): «Day 1, a great white shark bites down on you. It loses three teeth, then it tries your best friend, Nick.» — Comienza con una acción inmediata, peligrosa y absurda que establece el tono de inmortalidad y aventura del video.
-**Planteamiento:** Presenta a los dos protagonistas como seres inmortales en una apuesta sobre quién se aburrirá primero, lo cual sirve de hilo conductor para escalas temporales inimaginables.
+**Gancho** (in_media_res, 0–12 s): «Tu corazón se para en mitad de un partido de fútbol. Y tú sigues corriendo. Minuto 73...» — Atrapa al espectador situándolo en una situación límite y contradictoria desde el segundo cero.
+**Planteamiento:** Presenta el misterio médico del protagonista con dos corazones y cómo esto afecta a su vida deportiva.
 **Estructura:**
-- 0 s · gancho · Introducción: El tiburón muerde a los protagonistas, estableciendo su invulnerabilidad.
-- 38 s · contexto · Explicación del Googolplex: Se define matemáticamente la magnitud del número googolplex.
-- 108 s · escalada · Escala Cósmica: El viaje por el espacio, la muerte de estrellas y galaxias.
-- 312 s · climax · El fin del universo: Descomposición de átomos, el vacío y los cerebros de Boltzmann.
-- 420 s · resolucion · Resolución de la apuesta: Alcanzan el 100% de la apuesta, resolviendo el conflicto de la paciencia.
-- 530 s · cta · Conclusión y CTA: Invitación a suscribirse y reflexionar sobre la apuesta.
+- 0 s · gancho · El incidente: Se detiene el corazón en el minuto 73 de un partido y arranca la historia.
+- 140 s · contexto · El diagnóstico: Pruebas médicas confirman que tiene dos corazones.
+- 310 s · escalada · Récords y gloria: El protagonista arrasa en maratones y ciclismo gracias a su súper condición.
+- 840 s · giro · Aparece Inés: Conoce a Inés, una chica con una cardiopatía grave que necesita un corazón.
+- 900 s · climax · El dilema: Debe decidir si dona su segundo corazón para salvar a Inés a cambio de perder sus capacidades.
+- 1130 s · resolucion · Resolución: Dona el corazón, vive como una persona normal y recupera el amor con Inés.
 **Retención:**
-- 15 s · contador_creciente: El medidor de días/años en la esquina superior derecha.
-- 310 s · revelacion_gradual: La explicación de por qué podrían ser un 'Cerebro de Boltzmann'.
-**Transiciones:** Utiliza el contador de tiempo y los comentarios de los personajes para avanzar cronológicamente a través de eras cósmicas.
-**Escalada:** Comienza en la escala humana (océano), pasa a la astronómica (galaxias, agujeros negros) y termina en la escala cosmológica (desintegración de la materia).
-**Final:** cta_siguiente_video — Conclusión reflexiva sobre la apuesta y el siguiente paso, dejando el futuro abierto.
+- 12 s · bucle_abierto: ¿Por qué se paró el corazón y empezó a latir otro?
+- 310 s · escalada_de_apuestas: Pasa de correr a ganar maratones mundiales.
+- 840 s · pregunta_al_espectador: ¿Se lo darías a Inés?
+**Transiciones:** Preguntas retóricas, frases puente y saltos temporales ('al día siguiente', 'en un año', 'dos años').
+**Escalada:** Crece desde un problema deportivo menor hasta un dilema ético y sentimental de vida o muerte a escala internacional.
+**Final:** conclusion_reflexiva — Reflexión sobre la donación de órganos y el amor verdadero.
 
-**Voz:** humana, masculina, inglés · tono calmado, divulgativo, ligeramente irónico · velocidad media · pausas: estratégicas para enfatizar escalas · énfasis: en números extremos · emoción: asombro controlado · relación con imagen: narración directa de lo que ocurre
+**Voz:** humana, masculina, español de España · tono cercano y narrativo · velocidad media · pausas: bien medidas para generar tensión · énfasis: en cifras, giros de guion y emociones · emoción: empática y misteriosa · relación con imagen: sincronización perfecta entre lo que se narra y lo que se anima
 
-**Visual:** 2d_vectorial · minimalista tipo 'stickman', colores planos, diseño muy limpio. · paleta negro, blanco, azul, verde, naranja
-- Personajes: dos stickmen (Nick y narrador) en tonos azul y verde.
-- Escenarios: espacio vacío, fondos de colores sólidos, representaciones esquemáticas de planetas/estrellas.
-- Iluminación: plana, sin sombras complejas, acentos de luz en elementos importantes.
-- Cámara: plano general estático mayormente con paneos laterales para simular el paso del tiempo.
-- Transiciones: fundidos a negro; corte directo
-- Efectos: partículas simples; brillos; ondulaciones de espacio-tiempo
-- Conceptos abstractos: uso de escalas logarítmicas, contadores, barras de progreso y comparativas de tamaño (átomos vs. estrellas).
-- Textos/HUD: tipografía sans-serif limpia, ubicada principalmente en el centro superior (fechas) y centro (datos técnicos).
+**Visual:** 2d_vectorial · minimalista tipo stickman moderno con neones y contraste oscuro · paleta #0b0f19, #ff6b35, #ffaa00, #ffffff, #883997
+- Personajes: monigotes estilizados (stickmen) con avatares minimalistas
+- Escenarios: estadios de fútbol, hospitales, calles nocturnas y pistas de atletismo
+- Iluminación: oscura con focos puntuales que iluminan los corazones brillantes
+- Cámara: planos medios, primeros planos de rostros y diagramas médicos animados
+- Transiciones: cortes rápidos; fundidos a negro
+- Efectos: partículas flotantes; destellos de luz en el pecho; líneas de electrocardiograma
+- Conceptos abstractos: representación gráfica de latidos, pulsaciones por minuto y anatomía transparente
+- Textos/HUD: tipografía palo seco gruesa y amarilla en HUDs deportivos o médicos
 
-**Edición:** ritmo medio · plano medio ≈5 s · 12 cambios/min
-- Música: electrónica ambiental minimalista, cambia de tono hacia algo más existencial al final.
-- SFX: clics, sonidos de espacio, impactos, sonidos de interfaz (HUD).
-- Anti-repetición: introducción constante de nuevos conceptos visuales (agujeros negros, cerebros, nuevas galaxias) para mantener interés.
-- Gancho medido (4 fps): {'cortes_en_gancho': 11, 'plano_medio_gancho_s': 5.0, 'cortes_por_min_gancho': 11.0} · primer fotograma: Dos personajes de estilo stickman flotando bajo el agua con burbujas alrededor, detiene el scroll por su estilo de animación limpio y curioso.
+**Edición:** ritmo medio · plano medio ≈3 s · 20 cambios/min
+- Música: banda sonora cinemática con piano y sintetizadores que intensifica el drama
+- SFX: latidos de corazón, pasos de carrera, pitos de hospitales
+- Anti-repetición: cambio continuo de escenarios, gráficos explicativos y giros narrativos
+- Gancho medido (4 fps): {'cortes_en_gancho': 19, 'plano_medio_gancho_s': 3.0, 'cortes_por_min_gancho': 19.0} · primer fotograma: Un plano general nocturno de un estadio de fútbol lleno de público con marcadores y focos encendidos, y dos jugadores de espaldas. Detiene el scroll porque plantea una estética de animación limpia y minimalista muy atractiva con una situación extrema inmediata.
 
-**Miniatura:** «A GOOGOL 10^100 A GOOGOLPLEX» · Pantalla dividida en dos mitades simétricas comparando un concepto a la izquierda con otro a la mayor escala a la derecha. · colores amarillo; azul; negro; blanco · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: Deja abierta la pregunta de cómo sobrevivirían y qué harían dos amigos durante un periodo de tiempo tan inimaginable como un googolplex de años. · promesa vs contenido: El vídeo cumple plenamente al explicar científicamente la escala del tiempo, los cambios en el universo y la relación entre los amigos a lo largo de esa enormidad temporal.
+**Miniatura:** «DOS CORAZONES» · Plano medio de un personaje animado en una cama por la noche, abriéndose la chaqueta para mostrar dos corazones brillantes en su pecho, con un texto grande y llamativo a la izquierda. · colores azul; amarillo; blanco; rojo · ilustracion_dedicada
+**Título:** afirmacion · brecha: ¿Cómo es posible que su corazón se parara y pudiera seguir corriendo sin morir? · promesa vs contenido: El título y la miniatura prometen una historia extrema sobre el corazón y resistencia física, lo cual se alinea perfectamente con la trama de descubrir que tiene dos corazones y una resistencia sobrehumana.
 
 **Por qué funciona (hipótesis):**
-- La inmortalidad permite explorar escalas temporales que normalmente son incomprensibles.
-- La dinámica de amistad humana aplicada a la escala universal hace que el contenido sea cercano.
-- El uso de una apuesta sencilla (20 dólares) mantiene al espectador enganchado a un resultado trivial en medio de la magnitud cósmica.
+- Utiliza un concepto fantástico (dos corazones) integrado en una historia humana y emocional relatable.
+- Estructura narrativa clara de superación, dilema y sacrificio por amor.
+- Uso magistral de datos científicos reales mezclados con ficción.
 **Debilidades:**
-- La duración total de 9 minutos puede resultar lenta para algunos espectadores.
-- Los conceptos físicos complejos son simplificados al extremo, lo que podría desilusionar a audiencias expertas.
+- La premisa biológica es físicamente imposible, lo que puede romper la suspensión de la incredulidad en espectadores muy científicos.
 
-### What if you went back to kindergarten with all your memories?
-https://youtu.be/tKaALYfJ6xo · Versión Extrema · 1,300,000 vistas · x6.99 · 10 min
+### ¿Qué pasaría si tu velocidad se duplicara cada día?
+https://youtu.be/zkcvdKEF67I · ¿Y Si? en Español · 499,418 vistas · x7.76 · 11 min
 
-**Resumen:** El video narra la historia hipotética de un adulto que conserva todos sus recuerdos al despertar en su cuerpo de 5 años. A través de una narrativa visual estilizada, explora cómo este conocimiento avanzado le otorga habilidades excepcionales pero también lo aísla socialmente, mientras lucha por equilibrar su vida pasada y presente.
+**Resumen:** Vídeo narrativo de ciencia ficción hipotética sobre un chico llamado Gui cuya velocidad se duplica cada día, explorando las consecuencias cómicas y extremas en su vida cotidiana y en las olimpiadas escolares.
 **Formato:** historia_personaje
 
-**Gancho** (in_media_res, 0–7 s): «5 años. Abres el periódico de tu abuelo. Lo lees entero. En voz alta.» — Establece inmediatamente la premisa inusual y la diferencia entre la edad física y la capacidad mental.
-**Planteamiento:** Se plantea el escenario de un 'viaje en el tiempo' involuntario donde solo la mente regresa al pasado, manteniendo los recuerdos intactos.
+**Gancho** (presentacion, 0–8 s): «Él es Gui, 17 años, velocidad máxima 19 km/h, el más lento de la clase.» — Presenta al protagonista con datos concretos y un defecto relatable de forma inmediata.
+**Planteamiento:** Se plantea la hipótesis de qué pasaría si su velocidad se duplicara cada día, comenzando por el día 1.
 **Estructura:**
-- 0 s · gancho · Inicio en el Kinder: Presentación de la premisa: un niño de 5 años con mente de adulto.
-- 38 s · contexto · La rutina del genio: Descripción de la nueva realidad: notas, trabajo y facturas.
-- 54 s · escalada · Regreso al origen: El protagonista despierta en la guardería con el conocimiento acumulado.
-- 131 s · escalada · Desafíos y conexiones: El protagonista destaca y conoce a 'Mía', la única persona de la que no tiene recuerdos.
-- 509 s · giro · El efecto mariposa: Explicación de la teoría del caos aplicada a su nueva vida y la alteración del destino.
-- 525 s · climax · Clímax: La carrera contrarreloj para cambiar el futuro de Mía.
-- 592 s · cta · Conclusión: Reflexión final y llamado a la acción sobre qué haría el espectador.
+- 0 s · gancho · Introducción: Presentación de Gui y su lentitud inicial.
+- 50 s · escalada · Día 1: Gui llega tarde, su velocidad se duplica a 38 km/h y sufre un golpe en la parada.
+- 350 s · escalada · Día 2: La velocidad sube a 76 km/h, superando a un caballo de carreras y generando caos en su casa.
+- 629 s · climax · Día 3: La velocidad alcanza los 152 km/h, superando a un guepardo y provocando situaciones caóticas en el supermercado.
+- 686 s · resolucion · Conclusión: Pregunta final al espectador sobre qué haría en el lugar de Gui.
 **Retención:**
-- 525 s · cuenta_atras: El tiempo restante del autobús para ver a Mía.
-- 592 s · pregunta_al_espectador: ¿Qué harías tú con todos tus recuerdos en el kinder?
-**Transiciones:** Uso de saltos temporales, transiciones gráficas y narración continua que conecta las etapas del desarrollo.
-**Escalada:** La tensión aumenta desde la curiosidad intelectual inicial hacia una urgencia emocional y dramática por salvar el futuro de un ser querido.
-**Final:** cliffhanger_parte2 — El video termina con la promesa de una continuación al recibir un mensaje misterioso.
+- 50 s · contador_creciente: El velocímetro en pantalla marca 19 km/h, 38 km/h, etc.
+- 126 s · bucle_abierto: Se plantea el golpe de Gui y cómo empezó un segundo antes.
+- 644 s · escalada_de_apuestas: Las estadísticas de visualizaciones del vídeo de Duda crecen exponencialmente.
+**Transiciones:** Se utilizan saltos temporales guiados por el reloj de la habitación y la transición al día siguiente con la voz en off explicando el nuevo valor del velocímetro.
+**Escalada:** La velocidad pasa de 19 km/h (lento) a 38 km/h (doble), 76 km/h (caballo) y 152 km/h (guepardo), incrementando la destrucción y el absurdo en cada jornada.
+**Final:** abierto — El vídeo termina con una pregunta directa al espectador sobre qué haría si su velocidad se duplicara cada día.
 
-**Voz:** humana, masculina, español_neutro · tono calmado_y_reflexivo · velocidad media · pausas: marcadas_para_énfasis · énfasis: claro · emoción: melancólica · relación con imagen: directa
+**Voz:** humana, masculina, español neutro · tono narrativo, amigable y dinámico · velocidad media · pausas: estratégicas para dar suspense a los giros · énfasis: en las velocidades y las reacciones de los personajes · emoción: humorística e intrigante · relación con imagen: sincronización perfecta entre lo que se narra y los elementos visuales del velocímetro o las acciones
 
-**Visual:** 2d_vectorial · minimalista_stickman · paleta negro, blanco, cian, naranja
-- Personajes: figuras_negras_estilo_stickman_con_detalles_coloridos
-- Escenarios: habitaciones_aulas_ciudades_esquemáticas
-- Iluminación: suave_con_focos_centrados_en_la_acción
-- Cámara: plano_general_estático_con_zooms_a_detalles
-- Transiciones: fundido_a_negro; desplazamiento_lateral
-- Efectos: brillos_en_eventos_importantes; partículas_flotantes
-- Conceptos abstractos: diagramas_gráficos_y_líneas_de_tiempo
-- Textos/HUD: tipografía_sans_serif_blanca_o_amarilla_sobre_fondos_oscuros
+**Visual:** 3d_toon · minimalista, personajes cabezones sin boca fija y extremidades simplificadas · paleta amarillo, azul, rojo, verde
+- Personajes: Gui (protagonista), Duda, Marcón, Tabito, Juka y la madre
+- Escenarios: Habitación, calle residencial, parada de autobús, pista de atletismo escolar, supermercado Súper Buen Precio
+- Iluminación: luminosa, diurna con tonos cálidos al atardecer
+- Cámara: planos generales para contexto, planos medios para diálogos, primeros planos para reacciones y zooms rápidos para comedia
+- Transiciones: cortes directos; fundidos a negro
+- Efectos: estrellas de golpe; partículas de velocidad; destellos en cristales rotos
+- Conceptos abstractos: Velocímetro circular en pantalla estilo tacómetro de coche que indica el día y los km/h
+- Textos/HUD: HUD permanente en la esquina inferior izquierda con velocímetro, día y velocidad máxima
 
-**Edición:** ritmo medio · plano medio ≈5 s · 12 cambios/min
-- Música: piano_melancólico_que_aumenta_en_intensidad_con_el_drama
-- SFX: sonidos_de_escritura_reloj_y_efectos_de_interfaz
-- Anti-repetición: varía_constantemente_los_escenarios_y_las_situaciones_dentro_de_la_guardería
-- Gancho medido (4 fps): {'cortes_en_gancho': 51, 'plano_medio_gancho_s': 1.15, 'cortes_por_min_gancho': 51.0} · primer fotograma: Una escena nocturna en una habitación oscura con dos siluetas de monigotes minimalistas, uno leyendo en un sillón y otro con una taza. Detiene el scroll por el contraste visual y la estética pulida de animación.
+**Edición:** ritmo rapido · plano medio ≈3 s · 20 cambios/min
+- Música: banda sonora instrumental alegre y rítmica estilo videojuego indie, con variaciones de tensión según la escena
+- SFX: efectos de pasos, golpes, alarmas, cristales rotos y sonido de viento al correr
+- Anti-repetición: cambio constante de escenarios (casa, calle, autobús, pista, supermercado) y variaciones en las situaciones de velocidad
+- Gancho medido (4 fps): {'cortes_en_gancho': 18, 'plano_medio_gancho_s': 3.16, 'cortes_por_min_gancho': 18.0} · primer fotograma: Pantalla en negro inicial que genera misterio y expectativa antes de revelar la escena.
 
-**Miniatura:** «25 AÑOS 5 AÑOS» · Dividida en dos mitades (pantalla partida), mostrando el contraste temporal del personaje. · colores amarillo; negro; azul; blanco · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: Qué se siente realmente y cómo cambiaría tu vida si tuvieras la sabiduría de un adulto en un cuerpo de niño. · promesa vs contenido: El vídeo cumple exactamente la premisa explorando los desafíos, ventajas y aislamiento social de regresar a los 5 años con memoria de adulto.
+**Miniatura:** «19 KM/H 76 KM/H MACH 3» · Tres paneles verticales que muestran una progresión lineal de velocidad de izquierda a derecha, aumentando la intensidad y los elementos de fondo. · colores amarillo; azul; blanco; marron · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: Muestra un crecimiento exponencial absurdo y plantea hasta dónde puede llegar el protagonista y qué problemas sufrirá. · promesa vs contenido: Cumple exactamente, ya que el vídeo muestra la progresión día a día de cómo la velocidad del protagonista se duplica constantemente y las consecuencias cómicas y físicas que ello conlleva.
 
 **Por qué funciona (hipótesis):**
-- La premisa juega con el deseo humano de tener una segunda oportunidad con la sabiduría actual.
-- La técnica de 'stickman' permite una identificación universal al eliminar detalles faciales que distraen.
-- El uso de conceptos científicos reales como el efecto mariposa da una pátina de credibilidad a la fantasía.
+- Combina una premisa matemática absurda (crecimiento exponencial) con situaciones cotidianas y escolares con las que el espectador puede empatizar.
+- Utiliza el humor visual y la exageración física (golpes, destrucción de objetos por la velocidad) para mantener alta la atención.
+- Estructura la progresión en días bien diferenciados con un HUD visual (tacómetro) que genera anticipación.
 **Debilidades:**
-- La duración es bastante larga (10 min) para un estilo visual repetitivo.
-- La narrativa se vuelve excesivamente introspectiva en algunas partes.
+- La confusión en la numeración de los días ('día 1' para el segundo día mostrado) puede desconcertar ligeramente al espectador al principio.
 
-### ¿Qué pasaría si tuvieras reflejos sobrehumanos?
-https://youtu.be/uFodYaKTFeE · ¿Y Si? en Español · 1,000,000 vistas · x6.99 · 8 min
+### ¿Cómo sobrevivían los antiguos egipcios al calor del desierto?
+https://youtu.be/ELk0tl7RZL0 · Homo Curioso · 147,798 vistas · x13.35 · 23 min
 
-**Resumen:** Vídeo narrativo de animación 3D low poly que explora de forma humorística y didáctica un escenario hipotético: ¿qué pasaría si un adolescente con reflejos muy lentos despertara de repente con reflejos sobrehumanos? A través de situaciones cotidianas como jugar a videojuegos, correr karts o el ping-pong, se explica la diferencia entre velocidad de reacción y velocidad física, cerrando con un giro técnico relacionado con el Wi-Fi y el microondas.
-**Formato:** historia_personaje
-
-**Gancho** (contraste, 0–11 s): «Hay gente que nace con reflejos de gato. Hay gente con reflejos de piloto de Fórmula 1. Y está Gui.» — Establece arquetipos claros y cotidianos y los contrasta con un protagonista torpe de manera humorística y directa.
-**Planteamiento:** Presenta a Gui, un chico de 17 años con reflejos muy lentos que sufre en los deportes, videojuegos y karts.
-**Estructura:**
-- 0 s · gancho · Presentación de Gui: Se introduce a Gui y su torpeza crónica.
-- 12 s · contexto · Pruebas cotidianas: Se muestra cómo pierde en fútbol, ping-pong y videojuegos.
-- 114 s · giro · El sueño y el cambio: Gui sueña que esquiva una bala y despierta con reflejos sobrehumanos.
-- 247 s · escalada · La nueva realidad: Gui esquiva todo, pero comprende que reaccionar antes no le otorga más fuerza física.
-- 346 s · climax · El misterio del Wi-Fi: Descubre que sus reflejos sobrehumanos fallaban por interferencias del microondas con el router.
-- 417 s · resolucion · Resolución: Semana después, con cable directo, vuelve a tener reflejos divinos hasta que el ping de internet vuelve a ser el límite.
-**Retención:**
-- 114 s · pregunta_al_espectador: ¿Y si de la noche a la mañana despertaras con reflejos sobrehumanos?
-- 350 s · revelacion_gradual: El giro de que el problema no era su cuerpo, sino el lag por el microondas.
-**Transiciones:** Preguntas retóricas del narrador, saltos temporales ('una semana después') y conexiones lógicas entre el mundo de los sueños y la realidad.
-**Escalada:** Comienza con la frustración cotidiana de Gui, sube con la adquisición de superpoderes, escala con las lecciones de física sobre la diferencia entre velocidad de reacción y fuerza, y culmina con el giro tecnológico del router y el microondas.
-**Final:** conclusion_reflexiva — Se plantea la pregunta final al espectador sobre qué probaría si tuviera reflejos sobrehumanos, cerrando con llamada a la acción.
-
-**Voz:** humana, masculina, español latino neutro · tono dinámico, narrativo y divulgativo · velocidad media · pausas: estratégicas para dejar respirar los chistes visuales · énfasis: en palabras clave como 'lentos', 'sobrehumanos', 'bala' · emoción: humorística, ligera y curiosa · relación con imagen: sincronización perfecta entre lo que narra la voz y lo que ocurre en pantalla
-
-**Visual:** 3d_low_poly · minimalista, 3D limpio tipo videojuego casual o simulador · paleta #FFD166, #06D6A0, #118AB2, #EF476F, #073B4C
-- Personajes: avatares cabezones sin boca detallada, diferenciados por ropa y color de pelo
-- Escenarios: habitaciones, canchas de básquet/fútbol callejeras, pistas de karts, panadería de ensueño
-- Iluminación: luminosa, estilo cell-shading o cartoon limpio diurno y nocturno
-- Cámara: planos medios, contrapicados dramáticos al estilo anime y zooms rápidos en momentos de tensión
-- Transiciones: cortes directos; fundidos a negro; transiciones con gráficos de interfaz
-- Efectos: cámara lenta; ondas expansivas circulares; efectos de viñeta roja por lag o actividad sospechosa
-- Conceptos abstractos: Uso de gráficos tipo HUD de videojuegos (barras de ping, contadores, líneas de trayectoria de objetos) para explicar conceptos como tiempo de reacción y lag.
-- Textos/HUD: tipografía sans-serif gruesa de estilo videojuego, en carteles negros con bordes amarillos
-
-**Edición:** ritmo rapido · plano medio ≈4 s · 15 cambios/min
-- Música: música instrumental alegre y juguetona estilo arcade, con variaciones de tensión dramática en momentos clave
-- SFX: muy ricos y diegéticos: pitidos de microondas, zumbidos de balas en cámara lenta, rebotes de pelota, clics de teclado
-- Anti-repetición: None
-- Gancho medido (4 fps): {'cortes_en_gancho': 32, 'plano_medio_gancho_s': 1.82, 'cortes_por_min_gancho': 32.0} · primer fotograma: Un personaje animado 3D con cara amigable sostiene un llavero frente a una puerta, captando la atencion visual por su estilo cartoon limpio y expresivo.
-
-**Miniatura:** «0.0001s» · Personaje centrado en primer plano con manos en los bolsillos, rodeado de bolas rojas en movimiento con estelas de velocidad y líneas cinéticas de acción al fondo. · colores rojo; amarillo; azul; blanco · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Cómo cambiaría tu vida diaria, tus interacciones sociales y tus pasatiempos si pudieras reaccionar instantáneamente a todo? · promesa vs contenido: El vídeo cumple la promesa al explorar exactamente el escenario hipotético de tener reflejos sobrehumanos en situaciones cotidianas, explicando además la física detrás de ello de forma humorística.
-
-**Por qué funciona (hipótesis):**
-- Transforma un concepto abstracto (tiempo de reacción y física) en una narrativa humorística y cercana.
-- Utiliza un formato visual muy dinámico con constantes gags visuales y referencias a videojuegos.
-- Integra de forma brillante un giro técnico cotidiano (el microondas y el Wi-Fi) como explicación científica lógica.
-**Debilidades:**
-- El ritmo muy acelerado puede saturar a espectadores que busquen una explicación científica más pausada.
-
-### What If Goku Trained You for 1 Year?
-https://youtu.be/bXSYcV6zW_g · Miko · 1,500,000 vistas · x6.42 · 10 min
-
-**Resumen:** Un avatar en pijama debe enfrentarse a un poderoso rival tras 20 años sin retador, por lo que contrata a Goku como entrenador personal durante un año en un escenario hipotético donde se exploran límites físicos extremos, entrenamiento de instinto y superación.
-**Formato:** historia_personaje
-
-**Gancho** (pregunta_hipotetica, 0–4 s): «The strongest man alive has just thrown a stone at your head. You barely moved.» — Atrapa al espectador directamente con acción inesperada y sitúa al protagonista en una situación de peligro cómico y absurdo.
-**Planteamiento:** Se explica el ritual anual del torneo, la falta de retadores para el campeón inamovible (Kazan) y la elección azarosa del protagonista (un tipo en pijama) con solo un año de preparación y un entrenador a elegir.
-**Estructura:**
-- 0 s · gancho · El Reto: Presentación del peligro inmediato y el contexto del torneo anual.
-- 23 s · contexto · La Elección de Goku: El protagonista elige a Goku como único entrenador para sobrevivir.
-- 103 s · escalada · Día 1: Las Semillas Senzu: Comienza el entrenamiento físico brutal basado en reflejos y dolor al límite.
-- 323 s · escalada · Día 31: La Trinchera de Sonido: Entrenamiento de velocidad extrema superando la barrera del sonido y la presión del aire.
-- 541 s · giro · Día 90: La Caída del Primer Dedo: Kazan aparece antes de tiempo y derrota a Goku con un solo dedo.
-- 489 s · climax · Día 365: El Combate Final: Llega el enfrentamiento definitivo en el coliseo contra Kazan tras un año de entrenamiento implacable.
-- 623 s · resolucion · Un Año Después: El ciclo se repite: ahora el protagonista es el elegido para entrenar al siguiente novato.
-**Retención:**
-- 30 s · cuenta_atras: Conteo de 3 a 1 antes de la revelación de Goku.
-- 103 s · contador_creciente: Contadores de días, beans (semillas senzu) y velocidad en pantalla.
-- 323 s · escalada_de_apuestas: Aumento exponencial de la dificultad de los entrenamientos y distancias.
-- 541 s · cliffhanger: La aparición prematura de Kazan rompiendo el entrenamiento.
-**Transiciones:** Mediante saltos temporales indicados con rótulos de días ('Day 1', 'Day 31', 'Day 365'), frases puente del narrador y cambios de escenario físicos.
-**Escalada:** Comienza con golpes de piedra lentos y torpes caídas en el césped, pasa por entrenamiento a velocidades supersónicas y de presión extrema de aire, hasta llegar a combates donde se dobla la velocidad del sonido y se desata el 'Ultra Instinto'.
-**Final:** loop — El vídeo cierra el círculo mostrando que un año después el protagonista adopta el rol de maestro con un nuevo novato, repitiendo la estructura inicial.
-
-**Voz:** humana, masculina, inglés con acento neutro · tono narrativo, serio pero con matices irónicos · velocidad media · pausas: estratégicas para dar peso a las cifras y chistes · énfasis: en números, nombres de personajes y conceptos físicos · emoción: neutral que transita a tensión y épica · relación con imagen: sincronización perfecta con los datos mostrados en pantalla y las acciones de los personajes
-
-**Visual:** 2d_vectorial · animación minimalista estilo monigote/stickman con elementos detallados de anime (trajes, efectos de energía) · paleta #2b2b40, #f5a623, #ffffff, #4a90e2, #d0021b
-- Personajes: protagonista (stickman calvo con coletilla y pijama/traje de artes marciales), Goku (versión anime estilizada con túnica naranja), Kazan (gigante musculoso con túnica y marcas en la cara)
-- Escenarios: coliseo gigante en el desierto, praderas con montañas nevadas, trincheras kilométricas en cañones, océanos abiertos
-- Iluminación: dinámica según la hora del día (atardeceres naranjas, atardeceres oscuros, luz cenital en coliseos)
-- Cámara: planos generales cenitales para mostrar distancias, planos medios de los personajes, zooms rápidos a contadores y HUD
-- Transiciones: cortes directos; desplazamientos laterales; fundidos a negro
-- Efectos: líneas de velocidad blanca; ondas expansivas de aire; destellos de energía; partículas de polvo
-- Conceptos abstractos: Uso de HUD futurista minimalista, contadores de tiempo, velocidad en km/h, diagramas de ondas de choque y esqueletos traslúcidos para explicar reacciones biológicas.
-- Textos/HUD: tipografía sans-serif geométrica blanca y limpia; HUD flotante con contadores de días, beans, velocidad y cronómetros.
-
-**Edición:** ritmo rapido · plano medio ≈3.5 s · 18 cambios/min
-- Música: banda sonora cinemática de tensión y acción con percusión fuerte que acelera en momentos clave
-- SFX: efectos de viento, impactos de piedras, silbidos supersónicos, campanadas y zumbidos de energía
-- Anti-repetición: cambios constantes de entorno (pradera, trinchera, océano), introducción de nuevos retos físicos y progresión numérica de los días
-- Gancho medido (4 fps): {'cortes_en_gancho': 53, 'plano_medio_gancho_s': 1.11, 'cortes_por_min_gancho': 53.0} · primer fotograma: Primer plano cenital de un luchador musculoso gigante sosteniendo una roca. Detiene el scroll por la extraña perspectiva y el contraste con el estilo de animación minimalista.
-
-**Miniatura:** «100x» · A la izquierda un personaje pequeño y sudoroso luchando contra la gravedad en el suelo; a la derecha Goku sonriendo alegremente mientras presiona un botón rojo con la etiqueta 100x en un panel metálico. · colores rojo; azul; naranja · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: Explora cómo cambiaría el nivel de poder del protagonista tras un entrenamiento extremo de 100x con un maestro legendario como Goku. · promesa vs contenido: Cumple la promesa al mostrar el entrenamiento extremo de Goku y cómo el avatar se enfrenta a límites físicos imposibles antes del combate final.
-
-**Por qué funciona (hipótesis):**
-- Combina la cultura popular del anime (Dragon Ball) con la ciencia ficción hipotética de divulgación.
-- Mantiene un ritmo frenético apoyado en datos numéricos precisos y visuales claros.
-- Estructura narrativa circular muy satisfactoria que recompensa la atención del espectador.
-**Debilidades:**
-- El humor absurdo puede restar seriedad a las explicaciones físicas en algunos tramos.
-- La transición entre conceptos científicos complejos y la narrativa de ficción a veces es muy rápida.
-
-### How to Beat the Immortal Snail (It Husses 2× Faster Every Second)
-https://youtu.be/JAjHobu22Do · What would happen? · 73,000 vistas · x10.14 · 6 min
-
-**Resumen:** Vídeo de divulgación hipotética humorístico y científico que explora seis planes absurdos de los comentarios de YouTube para sobrevivir a un caracol inmortal que duplica su velocidad cada segundo. Utiliza simulaciones físicas extremas, proporciones matemáticas colosales y un tono desenfadado hasta llegar a una solución poética.
-**Formato:** comparacion_escala
-
-**Gancho** (amenaza_o_peligro, 0–8 s): «This is the immortal snail. Every second, it gets two times faster. It always comes straight for you. And if it touches you... you die.» — Presenta un peligro simple pero absoluto, ineludible y con reglas claras que despiertan curiosidad instantánea sobre cómo escapar.
-**Planteamiento:** Se presenta el dilema del caracol inmortal que acelera exponencialmente y se anuncia que se probarán seis planes sugeridos por los espectadores.
-**Estructura:**
-- 0 s · gancho · Introducción: Presentación del caracol inmortal y las reglas del juego.
-- 9 s · contexto · Los 6 planes: Breve avance de los 6 planes probados.
-- 21 s · escalada · Plan 1: Rueda de energía: Meter al caracol en una rueda de energía para aprovechar su velocidad.
-- 112 s · escalada · Plan 2: Océano profundo: Lanzar al caracol a la fosa de las Marianas para ahogarlo en sal.
-- 203 s · escalada · Plan 3: Convertirse en caracol: El humano también acelera al doble cada segundo.
-- 300 s · giro · Plan 4: Ir al espacio: Enviar al caracol a la Estación Espacial Internacional.
-- 351 s · climax · Plan 5: Agujero negro: Lanzar al caracol a Sagitario A*.
-- 289 s · resolucion · Plan 6: Dos caracoles inmortales: Aceptar el trato dos veces para que dos caracoles choquen entre sí.
-**Retención:**
-- 1 s · contador_creciente: El marcador de velocidad del caracol (km/h) sube frenéticamente.
-- 105 s · escalada_de_apuestas: Cada plan es más extremo y físico que el anterior.
-- 335 s · cliffhanger: ¿Fallará el espacio? El caracol falla por poco debido a su incapacidad de girar.
-**Transiciones:** Se utiliza un título de 'Plan 1', 'Plan 2', etc., acompañado de una voz en off pausada y efectos de sonido de fallo/acierto.
-**Escalada:** Comienza a baja velocidad y escala exponencialmente a velocidades kilométricas por hora, velocidades de la luz y escalas cósmicas de agujeros negros.
-**Final:** conclusion_reflexiva — Los dos caracoles chocan y se neutralizan mutuamente formando un corazón, mientras Steve descansa en la playa. Queda abierta la duda sobre el 'bebé'.
-
-**Voz:** humana, masculina, ingles_britanico · tono calmado, serio y ligeramente irónico · velocidad media · pausas: bien medida para dar impacto a las cifras absurdas · énfasis: en las cifras de velocidad y los nombres de los planes · emoción: tranquila frente al caos absoluto · relación con imagen: describe con precisión científica los eventos absurdos que ocurren en pantalla
-
-**Visual:** 3d_low_poly · estilo videojuego minimalista (estilo Roblox / Minecraft / Blender limpio) · paleta #0a0f1d, #f5d76f, #3498db, #e74c3c
-- Personajes: Steve (personaje bloque tipo Minecraft con camisa amarilla) y el caracol con ojos cómicos saltones
-- Escenarios: pasarelas nocturnas de ciudad, océanos, espacio exterior, agujeros negros
-- Iluminación: contrastada, nocturna con luces de ciudad, o espacial con neones y destellos de velocidad
-- Cámara: travelling frontal, cenital, zooms rápidos al velocímetro del HUD
-- Transiciones: cortes directos; fundidos rápidos
-- Efectos: marcos de velocidad; carteles de FAILED y WORKED estilo sello rojo/verde; estela blanca supersónica
-- Conceptos abstractos: Usa contadores de velocidad gigantescos en la esquina superior izquierda, líneas de trayectoria y gráficos de chat de YouTube sobreimpresos.
-- Textos/HUD: Tipografía sans-serif limpia y elegante, estilo HUD de juego o simulación científica
-
-**Edición:** ritmo rapido · plano medio ≈3.5 s · 18 cambios/min
-- Música: música electrónica ambiental y cinemática que acelera con el caracol
-- SFX: silbidos de viento, explosiones sónicas, sonidos de interfaz de videojuego, zumbidos graves
-- Anti-repetición: Cambia drásticamente de escenario en cada plan (ciudad, océano, espacio, agujero negro, playa)
-- Gancho medido (4 fps): {'cortes_en_gancho': 18, 'plano_medio_gancho_s': 3.16, 'cortes_por_min_gancho': 18.0} · primer fotograma: Un caracol con ojos cómicos y caricaturescos flotando sobre un puente urbano nocturno, con texto gigante en pantalla y HUD de velocidad que arranca en 60 km/h. Detiene el scroll porque mezcla absurdo humorístico (un caracol mortal) con datos de simulación técnica e hiperbólica (2x más rápido cada segundo).
-
-**Miniatura:** «2× FASTER TOO?» · Personaje en bloque con estela de movimiento y nube de polvo a la izquierda, texto superpuesto en la esquina inferior izquierda con borde oscuro para destacar. · colores azul; amarillo; negro; blanco · captura_del_video
-**Título:** pregunta_what_if · brecha: Cómo es posible derrotar a un caracol que acelera de forma exponencial e infinita. · promesa vs contenido: El vídeo cumple perfectamente al analizar con humor y física extrema los planes para derrotar a ese caracol.
-
-**Por qué funciona (hipótesis):**
-- Combina un meme internet muy conocido (el caracol inmortal) con física extrema y humor absurdo.
-- El ritmo visual dinámico y los contadores en pantalla mantienen la tensión constante.
-- Estructura narrativa clara basada en 'intentos fallidos' antes de llegar a la solución final satisfactoria.
-**Debilidades:**
-- Las matemáticas y la física son exageradas para efectos cómicos, lo que puede alienar a purores de la ciencia dura.
-
-### ¿Qué pasaría si dejaras de sentir dolor?
-https://youtu.be/0MHO3czAO60 · Giro Imposible · 1,300,000 vistas · x6.34 · 5 min
-
-**Resumen:** Vídeo animado de divulgación en formato de escenario hipotético que explora qué pasaría si una persona dejara de sentir dolor físico, usando la historia de un protagonista que pierde esta sensibilidad y las consecuencias en su vida diaria, desde retos virales hasta graves lesiones no detectadas.
-**Formato:** historia_personaje
-
-**Gancho** (in_media_res, 0–6 s): «Esa noche no te dolía nada... y ese era el problema.» — Empieza con un paciente en el hospital y una paradoja desconcertante que engancha inmediatamente al espectador.
-**Planteamiento:** Presenta al protagonista despertando una mañana y descubriendo que no siente ningún golpe, pinchazo ni la chancla de su madre.
-**Estructura:**
-- 0 s · gancho · Introducción: El despertar sin dolor en el hospital.
-- 7 s · contexto · El incidente con la chancla: Pruebas de dolor absurdas donde no siente nada.
-- 38 s · contexto · La condición médica: Explicación de la insensibilidad congénita al dolor y el gen SCN9A.
-- 50 s · escalada · La vida sin dolor: El protagonista participa en retos virales extremos sin inmutarse.
-- 242 s · climax · El límite del cuerpo: El incendio en casa donde no nota el fuego y salva a su hermana a costa de sus manos.
-- 499 s · resolucion · Reflexión final: El dolor como protector y llamada a la acción.
-- 323 s · cta · Cierre: Pregunta final a los espectadores y suscripción.
-**Retención:**
-- 7 s · interrupcion_de_patron: El contraste entre el golpe del dedo y la ausencia de dolor con el medidor en cero.
-- 50 s · escalada_de_apuestas: Pasar de la vacuna escolar al chile del diablo y luego a atajar balones con la cara.
-- 228 s · bucle_abierto: La subida imparable de visualizaciones en redes sociales.
-- 252 s · cliffhanger: La alarma de humo suena mientras duerme y el fuego invade la cocina.
-**Transiciones:** Preguntas retóricas del narrador, saltos temporales ('Esa noche...', 'Una mañana...') y cambios de escenario fluidos mediante fundidos y movimientos de cámara laterales.
-**Escalada:** Arranca con pequeños tropiezos cotidianos, escala a retos virales de internet con millones de visualizaciones y culmina con una situación de vida o muerte por un incendio que revela el daño físico real.
-**Final:** conclusion_reflexiva — Reflexión sobre que el dolor no es un enemigo sino un protector, seguida de una pregunta abierta a la comunidad y llamada a suscribirse.
-
-**Voz:** humana, masculina, español neutro · tono cálido, narrativo y dinámico · velocidad media · pausas: bien colocadas para dar suspense · énfasis: en palabras clave como 'dolor', 'nada', 'invencible' · emoción: misterio, tensión, empatía · relación con imagen: sincronización perfecta entre la voz en off y las acciones de los personajes
-
-**Visual:** 2d_vectorial · estilo cartoon minimalista en 2D con personajes tipo 'stickman' estilizados y siluetas con bordes blancos · paleta #0b0b1a, #1a1a3a, #00ffcc, #ff5555, #ffaa00
-- Personajes: protagonista con sudadera turquesa y gorro, madre con delantal, médico con gafas redondas
-- Escenarios: hospital, habitación juvenil, colegio, tienda de barrio, campo de fútbol callejero, estadio, cocina en llamas
-- Iluminación: oscurecida en escenas nocturnas, iluminación cálida en interiores y efectos de neón y destellos en redes sociales
-- Cámara: planos generales, planos medios, primeros planos y zooms rápidos en momentos de impacto
-- Transiciones: fundidos rápidos; desplazamientos laterales; efectos de glitch y velocidad
-- Efectos: destellos de luz; medidor de dolor circular tipo HUD; partículas flotantes; fuego animado
-- Conceptos abstractos: Usa un medidor circular de dolor con aguja del 0 al 10, esquemas neuronales con una bombilla de alarma y una representación visual del gen SCN9A como una receta o canal iónico.
-- Textos/HUD: tipografía sans-serif gruesa y limpia, títulos en carteles con bordes redondeados, contadores de visitas en estilo interfaz de smartphone
-
-**Edición:** ritmo rapido · plano medio ≈3.5 s · 18 cambios/min
-- Música: comienza con tono misterioso y ambiental, pasa a ritmos electrónicos y enérgicos en los retos virales, y adopta un tono dramático y emotivo durante el clímax del incendio
-- SFX: golpes, zumbidos, pitidos de monitor cardíaco, aplausos, crujidos de fuego, notificaciones de móvil
-- Anti-repetición: None
-- Gancho medido (4 fps): {'cortes_en_gancho': 13, 'plano_medio_gancho_s': 4.29, 'cortes_por_min_gancho': 13.0} · primer fotograma: Muestra una escena de hospital nocturna con un paciente sonriente conectado a monitor médico, un doctor y una mujer sentada. Detiene el scroll porque plantea una situación extraña y contraintuitiva (estar en el hospital sonriendo mientras todos los demás parecen preocupados o serios).
-
-**Miniatura:** «¿Y LA CHANCLA?» · plano general con el protagonista en primer plano y el antagonista en segundo plano, creando un efecto de profundidad dinámica. · colores rosa; cian; naranja; morado · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿cómo sobreviviría alguien sin dolor y cuáles serían las consecuencias reales de perder una sensación tan vital? · promesa vs contenido: cumple parcialmente; la miniatura usa un tono humorístico para atraer, mientras que el contenido es educativo y reflexivo, manteniendo la coherencia sobre las consecuencias de la falta de dolor.
-
-**Por qué funciona (hipótesis):**
-- Usa una premisa fantástica ('no sentir dolor') llevada a situaciones cotidianas y humorísticas al principio para ganar tracción.
-- Incorpora un arco de transformación claro: la ventaja inicial se convierte rápidamente en un peligro mortal.
-- Mantiene un ritmo visual altísimo con transiciones fluidas y elementos gráficos estilo redes sociales (contadores de views).
-**Debilidades:**
-- El paso de la comedia ligera al drama del incendio puede resultar abrupto si el espectador no conecta con la gravedad médica.
-
-### What if EVERYONE could see how much you love them?
-https://youtu.be/PWwNk5lySu4 · Primer Nivel · 398,000 vistas · x6.92 · 11 min
-
-**Resumen:** Un cortometraje animado de ficción que explora un mundo hipotético donde los porcentajes de afecto mutuo son visibles sobre las cabezas de las personas, centrándose en la crisis familiar y escolar del protagonista cuando su nivel con su madre desciende bruscamente tras suspender el examen de secundaria.
-**Formato:** historia_personaje
-
-**Gancho** (pregunta_hipotetica, 0–10 s): «Mi hermana me quiere 95 y desde este lunes ella puede ver que yo a ella la quiero 60» — Establece inmediatamente el concepto fantástico central y el conflicto interpersonal cotidiano.
-**Planteamiento:** Presenta el sistema universal donde todos ven un indicador numérico flotante sobre sus cabezas que refleja el afecto mutuo.
-**Estructura:**
-- 0 s · gancho · Introducción: Presentación del medidor de amor familiar y vecinal.
-- 50 s · contexto · El inicio del conflicto: La madre descubre que el protagonista tiene un porcentaje menor al esperado.
-- 340 s · escalada · La crisis en la escuela: Los porcentajes públicos generan tensiones y rupturas de relaciones entre compañeros.
-- 690 s · resolucion · Resolución: El protagonista comprende que el afecto no se reduce a un número y recupera la conexión familiar.
-**Retención:**
-- 50 s · revelacion_gradual: La reacción de la madre al ver el porcentaje del hijo.
-- 250 s · escalada_de_apuestas: La caída masiva de seguidores del influencer.
-**Transiciones:** Narración en voz en off en primera persona unida a saltos temporales ('Ese domingo', 'Al día siguiente').
-**Escalada:** Comienza con un secreto familiar menor, se expande a una crisis social global y culmina en la reconciliación íntima.
-**Final:** conclusion_reflexiva — El protagonista reflexiona sobre cómo ningún número define el verdadero amor.
-
-**Voz:** humana, masculina, español latino · tono melancólico y reflexivo · velocidad media · pausas: estrategitcas para marcar momentos dramáticos · énfasis: en los porcentajes clave y emociones · emoción: tristeza y comprensión · relación con imagen: describe y amplía exactamente lo que muestran las animaciones
-
-**Visual:** 2d_vectorial · minimalista tipo monigotes (stickman) con HUD futurista brillante · paleta #222222, #00FFFF, #FF5555, #55FF55, #FFFF55
-- Personajes: siluetas negras con ropa de colores diferenciados
-- Escenarios: cocinas, calles residenciales, pasillos de colegio y exteriores espaciales minimalistas
-- Iluminación: plana con acentos brillantes en los indicadores HUD de porcentaje
-- Cámara: planos medios fijos y paneos horizontales simples
-- Transiciones: cortes directos; efecto de rebobinado
-- Efectos: brillos de neón; explosiones de confeti; contadores numéricos flotantes
-- Conceptos abstractos: porcentajes en formato de burbujas de diálogo con iconos de corazón y colores (verde alto, rojo bajo)
-- Textos/HUD: tipografía sans-serif limpia dentro de marcos redondeados flotantes
-
-**Edición:** ritmo medio · plano medio ≈5 s · 12 cambios/min
-- Música: melodías de piano acústicas y melancólicas que evolucionan a tonos esperanzadores
-- SFX: timbre de puerta, pitidos digitales de conteo, llantos, aplausos
-- Anti-repetición: variación constante de escenarios (casa, calle, escuela, mercado)
-- Gancho medido (4 fps): {'cortes_en_gancho': 15, 'plano_medio_gancho_s': 3.75, 'cortes_por_min_gancho': 15.0} · primer fotograma: Una niña en una cocina de estilo animado con un indicador flotante de porcentaje sobre su cabeza. Detiene el scroll por el contraste visual limpio y el misterio del marcador numérico con un corazón.
-
-**Miniatura:** «100% 71%» · Plano medio dividiendo la atención en dos personajes principales con indicadores de porcentaje flotantes sobre sus cabezas, y personajes de fondo desenfocados. · colores verde; rojo; azul; marron · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: Deja abierta la incógnita de cómo cambiarían las relaciones humanas, los conflictos y la presión social si un sistema numérico midiera exactamente el amor mutuo. · promesa vs contenido: Cumple perfectamente, ya que el cortometraje explora exactamente el drama familiar y escolar derivado de la visualización pública de dichos porcentajes de afecto.
-
-**Por qué funciona (hipótesis):**
-- Explora una premisa psicológica profunda llevada al absurdo visual.
-- Genera empatía inmediata a través de la vulnerabilidad de las relaciones familiares.
-- Mantiene un ritmo constante con giros en la escala del conflicto (de personal a social).
-**Debilidades:**
-- La resolución final puede resultar excesivamente predecible y edulcorada.
-
-### Why do you always wake up at 3 AM?
-https://youtu.be/hvvO9brPNZM · Homo Curioso · 885,000 vistas · x5.6 · 22 min
-
-**Resumen:** Vídeo de divulgación y escenarios hipotéticos sobre por qué los humanos solemos despertarnos de forma recurrente alrededor de las 3:00 de la madrugada, explorando la historia del sueño bifásico, la respuesta hormonal del estrés (cortisol) y la terapia de control de estímulos (CBT-I).
+**Resumen:** El video explica mediante una narrativa humorística y visual cómo los antiguos egipcios lograron sobrevivir a las extremas condiciones climáticas del desierto. Se analiza su arquitectura, alimentación y adaptación fisiológica, demostrando cómo aprovecharon recursos básicos sin necesidad de tecnología moderna. El contenido combina hechos históricos con explicaciones científicas de termodinámica y fisiología, manteniendo un estilo didáctico.
 **Formato:** narrador_explicativo
 
-**Gancho** (pregunta_hipotetica, 0–7 s): «Son las 3:07 de la mañana. Tus ojos están abiertos de par en par, fijos en la oscuridad del techo. No hubo un ruido, no hubo una pesadilla, no hubo ningún motivo.» — Conecta de inmediato con una experiencia universal muy específica y frustrante que millones de personas sufren en algún momento.
-**Planteamiento:** Presenta el misterio cotidiano de despertarse siempre a la misma hora exacta (las 3 AM) sin motivo aparente.
+**Gancho** (in_media_res, 0–5 s): «Es mediodía en Tebas. Estamos en el año 1350 antes de Cristo y hace, siendo conservadores, unos 43 grados.» — Establece el escenario, el tiempo y un problema inmediato (el calor) de forma directa y envolvente.
+**Planteamiento:** Plantea el problema de la supervivencia en un entorno desértico hostil utilizando la falta de tecnología moderna (aire acondicionado, refrigeración) como contraste.
 **Estructura:**
-- 0 s · gancho · El misterio de las 3 AM: Introducción al despertar nocturno sin causa.
-- 149 s · contexto · El experimento histórico de Thomas Wehr: Cómo vivían y dormían nuestros antepasados en la oscuridad total.
-- 397 s · escalada · La hipótesis del centinela: Por qué nuestros cuerpos evolutivamente se turnan para vigilar en la noche.
-- 655 s · giro · El reloj interno y el cortisol: El papel de las hormonas de estrés y la configuración de fábrica del cuerpo.
-- 1031 s · climax · La trampa de mirar el reloj: Por qué mirar la hora refuerza el insomnio y activa el cerebro.
-- 1073 s · resolucion · Soluciones y conclusión: Técnicas de control de estímulos y reencuadre mental para volver a dormir.
+- 0 s · gancho · Introducción: Escenario inicial en el Egipto antiguo.
+- 48 s · contexto · El problema de la supervivencia: La ingeniería necesaria para mantener a millones de personas vivas.
+- 255 s · escalada · El factor sudor: Análisis fisiológico del enfriamiento corporal.
+- 503 s · escalada · Solución 1: Arquitectura (el adobe): El adobe como material térmico.
+- 735 s · escalada · Solución 2: Atrapavientos (Malqaf): Arquitectura de ventilación pasiva.
+- 944 s · escalada · Solución 3: La ropa (lino): Propiedades del lino frente al algodón.
+- 1251 s · giro · La importancia de la dieta: Cerveza, sal y dieta como gestión de electrolitos.
+- 1016 s · climax · Gestión del tiempo y trabajo: Rutinas laborales alineadas con el clima.
+- 1100 s · resolucion · Medicina y supervivencia final: Uso de papiros médicos y sabiduría popular.
+- 1140 s · recap · Conclusión: El desierto como herramienta de civilización.
 **Retención:**
-- 7 s · pregunta_al_espectador: ¿Por qué tu propio cuerpo te despierta casi a la misma hora?
-- 150 s · bucle_abierto: Plantea el experimento de aislar la luz artificial durante un mes.
-- 1031 s · interrupcion_de_patron: Cambia el enfoque hacia el pequeño gesto de mirar el despertador.
-**Transiciones:** Preguntas retóricas del narrador, frases puente conectando la evolución histórica con la neurociencia moderna.
-**Escalada:** Empieza con un problema cotidiano e individual, profundiza en la evolución antropológica, pasa por experimentos científicos de privación de luz y culmina con soluciones prácticas basadas en terapia cognitiva.
-**Final:** conclusion_reflexiva — Mensaje tranquilizador de que despertarse a las 3 AM es un recuerdo evolutivo y un hábito moldeable que se puede desaprender.
+- 48 s · pregunta_al_espectador: ¿Tú crees que los antiguos egipcios sufrían el calor a puro aguante...?
+- 255 s · interrupcion_de_patron: Cambio de tema hacia el 'menos glamuroso' sudor.
+- 1300 s · revelacion_gradual: Explicación de por qué la cerveza era seguridad alimentaria y no solo bebida.
+**Transiciones:** Utiliza frases puente que conectan la necesidad fisiológica o ambiental con la solución técnica implementada por los egipcios.
+**Escalada:** La tensión aumenta al presentar el desafío del calor extremo y se libera gradualmente al mostrar cómo cada solución ingeniosa resolvía el problema de manera simple pero efectiva.
+**Final:** conclusion_reflexiva — Reflexiona sobre cómo los egipcios resolvieron problemas modernos con soluciones ancestrales, concluyendo que la inteligencia y la observación fueron su mejor herramienta.
 
-**Voz:** humana, masculina, español neutro · tono cercano, intrigante y divulgativo · velocidad media · pausas: estrategicas para dar peso a las preguntas · énfasis: en cifras, nombres de estudios y conceptos clave · emoción: curiosidad y calma resolutiva · relación con imagen: sincronización perfecta entre lo narrado y las ilustraciones o infografías
+**Voz:** humana, masculina, español · tono cercano, dinámico y ligeramente irónico · velocidad media · pausas: estratégicas para dar humor y permitir la comprensión · énfasis: en palabras técnicas o conceptos clave · emoción: entusiasta y curiosa · relación con imagen: directa y descriptiva, complementaria
 
-**Visual:** 2d_ilustrada · estilo de dibujo animado plano con líneas claras y personajes tipo stickman amigables · paleta azul noche, naranja cálido, verde suave, blanco, gris
-- Personajes: protagonista genérico de cabeza redonda y extremidades de línea, científicos en bata y hombres prehistóricos
-- Escenarios: habitaciones oscuras de noche, laboratorios científicos, sabanas africanas, cuevas ancestrales
-- Iluminación: contraste entre tonos oscuros nocturnos y cálidos/luminosos en las explicaciones diurnas
-- Cámara: planos generales de escenarios, planos medios de personajes y primeros planos de relojes y gráficos
-- Transiciones: cortes directos; fundidos encadenados; desplazamientos laterales
-- Efectos: destellos de luz; ondas sonoras visuales; animaciones de relojes y engranajes
-- Conceptos abstractos: representados mediante infografías limpias, gráficos de barras, diagramas cerebrales y dibujos esquemáticos
-- Textos/HUD: tipografía sans-serif limpia en rótulos y palabras clave en pantalla (ej. 'CUENTAS', 'HOY', 'BASK')
+**Visual:** 2d_ilustrada · estilo stickman (dibujos lineales simples) · paleta naranja, amarillo, azul, ocre
+- Personajes: stickman con ropa de época egipcia
+- Escenarios: desierto estilizado con pirámides, casas de adobe y elementos técnicos
+- Iluminación: cálida y brillante
+- Cámara: planos generales para contexto, planos medios para detalles
+- Transiciones: cortes directos
+- Efectos: flechas de movimiento de aire; iconografía simple de termómetros y engranajes
+- Conceptos abstractos: uso de esquemas gráficos simples para explicar flujos de aire y física térmica
+- Textos/HUD: tipografía negrita, sans-serif, estilo hecho a mano, usada para títulos y puntos clave
 
-**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
-- Música: melodías misteriosas y suaves al principio, ritmos dinámicos de investigación y tonos relajantes al final
-- SFX: relojes marcando, timbres, campanas, sonidos de ambiente nocturno
-- Anti-repetición: variación constante entre animaciones de personajes, gráficos científicos, material de archivo y esquemas históricos
-- Gancho medido (4 fps): {'cortes_en_gancho': 11, 'plano_medio_gancho_s': 5.0, 'cortes_por_min_gancho': 11.0} · primer fotograma: Un personaje en la cama mirando fijamente al techo en la oscuridad a las 3:07 AM, lo que genera inmediata identificación y retiene el scroll.
+**Edición:** ritmo medio · plano medio ≈3 s · 20 cambios/min
+- Música: instrumental, ritmo de intriga y ritmo ligero en los descubrimientos
+- SFX: ['sonidos de viento', 'golpes en piedra', 'líquidos sirviéndose']
+- Anti-repetición: constante cambio de escenarios y esquemas explicativos técnicos
+- Gancho medido (4 fps): {'cortes_en_gancho': 16, 'plano_medio_gancho_s': 3.53, 'cortes_por_min_gancho': 16.0} · primer fotograma: Un hombre de la prehistoria en el desierto bajo un sol abrasador, con una expresión de desconcierto. Detiene el scroll por el contraste visual y la curiosidad sobre cómo sobrevivía.
 
-**Miniatura:** «¿POR QUÉ 3 AM?» · Plano medio de una pareja en la cama. A la izquierda un hombre con ojeras, sudoroso y con insomnio. A la derecha una mujer durmiendo plácidamente. Al fondo un despertador digital marca las 3:00 AM. · colores amarillo; azul; rojo · ilustracion_dedicada
-**Título:** pregunta_otra · brecha: ¿Cuál es la razón fisiológica o psicológica exacta por la que mi cuerpo me despierta siempre a las 3 de la mañana? · promesa vs contenido: Cumple perfectamente, ya que el vídeo explica de forma divulgativa y científica las causas de este fenómeno (sueño bifásico, cortisol, etc.).
+**Miniatura:** «50°C» · El sol a la izquierda, personaje central en el medio y termómetro grande a la derecha · colores amarillo; naranja; rojo; marrón · ilustracion_dedicada
+**Título:** pregunta_otra · brecha: ¿Cómo era posible aguantar temperaturas tan mortales sin tecnología moderna? · promesa vs contenido: El contenido cumple la promesa, explicando técnicamente los mecanismos de supervivencia sugeridos por el título y la miniatura.
 
 **Por qué funciona (hipótesis):**
-- Aborda un problema de salud y bienestar universal (el insomnio nocturno) generando identificación inmediata.
-- Combina la ciencia rigurosa con la antropología evolutiva de forma accesible y entretenida.
-- Estructura el contenido de forma lógica desde el síntoma hasta la causa evolutiva y las soluciones prácticas.
+- Simplificación extrema de conceptos complejos (termodinámica, fisiología) mediante visuales stickman.
+- El tono humorístico del narrador rompe la frialdad de los datos históricos.
+- Brecha de curiosidad constante: responder a preguntas que el espectador ni sabía que tenía.
 **Debilidades:**
-- El vídeo es muy largo (más de 20 minutos), lo que puede fatigar la atención si el espectador busca una respuesta rápida.
-- Algunas transiciones temáticas entre antropología y cronobiología pueden resultar densas.
+- La repetición excesiva de la estética stickman podría aburrir a algunos usuarios de alto nivel de madurez visual.
 
-### ¿Y si Kanao renaciera con sus recuerdos?
-https://youtu.be/wMsjHetQlHY · Y Si Nichirin · 242,000 vistas · x6.54 · 18 min
+### ¿Y si todos se convirtieran en bebés, excepto tú?
+https://youtu.be/LxUFvMrxGKg · Giro Imposible · 716,337 vistas · x6.24 · 10 min
 
-**Resumen:** Historia hipotética de Kimetsu no Yaiba donde Kanao renace con sus recuerdos y decide cambiar su destino frente al demonio Doma y salvar a Kanae, contada con un tono emotivo y de thriller de supervivencia mediante imágenes ilustradas estilo anime.
+**Resumen:** El vídeo presenta un escenario hipotético donde todo el planeta se convierte en bebés, excepto el protagonista adulto, quien debe lidiar con la responsabilidad de cuidar a toda la humanidad. A través de un enfoque de storytelling visual con animación 2D y humor, se exploran las implicaciones sociales, logísticas y emocionales de esta situación.
 **Formato:** historia_personaje
 
-**Gancho** (pregunta_hipotetica, 0–16 s): «¿Y si Kanao renaciera con sus recuerdos?» — Plantea un escenario imposible pero sumamente deseado por los fans, conectando directamente con los mayores traumas y deseos de redención de uno de los personajes más queridos.
-**Planteamiento:** Presenta a Kanao despertando en su pasado traumático pero con la consciencia intacta, estableciendo las reglas de su 'segunda vida' (las tres reglas: su mirada, la moneda y la respiración de la flor) y el objetivo supremo: salvar a Kanae y matar a Doma antes de que sea tarde.
+**Gancho** (afirmacion_impactante, 0–6 s): «Esta noche, nadie en el planeta puede levantarte del suelo.» — Genera una intriga inmediata sobre la vulnerabilidad y las consecuencias físicas de un cambio súbito en la población.
+**Planteamiento:** Se establece la premisa a través de la rutina cotidiana del protagonista, que se ve interrumpida por el repentino cambio de todas las personas de su entorno a bebés.
 **Estructura:**
-- 0 s · gancho · Introducción y reglas: Planteamiento del escenario y las tres reglas de su nueva vida.
-- 144 s · escalada · Noche 1: Kanao cambia su actitud con Kanae en el puente, rompiendo el patrón original.
-- 414 s · giro · Noche 2: Kanao cuenta la verdad sobre Doma a las hermanas mariposa, adelantando los acontecimientos.
-- 753 s · escalada · Noche 3: Kanao participa en la selección final y toma decisiones diferentes con los aspirantes.
-- 668 s · climax · Noche 4: Kanao descubre que Doma conoce la historia y se prepara el enfrentamiento definitivo.
-- 854 s · resolucion · Noche 5: La batalla final en el castillo infinito, el sacrificio de Shinobu y el uso del ojo derecho de Kanao.
+- 0 s · gancho · La premisa: El protagonista despierta y se encuentra con que el resto del mundo se ha convertido en bebés.
+- 40 s · contexto · Escenario hipotético: Se plantea la pregunta: ¿qué pasaría si todos se convirtieran en bebés excepto tú?
+- 120 s · escalada · Desafíos logísticos: El protagonista enfrenta problemas prácticos: comida, transporte, sueño y cuidado médico de una población infantil global.
+- 420 s · climax · La carga de la responsabilidad: El protagonista colapsa bajo la presión de ser la única persona capaz de realizar tareas adultas, llevando a una resolución empática.
+- 600 s · resolucion · Conclusión: Se aprende a colaborar en equipo, normalizando la nueva realidad con un toque de humor y aprendizaje.
 **Retención:**
-- 52 s · revelacion_gradual: None
-- 145 s · interrupcion_de_patron: None
-- 512 s · bucle_abierto: None
-- 669 s · escalada_de_apuestas: None
-- 900 s · cliffhanger: None
-**Transiciones:** Mediante saltos temporales nocturnos marcados por 'Noche 1', 'Noche 2', etc., acompañados de frases puente reflexivas sobre el coste de alterar el destino.
-**Escalada:** Comienza con la tensión psicológica de una niña traumatizada que intenta cambiar su primer encuentro, pasa por la preparación táctica y la alianza con los pilares, y culmina en una batalla frenética y desesperada en el castillo infinito contra la Luna Superior Dos.
-**Final:** cliffhanger_parte2 — Doma es derrotado pero Shinobu queda herida de gravedad; Kanao guarda su último ojo y se plantea el destino de la guerra con Muzan, dejando abierta la continuación.
+- 0 s · interrupcion_de_patron: La transición repentina de una escena tranquila a una de caos infantil.
+- 240 s · revelacion_gradual: El descubrimiento de nuevas facetas de la vida cotidiana que fallan sin adultos.
+- 420 s · escalada_de_apuestas: La frustración creciente del protagonista ante las demandas constantes de los demás.
+**Transiciones:** Se utilizan saltos temporales y frases puente que conectan los desafíos del protagonista (comida -> sueño -> trabajo).
+**Escalada:** Comienza con la confusión individual, escala a la responsabilidad sistémica global, alcanza un punto de saturación emocional y desciende hacia una aceptación colaborativa.
+**Final:** conclusion_reflexiva — Reflexión final sobre la importancia de la ayuda mutua, planteando una pregunta al espectador para fomentar la interacción.
 
-**Voz:** humana, masculina, español neutro · tono dramático, pausado y narrativo · velocidad media · pausas: estratégicas antes de cada giro o regla · énfasis: en los sacrificios, las reglas y los cambios respecto al canon original · emoción: melancolía, tensión y esperanza trágica · relación con imagen: sincronización perfecta entre la narración de los eventos y las ilustraciones mostradas
+**Voz:** ia_tts, masculina, español_neutro · tono cercano_y_narrativo · velocidad media · pausas: estratégicas_para_énfasis · énfasis: natural · emoción: empática · relación con imagen: explicativa_y_descriptiva
 
-**Visual:** imagenes_ia · anime detallado estilo ufotable con paleta oscura y toques pastel · paleta #2A1A3E, #E2C3F2, #4A6B82, #D44F5D, #1B1B2F
-- Personajes: Kanao Tsuyuri, Shinobu Kocho, Kanae Kocho, Tanjiro Kamado, Inosuke Hashibira, Doma, Muzan Kibutsuji
-- Escenarios: Mansión Mariposa, bosques de glicinias nevados, castillo infinito, puentes tradicionales japoneses
-- Iluminación: contrastada, claroscuro dramático con luces de velas y lunas llenas
-- Cámara: mezcla de planos medios emocionales, primeros planos de ojos detallados y planos generales dinámicos en escenas de acción
-- Transiciones: fundidos a negro; cortes secos; efectos de pétalos de glicinia
-- Efectos: partículas de nieve; pétalos flotantes; brillos oculares; humo de veneno
-- Conceptos abstractos: Contadores visuales en la esquina superior izquierda (mariposas y contadores numéricos) para las reglas y vidas
-- Textos/HUD: HUD superior izquierdo con contador de reglas y mariposas coleccionables; números romanos rojos para las noches
+**Visual:** 2d_vectorial · minimalista_y_limpio · paleta azules_pastel, amarillos, morados, sombras_oscuras
+- Personajes: estilizados_con_caras_simples_expresivas
+- Escenarios: entornos_urbanos_y_domésticos_esquemáticos
+- Iluminación: suave_y_funcional
+- Cámara: plano_general_estático_con_algún_zoom_digital
+- Transiciones: fundido_a_negro; desplazamiento_lateral
+- Efectos: partículas_de_polvo; brillo_de_pantallas_de_teléfono
+- Conceptos abstractos: uso_de_gráficos_de_barras_líneas_de_tiempo_y_cifras_en_HUD
+- Textos/HUD: tipografía_sans_serif_blanca_o_negra_sobre_fondos_de_color_sólido
 
-**Edición:** ritmo variable · plano medio ≈4.5 s · 13 cambios/min
-- Música: orquestal emotiva de estilo japonés tradicional con crescendos de tensión en combates
-- SFX: espada desenvainándose, crujido de hielo, aleteo de mariposas, pisadas en la nieve
-- Anti-repetición: variación constante de escenarios, iluminación estacional (nieve, cerezos en flor, noche cerrada) y dinámicas de personajes
-- Gancho medido (4 fps): {'cortes_en_gancho': 17, 'plano_medio_gancho_s': 3.33, 'cortes_por_min_gancho': 17.0} · primer fotograma: Kanao Tsuyuri de pie bajo un cerezo en flor al atardecer, sosteniendo una moneda, con un paisaje tradicional japones de fondo. Detiene el scroll por su alta calidad visual estilo anime (Kimetsu no Yaiba), la paleta de colores pastel y el contraste de la katana clavada en la roca, generando curiosidad instantanea.
+**Edición:** ritmo medio · plano medio ≈5 s · 12 cambios/min
+- Música: instrumental_alegre_y_suave_que_se_vuelve_levemente_melancólica_en_el_climax
+- SFX: sonidos_de_bebé_pasos_ruido_urbano_clics
+- Anti-repetición: introducción_constante_de_nuevos_escenarios_y_problemas_únicos
+- Gancho medido (4 fps): {'cortes_en_gancho': 5, 'plano_medio_gancho_s': 10.0, 'cortes_por_min_gancho': 5.0} · primer fotograma: Un personaje aterrado en el suelo de una cocina oscura frente a una olla volcada, creando una escena de tensión e intriga.
 
-**Miniatura:** «» · Plano medio donde Kanao abraza por la espalda a un sorprendido Tanjiro, ocupando ambos el centro del encuadre con fondo de puertas shoji tradicionales japonesas. · colores morado; verde; blanco · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Cómo afectaría al futuro de la historia y a sus relaciones el hecho de que Kanao conserve los recuerdos de su vida anterior? · promesa vs contenido: Cumple moderadamente, ya que la miniatura muestra una interacción cercana y emotiva típica del tono hipotético, aunque el vídeo se centra más en la tragedia frente a Doma y Kanae.
+**Miniatura:** «¡TODOS SON BEBÉS!» · Plano general de una calle urbana poblada por personajes miniatura con cabezas grandes y un protagonista adulto asustado a la derecha. · colores amarillo; azul; negro; verde · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Cómo sería el día a día y qué haría una sola persona para cuidar a todo el mundo convertido en bebé? · promesa vs contenido: El vídeo cumple exactamente con lo prometido, mostrando el escenario hipotético del mundo lleno de bebés y el protagonista adulto lidiando con la situación.
 
 **Por qué funciona (hipótesis):**
-- Explota el tropo del viaje en el tiempo mental ('time-loop/regreso al pasado') muy popular en el anime.
-- Genera empatía al corregir las tragedias más dolorosas de la obra original (la muerte de Kanae y Shinobu).
-- Mantiene la tensión constante mediante reglas estrictas y un contador visual que el espectador sigue.
+- La premisa 'qué pasaría si' simplifica un problema complejo en una situación cómica y manejable.
+- El estilo visual minimalista reduce la carga cognitiva, permitiendo centrarse en la narrativa.
+- El arco de personaje humano genera identificación inmediata.
 **Debilidades:**
-- La duración cercana a los 20 minutos puede fatigar al espectador si no está muy familiarizado con el lore profundo de Kimetsu no Yaiba.
+- La repetición excesiva de la idea central a mitad del vídeo podría cansar a algunos espectadores.
+- El ritmo cae ligeramente en los segmentos explicativos de datos.
 
-### What If You and Your Dog Lived a Googolplex Years?
-https://youtu.be/szYw8Htg6Dk · WhatIf Scenario · 192,000 vistas · x6.62 · 8 min
+### What If GTA 6 Kept Getting Delayed?
+https://youtu.be/seGAdDGd6cc · Δ Delta · 217,811 vistas · x7.04 · 9 min
 
-**Resumen:** Exploración hipotética y filosófica de lo que sucedería si una persona y su perro vivieran durante un googolplex de años, abarcando desde escalas astronómicas cercanas hasta el fin de los tiempos, los agujeros negros y la soledad cósmica.
-**Formato:** historia_personaje
+**Resumen:** Un vídeo de escenarios hipotéticos que explora las consecuencias distópicas y absurdas de retrasar repetidamente el lanzamiento de GTA 6 a lo largo de décadas, escalando desde disturbios urbanos hasta guerras nucleares en la Luna.
+**Formato:** pov_segunda_persona
 
-**Gancho** (pregunta_hipotetica, 0–19 s): «You fall off a roof. You stand up. Not a scratch. Your dog Biscuit falls through the ice on the lake.» — Presenta una situación cotidiana con un giro absurdo pero intrigante, enganchando al espectador con un concepto surrealista desde el segundo uno.
-**Planteamiento:** Se introduce la premisa de la inmortalidad absoluta del protagonista y su perra Biscuit, contrastando sus esperanzas de vida habituales con la cifra imposible de un googolplex de años.
+**Gancho** (pregunta_hipotetica, 0–13 s): «Right now, everything is normal. GTA 6 comes out in one hour.» — Establece una premisa cotidiana y la resolución inmediata de un deseo largamente esperado por la comunidad, generando interés instantáneo.
+**Planteamiento:** Se plantea el retraso inicial de GTA 6 a 2027 y cómo reaccionan los fans en todo el mundo, destruyendo tiendas y creando disturbios.
 **Estructura:**
-- 0 s · gancho · Introducción: Caída sin daño y presentación de Biscuit.
-- 19 s · contexto · ¿Qué es un googolplex?: Explicación de la escala numérica imposible de escribir.
-- 36 s · escalada · Primeros Años: Paso de las décadas, la madre, los amigos envejecen, el protagonista no.
-- 152 s · escalada · Milenios y Eras Geológicas: La Tierra cambia, la Luna se aleja, los continentes se mueven.
-- 227 s · giro · Miles de Millones de Años: El Sol se expande, los océanos hierven, la Tierra muere.
-- 322 s · climax · Eras Cósmicas: Las galaxias se alejan, las estrellas mueren, la oscuridad total.
-- 451 s · climax · Evaporación de Agujeros Negros: Paso de eones con radiación de Hawking hasta que desaparece todo.
-- 425 s · resolucion · Año Googolplex: Llegada al final del contador y reencuentro inesperado.
-- 476 s · cta · Conclusión: Reflexión final sobre la realidad científica y llamada a la acción.
+- 0 s · gancho · Inicio y Primer Retraso: Presenta el momento antes del lanzamiento y el primer retraso a 2027.
+- 135 s · escalada · La Escalada del Retraso: El juego se retrasa cada vez más (2029, 2033), los fans asaltan sedes y se mudan a la Luna.
+- 351 s · climax · La Guerra Nuclear Lunar y Resolución: Guerra espacial por el retraso definitivo a 2057 y el bucle final.
 **Retención:**
-- 40 s · contador_creciente: El reloj del tiempo y la barra de progreso hacia el googolplex.
-- 102 s · escalada_de_apuestas: De 1 año a 1.000 millones, luego 100 mil millones, hasta 10 a la 76 años.
-- 444 s · bucle_abierto: Alguien silba en la oscuridad lejana al final de los tiempos.
-**Transiciones:** Saltos temporales marcados por la progresión de los años en la esquina superior derecha y la barra de progreso del reloj.
-**Escalada:** Crece exponencialmente desde escalas humanas terrenales hasta la física cuántica, el fin del universo y más allá de la comprensión humana.
-**Final:** conclusion_reflexiva — Se desglosa qué parte de la hipótesis es científicamente real y qué parte es fantasía, cerrando con una pregunta interactiva.
+- 35 s · escalada_de_apuestas: Cada retraso duplica el tiempo de espera y la violencia de los fans.
+- 421 s · cuenta_atras: Las fechas en pantalla de los nuevos años de lanzamiento (2041, 2049, 2057).
+**Transiciones:** Mediante saltos temporales indicados en pantalla con los años y voz en off continua describiendo las consecuencias en cadena.
+**Escalada:** Exponencial: empieza con disturbios en una tienda de videojuegos y termina con misiles nucleares destruyendo la Luna y la Tierra.
+**Final:** loop — El vídeo termina reiniciándose exactamente igual que empieza, sugiriendo un bucle temporal infinito de retrasos.
 
-**Voz:** humana, masculina, inglés neutro · tono cálido, narrativo y ligeramente irónico · velocidad media · pausas: estratégicas para dar peso a las cifras astronómicas · énfasis: en los números grandes y los hitos temporales · emoción: nostálgica y asombrada · relación con imagen: sincronización perfecta entre los eventos visuales y la narración
+**Voz:** ia_tts, masculina, inglés neutro · tono calmado, narrativo, ligeramente cínico · velocidad media · pausas: estratégicas antes de revelar fechas o desastres · énfasis: en las cifras de años y distancias · emoción: neutral · relación con imagen: describe de forma literal y amplía lo que ocurre en pantalla
 
-**Visual:** 2d_vectorial · minimalista moderno, estilo Kurgesagt pero más plano y estilizado · paleta #0b1329, #ff9933, #ffffff, #ffd700, #ff4500
-- Personajes: monigotes minimalistas (stick figures) con cabezas circulares y expresión simple
-- Escenarios: paisajes urbanos nocturnos, espacio exterior abstracto, fondos oscuros con cuadrículas técnicas
-- Iluminación: iluminación plana con acentos de brillo en personajes y objetos clave
-- Cámara: travelling horizontal continuo, zooms hacia elementos microscópicos y alejamientos cósmicos
-- Transiciones: fundidos rápidos; zooms continuos hacia adelante y hacia atrás
-- Efectos: partículas de nieve; estrellas titilantes; deformación de agujeros negros
-- Conceptos abstractos: representación de ceros infinitos, barras de progreso de porcentaje y líneas de tiempo logarítmicas
-- Textos/HUD: tipografía sans-serif limpia, ubicada en esquinas superiores para indicar año y progreso
+**Visual:** 3d_low_poly · estética minimalista de bloques tipo sandbox/low-poly con iluminación nocturna y efectos de explosiones · paleta #0a0f1d, #ff6b00, #00ffff, #ffffff
+- Personajes: avatares humanoides simplificados sin facciones detalladas
+- Escenarios: ciudades modernas costeras que evolucionan a bases lunares
+- Iluminación: nocturna con fuertes contrastes de luces de ciudad, carteles luminosos y destellos de explosiones
+- Cámara: travelling aéreo continuo, zooms rápidos hacia carteles y planos cenitales
+- Transiciones: cortes directos; saltos temporales
+- Efectos: explosiones nucleares; lluvia de papel/dinero; humo; estelas de misiles
+- Conceptos abstractos: representa el paso del tiempo con carteles gigantes de años y barras de progreso de descarga
+- Textos/HUD: tipografía sans-serif grande en la esquina superior izquierda indicando siempre el año actual
 
-**Edición:** ritmo variable · plano medio ≈4 s · 15 cambios/min
-- Música: ambiental electrónica melancólica que evoluciona hacia tonos más oscuros y espaciales
-- SFX: pitidos de reloj, ladridos, zumbidos espaciales, chasquidos de tensión
-- Anti-repetición: cambio radical de escenarios (de la Tierra a la órbita, al espacio profundo, a los agujeros negros)
-- Gancho medido (4 fps): {'cortes_en_gancho': 17, 'plano_medio_gancho_s': 3.33, 'cortes_por_min_gancho': 17.0} · primer fotograma: Un personaje de estilo minimalista cayendo desde el tejado de una casa nevada en plena noche, con el indicador de 'DAY 1' arriba a la derecha. Detiene el scroll por el contraste visual y la acción inesperada de una caída cómica.
+**Edición:** ritmo rapido · plano medio ≈3.5 s · 18 cambios/min
+- Música: banda sonora electrónica ambiental que se vuelve más épica y tensa conforme avanza la destrucción
+- SFX: explosiones, sirenas, cristales rotos, multitudes gritando, cohetes despegando
+- Anti-repetición: cambio radical de escenarios (de tiendas a oficinas, calles, cohetes, la Luna y de vuelta a la Tierra)
+- Gancho medido (4 fps): {'cortes_en_gancho': 11, 'plano_medio_gancho_s': 5.0, 'cortes_por_min_gancho': 11.0} · primer fotograma: Una ciudad estilo GTA en bloques (estilo voxel) de noche con una gigantesca explosión en el horizonte y un hongo atómico. Detiene el scroll porque mezcla la estética urbana reconocible con un desastre catastrófico e inesperado.
 
-**Miniatura:** «YEAR 1 YEAR GOOGOLPLEX» · dividida en dos mitades (pantalla partida), contrastando el principio y el final de la línea temporal · colores amarillo; negro; naranja · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: cómo sería la existencia a lo largo de un período de tiempo tan inimaginable y qué pasaría con el vínculo entre humano y perro · promesa vs contenido: el vídeo cumple totalmente al explorar paso a paso las fases físicas y existenciales de vivir un googolplex de años
+**Miniatura:** «2089 GTA 6 DELAYED AGAIN» · Paisaje urbano nocturno con una enorme explosión nuclear al fondo y palmeras en primer plano. · colores negro; blanco; naranja; amarillo · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Qué tan mal podría ponerse el mundo si Rockstar sigue retrasando el juego durante décadas? · promesa vs contenido: Cumple perfectamente, mostrando de forma humorística y exagerada las consecuencias distópicas de los retrasos.
 
 **Por qué funciona (hipótesis):**
-- Combina la inmensidad de la escala cósmica con una narrativa emocional y entrañable sobre la relación entre un humano y su perro.
-- Utiliza hitos temporales graduales que facilitan al espectador procesar números incomprensibles.
-- Mantiene el interés visual variando constantemente los escenarios científicos explicados con claridad.
+- Utiliza una temática hiperactual y de interés masivo (GTA 6) llevándola al absurdo absoluto de manera muy creativa.
+- La progresión visual escala de forma impecable desde un problema local hasta un conflicto interplanetario.
+- El ritmo dinámico y la animación 3D low-poly le dan un toque humorístico y estético muy reconocible.
 **Debilidades:**
-- La duración de casi 9 minutos puede resultar excesiva para espectadores con baja capacidad de atención.
-- Algunos conceptos de física cuántica y termodinámica pueden ser difíciles de seguir sin conocimientos previos.
-
-### What If You Were Reborn With All Your Memories?
-https://youtu.be/297D7Xesn8Q · OTHERWISE · 955,000 vistas · x5.08 · 10 min
-
-**Resumen:** Un hombre mayor que muere en un hospital renace como bebé con todos sus recuerdos del pasado, utilizándolos para amasar una fortuna y salvar la vida de su padre de un infarto. Está contado en formato de historia en primera persona con animación 2D minimalista y voz en off emotiva.
-**Formato:** historia_personaje
-
-**Gancho** (pregunta_hipotetica, 0–20 s): «You're 82 and the heart monitor is the loudest thing in the room.» — Establece inmediatamente una atmósfera de vulnerabilidad y contraste entre el final de una vida y un monitor cardíaco ruidoso, enganchando con una voz íntima en segunda persona.
-**Planteamiento:** Plantea el escenario de morir a los 82 años y despertar siendo un recién nacido pero conservando intactos todos los recuerdos de tu vida anterior, incluyendo inversiones, eventos históricos y relaciones.
-**Estructura:**
-- 0 s · gancho · Introduccion y Muerte: El protagonista muere a los 82 años y su mente viaja al momento de su nacimiento.
-- 54 s · contexto · Bebe con Memoria: Se enfrenta a la humillación de ser un bebé mientras recuerda cada acción bursátil y score deportivo.
-- 145 s · escalada · La Relacion con Dad: Crece intentando convencer a su padre (un conductor de autobús) de comprar Google y Apple.
-- 317 s · giro · El plan para Dad: Escribe predicciones en un cuaderno para su padre y se obsesiona con evitar su muerte por infarto.
-- 597 s · climax · El Climax y Desenlace: El padre sufre un ataque al corazón en 2018; gracias a que el protagonista colocó un desfibrilador antes, le salvan la vida.
-- 534 s · resolucion · Conclusion: Reflexiona sobre que el dinero era lo fácil, lo verdaderamente importante era salvar a su padre.
-**Retención:**
-- 17 s · revelacion_gradual: El monitor cardíaco se detiene y la línea pasa a puntos antes de revelar el nacimiento.
-- 204 s · humor: Comentarios irónicos como 'Still driving the bus, Frank?' a su tío conductor.
-- 319 s · cuenta_atras: Lista de eventos futuros predichos (Lotería, Pluto, Google, iPhone, Bitcoin).
-- 456 s · cliffhanger: La tensión sobre el infarto del padre en marzo de 2018 y si logrará salvarlo a tiempo.
-- 581 s · recap: Resumen final de llamadas perdidas a cero y net worth 'a lot'.
-**Transiciones:** Utiliza saltos temporales marcados en pantalla con años y edad (+2000 · 10 MONTHS), acompañados de cambios en la voz en off y transiciones visuales de zoom o barrido.
-**Escalada:** Comienza con la vulnerabilidad extrema de un recién nacido, escala a la frustración de no poder comprar acciones a los 6 años, pasa por la acumulación de millonazos con Bitcoin y culmina en la desesperada carrera contrarreloj para salvar la vida de su padre.
-**Final:** conclusion_reflexiva — El protagonista sostiene el cuaderno abierto en la página de su padre, concluyendo que el dinero fue la parte fácil y que lo único que importaba era salvarlo.
-
-**Voz:** humana, masculina, ingles_americano · tono melancólico, reflexivo, íntimo y narrativo · velocidad media · pausas: estratégicas para dar peso emocional a las revelaciones · énfasis: en fechas clave, nombres y emociones familiares · emoción: ternura, urgencia, alivio final · relación con imagen: narración en primera persona que describe exactamente lo que ocurre en pantalla con un tono de voz en off tipo diario personal
-
-**Visual:** 2d_vectorial · minimalista moderno, estilo stickman estilizado con cabezas redondas negras con antenas y gafas · paleta #1a2035, #ffffff, #000000, #ffd700, #ff4d4d, #4da6ff
-- Personajes: Personajes siluetas negras con rasgos blancos (gafas, ojos expresivos, gorras)
-- Escenarios: habitaciones de hospital, casas minimalistas, oficinas y calles vectoriales oscuras con toques de color azul y rojo
-- Iluminación: tenue, nocturna, con contrastes entre oscuridad y pantallas de monitores brillantes
-- Cámara: planos generales estáticos, travellings horizontales simulando movimiento de autobús o paso del tiempo, zooms suaves a elementos clave como notas o gráficos
-- Transiciones: fundidos a negro; desplazamientos laterales tipo carrusel de fotos
-- Efectos: pulsos de líneas de electrocardiograma; partículas de lluvia; efectos de brillo en los ojos al recordar
-- Conceptos abstractos: visualiza el paso del tiempo con líneas de tiempo, gráficos bursátiles ascendentes/descendentes y notas adhesivas en la nevera
-- Textos/HUD: tipografía sans-serif limpia, blanca y amarilla, ubicada en HUDs superiores (net worth, edad, año) o en notas de papel con tachones rojos
-
-**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
-- Música: melodía de piano nostálgica al principio, con sintetizadores y ritmos más dinámicos cuando habla de inversiones y bitcoin, volviendo al piano emotivo en el clímax
-- SFX: latidos de corazón, pitidos de monitor cardíaco, lluvia, sonido de lápiz escribiendo, clics de ratón
-- Anti-repetición: cambio constante de escenarios (hospital, cocina, colegio, banco, autocar, habitación de la infancia) y variaciones visuales en los gráficos y objetos
-- Gancho medido (4 fps): {'cortes_en_gancho': 15, 'plano_medio_gancho_s': 3.75, 'cortes_por_min_gancho': 15.0} · primer fotograma: Una persona anciana en una cama de hospital de noche durante una tormenta. Detiene el scroll porque plantea una situación de vulnerabilidad extrema y muerte inminente con un tono melancólico y visualmente minimalista.
-
-**Miniatura:** «I REMEMBER EVERYTHING.» · Primer plano de un bebé con rasgos de adulto en una cuna, mirando con picardía y confianza hacia el espectador. Al fondo, un hombre mayor (su padre o él mismo en el futuro) lo observa con asombro. Flotando alrededor del bebé hay iconos tecnológicos y financieros (Bitcoin, gráficos bursátiles, smartphones) que sugieren conocimiento previo del futuro. · colores amarillo; azul; blanco; negro · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Qué harías exactamente y cómo cambiaría tu vida si conservaras toda tu experiencia y memoria en un cuerpo de recién nacido? · promesa vs contenido: La promesa visual y textual cumple exactamente con la narrativa del vídeo: un renacimiento con memoria intacta que permite manipular el futuro financiero y salvar a seres queridos.
-
-**Por qué funciona (hipótesis):**
-- Combina la fantasía clásica de los viajes en el tiempo / segunda oportunidad con un anclaje emocional muy potente: la relación con el padre.
-- Utiliza un formato visual limpio y reconocible (estilo Kurzgesagt/Simplified) que facilita la digestión de conceptos financieros complejos.
-- Mantiene una tensión narrativa constante gracias al 'efecto mariposa' y la cuenta atrás hacia el infarto del padre.
-**Debilidades:**
-- La premisa de que un bebé de pocos años entienda y prediga con tanta precisión milimétrica la macroeconomía requiere mucha suspensión de la incredulidad.
-- Algunos chistes recurrentes sobre el tío Rick conductor de autobús pueden restar algo de seriedad al drama principal.
+- La duración puede resultar excesiva (más de 8 minutos) para una premisa de meme.
+- La voz sintética puede volverse monótona en tramos largos.
 
 ### ¿Podrían 2 personas realmente reiniciar la humanidad?
-https://youtu.be/3TVv987CHfc · YsiVerso · 979,000 vistas · x4.41 · 12 min
+https://youtu.be/3TVv987CHfc · YsiVerso · 981,479 vistas · x4.4 · 12 min
 
 **Resumen:** Vídeo de divulgación hipotética que analiza qué pasaría si solo quedaran dos personas en el planeta y si podrían reiniciar la humanidad, utilizando matemáticas genéticas, recursos de hospitales e historia.
 **Formato:** historia_personaje
@@ -2181,785 +3155,8 @@ https://youtu.be/3TVv987CHfc · YsiVerso · 979,000 vistas · x4.41 · 12 min
 **Debilidades:**
 - La premisa inicial de la desaparición de 8,000 millones de personas no se explica nunca (queda en misterio fantástico), lo cual puede chocar con espectadores puramente científicos.
 
-### El día que encerraron mi instituto, SOLO yo sabía qué hacer
-https://youtu.be/DiqVv_BHSkk · HUMANO 2.0 · 584,000 vistas · x4.42 · 21 min
-
-**Resumen:** El vídeo utiliza un estilo de animación minimalista tipo 'stickman' para narrar una historia hipotética de un alumno que sobrevive a un atacante en su instituto gracias a los consejos de supervivencia que aprendió de su abuelo bombero. La narración en segunda persona involucra al espectador en la toma de decisiones críticas bajo presión, intercalando hechos reales sobre psicología de emergencia y supervivencia.
-**Formato:** pov_segunda_persona
-
-**Gancho** (afirmacion_impactante, 0–1 s): «No te quedas paralizado.» — Establece inmediatamente el conflicto y la respuesta del espectador frente a una situación de alto riesgo.
-**Planteamiento:** Presenta el escenario de una situación de confinamiento real en un centro educativo, posicionando al espectador como el protagonista.
-**Estructura:**
-- 0 s · gancho · Escenario: Situación de emergencia en el aula.
-- 120 s · contexto · Ciencia de la respuesta al miedo: Explicación biológica de la adrenalina y la visión de túnel.
-- 300 s · escalada · La regla de oro: Huye, escóndete, enfréntate.
-- 600 s · climax · Acción bajo presión: El protagonista aplica los conocimientos para sobrevivir.
-- 1200 s · resolucion · Consecuencias y reflexiones: Efectos postraumáticos y validación externa.
-- 1260 s · cta · Cierre: Invitación a comentar y suscribirse.
-**Retención:**
-- 600 s · cuenta_atras: El uso del reloj y tiempos de respuesta.
-- 1200 s · revelacion_gradual: La historia de cómo el protagonista se convierte en un héroe social.
-**Transiciones:** Basadas en el avance de la cuenta atrás y el uso de preguntas directas al espectador para mantener la tensión narrativa.
-**Escalada:** La tensión aumenta de una amenaza pasiva (la puerta cerrada) a una confrontación física directa contra el atacante.
-**Final:** cta_siguiente_video — Reflexión sobre qué harías tú en esa situación y llamada a la acción para suscribirse.
-
-**Voz:** humana, masculina, español_peninsular · tono serio y directivo · velocidad variable · pausas: estratégicas para enfatizar decisiones · énfasis: claro en las instrucciones de seguridad · emoción: urgente · relación con imagen: sincronización precisa con eventos
-
-**Visual:** 2d_vectorial · minimalista · paleta negro, blanco, rojo, naranja
-- Personajes: stickman con colores distintivos
-- Escenarios: entorno escolar oscuro y técnico
-- Iluminación: dramática, uso de luces rojas para peligro
-- Cámara: planos generales de aula y primeros planos para estados emocionales
-- Transiciones: fundidos a negro
-- Efectos: luces de patrulla; efecto de ruido de estática
-- Conceptos abstractos: visualización de latidos por minuto y diagramas de supervivencia
-- Textos/HUD: tipografía sans-serif limpia, blanca y amarilla, funcional y minimalista
-
-**Edición:** ritmo variable · plano medio ≈3 s · 20 cambios/min
-- Música: electrónica de suspense, intensificación gradual
-- SFX: sirenas, pasos, latidos de corazón
-- Anti-repetición: cambio constante de ángulo y enfoque en diferentes personajes
-- Gancho medido (4 fps): {'cortes_en_gancho': 22, 'plano_medio_gancho_s': 2.61, 'cortes_por_min_gancho': 22.0} · primer fotograma: Un personaje de estilo stickman con capucha roja sostiene en el aire a otro compañero verde brillante en un pasillo oscuro. Detiene el scroll porque plantea inmediatamente una situación de tensión e incógnita sobre el protagonista.
-
-**Miniatura:** «» · Plano medio con división diagonal marcada por una columna azul. A la izquierda, un grupo de estudiantes asustados agachados, liderados por un chico decidido armado con una palanca. A la derecha, un atacante encapuchado armado con un rifle en un pasillo iluminado por luces de neón. · colores azul; negro; morado; rojo · ilustracion_dedicada
-**Título:** afirmacion · brecha: ¿Cómo supo exactamente qué hacer y qué consejos aplicó para sobrevivir al encierro? · promesa vs contenido: Cumple plenamente, ya que la historia trata sobre supervivencia durante un confinamiento escolar utilizando consejos de un abuelo bombero.
-
-**Por qué funciona (hipótesis):**
-- La estructura de 'segunda persona' hace que el espectador se sienta responsable del éxito del protagonista.
-- El equilibrio entre información técnica (FBI) e historia personal humaniza el contenido.
-- El uso de una estética minimalista elimina distracciones y permite centrarse en la toma de decisiones.
-**Debilidades:**
-- La repetición constante de la 'regla de supervivencia' puede llegar a cansar al espectador hacia el final.
-
-### What IF You Were 10x Faster?
-https://youtu.be/y300HjYnHPw · IFOLOGY · 1,100,000 vistas · x3.94 · 10 min
-
-**Resumen:** El video explora las consecuencias físicas y lógicas de ser diez veces más rápido que un humano promedio, analizando desafíos como la fricción del aire, el desgaste del calzado y el procesamiento sensorial. Utiliza una narrativa en segunda persona para involucrar al espectador, culminando en un giro argumental donde el protagonista se enfrenta a un grupo de personas con habilidades sobrehumanas (Proyecto IF).
-**Formato:** historia_personaje
-
-**Gancho** (in_media_res, 0–11 s): «You wake up late. School starts in one minute. You grab your bag, step out the front door, and you're sitting at your desk before the bell even rings.» — Establece un escenario cotidiano con un elemento fantástico inmediato, creando una brecha de curiosidad sobre el 'cómo' y el 'por qué' del superpoder.
-**Planteamiento:** Plantea la hipótesis principal de ser 10 veces más rápido, desglosando qué partes del cuerpo cambian (piernas) y cuáles permanecen normales (cerebro, ojos, reflejos).
-**Estructura:**
-- 0 s · gancho · Intro: Escena de despertar tarde y llegar al colegio instantáneamente.
-- 12 s · contexto · La premisa: Explicación técnica de qué cambia al ser 10x más rápido.
-- 30 s · escalada · Velocidad vs record humano: Comparación con Usain Bolt y métricas de velocidad.
-- 118 s · escalada · Limitaciones biomecánicas: Por qué es difícil correr tan rápido (tiempos de apoyo del pie).
-- 150 s · escalada · Ventajas y riesgos: Tareas diarias vs problemas del aire y desgaste del calzado.
-- 312 s · escalada · Física extrema: Problemas de fricción, aire y frenado.
-- 542 s · climax · El incidente del balón: Escena del rescate del niño y el balón, captado en cámara.
-- 474 s · giro · Confrontación: Aparición de personas con otras habilidades (Proyecto IF).
-- 607 s · cta · Conclusión: Pregunta final al espectador sobre el villano.
-**Retención:**
-- 12 s · pregunta_al_espectador: What if you were 10x faster?
-- 30 s · contador_creciente: Velocímetro en pantalla comparando 25 km/h vs 250 km/h.
-- 542 s · cliffhanger: La escena del rescate del balón que se vuelve viral y atrae a los antagonistas.
-- 481 s · revelacion_gradual: Descubrimiento de que otros personajes tienen poderes similares.
-**Transiciones:** Utiliza frases narrativas que conectan la teoría científica con el ejemplo práctico del protagonista en su día a día.
-**Escalada:** Comienza con la ventaja de llegar a clase, sigue con problemas cotidianos (calzado, comida), escala a peligros físicos (aire, frenado) y termina en una intriga global.
-**Final:** cliffhanger_parte2 — El grupo de personajes poderosos acorrala al protagonista, planteando el misterio de quién es el villano.
-
-**Voz:** ia_tts, masculina, ingles_americano · tono educativo_e_intrigante · velocidad media · pausas: para impacto · énfasis: en cifras · emoción: neutral_pero_interesada · relación con imagen: sincronizada_con_animacion
-
-**Visual:** 3d_low_poly · minimalista_estilo_stickman_y_bloques · paleta amarillo, negro, azul, rojo
-- Personajes: stickman_de_cabeza_negra_con_diversas_camisetas
-- Escenarios: entorno_urbano_y_estadio_estilizado
-- Iluminación: suave_diurna_y_luz_de_noche_artificial
-- Cámara: movimientos_lentos_y_seguimiento_lateral
-- Transiciones: fundido_a_negro; cortes_rapidos
-- Efectos: lineas_de_velocidad; chispas; humo
-- Conceptos abstractos: diagramas_simplificados_de_trayectorias_y_física
-- Textos/HUD: tipografía_sans_serif_blanca_o_amarilla_en_cajas_negras
-
-**Edición:** ritmo variable · plano medio ≈3 s · 20 cambios/min
-- Música: lo-fi_electronica_dinamica
-- SFX: swish_de_velocidad_y_sonidos_mecanicos
-- Anti-repetición: cambio_constante_de_escenario_y_nuevos_personajes
-- Gancho medido (4 fps): {'cortes_en_gancho': 23, 'plano_medio_gancho_s': 2.5, 'cortes_por_min_gancho': 23.0} · primer fotograma: Un despertador digital rojo mostrando 7:59 en una habitacion minimalista 3D. Detiene el scroll porque plantea una situacion de urgencia cotidiana (llegar tarde) con una estetica visual limpia y atractiva.
-
-**Miniatura:** «TOO SLOW.» · personaje en primer plano corriendo contra un coche deportivo · colores azul; rojo; negro · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: Implica una limitación o riesgo al ser más rápido que los demás · promesa vs contenido: La promesa es una discusión sobre la velocidad, y el contenido entrega una inmersión completa en las implicaciones científicas y narrativas.
-
-**Por qué funciona (hipótesis):**
-- La aplicación de leyes físicas reales (fricción, inercia) a un superpoder ficticio hace la historia creíble y educativa.
-- El uso de una estructura de escalada de problemas (calzado -> aire -> seguridad de otros) mantiene el interés.
-- Introducir un componente de misterio (Proyecto IF) al final transforma el video de ciencia en un thriller narrativo.
-**Debilidades:**
-- La duración total es muy extensa (619s) para un video de formato corto típico.
-- El ritmo de narración puede sentirse lento en secciones técnicas muy largas.
-
-### ¿Qué pasaría si tuvieras un coeficiente intelectual de 500?
-https://youtu.be/fOm0beG9iwg · Noah_Ketalsi · 451,000 vistas · x4.3 · 24 min
-
-**Resumen:** El vídeo utiliza una narrativa de ficción para explorar qué pasaría si un personaje tuviera un IQ de 500. A través de varios 'casos de estudio' (una relojería, una partida de ajedrez, un problema matemático), el narrador ilustra las implicaciones sociales, cognitivas y existenciales de una inteligencia sobrehumana, manteniendo una estructura de storytelling visual.
-**Formato:** historia_personaje
-
-**Gancho** (misterio, 0–15 s): «Domingo, 9 de la mañana. La relojería de tu abuelo lleva años cerrada. Pero los domingos abre para los vecinos.» — Introduce al espectador en un escenario cotidiano con un elemento de misterio inmediatamente, creando curiosidad sobre el protagonista y sus capacidades.
-**Planteamiento:** El narrador introduce la premisa del protagonista, alguien con un IQ de 500, contrastándolo con el promedio de 100, y lo sitúa en un entorno familiar donde su inteligencia se convierte tanto en un regalo como en una carga.
-**Estructura:**
-- 0 s · gancho · Introducción: Se presenta al protagonista y su entorno en la relojería.
-- 56 s · contexto · La escala del IQ: Explicación técnica de qué es el IQ y cómo 500 está fuera de escala.
-- 127 s · escalada · La vida cotidiana: Se muestran los desafíos de vivir con una inteligencia tan alta (leer rápido, aburrimiento).
-- 324 s · escalada · Los retos intelectuales: Casos prácticos como el cubo de Rubik y el ajedrez.
-- 602 s · giro · El misterio del reloj de la plaza: La trama principal sobre ayudar al abuelo con demencia.
-- 738 s · climax · El problema matemático: La resolución de un problema matemático complejo en secreto.
-- 900 s · resolucion · Resolución: La crisis final con la desaparición del abuelo y la conexión emocional con el ajedrez.
-- 1320 s · recap · Conclusión: Cierre reflexivo sobre los datos científicos presentados.
-**Retención:**
-- 602 s · escalada_de_apuestas: El problema del reloj de la plaza que escala hacia una tragedia familiar.
-- 900 s · cliffhanger: La desaparición del abuelo crea urgencia narrativa.
-**Transiciones:** Utiliza transiciones temporales (citas, días de la semana) y preguntas retóricas que sirven como puentes lógicos entre los casos de estudio.
-**Escalada:** Comienza como una curiosidad intelectual, escala hacia la resolución de problemas científicos y termina en un clímax emocional muy alto.
-**Final:** conclusion_reflexiva — Una reflexión sobre la importancia de las conexiones humanas por encima de la inteligencia, con una nota de melancolía.
-
-**Voz:** ia_tts, masculina, español latino · tono profundo, calmado · velocidad media · pausas: breves · énfasis: palabras clave · emoción: serena, reflexiva · relación con imagen: sincronización precisa
-
-**Visual:** 2d_vectorial · estilo stickman moderno, minimalista · paleta amarillo, azul oscuro, negro, blanco
-- Personajes: humanoides de trazos sencillos
-- Escenarios: espacios con colores planos y funcionales
-- Iluminación: dramática, basada en focos
-- Cámara: fija, paneos suaves
-- Transiciones: fundidos a negro; cortes limpios
-- Efectos: brillos neón; líneas de datos
-- Conceptos abstractos: visualiza el IQ como una campana de Gauss, el tiempo mediante relojes y calendarios.
-- Textos/HUD: tipografía tipo sans serif, posicionada estratégicamente para resaltar datos.
-
-**Edición:** ritmo medio · plano medio ≈5 s · 12 cambios/min
-- Música: instrumental, de estilo misterioso al principio y emocional hacia el final.
-- SFX: ambientales, de relojes, de datos.
-- Anti-repetición: varía el entorno visual (relojería, escuela, hospital, plaza).
-- Gancho medido (4 fps): {'cortes_en_gancho': 13, 'plano_medio_gancho_s': 4.29, 'cortes_por_min_gancho': 13.0} · primer fotograma: Un fondo oscuro con una escena inicial animada en tonos nocturnos que capta inmediatamente la atención por su estética minimalista.
-
-**Miniatura:** «EINSTEIN IQ 160 BAJÍSIMO 500 IQ» · A la izquierda un personaje estilo Einstein con IQ 160 y un rótulo rojo; al centro un medidor de IQ roto; a la derecha un personaje con capucha amarilla y un rótulo de 500 IQ. · colores rojo; amarillo; negro; azul · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Cómo sería la vida diaria, los retos y la mente de alguien con una inteligencia tan absurda y sobrehumana? · promesa vs contenido: El vídeo cumple perfectamente la promesa al mostrar mediante casos de ficción y storytelling cómo afectaría un IQ de 500 en situaciones cotidianas y complejas.
-
-**Por qué funciona (hipótesis):**
-- La historia humaniza una cifra abstracta, lo que mantiene al espectador conectado emocionalmente.
-- El contraste entre la frialdad de los datos y el drama familiar genera un equilibrio narrativo excelente.
-**Debilidades:**
-- La duración del vídeo puede ser excesiva para algunos espectadores no interesados en el tema científico.
-
-### 11 minutos en el fondo de la piscina… y el socorrista llama a una ambulancia
-https://youtu.be/RrKjHP9PDiA · HUMANO 2.0 · 549,000 vistas · x4.16 · 20 min
-
-**Resumen:** Este video narra la historia hipotética de un joven que, tras un accidente, desarrolla la habilidad de respirar bajo el agua. A través de este escenario, se exploran temas científicos y curiosidades sobre la exploración oceánica, la fisiología humana bajo presión, tesoros submarinos y la soledad del descubrimiento, manteniendo una estructura de storytelling inmersivo.
-**Formato:** historia_personaje
-
-**Gancho** (in_media_res, 0–20 s): «Llevas 11 minutos en el fondo de la piscina y el socorrista acaba de llamar a una ambulancia» — Genera tensión inmediata y curiosidad sobre qué sucedió para que el protagonista esté allí y qué pasará a continuación.
-**Planteamiento:** Presenta el escenario hipotético de poder respirar bajo el agua y las implicaciones biológicas y sociales de este don.
-**Estructura:**
-- 0 s · gancho · Accidente en la piscina: Se establece la situación inicial del protagonista inconsciente/inmóvil bajo el agua.
-- 60 s · contexto · El origen: la corriente en Cádiz: Flashback al evento hace 4 meses que cambió su capacidad respiratoria.
-- 200 s · escalada · Consecuencias y exploración profunda: El protagonista empieza a explorar más profundo, descubriendo naufragios y maravillas.
-- 720 s · giro · El hallazgo del naufragio: Encuentra un barco histórico con tesoros, alertando a las autoridades.
-- 780 s · climax · El clímax: rescate y sacrificio: El equipo de investigación queda atrapado y el protagonista debe salvarlos.
-- 1048 s · resolucion · Nueva normalidad: El protagonista adapta su vida y su hogar para vivir entre dos mundos.
-- 1080 s · recap · Conclusión: Reflexión final sobre el descubrimiento y cierre con la pregunta al espectador.
-**Retención:**
-- 0 s · bucle_abierto: La situación peligrosa inicial en la piscina.
-- 200 s · cuenta_atras: Cronómetro en pantalla sobre la capacidad de aguantar sin respirar.
-- 780 s · escalada_de_apuestas: El submarino atrapado y la cuenta atrás del oxígeno.
-- 1190 s · pregunta_al_espectador: ¿Seguirías bajando o te quedarías en la orilla?
-**Transiciones:** Utiliza saltos temporales ('hace 4 meses', '1 año después') y frases que enlazan su nueva realidad con el descubrimiento científico.
-**Escalada:** Comienza como una curiosidad personal, escala a la fama pública y termina en una situación de peligro vital y heroísmo submarino.
-**Final:** abierto — Reflexión existencial sobre lo que significa ser un explorador que ha descubierto algo que nadie más ha visto, invitando a la interacción en comentarios.
-
-**Voz:** ia_tts, masculina, español_neutro · tono narrativo, pausado · velocidad media · pausas: para generar suspense · énfasis: en los hitos de profundidad y tiempo · emoción: asombro, intriga · relación con imagen: muy estrecha, describe lo que sucede
-
-**Visual:** 2d_vectorial · minimalista, colores sólidos, estilo 'stickman' · paleta azul_profundo, naranja, negro, blanco
-- Personajes: humanos estilizados, siluetas sencillas
-- Escenarios: fondos abstractos con referencias geográficas
-- Iluminación: dramática, uso de luces subacuáticas
-- Cámara: planos generales para contexto y primeros planos para reacciones
-- Transiciones: fundidos a negro
-- Efectos: partículas en suspensión; destellos de luz
-- Conceptos abstractos: uso de diagramas simples, contadores de profundidad y escalas gráficas
-- Textos/HUD: tipografía bold sans-serif, blanca sobre fondo oscuro, para datos técnicos
-
-**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
-- Música: misteriosa y ambiental, con cambios de intensidad
-- SFX: sonidos subacuáticos, respiración, pitidos de máquinas
-- Anti-repetición: varía el entorno entre piscina, playa y alta mar
-- Gancho medido (4 fps): {'cortes_en_gancho': 17, 'plano_medio_gancho_s': 3.33, 'cortes_por_min_gancho': 17.0} · primer fotograma: Un monigote flotando boca arriba en el fondo de una piscina oscura, con iluminación cenital. Detiene el scroll por la extraña y desconcertante premisa visual de estar bajo el agua aparentemente tranquilo.
-
-**Miniatura:** «NO ME ESTOY AHOGANDO» · plano dividido: arriba el socorrista, abajo el protagonista relajado · colores azul; rojo; negro · ilustracion_dedicada
-**Título:** numero_o_cifra · brecha: ¿Cómo puede alguien estar 11 minutos bajo el agua y requerir una ambulancia? · promesa vs contenido: El video cumple la promesa de explorar el evento, aunque se extiende mucho más allá.
-
-**Por qué funciona (hipótesis):**
-- La premisa de un superpoder científico es altamente atractiva.
-- Utiliza estructuras narrativas clásicas (Héroe, Conflicto, Resolución) para mantener la retención.
-- El uso de datos reales intercalados con la ficción le da verosimilitud.
-**Debilidades:**
-- El ritmo puede ser lento en secciones de exposición excesiva.
-- La historia, aunque fascinante, se siente un poco desconectada al final.
-
-### What If You Used 500 IQ to Disappear?
-https://youtu.be/-GFNcSZYgtY · Ifverse · 562,000 vistas · x4.04 · 8 min
-
-**Resumen:** Este vídeo presenta un escenario hipotético sobre cómo alguien con una inteligencia extrema (500 de IQ) podría borrar su rastro digital y físico de la sociedad. La historia sigue a Leo, un hacker que es perseguido por un grupo organizado, mientras utiliza un ingenioso método basado en "puertas" lógicas y patrones para volverse invisible ante el sistema.
-**Formato:** historia_personaje
-
-**Gancho** (misterio, 0–5 s): «Every camera in the city can see his face. Not one of them can read it.» — Establece un conflicto inmediato entre la vigilancia total y el anonimato imposible del protagonista.
-**Planteamiento:** Se presenta a Leo, el protagonista, y se introduce la premisa del mundo vigilado y su habilidad para evitar ser identificado.
-**Estructura:**
-- 0 s · gancho · Introducción: Presentación del conflicto: el rostro imposible de identificar.
-- 8 s · contexto · El apartamento fantasma: Se explica cómo Leo vive sin dejar rastro en un lugar vacío.
-- 34 s · escalada · El ataque de los cazadores: Un grupo de hackers encuentra la dirección de Leo y lanza un ataque.
-- 138 s · recap · La construcción del hombre inexistente: Explicación teórica de cómo Leo engañó al sistema usando patrones.
-- 315 s · giro · El rostro, la prueba final: El papel clave de un bolígrafo con luz infrarroja para hackear cámaras.
-- 435 s · climax · Clímax: Los atacantes invaden el apartamento y Leo contraataca devolviendo el dinero a las víctimas.
-- 390 s · cta · Desenlace y CTA: Reflexión sobre el anonimato y llamada a la acción para la tercera parte.
-**Retención:**
-- 0 s · misterio: El rostro que nadie puede leer.
-- 435 s · escalada_de_apuestas: La invasión física del apartamento tras el ataque digital.
-- 360 s · cuenta_atras: La cuenta atrás para enviar el reembolso del dinero.
-**Transiciones:** Uso de cronómetros, mapas digitales con líneas de conexión y transiciones rápidas con efectos de sonido glitch.
-**Escalada:** Comienza con la intriga del anonimato, escala hacia una guerra de hackers, se calma para explicar el método y culmina en un gran contraataque financiero.
-**Final:** cliffhanger_parte2 — El vídeo termina con la intriga de si el protagonista realmente ha desaparecido o si será encontrado nuevamente, preparando el terreno para la parte 3.
-
-**Voz:** ia_tts, masculina, ingles_neutro · tono serio y analítico · velocidad media · pausas: para generar misterio · énfasis: en palabras clave como "imposible" o "invisible" · emoción: neutral pero intrigante · relación con imagen: directa y descriptiva
-
-**Visual:** 2d_vectorial · minimalista tipo 'stickman' con paleta de colores oscuros · paleta negro, gris oscuro, azul, dorado para indicadores
-- Personajes: stickmen estilizados
-- Escenarios: espacios abstractos, oficinas y apartamentos esquemáticos
-- Iluminación: artificial y técnica
-- Cámara: planos generales para mapas y planos medios para acciones de personajes
-- Transiciones: cortes bruscos; glitches de pantalla
-- Efectos: efectos de sonido de cámara digital; ruido estático
-- Conceptos abstractos: diagramas de red, mapas de conexión, cronómetros y HUD con datos de usuario
-- Textos/HUD: tipografía técnica, sans-serif, aparecen sobre los objetos para etiquetarlos
-
-**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
-- Música: electrónica de suspenso, constante y sutil
-- SFX: sonidos de tecleo, beeps de cámara, ruido de estática
-- Anti-repetición: varía entre diagramas abstractos y acción de los personajes
-- Gancho medido (4 fps): {'cortes_en_gancho': 35, 'plano_medio_gancho_s': 1.67, 'cortes_por_min_gancho': 35.0} · primer fotograma: Un personaje misterioso con la cara pixelada y camuflada digitalmente bajo un sistema de reconocimiento facial en verde. Detiene el scroll porque plantea un dilema visual de persecución y anonimato urbano inmediato.
-
-**Miniatura:** «500 IQ COME GET ME. NO MATCH PART 2» · Personaje principal centrado y sonriente con un brillo en el ojo, a la izquierda; visor de objetivos en rojo con figuras amenazantes a la derecha y texto grande en la esquina superior izquierda. · colores negro; amarillo; rojo; azul · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Qué métodos exactos utilizaría alguien hiperinteligente para desaparecer por completo sin dejar rastro? · promesa vs contenido: El vídeo cumple perfectamente prometiendo un escenario hipotético de desaparición inteligente, mostrando paso a paso cómo el protagonista evade la persecución.
-
-**Por qué funciona (hipótesis):**
-- La premisa de alguien con 500 de IQ es exagerada pero fascinante para el espectador.
-- La técnica de visualización con mapas y diagramas simplifica problemas complejos.
-- La narrativa de "David contra Goliat" hacker es muy efectiva.
-**Debilidades:**
-- El ritmo a veces es lento debido a la repetición de los diagramas explicativos.
-- La historia de los personajes stickman es demasiado abstracta para crear una conexión emocional profunda.
-
-### What If You Had Infinite IQ in a Doomsday Bunker?
-https://youtu.be/cPw3qkLoPjQ · IFNation · 2,800,000 vistas · x3.06 · 20 min
-
-**Resumen:** Un individuo con una inteligencia infinita sobrevive a un apocalipsis encerrado en un búnker junto a 340 personas. El vídeo narra cómo utiliza la física, la lógica y la ingeniería creativa para optimizar la supervivencia y resolver problemas logísticos, sociales y psicológicos a lo largo de más de 700 días.
-**Formato:** historia_personaje
-
-**Gancho** (in_media_res, 0–9 s): «You're running down the stairs under your school and every phone is screaming. Seek shelter now. This is not a drill.» — Establece inmediatamente el peligro extremo y la urgencia, captando la atención mediante un escenario de supervivencia dramático.
-**Planteamiento:** Se presenta al protagonista como alguien con 'inteligencia infinita' atrapado en un búnker nuclear improvisado, enfrentándose a la escasez de recursos y a las reglas rígidas de un sistema fallido.
-**Estructura:**
-- 0 s · gancho · La emergencia: Caos inicial, entrada al búnker y fallo de las medidas de seguridad.
-- 35 s · contexto · Adaptación: El protagonista comienza a hackear la logística del búnker: comida, agua y reglas.
-- 103 s · escalada · Escalada de problemas: Nuevos retos: higiene, salud mental, educación y liderazgo.
-- 214 s · giro · Descubrimientos: Investigación científica para entender el mundo exterior (astronomía, geología).
-- 506 s · escalada · Autosuficiencia: Creación de tecnología para agua, energía y agricultura propia.
-- 1010 s · climax · Crisis política: Conflicto con la autoridad del búnker y toma del mando.
-- 1494 s · resolucion · Salida a la superficie: El cumplimiento de la cuenta atrás y la salida triunfal.
-- 1196 s · recap · Conclusión: Reflexión final sobre la inteligencia en situaciones extremas.
-**Retención:**
-- 35 s · contador_creciente: El uso constante de 'Day X' para marcar el paso del tiempo.
-- 214 s · revelacion_gradual: Explicación paso a paso de cómo la luz de las estrellas o el polvo en filtros revelan la historia global.
-- 748 s · escalada_de_apuestas: La tensión creciente por la escasez de comida y la posible rebelión.
-**Transiciones:** Utiliza hitos temporales ('Day X') como anclas y frases puente que conectan la necesidad técnica (ej. filtrar agua) con el resultado social.
-**Escalada:** La tensión comienza como un problema de supervivencia física y escala hasta convertirse en un complejo drama sociopolítico y científico.
-**Final:** conclusion_reflexiva — El protagonista sale con los supervivientes, revelando que su 'inteligencia infinita' se enfocó en mantener la esperanza y la estructura social.
-
-**Voz:** ia_tts, masculina, ingles_neutro · tono calmado_analitico · velocidad media · pausas: breves_y_estratégicas · énfasis: en_cifras_y_hechos · emoción: neutral · relación con imagen: directa_explicativa
-
-**Visual:** 3d_toon · minimalista_estilizado · paleta gris, amarillo_peligro, negro, blanco
-- Personajes: avatares_esfericos_negros_tipo_stickman
-- Escenarios: búnker_industrial_con_estética_de_los_90
-- Iluminación: funcional_fluorescente
-- Cámara: plano_general_estático_y_zooms_al_detalle
-- Transiciones: fundido_a_negro; corte_seco
-- Efectos: partículas_de_polvo; destellos_de_luz; movimiento_lineal_de_objetos
-- Conceptos abstractos: diagramas_en_pantalla_con_cifras_y_flechas
-- Textos/HUD: tipografía_sans_serif_bold_blanca_sobre_cajas_de_color_negro_o_rojo
-
-**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
-- Música: misterio_ambiental_lofi
-- SFX: clics_mecánicos_bips_de_computadora
-- Anti-repetición: introducción_constante_de_nuevos_objetos_y_tareas
-- Gancho medido (4 fps): {'cortes_en_gancho': 16, 'plano_medio_gancho_s': 3.53, 'cortes_por_min_gancho': 16.0} · primer fotograma: Una multitud de personajes animados con teléfonos en alto y caras de asustados bajando escaleras, atrapa la atención por la situación de emergencia y el estilo visual.
-
-**Miniatura:** «YOU MADE WIFI?!» · Personaje masculino en primer plano a la izquierda sosteniendo un invento improvisado (Wi-Fi), dos mujeres a la derecha sorprendidas mirando un smartphone, y de fondo un búnker con una puerta blindada y fuego exterior. · colores amarillo; rosa; negro; marron · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Cómo sería la vida en un búnker apocalíptico si tuvieras una inteligencia infinita para resolver cualquier problema? · promesa vs contenido: El contenido cumple perfectamente, mostrando cómo el protagonista utiliza su intelecto extremo para crear soluciones tecnológicas y de supervivencia dentro del búnker durante más de 700 días.
-
-**Por qué funciona (hipótesis):**
-- La idea de optimización extrema en un escenario cerrado es fascinante
-- El uso de la lógica como superpoder evita ser un cliché de acción
-- La estructura matemática y de tiempos permite prever el éxito
-**Debilidades:**
-- La repetición de los personajes tipo 'stickman' puede cansar
-- La resolución de los conflictos sociales es demasiado rápida debido a la necesidad de mantener el ritmo
-
-### What If You Slept 10x Longer Every Night?
-https://youtu.be/QdaK20aguGc · Alternate You · 448,000 vistas · x3.98 · 9 min
-
-**Resumen:** Vídeo narrativo de ciencia ficción hipotética que explora las consecuencias de dormir diez veces más cada noche, escalando exponencialmente desde un mes hasta el fin del universo junto a su amigo Nick.
-**Formato:** historia_personaje
-
-**Gancho** (pregunta_hipotetica, 0–5 s): «Night 1. You go to bed at 11, you wake up at 7.» — Establece una premisa cotidiana muy fácil de entender y con la que cualquiera puede empatizar antes de elevar la escala.
-**Planteamiento:** Se presenta la regla de que cada noche se duerme diez veces más que la anterior, empezando por un salto inicial de unos días.
-**Estructura:**
-- 0 s · gancho · Inicio: Presentación de la regla de sueño nocturna y primer salto temporal.
-- 49 s · escalada · Hospital y meses perdidos: El protagonista despierta en el hospital tras once meses y se reencuentra con Nick.
-- 129 s · escalada · Años y fama de Nick: Pasan los años, Nick se vuelve rico y famoso mientras el protagonista sigue durmiendo.
-- 210 s · giro · El museo: El protagonista es exhibido en un museo durante décadas.
-- 290 s · escalada · Mil años de religión: Se crea una religión alrededor del durmiente que dura mil años.
-- 340 s · escalada · Eones y fin de la Tierra: Pasan decenas de miles de años, la Tierra se deshabita y viajan al espacio en una nave.
-- 350 s · climax · Fin del universo: El viaje espacial continúa hasta los trillones de años y la evaporación de los agujeros negros.
-- 487 s · resolucion · Resolución: El universo se apaga, solo quedan ellos dos y la promesa final de Nick.
-**Retención:**
-- 15 s · contador_creciente: None
-- 49 s · escalada_de_apuestas: None
-- 487 s · bucle_abierto: None
-**Transiciones:** Se utiliza el cambio de noche numerada ('Night X') junto a saltos temporales masivos indicados en pantalla.
-**Escalada:** Comienza con problemas cotidianos de sueño y escala rápidamente a escala geológica, estelar, galáctica y finalmente cósmica hasta el fin del tiempo.
-**Final:** conclusion_reflexiva — Un final emotivo donde, en la oscuridad total del fin del universo, Nick sigue cumpliendo su promesa de despertar al protagonista.
-
-**Voz:** ia_tts, masculina, ingles_nativo · tono tranquilo · velocidad media · pausas: estratégicas antes de saltos temporales · énfasis: en las cifras de tiempo extremas · emoción: melancólica · relación con imagen: describe exactamente lo que ocurre en pantalla con precisión
-
-**Visual:** 2d_vectorial · minimalista moderno estilo infographic animado con stick figures · paleta #1a1c29, #f5d061, #4a7c59, #2660a4
-- Personajes: monigotes negros estilizados (stick figures) con detalles distintivos (ropa, barba)
-- Escenarios: habitaciones, hospitales, museos, iglesias, paisajes cambiantes de la Tierra y el espacio profundo
-- Iluminación: cambia de noche a día según el ciclo temporal, con tonos cálidos y fríos espaciales
-- Cámara: travelling horizontal continuo y zooms aleatorios para mostrar cambios de escala
-- Transiciones: cortes directos y fundidos rápidos con marcas de tiempo
-- Efectos: partículas, destellos estelares, efectos de magma y explosiones cósmicas
-- Conceptos abstractos: representación gráfica de líneas temporales, mapas terrestres deformándose y galaxias colisionando
-- Textos/HUD: tipografía sans-serif limpia en cuadros negros o sobre fondo para indicar noches, horas y años
-
-**Edición:** ritmo variable · plano medio ≈4 s · 15 cambios/min
-- Música: melodías suaves de piano y sintetizador ambiental que evolucionan a música espacial épica y melancólica
-- SFX: relojes, alarmas, zumbidos espaciales, viento y sonidos orgánicos
-- Anti-repetición: cambio radical de escenarios (de una habitación a un hospital, un museo, un planeta baldío y el espacio profundo)
-- Gancho medido (4 fps): {'cortes_en_gancho': 19, 'plano_medio_gancho_s': 3.0, 'cortes_por_min_gancho': 19.0} · primer fotograma: Un monigote en una habitación oscura de noche con un reloj digital y una ventana con la ciudad iluminada. Detiene el scroll porque plantea visualmente el misterio de la hora y el sueño.
-
-**Miniatura:** «1 MONTH 90 TRILLION YEARS MOON EXPRESS» · Pantalla dividida simétrica que contrasta un escenario terrenal nocturno (1 mes) con un futuro cósmico apocalíptico (90 billones de años). · colores azul; amarillo; rojo; negro · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Qué pasa exactamente y cómo cambia la vida o el universo si duermes diez veces más cada noche? · promesa vs contenido: El vídeo cumple perfectamente al explorar la progresión exponencial exacta del sueño multiplicada por diez, llegando hasta el final de los tiempos tal como se insinúa en la miniatura.
-
-**Por qué funciona (hipótesis):**
-- Combina la ciencia real (evolución estelar, muerte térmica del universo) con una narrativa emocional y humorística.
-- El desarrollo del personaje secundario (Nick) aporta un ancla emocional constante a lo largo de trillones de años.
-- El uso de una progresión exponencial mantiene alta la curiosidad del espectador por ver qué límite se alcanza después.
-**Debilidades:**
-- La premisa es físicamente imposible, lo que requiere suspender la incredulidad por completo.
-- Algunos saltos temporales tan masivos pueden restar empatía con la escala real del tiempo.
-
-### What if you woke up 20,000 years ago?
-https://youtu.be/N6ivYlFDNW0 · Homo Curioso · 577,000 vistas · x3.65 · 23 min
-
-**Resumen:** Este vídeo utiliza una narrativa inmersiva en segunda persona para explorar cómo sobrevivirías si despertaras hace 20,000 años. A través de un análisis histórico y antropológico, explica la importancia crítica de la ropa, el fuego y las herramientas líticas, destacando que nuestra ventaja evolutiva no radica en el individuo, sino en el conocimiento acumulado y compartido por la especie.
-**Formato:** pov_segunda_persona
-
-**Gancho** (in_media_res, 0–6 s): «Está oscuro y antes de que puedas abrir los ojos el frío ya te encontró.» — Establece inmediatamente un escenario de vulnerabilidad extrema, obligando al espectador a imaginar la situación.
-**Planteamiento:** Plantea el escenario de un viajero moderno despertando en una cueva durante la Edad de Hielo, contrastando la fragilidad humana con el conocimiento técnico necesario para sobrevivir.
-**Estructura:**
-- 0 s · gancho · Introducción: Descripción del entorno hostil y el choque térmico.
-- 60 s · contexto · La fragilidad humana: Análisis de por qué el ser humano fue visto como débil pero adaptable.
-- 180 s · escalada · La tecnología de supervivencia: La importancia del fuego y la aguja de hueso como máquina de precisión.
-- 600 s · giro · El conocimiento compartido: Cómo la cultura y la transmisión de técnicas aseguran la supervivencia.
-- 1200 s · climax · Conclusión y reflexión: La humanidad como especie colectiva frente a la individualidad moderna.
-- 1380 s · cta · Cierre: Pregunta final sobre qué enseñarías si el conocimiento desapareciera.
-**Retención:**
-- 120 s · pregunta_al_espectador: ¿Qué es lo que vuelve capaz a un ser humano?
-- 720 s · revelacion_gradual: Explicación de cómo las pieles de animales se transforman en abrigos funcionales.
-- 1260 s · pregunta_al_espectador: ¿En qué grupo caerías?
-**Transiciones:** Utiliza la narración fluida en segunda persona ("imagina", "vas a ver", "te despiertas") para enlazar los cambios geográficos y temporales.
-**Escalada:** La tensión aumenta desde la supervivencia inmediata (frío) hacia la complejidad técnica (tallado, costura) y finalmente a la dimensión filosófica de la cooperación humana.
-**Final:** conclusion_reflexiva — El vídeo cierra invitando al espectador a cuestionar qué aportaría él a un grupo de supervivencia, fomentando la interacción en comentarios.
-
-**Voz:** ia_tts, masculina, español_latino · tono profundo_y_reflexivo · velocidad media · pausas: para_énfasis · énfasis: en_cifras_y_conceptos_clave · emoción: serena_y_curiosa · relación con imagen: sincronía_total
-
-**Visual:** 2d_ilustrada · cartoon_limpio_estilo_stickman_evolucionado · paleta #b2d8e6, #e4a77d, #4b4a48
-- Personajes: humanos_estilizados_de_linea_negra_con_piel_blanca_o_cueros_primitivos
-- Escenarios: paisajes_áridos_cuevas_climas_helados_y_entornos_domésticos
-- Iluminación: luz_cálida_de_fuego_contrastada_con_frío_azul_polar
-- Cámara: planos_medios_con_zooms_lentos_para_destacar_detalles_de_herramientas
-- Transiciones: desvanecimientos; cortes_a_negro
-- Efectos: partículas_de_nieve; chispas_de_fuego
-- Conceptos abstractos: líneas_temporales_y_gráficos_de_comparación_de_habilidades
-- Textos/HUD: fuente_sans_serif_blanca_o_negra_en_posiciones_estratégicas
-
-**Edición:** ritmo medio · plano medio ≈5 s · 12 cambios/min
-- Música: ambiente_tribal_con_toques_modernos_de_misterio
-- SFX: viento_llamaradas_golpes_de_piedra_pasos_en_nieve
-- Anti-repetición: variación constante entre planos generales de paisaje y planos detalle de acciones
-- Gancho medido (4 fps): {'cortes_en_gancho': 11, 'plano_medio_gancho_s': 5.0, 'cortes_por_min_gancho': 11.0} · primer fotograma: Un personaje estilo stickman animado tiritando de frío en una cueva nevada. Detiene el scroll por el contraste visual y la pregunta implícita de supervivencia.
-
-**Miniatura:** «¿EN LA ÉPOCA EQUIVOCADA?!» · personaje moderno en el centro rodeado de personajes primitivos · colores naranja; azul_cielo; marrón · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: genera la duda sobre las consecuencias inmediatas de un viaje temporal inesperado · promesa vs contenido: cumple la promesa de explicar la supervivencia en un contexto histórico específico
-
-**Por qué funciona (hipótesis):**
-- La estructura en segunda persona elimina la distancia psicológica entre el espectador y la historia.
-- El contraste constante entre el confort moderno y el peligro primitivo mantiene el interés.
-- Usa hechos científicos como ancla para la especulación narrativa.
-**Debilidades:**
-- La duración total puede ser excesiva para espectadores con baja capacidad de atención sin cambios de ritmo marcados.
-
-### ¿Y si todos se convirtieran en bebés, excepto tú?
-https://youtu.be/LxUFvMrxGKg · Giro Imposible · 715,000 vistas · x3.49 · 10 min
-
-**Resumen:** El vídeo presenta un escenario hipotético donde todo el planeta se convierte en bebés, excepto el protagonista adulto, quien debe lidiar con la responsabilidad de cuidar a toda la humanidad. A través de un enfoque de storytelling visual con animación 2D y humor, se exploran las implicaciones sociales, logísticas y emocionales de esta situación.
-**Formato:** historia_personaje
-
-**Gancho** (afirmacion_impactante, 0–6 s): «Esta noche, nadie en el planeta puede levantarte del suelo.» — Genera una intriga inmediata sobre la vulnerabilidad y las consecuencias físicas de un cambio súbito en la población.
-**Planteamiento:** Se establece la premisa a través de la rutina cotidiana del protagonista, que se ve interrumpida por el repentino cambio de todas las personas de su entorno a bebés.
-**Estructura:**
-- 0 s · gancho · La premisa: El protagonista despierta y se encuentra con que el resto del mundo se ha convertido en bebés.
-- 40 s · contexto · Escenario hipotético: Se plantea la pregunta: ¿qué pasaría si todos se convirtieran en bebés excepto tú?
-- 120 s · escalada · Desafíos logísticos: El protagonista enfrenta problemas prácticos: comida, transporte, sueño y cuidado médico de una población infantil global.
-- 420 s · climax · La carga de la responsabilidad: El protagonista colapsa bajo la presión de ser la única persona capaz de realizar tareas adultas, llevando a una resolución empática.
-- 600 s · resolucion · Conclusión: Se aprende a colaborar en equipo, normalizando la nueva realidad con un toque de humor y aprendizaje.
-**Retención:**
-- 0 s · interrupcion_de_patron: La transición repentina de una escena tranquila a una de caos infantil.
-- 240 s · revelacion_gradual: El descubrimiento de nuevas facetas de la vida cotidiana que fallan sin adultos.
-- 420 s · escalada_de_apuestas: La frustración creciente del protagonista ante las demandas constantes de los demás.
-**Transiciones:** Se utilizan saltos temporales y frases puente que conectan los desafíos del protagonista (comida -> sueño -> trabajo).
-**Escalada:** Comienza con la confusión individual, escala a la responsabilidad sistémica global, alcanza un punto de saturación emocional y desciende hacia una aceptación colaborativa.
-**Final:** conclusion_reflexiva — Reflexión final sobre la importancia de la ayuda mutua, planteando una pregunta al espectador para fomentar la interacción.
-
-**Voz:** ia_tts, masculina, español_neutro · tono cercano_y_narrativo · velocidad media · pausas: estratégicas_para_énfasis · énfasis: natural · emoción: empática · relación con imagen: explicativa_y_descriptiva
-
-**Visual:** 2d_vectorial · minimalista_y_limpio · paleta azules_pastel, amarillos, morados, sombras_oscuras
-- Personajes: estilizados_con_caras_simples_expresivas
-- Escenarios: entornos_urbanos_y_domésticos_esquemáticos
-- Iluminación: suave_y_funcional
-- Cámara: plano_general_estático_con_algún_zoom_digital
-- Transiciones: fundido_a_negro; desplazamiento_lateral
-- Efectos: partículas_de_polvo; brillo_de_pantallas_de_teléfono
-- Conceptos abstractos: uso_de_gráficos_de_barras_líneas_de_tiempo_y_cifras_en_HUD
-- Textos/HUD: tipografía_sans_serif_blanca_o_negra_sobre_fondos_de_color_sólido
-
-**Edición:** ritmo medio · plano medio ≈5 s · 12 cambios/min
-- Música: instrumental_alegre_y_suave_que_se_vuelve_levemente_melancólica_en_el_climax
-- SFX: sonidos_de_bebé_pasos_ruido_urbano_clics
-- Anti-repetición: introducción_constante_de_nuevos_escenarios_y_problemas_únicos
-- Gancho medido (4 fps): {'cortes_en_gancho': 5, 'plano_medio_gancho_s': 10.0, 'cortes_por_min_gancho': 5.0} · primer fotograma: Un personaje aterrado en el suelo de una cocina oscura frente a una olla volcada, creando una escena de tensión e intriga.
-
-**Miniatura:** «¡TODOS SON BEBÉS!» · Plano general de una calle urbana poblada por personajes miniatura con cabezas grandes y un protagonista adulto asustado a la derecha. · colores amarillo; azul; negro; verde · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Cómo sería el día a día y qué haría una sola persona para cuidar a todo el mundo convertido en bebé? · promesa vs contenido: El vídeo cumple exactamente con lo prometido, mostrando el escenario hipotético del mundo lleno de bebés y el protagonista adulto lidiando con la situación.
-
-**Por qué funciona (hipótesis):**
-- La premisa 'qué pasaría si' simplifica un problema complejo en una situación cómica y manejable.
-- El estilo visual minimalista reduce la carga cognitiva, permitiendo centrarse en la narrativa.
-- El arco de personaje humano genera identificación inmediata.
-**Debilidades:**
-- La repetición excesiva de la idea central a mitad del vídeo podría cansar a algunos espectadores.
-- El ritmo cae ligeramente en los segmentos explicativos de datos.
-
-### What If GTA 6 Kept Getting Delayed?
-https://youtu.be/seGAdDGd6cc · Δ Delta · 217,000 vistas · x4.17 · 9 min
-
-**Resumen:** Un vídeo de escenarios hipotéticos que explora las consecuencias distópicas y absurdas de retrasar repetidamente el lanzamiento de GTA 6 a lo largo de décadas, escalando desde disturbios urbanos hasta guerras nucleares en la Luna.
-**Formato:** pov_segunda_persona
-
-**Gancho** (pregunta_hipotetica, 0–13 s): «Right now, everything is normal. GTA 6 comes out in one hour.» — Establece una premisa cotidiana y la resolución inmediata de un deseo largamente esperado por la comunidad, generando interés instantáneo.
-**Planteamiento:** Se plantea el retraso inicial de GTA 6 a 2027 y cómo reaccionan los fans en todo el mundo, destruyendo tiendas y creando disturbios.
-**Estructura:**
-- 0 s · gancho · Inicio y Primer Retraso: Presenta el momento antes del lanzamiento y el primer retraso a 2027.
-- 135 s · escalada · La Escalada del Retraso: El juego se retrasa cada vez más (2029, 2033), los fans asaltan sedes y se mudan a la Luna.
-- 351 s · climax · La Guerra Nuclear Lunar y Resolución: Guerra espacial por el retraso definitivo a 2057 y el bucle final.
-**Retención:**
-- 35 s · escalada_de_apuestas: Cada retraso duplica el tiempo de espera y la violencia de los fans.
-- 421 s · cuenta_atras: Las fechas en pantalla de los nuevos años de lanzamiento (2041, 2049, 2057).
-**Transiciones:** Mediante saltos temporales indicados en pantalla con los años y voz en off continua describiendo las consecuencias en cadena.
-**Escalada:** Exponencial: empieza con disturbios en una tienda de videojuegos y termina con misiles nucleares destruyendo la Luna y la Tierra.
-**Final:** loop — El vídeo termina reiniciándose exactamente igual que empieza, sugiriendo un bucle temporal infinito de retrasos.
-
-**Voz:** ia_tts, masculina, inglés neutro · tono calmado, narrativo, ligeramente cínico · velocidad media · pausas: estratégicas antes de revelar fechas o desastres · énfasis: en las cifras de años y distancias · emoción: neutral · relación con imagen: describe de forma literal y amplía lo que ocurre en pantalla
-
-**Visual:** 3d_low_poly · estética minimalista de bloques tipo sandbox/low-poly con iluminación nocturna y efectos de explosiones · paleta #0a0f1d, #ff6b00, #00ffff, #ffffff
-- Personajes: avatares humanoides simplificados sin facciones detalladas
-- Escenarios: ciudades modernas costeras que evolucionan a bases lunares
-- Iluminación: nocturna con fuertes contrastes de luces de ciudad, carteles luminosos y destellos de explosiones
-- Cámara: travelling aéreo continuo, zooms rápidos hacia carteles y planos cenitales
-- Transiciones: cortes directos; saltos temporales
-- Efectos: explosiones nucleares; lluvia de papel/dinero; humo; estelas de misiles
-- Conceptos abstractos: representa el paso del tiempo con carteles gigantes de años y barras de progreso de descarga
-- Textos/HUD: tipografía sans-serif grande en la esquina superior izquierda indicando siempre el año actual
-
-**Edición:** ritmo rapido · plano medio ≈3.5 s · 18 cambios/min
-- Música: banda sonora electrónica ambiental que se vuelve más épica y tensa conforme avanza la destrucción
-- SFX: explosiones, sirenas, cristales rotos, multitudes gritando, cohetes despegando
-- Anti-repetición: cambio radical de escenarios (de tiendas a oficinas, calles, cohetes, la Luna y de vuelta a la Tierra)
-- Gancho medido (4 fps): {'cortes_en_gancho': 11, 'plano_medio_gancho_s': 5.0, 'cortes_por_min_gancho': 11.0} · primer fotograma: Una ciudad estilo GTA en bloques (estilo voxel) de noche con una gigantesca explosión en el horizonte y un hongo atómico. Detiene el scroll porque mezcla la estética urbana reconocible con un desastre catastrófico e inesperado.
-
-**Miniatura:** «2089 GTA 6 DELAYED AGAIN» · Paisaje urbano nocturno con una enorme explosión nuclear al fondo y palmeras en primer plano. · colores negro; blanco; naranja; amarillo · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Qué tan mal podría ponerse el mundo si Rockstar sigue retrasando el juego durante décadas? · promesa vs contenido: Cumple perfectamente, mostrando de forma humorística y exagerada las consecuencias distópicas de los retrasos.
-
-**Por qué funciona (hipótesis):**
-- Utiliza una temática hiperactual y de interés masivo (GTA 6) llevándola al absurdo absoluto de manera muy creativa.
-- La progresión visual escala de forma impecable desde un problema local hasta un conflicto interplanetario.
-- El ritmo dinámico y la animación 3D low-poly le dan un toque humorístico y estético muy reconocible.
-**Debilidades:**
-- La duración puede resultar excesiva (más de 8 minutos) para una premisa de meme.
-- La voz sintética puede volverse monótona en tramos largos.
-
-### What would happen if a medieval knight woke up in 2026?
-https://youtu.be/X9j8GDNoUT4 · Zetta Data · 393,000 vistas · x3.67 · 5 min
-
-**Resumen:** Un caballero medieval despierta en un apartamento moderno en 2026 y un narrador en segunda persona le ayuda a comprender el mundo actual. A través de comparaciones diarias con su época, el caballero aprende sobre la tecnología, la economía y la sociedad moderna mientras intenta encontrar su lugar.
-**Formato:** pov_segunda_persona
-
-**Gancho** (in_media_res, 0–5 s): «Un caballero medieval despierta en tu sala.» — Establece inmediatamente el escenario inusual y extraño, capturando el interés al mezclar un elemento histórico con un entorno cotidiano.
-**Planteamiento:** El narrador asume el rol de guía para el caballero, presentándole el entorno moderno de una forma que un hombre del medievo pueda entender, usando contrastes directos con su tiempo.
-**Estructura:**
-- 0 s · gancho · La llegada: El caballero aparece en el salón del protagonista.
-- 19 s · contexto · Explicando la modernidad: Se explican conceptos como la electricidad y el refrigerador usando metáforas históricas.
-- 109 s · escalada · El dolor y la medicina: El caballero enfrenta un problema de salud que se resuelve de forma sencilla.
-- 135 s · giro · Conflictos cotidianos: Un cobrador de alquiler llega y pone a prueba la lealtad del caballero.
-- 225 s · escalada · El supermercado: El caballero se maravilla ante la abundancia y precios del supermercado.
-- 251 s · climax · Viaje por la ciudad: El caballero observa la ciudad moderna desde un coche, sintiendo que todo pertenece a un rey invisible.
-- 305 s · resolucion · Conclusión: El caballero acepta su realidad y desaparece.
-**Retención:**
-- 30 s · revelacion_gradual: Explicar el refrigerador como un almacén de comida que no se pudre.
-- 140 s · escalada_de_apuestas: El caballero saca la espada ante el cobrador del alquiler.
-- 270 s · humor: La reacción del caballero ante el coche y los rascacielos.
-**Transiciones:** Cambios de ubicación del apartamento al supermercado y la ciudad mediante transiciones cortas de escena y narración en off.
-**Escalada:** Comienza con la confusión del caballero en el salón y escala progresivamente a medida que descubre más elementos de la vida moderna, desde la electricidad hasta la estructura social.
-**Final:** conclusion_reflexiva — El caballero desaparece, dejando al espectador con la reflexión de que la vida cotidiana moderna, aunque mágica para un medieval, mantiene las mismas estructuras de trabajo y dependencia.
-
-**Voz:** ia_tts, masculina, español neutro · tono cálido y explicativo · velocidad media · pausas: para impacto emocional · énfasis: en los contrastes entre épocas · emoción: serena · relación con imagen: sincronización precisa con las animaciones
-
-**Visual:** 2d_vectorial · minimalista tipo flat design · paleta morado, gris, naranja, azul
-- Personajes: dos personajes stickman, uno con armadura medieval y otro moderno con sudadera
-- Escenarios: espacios domésticos y urbanos simples
-- Iluminación: luz suave y uniforme
-- Cámara: plano general, plano medio, zoom focalizado en objetos
-- Transiciones: desvanecimiento; corte directo
-- Efectos: partículas de polvo flotando; iconos flotantes
-- Conceptos abstractos: uso de diagramas simples en pantalla para explicar conceptos como el alquiler o el tiempo de trabajo
-- Textos/HUD: tipografía sans-serif limpia, ubicada principalmente en el centro inferior o junto a objetos de interés
-
-**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
-- Música: instrumental suave, ambiente de fantasía ligera, cambia de ritmo según el conflicto
-- SFX: sonidos ambientales de casa, sonidos de acero al desenvainar, pitidos de tecnología
-- Anti-repetición: cambios constantes de escenario (casa, supermercado, coche) y variaciones de acción
-- Gancho medido (4 fps): {'cortes_en_gancho': 18, 'plano_medio_gancho_s': 3.16, 'cortes_por_min_gancho': 18.0} · primer fotograma: Un caballero medieval tumbado boca arriba sobre una alfombra circular en un salón moderno. Detiene el scroll porque plantea una incongruencia temporal surrealista y humorística inmediata.
-
-**Miniatura:** «¿ERES UN REY?» · A la izquierda un caballero arrodillado con una espada frente a un personaje moderno con una sudadera roja mirando su teléfono móvil a la derecha, con una nevera abierta al fondo. · colores amarillo; rojo; negro · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: Cómo reaccionaría y se adaptaría una persona del pasado ante la tecnología y la vida en el año 2026. · promesa vs contenido: El vídeo cumple perfectamente al mostrar detalladamente la adaptación del caballero medieval al entorno moderno de 2026 tal como sugieren la miniatura y el título.
-
-**Por qué funciona (hipótesis):**
-- La combinación de historia medieval con problemas modernos como el alquiler crea una brecha de curiosidad efectiva.
-- Uso de la segunda persona permite al espectador ponerse en el lugar del protagonista y experimentar el asombro del caballero.
-- Simplificación de conceptos complejos en metáforas históricas hace que el contenido sea accesible y entretenido.
-**Debilidades:**
-- El ritmo podría volverse lento si el espectador no conecta con el tono introspectivo de la narración.
-
-### ¿Qué pasaría si tu velocidad se duplicara cada día?
-https://youtu.be/zkcvdKEF67I · ¿Y Si? en Español · 497,000 vistas · x3.48 · 11 min
-
-**Resumen:** Vídeo narrativo de ciencia ficción hipotética sobre un chico llamado Gui cuya velocidad se duplica cada día, explorando las consecuencias cómicas y extremas en su vida cotidiana y en las olimpiadas escolares.
-**Formato:** historia_personaje
-
-**Gancho** (presentacion, 0–8 s): «Él es Gui, 17 años, velocidad máxima 19 km/h, el más lento de la clase.» — Presenta al protagonista con datos concretos y un defecto relatable de forma inmediata.
-**Planteamiento:** Se plantea la hipótesis de qué pasaría si su velocidad se duplicara cada día, comenzando por el día 1.
-**Estructura:**
-- 0 s · gancho · Introducción: Presentación de Gui y su lentitud inicial.
-- 50 s · escalada · Día 1: Gui llega tarde, su velocidad se duplica a 38 km/h y sufre un golpe en la parada.
-- 350 s · escalada · Día 2: La velocidad sube a 76 km/h, superando a un caballo de carreras y generando caos en su casa.
-- 629 s · climax · Día 3: La velocidad alcanza los 152 km/h, superando a un guepardo y provocando situaciones caóticas en el supermercado.
-- 686 s · resolucion · Conclusión: Pregunta final al espectador sobre qué haría en el lugar de Gui.
-**Retención:**
-- 50 s · contador_creciente: El velocímetro en pantalla marca 19 km/h, 38 km/h, etc.
-- 126 s · bucle_abierto: Se plantea el golpe de Gui y cómo empezó un segundo antes.
-- 644 s · escalada_de_apuestas: Las estadísticas de visualizaciones del vídeo de Duda crecen exponencialmente.
-**Transiciones:** Se utilizan saltos temporales guiados por el reloj de la habitación y la transición al día siguiente con la voz en off explicando el nuevo valor del velocímetro.
-**Escalada:** La velocidad pasa de 19 km/h (lento) a 38 km/h (doble), 76 km/h (caballo) y 152 km/h (guepardo), incrementando la destrucción y el absurdo en cada jornada.
-**Final:** abierto — El vídeo termina con una pregunta directa al espectador sobre qué haría si su velocidad se duplicara cada día.
-
-**Voz:** humana, masculina, español neutro · tono narrativo, amigable y dinámico · velocidad media · pausas: estratégicas para dar suspense a los giros · énfasis: en las velocidades y las reacciones de los personajes · emoción: humorística e intrigante · relación con imagen: sincronización perfecta entre lo que se narra y los elementos visuales del velocímetro o las acciones
-
-**Visual:** 3d_toon · minimalista, personajes cabezones sin boca fija y extremidades simplificadas · paleta amarillo, azul, rojo, verde
-- Personajes: Gui (protagonista), Duda, Marcón, Tabito, Juka y la madre
-- Escenarios: Habitación, calle residencial, parada de autobús, pista de atletismo escolar, supermercado Súper Buen Precio
-- Iluminación: luminosa, diurna con tonos cálidos al atardecer
-- Cámara: planos generales para contexto, planos medios para diálogos, primeros planos para reacciones y zooms rápidos para comedia
-- Transiciones: cortes directos; fundidos a negro
-- Efectos: estrellas de golpe; partículas de velocidad; destellos en cristales rotos
-- Conceptos abstractos: Velocímetro circular en pantalla estilo tacómetro de coche que indica el día y los km/h
-- Textos/HUD: HUD permanente en la esquina inferior izquierda con velocímetro, día y velocidad máxima
-
-**Edición:** ritmo rapido · plano medio ≈3 s · 20 cambios/min
-- Música: banda sonora instrumental alegre y rítmica estilo videojuego indie, con variaciones de tensión según la escena
-- SFX: efectos de pasos, golpes, alarmas, cristales rotos y sonido de viento al correr
-- Anti-repetición: cambio constante de escenarios (casa, calle, autobús, pista, supermercado) y variaciones en las situaciones de velocidad
-- Gancho medido (4 fps): {'cortes_en_gancho': 18, 'plano_medio_gancho_s': 3.16, 'cortes_por_min_gancho': 18.0} · primer fotograma: Pantalla en negro inicial que genera misterio y expectativa antes de revelar la escena.
-
-**Miniatura:** «19 KM/H 76 KM/H MACH 3» · Tres paneles verticales que muestran una progresión lineal de velocidad de izquierda a derecha, aumentando la intensidad y los elementos de fondo. · colores amarillo; azul; blanco; marron · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: Muestra un crecimiento exponencial absurdo y plantea hasta dónde puede llegar el protagonista y qué problemas sufrirá. · promesa vs contenido: Cumple exactamente, ya que el vídeo muestra la progresión día a día de cómo la velocidad del protagonista se duplica constantemente y las consecuencias cómicas y físicas que ello conlleva.
-
-**Por qué funciona (hipótesis):**
-- Combina una premisa matemática absurda (crecimiento exponencial) con situaciones cotidianas y escolares con las que el espectador puede empatizar.
-- Utiliza el humor visual y la exageración física (golpes, destrucción de objetos por la velocidad) para mantener alta la atención.
-- Estructura la progresión en días bien diferenciados con un HUD visual (tacómetro) que genera anticipación.
-**Debilidades:**
-- La confusión en la numeración de los días ('día 1' para el segundo día mostrado) puede desconcertar ligeramente al espectador al principio.
-
-### What IF You Could Stop Time?
-https://youtu.be/YznR5NmI3bc · IFOLOGY · 885,000 vistas · x3.17 · 10 min
-
-**Resumen:** Un vídeo de divulgación narrativa e hipotética que explora las consecuencias físicas y psicológicas de poder detener el tiempo, estructurado mediante reglas, escalada de poder y un conflicto dramático con otros manipuladores del tiempo.
-**Formato:** pov_segunda_persona
-
-**Gancho** (in_media_res, 0–35 s): «You're at lunch, laughing at something your friend just said, and you knock over your juice...» — Arranca directamente en una situación cotidiana muy identificable y la interrumpe visualmente con el tiempo detenido, generando curiosidad inmediata.
-**Planteamiento:** Explica la paradoja del tiempo congelado, cómo funcionaría a nivel físico (ceguera, sordera, asfixia por aire estático) y las reglas iniciales para que el superpoder sea viable.
-**Estructura:**
-- 0 s · gancho · Introducción y el accidente: El protagonista tira un vaso de zumo en la cafetería y detiene el tiempo para solucionarlo.
-- 36 s · contexto · La ciencia del tiempo: Explicación de la ilusión de la parada temporal, relatividad y el funcionamiento físico real.
-- 201 s · escalada · Las Tres Reglas: Establecimiento de las leyes de la parada temporal: burbuja de aire/luz, tocar objetos para moverlos, y el desgaste del tiempo personal.
-- 540 s · climax · El giro y la confrontación: Aparece una organización de personas que también pueden parar el tiempo, culminando en un enfrentamiento final.
-- 590 s · cta · Cierre y llamada a la acción: Pregunta final al espectador sobre qué bando elegiría.
-**Retención:**
-- 36 s · pregunta_al_espectador: What if you could stop time?
-- 201 s · escalada_de_apuestas: De pequeños trucos egoístas a problemas existenciales y de envejecimiento acelerado.
-- 540 s · cliffhanger: La revelación de que hay más personas con el poder y una mujer misteriosa no congelada.
-**Transiciones:** Uso de preguntas retóricas, saltos temporales guiados por la voz en off y transiciones fluidas entre animación 3D y gráficos explicativos minimalistas.
-**Escalada:** Comienza con travesuras menores (hacer trampas en exámenes, evitar que se caigan cosas), pasa a dilemas morales y de envejecimiento, y termina en un thriller de crimen y conspiración.
-**Final:** cliffhanger_parte2 — El protagonista se enfrenta a un grupo de usuarios del tiempo y queda la duda de si unirse o luchar, emplazando a una segunda parte.
-
-**Voz:** humana, masculina, inglés americano neutro · tono cercano, cinematográfico y misterioso · velocidad media · pausas: bien medidas en los puntos de suspense · énfasis: marcado en las consecuencias negativas del poder · emoción: intrigante · relación con imagen: sincronización perfecta entre lo que se describe y lo que ocurre en pantalla
-
-**Visual:** 3d_low_poly · minimalista estilizado con personajes sin rostro (stick figures esféricos 3D) · paleta #1a1a2e, #ffffff, #4a90e2, #e74c3c
-- Personajes: avatares negros con capuchas y sudaderas, diferenciados por colores de ropa
-- Escenarios: institutos, suburbios americanos, autopistas, tiendas y salones
-- Iluminación: clave baja nocturna o iluminación plana diurna con filtros de congelación
-- Cámara: movimientos de grúa, travellings laterales lentos y zooms dramáticos en primeros planos
-- Transiciones: corte seco; fundido a negro; congelación de frame con ondas expansivas
-- Efectos: partículas flotantes de nieve/polvo congeladas; ondas de choque circulares translúcidas al activar el poder
-- Conceptos abstractos: representación mediante gráficos vectoriales 2D minimalistas sobre fondos oscuros para explicar física y relatividad
-- Textos/HUD: tipografía sans-serif bold en amarillo y blanco, estilo UI moderna de videojuego o HUD de cámara
-
-**Edición:** ritmo variable · plano medio ≈3.5 s · 18 cambios/min
-- Música: lo-fi/synthwave instrumental con tensión creciente y ritmos pausados
-- SFX: sonidos metálicos de pausa temporal, zumbidos graves y efectos Foley muy limpios
-- Anti-repetición: None
-- Gancho medido (4 fps): {'cortes_en_gancho': 13, 'plano_medio_gancho_s': 4.29, 'cortes_por_min_gancho': 13.0} · primer fotograma: Muestra una escena 3D minimalista en una cafetería escolar con personajes sencillos y coloridos. Detiene el scroll porque plantea una situación cotidiana dinámica y atractiva visualmente con un estilo cartoon limpio.
-
-**Miniatura:** «PAUSED.» · Primer plano de un personaje animado en estilo stickman estilizado que apunta directamente hacia el espectador, con una interfaz de pausa flotando sobre su dedo. · colores azul; negro; amarillo; blanco · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Cómo sería exactamente la experiencia y qué peligros o ventajas reales traería detener el tiempo? · promesa vs contenido: El vídeo cumple plenamente al explorar detalladamente las consecuencias físicas, técnicas y dramáticas de congelar el tiempo.
-
-**Por qué funciona (hipótesis):**
-- Transforma un tropo clásico de la ficción (parar el tiempo) en un sistema de reglas físicas riguroso y con consecuencias negativas tangibles.
-- Combina la estética visual minimalista y atractiva en 3D con una narración en segunda persona muy inmersiva.
-- Estructura el vídeo en una progresión natural: de travesuras inocentes a dilemas morales y finalmente a una trama de suspense con otros antagonistas.
-**Debilidades:**
-- La premisa de envejecer en el tiempo detenido puede resultar confusa si no se analiza desde la perspectiva de la relatividad temporal estricta.
-- El ritmo decae ligeramente en la sección intermedia de listado de reglas.
-
-### ¿Qué Pasaría si Volvieras al Kínder con la Mente de un Navy SEAL?
-https://youtu.be/y7qNlAk6HwM · Supongamos · 849,000 vistas · x3.17 · 10 min
-
-**Resumen:** El vídeo narra la experiencia hipotética de un ex-Navy SEAL que, conservando sus capacidades mentales adultas y su disciplina, se ve atrapado en el cuerpo de un niño de seis años durante el jardín de infancia. Utilizando situaciones cotidianas escolares como metáforas de misiones tácticas, explora cómo la mentalidad de élite se enfrenta a limitaciones físicas extremas, enfatizando la importancia de mantener la calma en situaciones de estrés.
-**Formato:** historia_personaje
-
-**Gancho** (in_media_res, 0–1 s): «5:59 de la mañana. Abres los ojos un minuto antes de la alarma.» — Genera intriga inmediata al establecer una rutina disciplinada y militarizada en un contexto inusual, despertando curiosidad sobre el personaje.
-**Planteamiento:** Presenta al protagonista con la mente de un Navy SEAL en el cuerpo de un niño de 6 años, estableciendo las reglas de su nueva realidad y su conflicto interno.
-**Estructura:**
-- 0 s · gancho · Despertar militar: Se establece la premisa del protagonista con mentalidad de Navy SEAL en el kínder.
-- 56 s · escalada · La regla de los tres: Introducción de los principios tácticos del SEAL adaptados a la vida escolar.
-- 110 s · escalada · Simulacro de incendio: Aplicación de la disciplina militar en una situación escolar caótica.
-- 605 s · climax · El rescate: El momento de tensión máxima en la granja donde el protagonista debe actuar para salvar a un compañero.
-- 612 s · cta · Conclusión: Reflexión final sobre la supervivencia y llamada a la acción para la parte 2.
-**Retención:**
-- 56 s · pregunta_al_espectador: ¿Y si volvieras al kínder con la mente de un Navy SEAL?
-- 346 s · cuenta_atras: Explicación de la regla de los tres en situaciones de vida o muerte.
-- 605 s · escalada_de_apuestas: El riesgo de ahogamiento real durante la excursión escolar.
-**Transiciones:** Uso de narración en voz en off que conecta las situaciones escolares con principios tácticos, facilitando saltos temporales y temáticos.
-**Escalada:** La tensión aumenta desde una rutina matutina disciplinada hacia situaciones de riesgo creciente, culminando en un incidente de vida o muerte que pone a prueba la filosofía del personaje.
-**Final:** cta_siguiente_video — El vídeo cierra con una pregunta al espectador invitando a comentar y prometer una continuación.
-
-**Voz:** ia_tts, masculina, español_latino · tono serio_y_dramático · velocidad media · pausas: bien_marcadas · énfasis: temas_de_supervivencia_y_reglas_militares · emoción: tranquila_pero_urgente · relación con imagen: sincronización precisa
-
-**Visual:** 2d_vectorial · minimalista_estilo_stickman · paleta oscuro, naranja, verde, amarillo
-- Personajes: estilo silueta con detalles distintivos para diferenciar a los personajes.
-- Escenarios: entornos escolares y de naturaleza ilustrados de forma simplificada.
-- Iluminación: dramática, con sombras fuertes para enfatizar el tono serio.
-- Cámara: planos generales para contexto, planos medios y primeros planos en momentos de tensión.
-- Transiciones: fundidos_encadenados; cortes_secos
-- Efectos: partículas_de_polvo; destellos_de_luz
-- Conceptos abstractos: uso de diagramas de barras, gráficos de ritmo cardíaco y contadores de tiempo superpuestos.
-- Textos/HUD: tipografía negrita, blanca o dorada, posicionada de forma estratégica para reforzar puntos clave.
-
-**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
-- Música: música de suspenso tipo thriller que incrementa en intensidad durante momentos críticos.
-- SFX: ambientales, pasos, agua, alarmas.
-- Anti-repetición: variación constante de escenarios (casa, escuela, granja) y tipos de gráficos.
-- Gancho medido (4 fps): {'cortes_en_gancho': 21, 'plano_medio_gancho_s': 2.73, 'cortes_por_min_gancho': 21.0} · primer fotograma: Un reloj despertador digital oscuro mostrando las 5:59 AM en números naranjas brillantes, con un ambiente nocturno y de ciudad al fondo. Detiene el scroll por la intriga del reloj minimalista y la hora exacta.
-
-**Miniatura:** «NAVY SEAL 6 AÑOS» · Pantalla dividida en dos mitades: a la izquierda, un Navy SEAL con equipamiento táctico completo; a la derecha, un niño haciendo flexiones en un salón de kínder rodeado de compañeros sorprendidos. · colores amarillo; azul; blanco; negro · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Cómo reaccionarían los profesores y niños ante un infante con tácticas militares extremas y disciplina de élite? · promesa vs contenido: Cumple plenamente, ya que el vídeo desarrolla detalladamente la historia del ex-SEAL atrapado en el cuerpo de un niño de seis años usando metáforas tácticas escolares.
-
-**Por qué funciona (hipótesis):**
-- La combinación de un entorno familiar e infantil con una mentalidad militar de élite crea un contraste muy atractivo.
-- El uso de la 'regla de los tres' aporta verosimilitud y un marco educativo dentro del escenario ficticio.
-- La animación minimalista permite que el espectador se concentre en la narrativa y los principios tácticos sin distracciones.
-**Debilidades:**
-- La duración del vídeo (más de 10 minutos) podría ser excesiva para algunos espectadores pese al buen ritmo.
-- La repetición constante de 'Lento es suave, suave es rápido' puede llegar a ser redundante.
-
-### I Can Breathe Underwater. The Coast Guard Keeps Saving Me.
-https://youtu.be/Nma7BRz1cp0 · One Small If · 1,200,000 vistas · x2.95 · 9 min
-
-**Resumen:** Un personaje descubre que puede respirar bajo el agua y se pasa la semana probando sus límites en el océano, lo que provoca constantes rescates por parte de la Guardia Costera y malentendidos humorísticos. A través de experimentos hipotéticos científicos, el vídeo explora las consecuencias físicas de sumergirse a gran profundidad.
-**Formato:** historia_personaje
-
-**Gancho** (in_media_res, 0–12 s): «Monday, 6:00 AM. 25 feet underwater. Not a single bubble. You're fine. You're having a great morning.» — Presenta una situación imposible de inmediato (estar bajo el agua sin equipo ni burbujas) generando curiosidad instantánea.
-**Planteamiento:** El protagonista, capaz de respirar bajo el agua, es rescatado repetidamente por la Guardia Costera mientras investiga los misteriosos sonidos submarinos de una ballena solitaria.
-**Estructura:**
-- 0 s · gancho · Lunes: El primer rescate: El protagonista es rescatado de la bahía sin haber exhalado ni una sola burbuja.
-- 40 s · contexto · Pruebas científicas y la ballena: Se analiza el oxígeno del agua de mar y se detecta el canto de la ballena más solitaria del mundo.
-- 208 s · escalada · Martes y Jueves: Escalada de inmersiones: El personaje se adentra en el cañón submarino, pierde sus gafas ante una nutria y requiere nuevos rescates.
-- 385 s · climax · El Clímax en la gran tormenta: Un rescate bajo condiciones extremas y olas gigantescas pone a prueba los límites de la supervivencia y la paciencia de los rescatadores.
-- 524 s · resolucion · Resolución y revelación: Se descubre que el protagonista nunca estuvo en peligro real; solo fingía para llamar la atención y conectar con la ballena solitaria.
-**Retención:**
-- 15 s · cuenta_atras: Contadores de rescates (SAVED: 1, 2, 3...)
-- 120 s · revelacion_gradual: La investigación sobre el canto de la ballena y su ubicación en el cañón.
-- 393 s · escalada_de_apuestas: Aumento de la profundidad de 100 pies a 1000 pies bajo el agua durante una tormenta.
-**Transiciones:** Uso de días de la semana (Monday, Tuesday, Thursday) y transiciones visuales mediante gráficos explicativos científicos y mapas.
-**Escalada:** Comienza con un rescate simple en la superficie y escala progresivamente hacia inmersiones a 1000 pies de profundidad, tormentas marinas severas y el encuentro final con la ballena.
-**Final:** conclusion_reflexiva — El protagonista finalmente puede nadar con libertad y desayunar con la comunidad, habiendo respondido al misterioso canto de la ballena.
-
-**Voz:** humana, femenina, inglés americano · tono calmado, narrativo y ligeramente irónico · velocidad media · pausas: estratégicas para dar suspense · énfasis: en cifras científicas y giros argumentales · emoción: neutral con tintes cómicos · relación con imagen: describe los eventos visuales y añade contexto científico
-
-**Visual:** 2d_vectorial · minimalista y moderno tipo stickman en 2D con fondos limpios · paleta #0077be, #20b2aa, #ff8c00, #ffffff, #000000
-- Personajes: stickmen con diseños diferenciados por ropa y accesorios (buzos, abuela, rescatadores)
-- Escenarios: entornos marinos, muelles, costa, habitaciones y cañones submarinos
-- Iluminación: iluminación cinematográfica 2D con haces de luz submarinos y cambios de día/noche
-- Cámara: planos generales submarinos, planos detalle de relojes y mapas, travellings laterales
-- Transiciones: fundidos; cortes directos; desplazamientos de cámara
-- Efectos: burbujas; ondas en el agua; efectos de sonido gráficos; pantallas HUD
-- Conceptos abstractos: Uso de gráficos flotantes, mapas batimétricos, relojes de buceo y comparaciones de tamaño (ej. cañón submarino vs Gran Cañón)
-- Textos/HUD: tipografía sans-serif geométrica blanca/verde sobre paneles oscuros simulando interfaces de smartwatch o informes
-
-**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
-- Música: música ambiental electrónica y relajante con toques de misterio que aumentan de intensidad en los momentos de acción
-- SFX: efectos acuáticos, pitidos de radar, sonidos de ballena, estruendos de olas y zumbidos de relojes
-- Anti-repetición: introducción de nuevos personajes, localizaciones (casa, mar abierto, cañón) y datos científicos variados
-- Gancho medido (4 fps): {'cortes_en_gancho': 29, 'plano_medio_gancho_s': 2.0, 'cortes_por_min_gancho': 29.0} · primer fotograma: Un personaje de tipo monigote acostado en el fondo marino bajo el agua, con una jaula de pesca al lado. Detiene el scroll por la incongruencia de ver a alguien relajado en el fondo del mar.
-
-**Miniatura:** «NOT DROWNING.» · Primer plano de un personaje relajado en la orilla del mar, con una escena caótica de rescate de fondo en el agua. · colores azul; verde; blanco; rojo · ilustracion_dedicada
-**Título:** afirmacion · brecha: Por qué la Guardia Costera sigue intentando salvarle si puede respirar bajo el agua y no se está ahogando. · promesa vs contenido: El contenido cumple perfectamente: muestra al protagonista explorando el fondo marino mientras los servicios de rescate actúan por error.
-
-**Por qué funciona (hipótesis):**
-- Combina una premisa fantástica ('puedo respirar bajo el agua') con datos científicos reales sobre física oceánica.
-- Utiliza un misterio emocional central (la ballena solitaria) que da sentido al comportamiento del protagonista.
-- El humor sónico y visual rompe la tensión de las situaciones de peligro simulado.
-**Debilidades:**
-- La repetición de la dinámica de rescates puede volverse predecible antes del giro final.
-- Algunas explicaciones científicas sobre la presión pueden resultar densas para audiencias muy casuales.
-
 ### What If You Grew 1 Inch Every Time You Said Sorry?
-https://youtu.be/Ba6P05ndlw4 · IFNation · 916,000 vistas · x1.0 · 7 min
+https://youtu.be/Ba6P05ndlw4 · IFNation · 917,520 vistas · x4.32 · 7 min
 
 **Resumen:** Un personaje en un cine pide perdón por estorbar y crece una pulgada por cada vez que lo dice, desencadenando una espiral de crecimiento imparable, problemas sociales y una intensa reflexión sobre las disculpas vacías y el impacto del tamaño.
 **Formato:** historia_personaje
@@ -3013,115 +3210,60 @@ https://youtu.be/Ba6P05ndlw4 · IFNation · 916,000 vistas · x1.0 · 7 min
 **Debilidades:**
 - La lógica interna de por qué no deja de pedir perdón a pesar de saber las consecuencias puede resultar repetitiva en la mitad del metraje.
 
-### What If You Doubled in Size Every Hour?
-https://youtu.be/KzdIyAqm15c · One Small If · 407,000 vistas · x1.0 · 8 min
+### What If You Lived Rayo's Number Years?
+https://youtu.be/lTBerfi4O7s · Alternate You  · 119,477 vistas · x5.1 · 8 min
 
-**Resumen:** Un personaje animado dobla su tamaño cada hora en un escenario hipotético, lo que genera problemas de escala con su casa, la ciudad, las nubes y el planeta entero. A través de un humor ligero y gráficos HUD muy visuales, se muestra el viaje del protagonista desde los 5 pies hasta superar el tamaño de la Tierra en un solo día.
-**Formato:** historia_personaje
+**Resumen:** El video explora una pregunta hipotética sobre cómo sería vivir durante una cantidad de años equivalente al 'Número de Rayo'. Se utiliza una narrativa emocional centrada en dos personajes, Nick y el narrador, para ilustrar conceptos matemáticos y astrofísicos complejos a través de bucles temporales y cambios en las leyes de la física.
+**Formato:** pov_segunda_persona
 
-**Gancho** (pregunta_hipotetica, 0–12 s): «What if you doubled in size every hour? Kiddo. Plane. By sunset, you're as tall as Mount Everest, and you still need somewhere to sleep.» — Plantea un escenario absurdo pero con una consecuencia práctica e inmediata muy cercana y visual (necesitar un sitio para dormir siendo gigante).
-**Planteamiento:** Se introduce la regla fundamental del escenario (duplicar tamaño por hora) y las primeras consecuencias sobre la casa y el entorno a las pocas horas.
+**Gancho** (in_media_res, 0–12 s): «Day 1. You're riding the blade of the tallest wind turbine on Earth.» — Introduce directamente al espectador en una situación extrema y visualmente impactante, estableciendo las reglas del mundo (no puedes morir) desde el inicio.
+**Planteamiento:** Plantea la premisa de que los personajes son inmortales atrapados en una escala temporal absurdamente vasta, utilizando un duelo de números como excusa para el viaje.
 **Estructura:**
-- 0 s · gancho · Inicio del crecimiento: Presentación de la regla de crecimiento y primeros minutos de cambio de escala.
-- 60 s · escalada · La casa se queda pequeña: El personaje rompe puertas, no cabe en el garaje y causa problemas en el barrio.
-- 180 s · escalada · Salida al exterior: Pasa por encima de autobuses, escuelas y rascacielos mientras el padre intenta seguirle el ritmo con el coche.
-- 300 s · giro · El lago y el océano: Intenta dormir usando lagos como camas, pero el crecimiento no se detiene y necesita océanos.
-- 450 s · climax · Escala planetaria y final: Supera la altura de los edificios y las nubes, rozando el espacio exterior al final del día.
+- 0 s · gancho · El inicio del bucle: Presentación de la situación inicial en el aerogenerador.
+- 22 s · contexto · Contexto y escala: Introducción al Número de Rayo y comparación con la Torre Eiffel.
+- 28 s · escalada · La dinámica del duelo: El duelo matemático entre Nick y su madre que define la trama.
+- 220 s · escalada · Desglose físico: Eventos cósmicos: muerte del sol, protones decayendo, vacío falso.
+- 445 s · climax · El regreso y cierre: El retorno al punto de partida tras eones, completando el ciclo.
+- 500 s · resolucion · Conclusión: Reflexión final sobre la memoria y el paso del tiempo.
 **Retención:**
-- 0 s · contador_creciente: El HUD superior muestra constantemente la hora y la altitud en pies que aumentan sin parar.
-- 120 s · escalada_de_apuestas: Cada pocas horas los problemas pasan de romper una puerta a no caber en la ciudad ni en el océano.
-- 300 s · cliffhanger: El médico avisa de que el crecimiento no se detiene durante el sueño y se necesitan camas imposibles.
-**Transiciones:** Se utiliza el avance implacable del reloj en pantalla, acompañado de frases puente del narrador que vinculan cada salto de tamaño con la hora del día y la ubicación física.
-**Escalada:** Comienza en una escala doméstica (pies y pulgadas), pasa rápidamente a metros y rascacielos, y culmina en altitudes comparables a montañas y capas atmosféricas.
-**Final:** cliffhanger_parte2 — El personaje se queda dormido en el espacio exterior mientras el narrador anuncia la segunda parte para el día siguiente.
+- 0 s · cliffhanger: El riesgo constante de muerte y los desastres naturales que ocurren constantemente.
+- 220 s · contador_creciente: El marcador de 'Year 10^14' que acelera la percepción del paso del tiempo.
+- 445 s · interrupcion_de_patron: El cambio de estilo visual drástico en la parte final del video.
+**Transiciones:** Se utilizan saltos temporales brutales marcados por el contador de años y cambios abruptos de escenario a través de 'burbujas' físicas.
+**Escalada:** Comienza con una escala humana y cotidiana, sube hasta la escala del sistema solar, luego galáctica, y finalmente a la escala del tiempo matemático puro (Número de Rayo), para cerrar de vuelta en lo humano.
+**Final:** loop — El final se conecta con el principio, implicando que los personajes están condenados a repetir el mismo ciclo infinitamente.
 
-**Voz:** humana, masculina, ingles · tono calido_y_narrativo · velocidad media · pausas: estrategicas · énfasis: en cifras y momentos de contraste · emoción: humoristica y asombrada · relación con imagen: describe de forma literal y amplía lo que ocurre en pantalla
+**Voz:** ia_tts, masculina, inglés · tono calmado, narrativo, ligeramente existencial · velocidad media · pausas: estratégicas para dar énfasis a cifras grandes · énfasis: natural · emoción: reflexiva · relación con imagen: muy alta, describe exactamente lo que sucede
 
-**Visual:** 2d_vectorial · minimalista_limpio · paleta #00ff00, #000000, #ffffff, #87ceeb, #ffa500
-- Personajes: stickman estilizado con sudadera verde y auriculares
-- Escenarios: entornos urbanos, naturales y domésticos simplificados en vector 2D
-- Iluminación: plana_diurna_con_transicion_a_atardecer
-- Cámara: cenital, paneos laterales y zooms continuos para reflejar la escala
-- Transiciones: cortes directos; zooms hacia fuera automáticos
-- Efectos: vibraciones de pantalla; ondas de choque al caminar; sombras proyectadas
-- Conceptos abstractos: Uso de una barra vertical lateral con hitos (puerta, casa, colegio, torre de agua, rascacielos, nubes, Everest) y contadores numéricos constantes.
-- Textos/HUD: tipografía sans-serif limpia en cuadros negros con bordes blancos, situada siempre en esquinas superiores para indicar hora, pies y metas.
+**Visual:** 2d_vectorial · minimalista tipo 'stickman' con colores sólidos y sombras suaves · paleta azul, verde, naranja, negro
+- Personajes: Nick (pelo castaño, chaqueta verde) y el protagonista (bombona negra, sudadera azul)
+- Escenarios: paisajes rurales, bibliotecas infinitas, vacío espacial, planetas moribundos
+- Iluminación: basada en los eventos del guion (fuego, explosiones cósmicas, luz tenue)
+- Cámara: planos generales y medios, con movimientos de cámara hacia atrás o zoom para enfatizar la escala
+- Transiciones: fundidos a blanco; saltos directos; efecto de 'burbuja' para cambiar universo
+- Efectos: fuego; brillo de números; partículas cósmicas
+- Conceptos abstractos: Uso de números flotantes, bibliotecas infinitas de post-its y contadores de tiempo en pantalla para hacer tangible lo inabarcable
+- Textos/HUD: Fuente sans-serif clara en esquinas superiores para indicar el tiempo y el progreso del número.
 
-**Edición:** ritmo rapido · plano medio ≈3 s · 20 cambios/min
-- Música: instrumental alegre y dinámica que acompaña el ritmo del crecimiento
-- SFX: crujidos de suelo, pasos gigantes, llamadas de teléfono y sirenas
-- Anti-repetición: cambio continuo de escenarios: de la cocina al patio, a la calle, al instituto, al campo, al lago y al océano
-- Gancho medido (4 fps): {'cortes_en_gancho': 17, 'plano_medio_gancho_s': 3.33, 'cortes_por_min_gancho': 17.0} · primer fotograma: Un personaje de dibujos animados gigante sosteniendo una casa diminuta junto a un avión descomunal en las nubes. Detiene el scroll porque plantea una escala visual absurda e imposible al instante.
+**Edición:** ritmo variable · plano medio ≈5 s · 12 cambios/min
+- Música: música ambiental electrónica que crece en intensidad y complejidad con los eventos
+- SFX: constantes: viento, pasos, chasquidos, explosiones, sonidos mecánicos
+- Anti-repetición: introducción de nuevos escenarios y leyes físicas constantemente
+- Gancho medido (4 fps): {'cortes_en_gancho': 19, 'plano_medio_gancho_s': 3.0, 'cortes_por_min_gancho': 19.0} · primer fotograma: Un paisaje rural soleado con un gigantesco aerogenerador y una nube de tormenta oscura, lo que genera curiosidad visual inmediata por la escala.
 
-**Miniatura:** «TOO BIG?» · Primer plano de un personaje gigante sosteniendo una casa en sus manos, con un avión volando en el fondo y cielo con nubes. Texto grande a la izquierda. · colores verde; negro; azul; blanco · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Qué pasaría físicamente si duplicaras tu tamaño cada hora y cómo afectaría al entorno? · promesa vs contenido: El vídeo cumple perfectamente mostrando el proceso hora por hora del crecimiento exponencial y los problemas de escala que sugiere la miniatura.
+**Miniatura:** «DAY 1 RAYO'S NUMBER YEARS» · Pantalla dividida en dos paneles horizontales que muestran una progresión temporal extrema, desde el inicio (Day 1) hasta el futuro lejano o fin del tiempo con efectos cósmicos. · colores azul; rojo; amarillo; negro · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: Qué le pasaría a alguien si viviera una cantidad de tiempo tan inimaginable como el Número de Rayo · promesa vs contenido: El vídeo cumple la promesa explorando la escala temporal absurda del Número de Rayo a través de una narrativa dramática entre los dos personajes.
 
 **Por qué funciona (hipótesis):**
-- El uso de un contador de pies constante genera una tensión matemática curiosa.
-- La dinámica familiar (el padre intentando ayudar y medirlo) aporta empatía y humor.
-- La transición gradual desde problemas cotidianos absurdos hasta la escala planetaria mantiene alta la curiosidad.
+- Utiliza el Número de Rayo como una metáfora para el agotamiento de la memoria en la inmensidad del tiempo.
+- La dinámica de pareja entre el protagonista y Nick humaniza conceptos matemáticos abstractos.
+- El uso del bucle temporal satisface al espectador con una sensación de fatalismo lógico.
 **Debilidades:**
-- El ritmo tan acelerado puede fatigar al espectador si no se presta atención a los detalles cómicos secundarios.
-
-### What IF You Could Control Gravity?
-https://youtu.be/qDM4u0o_4B0 · IFOLOGY · 285,000 vistas · x1.02 · 18 min
-
-**Resumen:** Un vídeo de divulgación hipotética sobre qué pasaría si pudiéramos controlar la gravedad, estructurado como una historia de ficción sobre un adolescente que adquiere este superpoder y desata el caos en su ciudad, combinando conceptos científicos reales con una trama dramática y un cliffhanger final.
-**Formato:** historia_personaje
-
-**Gancho** (None, 0–35 s): «You're running late for class. You take the stairs two at a time and on the last step your foot catch it.» — Empieza en plena acción con un tropiezo imposible que desafía las leyes físicas, enganchando al espectador de inmediato mediante curiosidad visual y narrativa.
-**Planteamiento:** Plantea la hipótesis fantástica de controlar la gravedad y explica los fundamentos físicos básicos de la gravedad real (masa, atracción mutua, debilidad de la fuerza) para contextualizar el poder.
-**Estructura:**
-- 0 s · gancho · Introducción y tropiezo: El protagonista tropieza en las escaleras y descubre que flota a una pulgada del suelo.
-- 36 s · contexto · ¿Qué es la gravedad?: Explicación científica de qué es la gravedad, su debilidad comparada con otras fuerzas y su relación con la masa.
-- 148 s · contexto · Las reglas del poder: El protagonista prueba el poder en su habitación y establece tres reglas: cambiar peso de cualquier objeto tocado, cambiar dirección de la gravedad para uno mismo, y que el cuerpo siente el esfuerzo.
-- 224 s · escalada · Problema 1: El peso no es masa: Prueba el poder en la calle, salta alto usando la gravedad de la luna, y descubre que quitar el peso a un coche no elimina su masa, provocando un accidente.
-- 624 s · escalada · Problema 2: Pesarse en Júpiter: Intenta aumentar su peso como Júpiter y casi se desmaya por la falta de sangre al cerebro.
-- 722 s · escalada · Problema 3: El cuerpo está hecho para la gravedad: Duerme en el techo sin gravedad y sus huesos se debilitan y estiran, sufriendo dolores al volver a la gravedad normal.
-- 952 s · climax · El accidente del beam de acero: Un haz de acero cae hacia una parada de autobús llena de gente; lo detiene con la gravedad pero causa pánico mundial y fama viral.
-- 745 s · giro · La aparición de los Time Stoppers: Aparece un grupo misterioso liderado por una mujer en abrigo gris que controla el tiempo y busca reclutarlo.
-- 1053 s · climax · El robo al banco y la revelación: El grupo de control temporal roba un banco alterando la gravedad y el tiempo simultáneamente, dejando al protagonista cuestionando su bando.
-- 1116 s · cliffhanger · Desenlace y Cliffhanger: El protagonista se enfrenta a la disyuntiva de unirse al grupo o seguir solo, preparando una segunda parte.
-**Retención:**
-- 35 s · pregunta_al_espectador: ¿Qué pasaría si pudieras controlar la gravedad?
-- 201 s · revelacion_gradual: Presentación de las tres reglas del poder una a una.
-- 519 s · escalada_de_apuestas: Pasar de saltar cercas a mover coches, y luego alterar la gravedad de todo el planeta.
-- 745 s · bucle_abierto: La aparición del grupo con superpoderes temporales que contrasta con el protagonista.
-**Transiciones:** Enlaza conceptos científicos teóricos con demostraciones prácticas del protagonista mediante saltos de escena guiados por la voz en off y preguntas retóricas.
-**Escalada:** Comienza con un tropiezo cómico y pruebas inofensivas en el patio, escala a problemas físicos personales, luego a catástrofes urbanas masivas (coches volando, vigas de acero cayendo), y culmina en un conflicto con una facción de otros seres con superpoderes.
-**Final:** cliffhanger_parte2 — El protagonista se queda solo ante la disyuntiva de unirse a los manipuladores del tiempo o enfrentarse a ellos, dejando la historia abierta.
-
-**Voz:** humana, masculina, inglés neutro (con traducción al español en subtítulos/doblaje) · tono dinámico, narrativo, divulgativo · velocidad media · pausas: breves para marcar giros dramáticos y explicaciones científicas · énfasis: en cifras científicas clave y en las consecuencias desastrosas de los poderes · emoción: entretenida, intrigante y ocasionalmente tensa · relación con imagen: ilustra visualmente cada ejemplo hipotético y regla física mencionada al instante
-
-**Visual:** 3d_toon · estilo minimalista con personajes tipo monigote estilizado (stick figures con cabeza redonda negra y ojos expresivos), estética limpia y colorida inspirada en Kurzgesagt pero en animación 3D. · paleta #FFFFFF, #000000, #FF4B4B, #4B96FF, #FFD14B, #2E2E2E
-- Personajes: Protagonista con sudadera blanca y gorro de pescador, amigos con sudaderas de colores, y antagonistas con gabardinas o trajes tecnológicos.
-- Escenarios: Entornos cotidianos de suburbio estadounidense: instituto, barrio residencial, canchas de baloncesto, calles comerciales y azoteas urbanas nocturnas.
-- Iluminación: Dinámica según la hora del día, con atardeceres dorados dramáticos y escenas nocturnas urbanas iluminadas por farolas y neones.
-- Cámara: Planos generales cenitales para mostrar escala, planos detalle de objetos flotantes, travellings laterales en escenas de acción y planos primeros planos emotivos.
-- Transiciones: cortes directos; fundidos a negro; transiciones de cámara rápidas simulando movimiento físico
-- Efectos: partículas de polvo brillante para indicar manipulación de gravedad; ondas de choque visuales; efectos de glitch temporal
-- Conceptos abstractos: Representados mediante diagramas limpios de vectores 2D incrustados en pantallas flotantes dentro del mundo 3D (como ejes de coordenadas, barras de fuerza y líneas de flujo gravitacional).
-- Textos/HUD: Tipografía sans-serif gruesa y moderna en color blanco y amarillo sobre fondos oscuros o barras rojas para destacar reglas, nombres de problemas y contadores.
-
-**Edición:** ritmo rapido · plano medio ≈3.5 s · 17 cambios/min
-- Música: Música electrónica ambiental y lo-fi con percusión marcada que aumenta de intensidad durante los momentos de clímax y tensión.
-- SFX: Efectos Foley detallados de pasos, zumbidos gravitacionales, viento, frenazos de coches y golpes metálicos.
-- Anti-repetición: Cambios constantes de escenario (habitación, patio, instituto, calle, azotea, banco) y variaciones en la escala de los problemas (personales, urbanos, globales).
-- Gancho medido (4 fps): {'cortes_en_gancho': 21, 'plano_medio_gancho_s': 2.73, 'cortes_por_min_gancho': 21.0} · primer fotograma: Plano cenital bajando por una escalera en un entorno 3D minimalista con personajes estilo stickman. Detiene el scroll porque plantea una escena cotidiana inusual (correr tarde) con una estética muy limpia y llamativa.
-
-**Miniatura:** «UP IS DOWN.» · dinámica, con elementos flotando en el aire como un taxi volando, personajes cayendo o flotando, y el protagonista pegado a la pared lateral desafiando la gravedad · colores amarillo; azul; negro; morado · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: deja abierta la incógnita exacta de las consecuencias catastróficas y divertidas de tener este poder en el mundo real · promesa vs contenido: El vídeo cumple perfectamente al mostrar visualmente y narrativamente el caos que se desata cuando se adquiere el poder de controlar la gravedad, tal como sugieren el título y la miniatura.
-
-**Por qué funciona (hipótesis):**
-- Combina la ciencia real (leyes de Newton, gravedad de la Luna, pérdida ósea en el espacio) con una fantasía de superhéroes muy atractiva.
-- El protagonista comete errores lógicos realistas (quitar peso pero mantener la masa), lo que da profundidad a la premisa fantástica.
-- La narrativa episódica con 'reglas' y 'problemas' mantiene alta la curiosidad estructurada.
-**Debilidades:**
-- La transición entre la divulgación científica pura y la trama de suspense criminal puede resultar abrupta para algunos espectadores.
-- Algunas explicaciones de física (peso vs. masa) se simplifican mucho, aunque son efectivas para el público general.
+- La duración puede ser excesiva para espectadores no interesados en la narrativa profunda.
+- La complejidad matemática puede abrumar a quienes buscan solo divulgación rápida.
 
 ### What If Saitama Trained You?
-https://youtu.be/dHSBpNbpJAI · Miko · 243,000 vistas · x1.04 · 10 min
+https://youtu.be/dHSBpNbpJAI · Miko · 244,825 vistas · x3.91 · 10 min
 
 **Resumen:** Vídeo narrativo de animación 2D que explora qué pasaría si Saitama fuera tu tutor en una academia de héroes, combinando la rutina de entrenamiento extrema de One Punch Man con un análisis científico humorístico sobre el esfuerzo, la fuerza y la neurofisiología.
 **Formato:** historia_personaje
@@ -3173,165 +3315,8 @@ https://youtu.be/dHSBpNbpJAI · Miko · 243,000 vistas · x1.04 · 10 min
 - El ritmo puede volverse algo repetitivo en la sección central debido a la monotonía de la rutina de entrenamiento.
 - Requiere cierta familiaridad previa con el universo de One Punch Man para captar todas las referencias.
 
-### ¿Qué Pasaría si Fueras la Última Mujer de la Tierra?
-https://youtu.be/xh8SOBhqrqM · YsiVerso · 222,000 vistas · x1.0 · 7 min
-
-**Resumen:** Vídeo hipotético en tono narrativo y humorístico que plantea qué pasaría si una mujer fuera la última superviviente de su género en la Tierra, explorando la escalada de atención masculina, la crisis demográfica y la solución tecnológica.
-**Formato:** historia_personaje
-
-**Gancho** (in_media_res, 0–10 s): «Sábado. Tu mejor amiga te convenció de venir a pilates. Va a ser relajante, dijo. Entre las alumnas hay un solo hombre, Raúl. Vino por su novia.» — Sitúa al espectador inmediatamente en una escena cotidiana y aparentemente normal antes de romper la realidad con un giro masivo.
-**Planteamiento:** Se presenta la premisa de que a las 9:00 AM todas las mujeres del planeta desaparecen instantáneamente, excepto la protagonista.
-**Estructura:**
-- 0 s · gancho · La desaparición: Desaparecen todas las mujeres del planeta a las 9 en punto, excepto la protagonista.
-- 122 s · escalada · 1. Todos quieren contigo: El acoso masivo de 4000 millones de hombres intentando conquistarla.
-- 251 s · giro · 2. El problema: La crisis demográfica: no hay bebés porque no hay úteros ni óvulos.
-- 419 s · resolucion · 4. Los papás: La humanidad se salva mediante úteros artificiales y clases masivas de pañales.
-- 399 s · recap · Año 10 y conclusión: Diez años después, la rutina se estabiliza con su pareja y su hija.
-- 454 s · cta · Outro: Pregunta final al espectador sobre qué haría el primer día.
-**Retención:**
-- 48 s · contador_creciente: Contador de llamadas globales disparándose hasta saturar la red.
-- 196 s · escalada_de_apuestas: De 4000 millones de perfiles de citas a 100 hombres haciendo lagartijas en la ventana.
-- 308 s · pregunta_al_espectador: Pregunta final interactiva invitando a comentar.
-**Transiciones:** Uso de saltos temporales ('10 minutos después', 'A la semana'), cambios geográficos en el globo terráqueo y frases puente narradas con tono irónico.
-**Escalada:** Crece desde la confusión inicial en una clase de pilates hasta una saturación global de llamadas y pretendientes, luego evoluciona hacia el drama biológico de la extinción y culmina en la industrialización de úteros artificiales y clases masivas de crianza.
-**Final:** conclusion_reflexiva — La protagonista reflexiona sobre si ser la última mujer fue un sueño o una pesadilla, cerrando con una pregunta directa al espectador.
-
-**Voz:** humana, masculina, español latino neutro · tono calmado, irónico, conversacional · velocidad media · pausas: estratégicas para dar punchlines de humor · énfasis: en cifras extremas y situaciones absurdas · emoción: humor negro e intriga · relación con imagen: describe exactamente y con timing cómico lo que ocurre en pantalla
-
-**Visual:** 3d_low_poly · minimalista tipo vector 3D con personajes negros estilizados sin rostro (ojos blancos o corazones) · paleta #2d2d2d, #ff6b81, #f1f2f6, #ffa502, #3742fa
-- Personajes: protagonista femenina con pelo largo marrón y blusa rosa, rodeada de personajes masculinos con avatares minimalistas
-- Escenarios: estudio de pilates, calles urbanas de ciudad genérica, laboratorios futuristas, estadios de fútbol
-- Iluminación: luminosa diurna y transiciones a atardecer/noche con luces artificiales
-- Cámara: planos generales cenitales del planeta, planos medios en la calle, travellings laterales en pasillos y estadios
-- Transiciones: cortes directos; zooms hacia el globo terráqueo; fundidos rápidos
-- Efectos: partículas brillantes; corazones flotantes; humo en laboratorios
-- Conceptos abstractos: mapas 3D del planeta con líneas rojas de llamadas, gráficos de barras temporales, relojes de arena
-- Textos/HUD: tipografía sans-serif limpia en cuadros de texto estilo interfaz moderna tipo app o HUD de videojuego
-
-**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
-- Música: pistas instrumentales alegres, misteriosas y de tensión que acompañan el tono humorístico y dramático
-- SFX: notificaciones de móvil, llantos de bebé, zumbido de drones, música de banda de música
-- Anti-repetición: cambios constantes de escenario (clase, calle, hospital, avión, laboratorio, estadio) y variaciones en las formas de acoso masculino
-- Gancho medido (4 fps): {'cortes_en_gancho': 13, 'plano_medio_gancho_s': 4.29, 'cortes_por_min_gancho': 13.0} · primer fotograma: Una clase de pilates animada con varias mujeres y un hombre en un estudio moderno, estilo caricatura limpia 3D. Detiene el scroll por el contraste visual y la premisa curiosa.
-
-**Miniatura:** «UNA ¡MUJER!» · Una mujer en el centro rodeada de numerosos hombres oscurecidos con rostros brillantes y sombríos, generando un contraste focal directo. · colores azul; negro; amarillo; rosa · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: ¿Cómo reaccionaría el mundo y qué consecuencias tendría ser la única mujer superviviente? · promesa vs contenido: Cumple perfectamente, ya que el vídeo narra en tono humorístico las consecuencias de ser la última mujer.
-
-**Por qué funciona (hipótesis):**
-- Combina un tropo clásico de ciencia ficción apocalíptica con un tono de comedia absurda y cotidiana.
-- Utiliza visuales minimalistas y limpios con una gran cantidad de mordazas visuales y gags de fondo.
-- Mantiene un ritmo dinámico mediante la progresión de la escala (de un pretendiente a miles de millones).
-**Debilidades:**
-- La premisa es lógicamente absurda y roza la comedia romántica cliché, lo que puede alienar a espectadores que busquen ciencia ficción dura.
-
-### ¿Y si encogieras cada minuto?
-https://youtu.be/JeyrGsYNXQQ · Giro Imposible · 205,000 vistas · x1.0 · 10 min
-
-**Resumen:** Un hombre descubre que se encoge un 1% cada minuto y debe evitar que su familia lo descubra mientras intenta detener el proceso, contado con animación 3D estilo cartoon y un tono de comedia dramática de supervivencia.
-**Formato:** historia_personaje
-
-**Gancho** (in_media_res, 0–5 s): «Tu mamá te busca. Estás junto a su taza. No te ve.» — Coloca inmediatamente al espectador en una situación de vulnerabilidad extrema y escala dimensional extraña sin preámbulos pesados.
-**Planteamiento:** Se presenta la regla fundamental del escenario: el protagonista se encoge un 1% cada minuto exacto, y se mide mediante marcas en el marco de la puerta.
-**Estructura:**
-- 0 s · gancho · El despertar encogido: Presentación in media res bajo una taza gigante y explicación inicial de la regla.
-- 33 s · contexto · El plan secreto: El protagonista traza un plan en la puerta para ocultar su encogimiento a su hermana y su madre.
-- 121 s · escalada · Los intentos fallidos: Prueba colgarse, aguantar la respiración y esconderse, pero nada frena el encogimiento.
-- 254 s · giro · El teléfono y los turnos: El teléfono gigante se convierte en su medio de comunicación y la familia organiza turnos para vigilarlo.
-- 415 s · escalada · La escala de ratón: El protagonista alcanza el tamaño de un ratón y luego el de insectos, experimentando la física de la tensión superficial y el aire.
-- 415 s · climax · La revelación final: Se descubre que el encogimiento se detiene cuando alguien te mira, y la hermana menor descubre la verdad.
-- 491 s · resolucion · La casa vacía: Los minutos pasan, la casa queda vacía y el protagonista comprende que necesita atención constante.
-- 584 s · cta · El turno de las 3 AM: Cierre con los turnos establecidos y llamada a la suscripción con pregunta final al espectador.
-**Retención:**
-- 38 s · contador_creciente: Las marcas de altura en el marco de la puerta con horas exactas (8:03, 8:04...).
-- 122 s · bucle_abierto: ¿Cómo va a frenar el encogimiento antes de ser invisible?
-- 317 s · humor: El protagonista enviando mensajes de texto saltando sobre el teclado virtual gigante.
-- 699 s · escalada_de_apuestas: Las unidades de medida se reducen a décimas de milímetro y motas de polvo.
-**Transiciones:** Uso de saltos temporales marcados por el reloj digital, transiciones de plano cenital y frases puente del narrador conectando las matemáticas del encogimiento con las situaciones cotidianas.
-**Escalada:** Comienza con un encogimiento perceptible pero manejable (de 1,70 m a centímetros), pasa por la escala de insectos y polvo donde la física del aire y la gravedad dominan, hasta llegar al clímax microscópico.
-**Final:** cta_siguiente_video — El protagonista queda a salvo sobre una bola de algodón vigilado por toda la familia, cerrando con una pregunta de CTR en pantalla.
-
-**Voz:** humana, masculina, español neutro · tono dinámico, narrativo, ligeramente cómico · velocidad media · pausas: breves para marcar suspense · énfasis: en cifras de tamaño y tiempo · emoción: intrigante y divertida · relación con imagen: sincronización perfecta entre lo que narra y las acciones visuales
-
-**Visual:** 3d_toon · minimalista moderno, personajes de silueta negra con sudaderas y ojos expresivos · paleta #2C2C54, #474787, #FFC048, #FF5252, #2ED573
-- Personajes: Protagonista (chico con sudadera turquesa), hermana menor (Lía), mamá, abuela y un perro chihuahua
-- Escenarios: Casa moderna vista desde perspectivas macro y micro (dormitorio, pasillo, salón, jardín)
-- Iluminación: cálida de interior con haces de luz solar marcados por motas de polvo
-- Cámara: planos generales cenitales, primeros planos extremos macro, travellings laterales siguiendo al personaje
-- Transiciones: cortes directos; desplazamientos de cámara rápidos
-- Efectos: partículas de polvo brillantes; burbujas de agua; ondas de sonido visuales
-- Conceptos abstractos: Uso de líneas de medición, reglas en las puertas, comparaciones de tamaño con objetos cotidianos (tazas, zapatos, granos de azúcar)
-- Textos/HUD: tipografía sans-serif limpia, blanca y amarilla sobre fondos oscuros o notas adhesivas amarillas
-
-**Edición:** ritmo rapido · plano medio ≈3.5 s · 18 cambios/min
-- Música: banda sonora instrumental de suspense y misterio con toques lúdicos y de sintetizador
-- SFX: reloj tic-tac constante, pitidos de microondas, efectos de estiramiento, pasos gigantescos, ladridos amplificados
-- Anti-repetición: cambio constante de escenarios (habitación, pasillo, jardín, teléfono, superficie de mesa) y escala de interacción con objetos
-- Gancho medido (4 fps): {'cortes_en_gancho': 16, 'plano_medio_gancho_s': 3.53, 'cortes_por_min_gancho': 16.0} · primer fotograma: Un personaje diminuto de pie junto a una taza gigante de la que asoma un sol dibujado, con una mujer desenfocada al fondo. Detiene el scroll porque genera una escala absurda e imposible que intriga al espectador al instante.
-
-**Miniatura:** «NADIE TE VE» · El personaje pequeño está en el centro, flanqueado por un objeto cotidiano gigante a la izquierda y un personaje adulto grande a la derecha. · colores amarillo; morado; negro; blanco · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: Qué sucede si te haces pequeño progresivamente y cómo intentas sobrevivir sin ser visto · promesa vs contenido: Cumple la promesa, ya que muestra visualmente la premisa del encogimiento y el conflicto de esconderse de los demás
-
-**Por qué funciona (hipótesis):**
-- Combina la fascinación por la miniatura (estilo 'Cariño, he encogido a los niños') con reglas matemáticas claras y visuales.
-- Genera tensión constante basada en un temporizador implícito y el riesgo de ser descubierto por la familia.
-- Utiliza el humor visual mediante la interacción desproporcionada con objetos cotidianos gigantes.
-**Debilidades:**
-- El ritmo tan acelerado de microcambios de escala puede fatigar al espectador en algunos tramos intermedios.
-
-### What If You Lived Rayo's Number Years?
-https://youtu.be/lTBerfi4O7s · Alternate You · 119,000 vistas · x1.06 · 8 min
-
-**Resumen:** El video explora una pregunta hipotética sobre cómo sería vivir durante una cantidad de años equivalente al 'Número de Rayo'. Se utiliza una narrativa emocional centrada en dos personajes, Nick y el narrador, para ilustrar conceptos matemáticos y astrofísicos complejos a través de bucles temporales y cambios en las leyes de la física.
-**Formato:** pov_segunda_persona
-
-**Gancho** (in_media_res, 0–12 s): «Day 1. You're riding the blade of the tallest wind turbine on Earth.» — Introduce directamente al espectador en una situación extrema y visualmente impactante, estableciendo las reglas del mundo (no puedes morir) desde el inicio.
-**Planteamiento:** Plantea la premisa de que los personajes son inmortales atrapados en una escala temporal absurdamente vasta, utilizando un duelo de números como excusa para el viaje.
-**Estructura:**
-- 0 s · gancho · El inicio del bucle: Presentación de la situación inicial en el aerogenerador.
-- 22 s · contexto · Contexto y escala: Introducción al Número de Rayo y comparación con la Torre Eiffel.
-- 28 s · escalada · La dinámica del duelo: El duelo matemático entre Nick y su madre que define la trama.
-- 220 s · escalada · Desglose físico: Eventos cósmicos: muerte del sol, protones decayendo, vacío falso.
-- 445 s · climax · El regreso y cierre: El retorno al punto de partida tras eones, completando el ciclo.
-- 500 s · resolucion · Conclusión: Reflexión final sobre la memoria y el paso del tiempo.
-**Retención:**
-- 0 s · cliffhanger: El riesgo constante de muerte y los desastres naturales que ocurren constantemente.
-- 220 s · contador_creciente: El marcador de 'Year 10^14' que acelera la percepción del paso del tiempo.
-- 445 s · interrupcion_de_patron: El cambio de estilo visual drástico en la parte final del video.
-**Transiciones:** Se utilizan saltos temporales brutales marcados por el contador de años y cambios abruptos de escenario a través de 'burbujas' físicas.
-**Escalada:** Comienza con una escala humana y cotidiana, sube hasta la escala del sistema solar, luego galáctica, y finalmente a la escala del tiempo matemático puro (Número de Rayo), para cerrar de vuelta en lo humano.
-**Final:** loop — El final se conecta con el principio, implicando que los personajes están condenados a repetir el mismo ciclo infinitamente.
-
-**Voz:** ia_tts, masculina, inglés · tono calmado, narrativo, ligeramente existencial · velocidad media · pausas: estratégicas para dar énfasis a cifras grandes · énfasis: natural · emoción: reflexiva · relación con imagen: muy alta, describe exactamente lo que sucede
-
-**Visual:** 2d_vectorial · minimalista tipo 'stickman' con colores sólidos y sombras suaves · paleta azul, verde, naranja, negro
-- Personajes: Nick (pelo castaño, chaqueta verde) y el protagonista (bombona negra, sudadera azul)
-- Escenarios: paisajes rurales, bibliotecas infinitas, vacío espacial, planetas moribundos
-- Iluminación: basada en los eventos del guion (fuego, explosiones cósmicas, luz tenue)
-- Cámara: planos generales y medios, con movimientos de cámara hacia atrás o zoom para enfatizar la escala
-- Transiciones: fundidos a blanco; saltos directos; efecto de 'burbuja' para cambiar universo
-- Efectos: fuego; brillo de números; partículas cósmicas
-- Conceptos abstractos: Uso de números flotantes, bibliotecas infinitas de post-its y contadores de tiempo en pantalla para hacer tangible lo inabarcable
-- Textos/HUD: Fuente sans-serif clara en esquinas superiores para indicar el tiempo y el progreso del número.
-
-**Edición:** ritmo variable · plano medio ≈5 s · 12 cambios/min
-- Música: música ambiental electrónica que crece en intensidad y complejidad con los eventos
-- SFX: constantes: viento, pasos, chasquidos, explosiones, sonidos mecánicos
-- Anti-repetición: introducción de nuevos escenarios y leyes físicas constantemente
-- Gancho medido (4 fps): {'cortes_en_gancho': 19, 'plano_medio_gancho_s': 3.0, 'cortes_por_min_gancho': 19.0} · primer fotograma: Un paisaje rural soleado con un gigantesco aerogenerador y una nube de tormenta oscura, lo que genera curiosidad visual inmediata por la escala.
-
-**Miniatura:** «DAY 1 RAYO'S NUMBER YEARS» · Pantalla dividida en dos paneles horizontales que muestran una progresión temporal extrema, desde el inicio (Day 1) hasta el futuro lejano o fin del tiempo con efectos cósmicos. · colores azul; rojo; amarillo; negro · ilustracion_dedicada
-**Título:** pregunta_what_if · brecha: Qué le pasaría a alguien si viviera una cantidad de tiempo tan inimaginable como el Número de Rayo · promesa vs contenido: El vídeo cumple la promesa explorando la escala temporal absurda del Número de Rayo a través de una narrativa dramática entre los dos personajes.
-
-**Por qué funciona (hipótesis):**
-- Utiliza el Número de Rayo como una metáfora para el agotamiento de la memoria en la inmensidad del tiempo.
-- La dinámica de pareja entre el protagonista y Nick humaniza conceptos matemáticos abstractos.
-- El uso del bucle temporal satisface al espectador con una sensación de fatalismo lógico.
-**Debilidades:**
-- La duración puede ser excesiva para espectadores no interesados en la narrativa profunda.
-- La complejidad matemática puede abrumar a quienes buscan solo divulgación rápida.
-
 ### What If the Speed of Light Was 30 MPH?
-https://youtu.be/COmlJ63sGY8 · Ifverse · 139,000 vistas · x1.0 · 17 min
+https://youtu.be/COmlJ63sGY8 · Ifverse · 139,970 vistas · x3.27 · 17 min
 
 **Resumen:** Un repartidor en un mundo donde la velocidad de la luz es solo 30 mph debe sortear las extrañas consecuencias de la relatividad, como la dilatación del tiempo y la contracción de la longitud. El vídeo explica conceptos complejos de física mediante una historia animada de estilo minimalista, analizando cómo este límite afectaría la vida cotidiana.
 **Formato:** historia_personaje
@@ -3385,110 +3370,62 @@ https://youtu.be/COmlJ63sGY8 · Ifverse · 139,000 vistas · x1.0 · 17 min
 - El ritmo puede sentirse pausado debido a la repetición de los conceptos físicos a lo largo del vídeo.
 - La voz sintética, aunque clara, puede resultar un poco monótona para una duración tan larga.
 
-### Mi corazón se PARÓ en mitad del partido… y seguí corriendo
-https://youtu.be/F7vZCaRAQ4I · HUMANO 2.0 · 132,000 vistas · x1.0 · 21 min
+### ¿Qué pasaría si te encogieras cada minuto?
+https://youtu.be/JeyrGsYNXQQ · Giro Imposible · 205,745 vistas · x1.79 · 10 min
 
-**Resumen:** Un chaval descubre que tiene dos corazones en su pecho tras un partido de fútbol, lo que le otorga una resistencia física sobrehumana hasta que conoce a una chica con la misma condición y debe tomar una decisión crucial.
+**Resumen:** Un hombre descubre que se encoge un 1% cada minuto y debe evitar que su familia lo descubra mientras intenta detener el proceso, contado con animación 3D estilo cartoon y un tono de comedia dramática de supervivencia.
 **Formato:** historia_personaje
 
-**Gancho** (in_media_res, 0–12 s): «Tu corazón se para en mitad de un partido de fútbol. Y tú sigues corriendo. Minuto 73...» — Atrapa al espectador situándolo en una situación límite y contradictoria desde el segundo cero.
-**Planteamiento:** Presenta el misterio médico del protagonista con dos corazones y cómo esto afecta a su vida deportiva.
+**Gancho** (in_media_res, 0–5 s): «Tu mamá te busca. Estás junto a su taza. No te ve.» — Coloca inmediatamente al espectador en una situación de vulnerabilidad extrema y escala dimensional extraña sin preámbulos pesados.
+**Planteamiento:** Se presenta la regla fundamental del escenario: el protagonista se encoge un 1% cada minuto exacto, y se mide mediante marcas en el marco de la puerta.
 **Estructura:**
-- 0 s · gancho · El incidente: Se detiene el corazón en el minuto 73 de un partido y arranca la historia.
-- 140 s · contexto · El diagnóstico: Pruebas médicas confirman que tiene dos corazones.
-- 310 s · escalada · Récords y gloria: El protagonista arrasa en maratones y ciclismo gracias a su súper condición.
-- 840 s · giro · Aparece Inés: Conoce a Inés, una chica con una cardiopatía grave que necesita un corazón.
-- 900 s · climax · El dilema: Debe decidir si dona su segundo corazón para salvar a Inés a cambio de perder sus capacidades.
-- 1130 s · resolucion · Resolución: Dona el corazón, vive como una persona normal y recupera el amor con Inés.
+- 0 s · gancho · El despertar encogido: Presentación in media res bajo una taza gigante y explicación inicial de la regla.
+- 33 s · contexto · El plan secreto: El protagonista traza un plan en la puerta para ocultar su encogimiento a su hermana y su madre.
+- 121 s · escalada · Los intentos fallidos: Prueba colgarse, aguantar la respiración y esconderse, pero nada frena el encogimiento.
+- 254 s · giro · El teléfono y los turnos: El teléfono gigante se convierte en su medio de comunicación y la familia organiza turnos para vigilarlo.
+- 415 s · escalada · La escala de ratón: El protagonista alcanza el tamaño de un ratón y luego el de insectos, experimentando la física de la tensión superficial y el aire.
+- 415 s · climax · La revelación final: Se descubre que el encogimiento se detiene cuando alguien te mira, y la hermana menor descubre la verdad.
+- 491 s · resolucion · La casa vacía: Los minutos pasan, la casa queda vacía y el protagonista comprende que necesita atención constante.
+- 584 s · cta · El turno de las 3 AM: Cierre con los turnos establecidos y llamada a la suscripción con pregunta final al espectador.
 **Retención:**
-- 12 s · bucle_abierto: ¿Por qué se paró el corazón y empezó a latir otro?
-- 310 s · escalada_de_apuestas: Pasa de correr a ganar maratones mundiales.
-- 840 s · pregunta_al_espectador: ¿Se lo darías a Inés?
-**Transiciones:** Preguntas retóricas, frases puente y saltos temporales ('al día siguiente', 'en un año', 'dos años').
-**Escalada:** Crece desde un problema deportivo menor hasta un dilema ético y sentimental de vida o muerte a escala internacional.
-**Final:** conclusion_reflexiva — Reflexión sobre la donación de órganos y el amor verdadero.
+- 38 s · contador_creciente: Las marcas de altura en el marco de la puerta con horas exactas (8:03, 8:04...).
+- 122 s · bucle_abierto: ¿Cómo va a frenar el encogimiento antes de ser invisible?
+- 317 s · humor: El protagonista enviando mensajes de texto saltando sobre el teclado virtual gigante.
+- 699 s · escalada_de_apuestas: Las unidades de medida se reducen a décimas de milímetro y motas de polvo.
+**Transiciones:** Uso de saltos temporales marcados por el reloj digital, transiciones de plano cenital y frases puente del narrador conectando las matemáticas del encogimiento con las situaciones cotidianas.
+**Escalada:** Comienza con un encogimiento perceptible pero manejable (de 1,70 m a centímetros), pasa por la escala de insectos y polvo donde la física del aire y la gravedad dominan, hasta llegar al clímax microscópico.
+**Final:** cta_siguiente_video — El protagonista queda a salvo sobre una bola de algodón vigilado por toda la familia, cerrando con una pregunta de CTR en pantalla.
 
-**Voz:** humana, masculina, español de España · tono cercano y narrativo · velocidad media · pausas: bien medidas para generar tensión · énfasis: en cifras, giros de guion y emociones · emoción: empática y misteriosa · relación con imagen: sincronización perfecta entre lo que se narra y lo que se anima
+**Voz:** humana, masculina, español neutro · tono dinámico, narrativo, ligeramente cómico · velocidad media · pausas: breves para marcar suspense · énfasis: en cifras de tamaño y tiempo · emoción: intrigante y divertida · relación con imagen: sincronización perfecta entre lo que narra y las acciones visuales
 
-**Visual:** 2d_vectorial · minimalista tipo stickman moderno con neones y contraste oscuro · paleta #0b0f19, #ff6b35, #ffaa00, #ffffff, #883997
-- Personajes: monigotes estilizados (stickmen) con avatares minimalistas
-- Escenarios: estadios de fútbol, hospitales, calles nocturnas y pistas de atletismo
-- Iluminación: oscura con focos puntuales que iluminan los corazones brillantes
-- Cámara: planos medios, primeros planos de rostros y diagramas médicos animados
-- Transiciones: cortes rápidos; fundidos a negro
-- Efectos: partículas flotantes; destellos de luz en el pecho; líneas de electrocardiograma
-- Conceptos abstractos: representación gráfica de latidos, pulsaciones por minuto y anatomía transparente
-- Textos/HUD: tipografía palo seco gruesa y amarilla en HUDs deportivos o médicos
+**Visual:** 3d_toon · minimalista moderno, personajes de silueta negra con sudaderas y ojos expresivos · paleta #2C2C54, #474787, #FFC048, #FF5252, #2ED573
+- Personajes: Protagonista (chico con sudadera turquesa), hermana menor (Lía), mamá, abuela y un perro chihuahua
+- Escenarios: Casa moderna vista desde perspectivas macro y micro (dormitorio, pasillo, salón, jardín)
+- Iluminación: cálida de interior con haces de luz solar marcados por motas de polvo
+- Cámara: planos generales cenitales, primeros planos extremos macro, travellings laterales siguiendo al personaje
+- Transiciones: cortes directos; desplazamientos de cámara rápidos
+- Efectos: partículas de polvo brillantes; burbujas de agua; ondas de sonido visuales
+- Conceptos abstractos: Uso de líneas de medición, reglas en las puertas, comparaciones de tamaño con objetos cotidianos (tazas, zapatos, granos de azúcar)
+- Textos/HUD: tipografía sans-serif limpia, blanca y amarilla sobre fondos oscuros o notas adhesivas amarillas
 
-**Edición:** ritmo medio · plano medio ≈3 s · 20 cambios/min
-- Música: banda sonora cinemática con piano y sintetizadores que intensifica el drama
-- SFX: latidos de corazón, pasos de carrera, pitos de hospitales
-- Anti-repetición: cambio continuo de escenarios, gráficos explicativos y giros narrativos
-- Gancho medido (4 fps): {'cortes_en_gancho': 19, 'plano_medio_gancho_s': 3.0, 'cortes_por_min_gancho': 19.0} · primer fotograma: Un plano general nocturno de un estadio de fútbol lleno de público con marcadores y focos encendidos, y dos jugadores de espaldas. Detiene el scroll porque plantea una estética de animación limpia y minimalista muy atractiva con una situación extrema inmediata.
+**Edición:** ritmo rapido · plano medio ≈3.5 s · 18 cambios/min
+- Música: banda sonora instrumental de suspense y misterio con toques lúdicos y de sintetizador
+- SFX: reloj tic-tac constante, pitidos de microondas, efectos de estiramiento, pasos gigantescos, ladridos amplificados
+- Anti-repetición: cambio constante de escenarios (habitación, pasillo, jardín, teléfono, superficie de mesa) y escala de interacción con objetos
+- Gancho medido (4 fps): {'cortes_en_gancho': 16, 'plano_medio_gancho_s': 3.53, 'cortes_por_min_gancho': 16.0} · primer fotograma: Un personaje diminuto de pie junto a una taza gigante de la que asoma un sol dibujado, con una mujer desenfocada al fondo. Detiene el scroll porque genera una escala absurda e imposible que intriga al espectador al instante.
 
-**Miniatura:** «DOS CORAZONES» · Plano medio de un personaje animado en una cama por la noche, abriéndose la chaqueta para mostrar dos corazones brillantes en su pecho, con un texto grande y llamativo a la izquierda. · colores azul; amarillo; blanco; rojo · ilustracion_dedicada
-**Título:** afirmacion · brecha: ¿Cómo es posible que su corazón se parara y pudiera seguir corriendo sin morir? · promesa vs contenido: El título y la miniatura prometen una historia extrema sobre el corazón y resistencia física, lo cual se alinea perfectamente con la trama de descubrir que tiene dos corazones y una resistencia sobrehumana.
+**Miniatura:** «NADIE TE VE» · El personaje pequeño está en el centro, flanqueado por un objeto cotidiano gigante a la izquierda y un personaje adulto grande a la derecha. · colores amarillo; morado; negro; blanco · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: Qué sucede si te haces pequeño progresivamente y cómo intentas sobrevivir sin ser visto · promesa vs contenido: Cumple la promesa, ya que muestra visualmente la premisa del encogimiento y el conflicto de esconderse de los demás
 
 **Por qué funciona (hipótesis):**
-- Utiliza un concepto fantástico (dos corazones) integrado en una historia humana y emocional relatable.
-- Estructura narrativa clara de superación, dilema y sacrificio por amor.
-- Uso magistral de datos científicos reales mezclados con ficción.
+- Combina la fascinación por la miniatura (estilo 'Cariño, he encogido a los niños') con reglas matemáticas claras y visuales.
+- Genera tensión constante basada en un temporizador implícito y el riesgo de ser descubierto por la familia.
+- Utiliza el humor visual mediante la interacción desproporcionada con objetos cotidianos gigantes.
 **Debilidades:**
-- La premisa biológica es físicamente imposible, lo que puede romper la suspensión de la incredulidad en espectadores muy científicos.
-
-### What If Gravity Got Weaker and Couldn't Stop?
-https://youtu.be/5RSCK6a27fA · Minute Zero · 51,000 vistas · x1.15 · 9 min
-
-**Resumen:** Simulación en primera persona de una disminución progresiva de la gravedad terrestre, explorando cómo la caída libre de los objetos se alarga, el aire pierde densidad y el planeta entero comienza a disgregarse hacia el espacio.
-**Formato:** pov_segunda_persona
-
-**Gancho** (pregunta_hipotetica, 0–12 s): «This was your park. Nothing is holding it down any more. What if gravity got weaker and couldn't stop?» — Plantea un escenario familiar y cotidiano (un parque infantil) y lo desestabiliza de inmediato mediante una pregunta radical que activa la curiosidad física.
-**Planteamiento:** Se introduce al espectador en un vecindario normal donde la pelota de baloncesto cae ligeramente más tarde de lo habitual, evidenciando una pérdida inicial de gravedad.
-**Estructura:**
-- 0 s · gancho · Introducción: Presentación del escenario del parque y la premisa de la pérdida de gravedad.
-- 12 s · escalada · Gravedad marciana: La gravedad baja al 70%, permitiendo mates imposibles y saltos elevados.
-- 140 s · escalada · Gravedad lunar y presión atmosférica: El peso desciende al nivel de la Luna, el agua hierve a menor temperatura y los saltos duran segundos.
-- 340 s · climax · Gravedad de Ceres y fuga de aire: El aire se vuelve tan tenue que la atmósfera comienza a escapar al espacio y el cielo se oscurece.
-- 540 s · resolucion · Desintegración del ecuador: Sin gravedad para contrarrestar la rotación, el suelo y los objetos se desprenden hacia el vacío.
-**Retención:**
-- 12 s · contador_creciente: El panel HUD lateral que muestra el peso decreciente en libras y la altura del salto.
-- 40 s · bucle_abierto: Lista de hitos físicos por superar (ej. 'Air as thin as Everest', 'Water boils', etc.).
-- 240 s · cuenta_atras: El tiempo que pasas en el aire durante los saltos (de 1 segundo a más de 8 segundos).
-**Transiciones:** Frases puente en voz en off conectadas con la acción de saltar ('Try one jump', 'Bend your knees. Jump') y progresión de los marcadores HUD.
-**Escalada:** Comienza con una ligera anomalía en una pelota de baloncesto, escala paso a paso a gravedad lunar, pérdida de atmósfera, cielo negro y finalmente la desintegración total del suelo por la fuerza centrífuga.
-**Final:** conclusion_reflexiva — El parque entero flota desintegrado en hexágonos mientras el usuario flota sin peso a millas de altura, recordando que la gravedad era lo único que mantenía todo unido.
-
-**Voz:** humana, masculina, inglés británico · tono calmado, reflexivo y ligeramente melancólico · velocidad lenta · pausas: frecuentes y deliberadas para enfatizar el asombro · énfasis: en cifras de peso, distancias de salto y fenómenos físicos · emoción: asombro contemplativo · relación con imagen: describe exactamente lo que el HUD y la simulación muestran en pantalla
-
-**Visual:** 3d_low_poly · estética de simulador interactivo limpio con HUD analítico flotante · paleta #2A6F97, #E0A96D, #264653, #FFFFFF, #000000
-- Personajes: ausencia de personajes visibles, perspectiva en primera persona (POV)
-- Escenarios: un barrio residencial suburbano estadounidense modélico con un parque central, fuente y cancha de baloncesto
-- Iluminación: luz diurna cálida que evoluciona hacia el atardecer y finalmente a cielo nocturno estrellado
-- Cámara: cámara en primera persona simulando los pasos del usuario, elevándose gradualmente con cada salto de decenas a miles de pies
-- Transiciones: corte directo; elevación continua de la cámara
-- Efectos: partículas de agua ascendentes en la fuente; burbujas gigantes de agua; grietas hexagonales luminosas en el suelo; hojas desprendiéndose de los árboles
-- Conceptos abstractos: visualización mediante un HUD estilo videojuego con datos de peso, presión atmosférica y barras de progreso de 11 hitos físicos
-- Textos/HUD: tipografía sans-serif limpia y moderna, ubicada en esquinas superior izquierda y derecha con datos numéricos en tiempo real
-
-**Edición:** ritmo lento · plano medio ≈540 s · 2 cambios/min
-- Música: ambient minimalista y atmosférico con sintetizadores suaves que aumentan en tensión conforme sube la escala
-- SFX: efectos sutiles de pisadas que desaparecen, goteo de agua, viento tenue
-- Anti-repetición: None
-- Gancho medido (4 fps): {'cortes_en_gancho': 2, 'plano_medio_gancho_s': 20.0, 'cortes_por_min_gancho': 2.0} · primer fotograma: Vista cenital en 3D de un vecindario estilizado con una cancha de baloncesto y burbujas flotantes, generando curiosidad visual inmediata que detiene el scroll.
-
-**Miniatura:** «ONE JUMP 5.7m AND STILL GETTING LIGHTER Over your street.» · Plano general de una calle residencial con vegetación y una bandera de Estados Unidos ondeando, con superposición de texto tipográfico claro a la izquierda. · colores verde; azul; blanco; rojo · captura_del_video
-**Título:** pregunta_what_if · brecha: Deja abierta la incógnita de cuáles son las consecuencias extremas e imparables de una pérdida total de gravedad. · promesa vs contenido: El vídeo cumple perfectamente, ya que muestra visualmente cómo la disminución de la gravedad hace que los saltos sean cada vez más altos hasta que la atmósfera y el planeta se desintegran.
-
-**Por qué funciona (hipótesis):**
-- Utiliza una interfaz HUD de videojuego hiperrealista que convierte datos científicos complejos en métricas comprensibles y gamificadas.
-- El ritmo contemplativo y poético contrasta con la naturaleza apocalíptica del escenario científico.
-- Empieza con un detalle minúsculo (una pelota que cae tarde) y escala gradualmente hasta la destrucción planetaria.
-**Debilidades:**
-- La duración de 9 minutos puede volverse repetitiva para espectadores que busquen acción rápida.
-- Los conceptos físicos complejos (presión de vapor, velocidad de escape) se simplifican al extremo.
+- El ritmo tan acelerado de microcambios de escala puede fatigar al espectador en algunos tramos intermedios.
 
 ### Part 2: 1,000,000 Years Later, the Island Dogs Went Back to the Sea
-https://youtu.be/0nS47GX6sBk · Simulation exe · 67,000 vistas · x1.0 · 9 min
+https://youtu.be/0nS47GX6sBk · Simulation exe · 73,717 vistas · x1.33 · 9 min
 
 **Resumen:** Un documental especulativo con estética low-poly que narra cómo dos perros aislados en una isla durante un millón de años evolucionan, mediante selección natural impulsada por ciclos glaciares, hacia una nueva especie acuática. El vídeo utiliza una mezcla de datos biológicos reales y extrapolaciones hipotéticas para explicar procesos evolutivos a largo plazo.
 **Formato:** documental
@@ -3539,57 +3476,104 @@ https://youtu.be/0nS47GX6sBk · Simulation exe · 67,000 vistas · x1.0 · 9 min
 - La extrapolación evolutiva es altamente especulativa y podría ser cuestionada por expertos en biología.
 - La estructura del vídeo es algo repetitiva al saltar entre décadas.
 
-### How did the Ancient Egyptians survive the desert heat?
-https://youtu.be/ELk0tl7RZL0 · Homo Curioso · 147,000 vistas · x0.93 · 23 min
+### What If Gravity Got Weaker and Couldn't Stop?
+https://youtu.be/5RSCK6a27fA · Minute Zero · 51,432 vistas · x1.34 · 9 min
 
-**Resumen:** El video explica mediante una narrativa humorística y visual cómo los antiguos egipcios lograron sobrevivir a las extremas condiciones climáticas del desierto. Se analiza su arquitectura, alimentación y adaptación fisiológica, demostrando cómo aprovecharon recursos básicos sin necesidad de tecnología moderna. El contenido combina hechos históricos con explicaciones científicas de termodinámica y fisiología, manteniendo un estilo didáctico.
-**Formato:** narrador_explicativo
+**Resumen:** Simulación en primera persona de una disminución progresiva de la gravedad terrestre, explorando cómo la caída libre de los objetos se alarga, el aire pierde densidad y el planeta entero comienza a disgregarse hacia el espacio.
+**Formato:** pov_segunda_persona
 
-**Gancho** (in_media_res, 0–5 s): «Es mediodía en Tebas. Estamos en el año 1350 antes de Cristo y hace, siendo conservadores, unos 43 grados.» — Establece el escenario, el tiempo y un problema inmediato (el calor) de forma directa y envolvente.
-**Planteamiento:** Plantea el problema de la supervivencia en un entorno desértico hostil utilizando la falta de tecnología moderna (aire acondicionado, refrigeración) como contraste.
+**Gancho** (pregunta_hipotetica, 0–12 s): «This was your park. Nothing is holding it down any more. What if gravity got weaker and couldn't stop?» — Plantea un escenario familiar y cotidiano (un parque infantil) y lo desestabiliza de inmediato mediante una pregunta radical que activa la curiosidad física.
+**Planteamiento:** Se introduce al espectador en un vecindario normal donde la pelota de baloncesto cae ligeramente más tarde de lo habitual, evidenciando una pérdida inicial de gravedad.
 **Estructura:**
-- 0 s · gancho · Introducción: Escenario inicial en el Egipto antiguo.
-- 48 s · contexto · El problema de la supervivencia: La ingeniería necesaria para mantener a millones de personas vivas.
-- 255 s · escalada · El factor sudor: Análisis fisiológico del enfriamiento corporal.
-- 503 s · escalada · Solución 1: Arquitectura (el adobe): El adobe como material térmico.
-- 735 s · escalada · Solución 2: Atrapavientos (Malqaf): Arquitectura de ventilación pasiva.
-- 944 s · escalada · Solución 3: La ropa (lino): Propiedades del lino frente al algodón.
-- 1251 s · giro · La importancia de la dieta: Cerveza, sal y dieta como gestión de electrolitos.
-- 1016 s · climax · Gestión del tiempo y trabajo: Rutinas laborales alineadas con el clima.
-- 1100 s · resolucion · Medicina y supervivencia final: Uso de papiros médicos y sabiduría popular.
-- 1140 s · recap · Conclusión: El desierto como herramienta de civilización.
+- 0 s · gancho · Introducción: Presentación del escenario del parque y la premisa de la pérdida de gravedad.
+- 12 s · escalada · Gravedad marciana: La gravedad baja al 70%, permitiendo mates imposibles y saltos elevados.
+- 140 s · escalada · Gravedad lunar y presión atmosférica: El peso desciende al nivel de la Luna, el agua hierve a menor temperatura y los saltos duran segundos.
+- 340 s · climax · Gravedad de Ceres y fuga de aire: El aire se vuelve tan tenue que la atmósfera comienza a escapar al espacio y el cielo se oscurece.
+- 540 s · resolucion · Desintegración del ecuador: Sin gravedad para contrarrestar la rotación, el suelo y los objetos se desprenden hacia el vacío.
 **Retención:**
-- 48 s · pregunta_al_espectador: ¿Tú crees que los antiguos egipcios sufrían el calor a puro aguante...?
-- 255 s · interrupcion_de_patron: Cambio de tema hacia el 'menos glamuroso' sudor.
-- 1300 s · revelacion_gradual: Explicación de por qué la cerveza era seguridad alimentaria y no solo bebida.
-**Transiciones:** Utiliza frases puente que conectan la necesidad fisiológica o ambiental con la solución técnica implementada por los egipcios.
-**Escalada:** La tensión aumenta al presentar el desafío del calor extremo y se libera gradualmente al mostrar cómo cada solución ingeniosa resolvía el problema de manera simple pero efectiva.
-**Final:** conclusion_reflexiva — Reflexiona sobre cómo los egipcios resolvieron problemas modernos con soluciones ancestrales, concluyendo que la inteligencia y la observación fueron su mejor herramienta.
+- 12 s · contador_creciente: El panel HUD lateral que muestra el peso decreciente en libras y la altura del salto.
+- 40 s · bucle_abierto: Lista de hitos físicos por superar (ej. 'Air as thin as Everest', 'Water boils', etc.).
+- 240 s · cuenta_atras: El tiempo que pasas en el aire durante los saltos (de 1 segundo a más de 8 segundos).
+**Transiciones:** Frases puente en voz en off conectadas con la acción de saltar ('Try one jump', 'Bend your knees. Jump') y progresión de los marcadores HUD.
+**Escalada:** Comienza con una ligera anomalía en una pelota de baloncesto, escala paso a paso a gravedad lunar, pérdida de atmósfera, cielo negro y finalmente la desintegración total del suelo por la fuerza centrífuga.
+**Final:** conclusion_reflexiva — El parque entero flota desintegrado en hexágonos mientras el usuario flota sin peso a millas de altura, recordando que la gravedad era lo único que mantenía todo unido.
 
-**Voz:** humana, masculina, español · tono cercano, dinámico y ligeramente irónico · velocidad media · pausas: estratégicas para dar humor y permitir la comprensión · énfasis: en palabras técnicas o conceptos clave · emoción: entusiasta y curiosa · relación con imagen: directa y descriptiva, complementaria
+**Voz:** humana, masculina, inglés británico · tono calmado, reflexivo y ligeramente melancólico · velocidad lenta · pausas: frecuentes y deliberadas para enfatizar el asombro · énfasis: en cifras de peso, distancias de salto y fenómenos físicos · emoción: asombro contemplativo · relación con imagen: describe exactamente lo que el HUD y la simulación muestran en pantalla
 
-**Visual:** 2d_ilustrada · estilo stickman (dibujos lineales simples) · paleta naranja, amarillo, azul, ocre
-- Personajes: stickman con ropa de época egipcia
-- Escenarios: desierto estilizado con pirámides, casas de adobe y elementos técnicos
-- Iluminación: cálida y brillante
-- Cámara: planos generales para contexto, planos medios para detalles
-- Transiciones: cortes directos
-- Efectos: flechas de movimiento de aire; iconografía simple de termómetros y engranajes
-- Conceptos abstractos: uso de esquemas gráficos simples para explicar flujos de aire y física térmica
-- Textos/HUD: tipografía negrita, sans-serif, estilo hecho a mano, usada para títulos y puntos clave
+**Visual:** 3d_low_poly · estética de simulador interactivo limpio con HUD analítico flotante · paleta #2A6F97, #E0A96D, #264653, #FFFFFF, #000000
+- Personajes: ausencia de personajes visibles, perspectiva en primera persona (POV)
+- Escenarios: un barrio residencial suburbano estadounidense modélico con un parque central, fuente y cancha de baloncesto
+- Iluminación: luz diurna cálida que evoluciona hacia el atardecer y finalmente a cielo nocturno estrellado
+- Cámara: cámara en primera persona simulando los pasos del usuario, elevándose gradualmente con cada salto de decenas a miles de pies
+- Transiciones: corte directo; elevación continua de la cámara
+- Efectos: partículas de agua ascendentes en la fuente; burbujas gigantes de agua; grietas hexagonales luminosas en el suelo; hojas desprendiéndose de los árboles
+- Conceptos abstractos: visualización mediante un HUD estilo videojuego con datos de peso, presión atmosférica y barras de progreso de 11 hitos físicos
+- Textos/HUD: tipografía sans-serif limpia y moderna, ubicada en esquinas superior izquierda y derecha con datos numéricos en tiempo real
 
-**Edición:** ritmo medio · plano medio ≈3 s · 20 cambios/min
-- Música: instrumental, ritmo de intriga y ritmo ligero en los descubrimientos
-- SFX: ['sonidos de viento', 'golpes en piedra', 'líquidos sirviéndose']
-- Anti-repetición: constante cambio de escenarios y esquemas explicativos técnicos
-- Gancho medido (4 fps): {'cortes_en_gancho': 16, 'plano_medio_gancho_s': 3.53, 'cortes_por_min_gancho': 16.0} · primer fotograma: Un hombre de la prehistoria en el desierto bajo un sol abrasador, con una expresión de desconcierto. Detiene el scroll por el contraste visual y la curiosidad sobre cómo sobrevivía.
+**Edición:** ritmo lento · plano medio ≈540 s · 2 cambios/min
+- Música: ambient minimalista y atmosférico con sintetizadores suaves que aumentan en tensión conforme sube la escala
+- SFX: efectos sutiles de pisadas que desaparecen, goteo de agua, viento tenue
+- Anti-repetición: None
+- Gancho medido (4 fps): {'cortes_en_gancho': 2, 'plano_medio_gancho_s': 20.0, 'cortes_por_min_gancho': 2.0} · primer fotograma: Vista cenital en 3D de un vecindario estilizado con una cancha de baloncesto y burbujas flotantes, generando curiosidad visual inmediata que detiene el scroll.
 
-**Miniatura:** «50°C» · El sol a la izquierda, personaje central en el medio y termómetro grande a la derecha · colores amarillo; naranja; rojo; marrón · ilustracion_dedicada
-**Título:** pregunta_otra · brecha: ¿Cómo era posible aguantar temperaturas tan mortales sin tecnología moderna? · promesa vs contenido: El contenido cumple la promesa, explicando técnicamente los mecanismos de supervivencia sugeridos por el título y la miniatura.
+**Miniatura:** «ONE JUMP 5.7m AND STILL GETTING LIGHTER Over your street.» · Plano general de una calle residencial con vegetación y una bandera de Estados Unidos ondeando, con superposición de texto tipográfico claro a la izquierda. · colores verde; azul; blanco; rojo · captura_del_video
+**Título:** pregunta_what_if · brecha: Deja abierta la incógnita de cuáles son las consecuencias extremas e imparables de una pérdida total de gravedad. · promesa vs contenido: El vídeo cumple perfectamente, ya que muestra visualmente cómo la disminución de la gravedad hace que los saltos sean cada vez más altos hasta que la atmósfera y el planeta se desintegran.
 
 **Por qué funciona (hipótesis):**
-- Simplificación extrema de conceptos complejos (termodinámica, fisiología) mediante visuales stickman.
-- El tono humorístico del narrador rompe la frialdad de los datos históricos.
-- Brecha de curiosidad constante: responder a preguntas que el espectador ni sabía que tenía.
+- Utiliza una interfaz HUD de videojuego hiperrealista que convierte datos científicos complejos en métricas comprensibles y gamificadas.
+- El ritmo contemplativo y poético contrasta con la naturaleza apocalíptica del escenario científico.
+- Empieza con un detalle minúsculo (una pelota que cae tarde) y escala gradualmente hasta la destrucción planetaria.
 **Debilidades:**
-- La repetición excesiva de la estética stickman podría aburrir a algunos usuarios de alto nivel de madurez visual.
+- La duración de 9 minutos puede volverse repetitiva para espectadores que busquen acción rápida.
+- Los conceptos físicos complejos (presión de vapor, velocidad de escape) se simplifican al extremo.
+
+### ¿Qué Pasaría si Fueras la Última Mujer de la Tierra?
+https://youtu.be/xh8SOBhqrqM · YsiVerso · 222,996 vistas · x1.0 · 7 min
+
+**Resumen:** Vídeo hipotético en tono narrativo y humorístico que plantea qué pasaría si una mujer fuera la última superviviente de su género en la Tierra, explorando la escalada de atención masculina, la crisis demográfica y la solución tecnológica.
+**Formato:** historia_personaje
+
+**Gancho** (in_media_res, 0–10 s): «Sábado. Tu mejor amiga te convenció de venir a pilates. Va a ser relajante, dijo. Entre las alumnas hay un solo hombre, Raúl. Vino por su novia.» — Sitúa al espectador inmediatamente en una escena cotidiana y aparentemente normal antes de romper la realidad con un giro masivo.
+**Planteamiento:** Se presenta la premisa de que a las 9:00 AM todas las mujeres del planeta desaparecen instantáneamente, excepto la protagonista.
+**Estructura:**
+- 0 s · gancho · La desaparición: Desaparecen todas las mujeres del planeta a las 9 en punto, excepto la protagonista.
+- 122 s · escalada · 1. Todos quieren contigo: El acoso masivo de 4000 millones de hombres intentando conquistarla.
+- 251 s · giro · 2. El problema: La crisis demográfica: no hay bebés porque no hay úteros ni óvulos.
+- 419 s · resolucion · 4. Los papás: La humanidad se salva mediante úteros artificiales y clases masivas de pañales.
+- 399 s · recap · Año 10 y conclusión: Diez años después, la rutina se estabiliza con su pareja y su hija.
+- 454 s · cta · Outro: Pregunta final al espectador sobre qué haría el primer día.
+**Retención:**
+- 48 s · contador_creciente: Contador de llamadas globales disparándose hasta saturar la red.
+- 196 s · escalada_de_apuestas: De 4000 millones de perfiles de citas a 100 hombres haciendo lagartijas en la ventana.
+- 308 s · pregunta_al_espectador: Pregunta final interactiva invitando a comentar.
+**Transiciones:** Uso de saltos temporales ('10 minutos después', 'A la semana'), cambios geográficos en el globo terráqueo y frases puente narradas con tono irónico.
+**Escalada:** Crece desde la confusión inicial en una clase de pilates hasta una saturación global de llamadas y pretendientes, luego evoluciona hacia el drama biológico de la extinción y culmina en la industrialización de úteros artificiales y clases masivas de crianza.
+**Final:** conclusion_reflexiva — La protagonista reflexiona sobre si ser la última mujer fue un sueño o una pesadilla, cerrando con una pregunta directa al espectador.
+
+**Voz:** humana, masculina, español latino neutro · tono calmado, irónico, conversacional · velocidad media · pausas: estratégicas para dar punchlines de humor · énfasis: en cifras extremas y situaciones absurdas · emoción: humor negro e intriga · relación con imagen: describe exactamente y con timing cómico lo que ocurre en pantalla
+
+**Visual:** 3d_low_poly · minimalista tipo vector 3D con personajes negros estilizados sin rostro (ojos blancos o corazones) · paleta #2d2d2d, #ff6b81, #f1f2f6, #ffa502, #3742fa
+- Personajes: protagonista femenina con pelo largo marrón y blusa rosa, rodeada de personajes masculinos con avatares minimalistas
+- Escenarios: estudio de pilates, calles urbanas de ciudad genérica, laboratorios futuristas, estadios de fútbol
+- Iluminación: luminosa diurna y transiciones a atardecer/noche con luces artificiales
+- Cámara: planos generales cenitales del planeta, planos medios en la calle, travellings laterales en pasillos y estadios
+- Transiciones: cortes directos; zooms hacia el globo terráqueo; fundidos rápidos
+- Efectos: partículas brillantes; corazones flotantes; humo en laboratorios
+- Conceptos abstractos: mapas 3D del planeta con líneas rojas de llamadas, gráficos de barras temporales, relojes de arena
+- Textos/HUD: tipografía sans-serif limpia en cuadros de texto estilo interfaz moderna tipo app o HUD de videojuego
+
+**Edición:** ritmo medio · plano medio ≈4 s · 15 cambios/min
+- Música: pistas instrumentales alegres, misteriosas y de tensión que acompañan el tono humorístico y dramático
+- SFX: notificaciones de móvil, llantos de bebé, zumbido de drones, música de banda de música
+- Anti-repetición: cambios constantes de escenario (clase, calle, hospital, avión, laboratorio, estadio) y variaciones en las formas de acoso masculino
+- Gancho medido (4 fps): {'cortes_en_gancho': 13, 'plano_medio_gancho_s': 4.29, 'cortes_por_min_gancho': 13.0} · primer fotograma: Una clase de pilates animada con varias mujeres y un hombre en un estudio moderno, estilo caricatura limpia 3D. Detiene el scroll por el contraste visual y la premisa curiosa.
+
+**Miniatura:** «UNA ¡MUJER!» · Una mujer en el centro rodeada de numerosos hombres oscurecidos con rostros brillantes y sombríos, generando un contraste focal directo. · colores azul; negro; amarillo; rosa · ilustracion_dedicada
+**Título:** pregunta_what_if · brecha: ¿Cómo reaccionaría el mundo y qué consecuencias tendría ser la única mujer superviviente? · promesa vs contenido: Cumple perfectamente, ya que el vídeo narra en tono humorístico las consecuencias de ser la última mujer.
+
+**Por qué funciona (hipótesis):**
+- Combina un tropo clásico de ciencia ficción apocalíptica con un tono de comedia absurda y cotidiana.
+- Utiliza visuales minimalistas y limpios con una gran cantidad de mordazas visuales y gags de fondo.
+- Mantiene un ritmo dinámico mediante la progresión de la escala (de un pretendiente a miles de millones).
+**Debilidades:**
+- La premisa es lógicamente absurda y roza la comedia romántica cliché, lo que puede alienar a espectadores que busquen ciencia ficción dura.
