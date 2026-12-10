@@ -103,7 +103,7 @@ Dependencias de Python: solo `requests` (ya presente) y `sqlite3` (incluido). Si
 
 ## 6. Clave de YouTube (opcional, recomendado)
 1. Google Cloud Console → crea un proyecto → habilita "YouTube Data API v3" → Credenciales → Clave de API.
-2. En este entorno de Claude, guárdala como secreto de red para `www.googleapis.com` (cabecera `x-goog-api-key`), o fuera de él `export YOUTUBE_API_KEY=...`.
+2. En el entorno de Claude: menú del entorno → Edit → Network secrets → host `www.googleapis.com`, cabecera `x-goog-api-key`, valor = tu clave (el formulario automático no admite esa cabecera). Fuera de Claude: `export YOUTUBE_API_KEY=...`.
 3. `python3 -m studio discover -q "what if" -q "qué pasaría si" --niche what-if --lang es` y `python3 -m studio refresh` (instantáneas de crecimiento).
 
 ## 7. Uso legal y ético

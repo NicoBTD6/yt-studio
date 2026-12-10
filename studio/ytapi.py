@@ -16,10 +16,14 @@ class NoKey(RuntimeError):
 
 
 def _get(path, **params):
-    if not YT_KEY:
-        raise NoKey("Falta YOUTUBE_API_KEY (ver README, sección 'Clave de YouTube').")
-    params["key"] = YT_KEY
-    r = requests.get(f"{YT_BASE}/{path}", params=params, timeout=60)
+    # Con YOUTUBE_API_KEY se envía la clave; si no, se manda un valor ficticio en la cabecera
+    # y el proxy del entorno de Claude lo sustituye por el secreto de red guardado.
+    headers = {"x-goog-api-key": YT_KEY or "dummy"}
+    r = requests.get(f"{YT_BASE}/{path}", params=params, headers=headers, timeout=60)
+    if r.status_code in (400, 403) and ("API key" in r.text or "PERMISSION_DENIED" in r.text):
+        raise NoKey("La YouTube Data API rechaza la clave: añade YOUTUBE_API_KEY o el secreto de red "
+                    "(host www.googleapis.com, cabecera x-goog-api-key). Ver README sección 6. "
+                    f"Respuesta: {r.text[:200]}")
     r.raise_for_status()
     return r.json()
 
