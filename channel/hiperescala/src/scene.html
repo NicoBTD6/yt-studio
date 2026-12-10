@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Hiperescala — branding</title>
+<style>
+  @font-face { font-family: "Archivo Black"; src: url("node_modules/@fontsource/archivo-black/files/archivo-black-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Space Mono"; font-weight: 400; src: url("node_modules/@fontsource/space-mono/files/space-mono-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Space Mono"; font-weight: 700; src: url("node_modules/@fontsource/space-mono/files/space-mono-latin-700-normal.woff2") format("woff2"); }
+  :root { --navy: #070b1f; --cyan: #2ee6ff; --orange: #ff7a1a; --white: #f4f8ff; }
+  html, body { margin: 0; padding: 0; background: var(--navy); overflow: hidden; }
+  #stage { position: relative; }
+  canvas { display: block; position: absolute; inset: 0; }
+  .ov { position: absolute; inset: 0; pointer-events: none; }
+  .mono { font-family: "Space Mono", monospace; }
+  .title { font-family: "Archivo Black", sans-serif; color: var(--white); letter-spacing: 0.02em; line-height: 1;
+           text-shadow: 0 0 28px rgba(46,230,255,.45), 0 6px 0 rgba(0,0,0,.35); }
+  .label { position: absolute; transform: translateX(-50%); color: var(--cyan); font-size: 24px; font-weight: 700; white-space: nowrap; background: rgba(5,8,22,.85); padding: 2px 10px; border-radius: 6px; }
+</style>
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js",
+  "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
+</head>
+<body>
+<div id="stage"></div>
+<script type="module">
+import * as THREE from "three";
+import { mergeVertices } from "three/addons/utils/BufferGeometryUtils.js";
+
+const mode = new URLSearchParams(location.search).get("mode") || "banner";
+const W = mode === "banner" ? 2560 : 800, H = mode === "banner" ? 1440 : 800;
+const stage = document.getElementById("stage");
+stage.style.width = W + "px"; stage.style.height = H + "px";
+
+// aleatorio con semilla: el render es siempre idéntico
+let seed = 7;
+const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+const C = { navy: 0x070b1f, cyan: 0x2ee6ff, orange: 0xff7a1a, white: 0xf4f8ff };
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: false });
+renderer.setPixelRatio(1);
+renderer.setSize(W, H);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+
+// fondo: degradado azul noche
+const bg = document.createElement("canvas"); bg.width = 4; bg.height = 256;
+const g = bg.getContext("2d"); const gr = g.createLinearGradient(0, 0, 0, 256);
+gr.addColorStop(0, "#050816"); gr.addColorStop(0.55, "#0b1236"); gr.addColorStop(1, "#060a1c");
+g.fillStyle = gr; g.fillRect(0, 0, 4, 256);
+scene.background = new THREE.CanvasTexture(bg); scene.background.colorSpace = THREE.SRGBColorSpace;
+
+// luces: clave cálida, relleno frío y contorno cian
+scene.add(new THREE.HemisphereLight(0x9fb8ff, 0x0a0f2a, 1.1));
+const key = new THREE.DirectionalLight(0xffe2c4, 2.4); key.position.set(-1, 1.4, 1.6); scene.add(key);
+const rim = new THREE.DirectionalLight(C.cyan, 1.6); rim.position.set(1.5, -0.3, -1); scene.add(rim);
+
+// geometría low-poly facetada con color por cara
+function lowpoly(geo, amount, colors) {
+  geo.deleteAttribute("normal"); geo.deleteAttribute("uv");
+  let m = mergeVertices(geo);
+  const p = m.attributes.position;
+  for (let i = 0; i < p.count; i++) {
+    p.setXYZ(i, p.getX(i) * (1 + (rnd() - .5) * amount), p.getY(i) * (1 + (rnd() - .5) * amount), p.getZ(i) * (1 + (rnd() - .5) * amount));
+  }
+  m = m.toNonIndexed();
+  const col = [];
+  for (let f = 0; f < m.attributes.position.count / 3; f++) {
+    const c = new THREE.Color(colors[Math.floor(rnd() * colors.length)]);
+    for (let k = 0; k < 3; k++) col.push(c.r, c.g, c.b);
+  }
+  m.setAttribute("color", new THREE.Float32BufferAttribute(col, 3));
+  m.computeVertexNormals();
+  return m;
+}
+const mat = (extra = {}) => new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: .75, metalness: .05, ...extra });
+const mesh = (geo, m) => { const o = new THREE.Mesh(geo, m); scene.add(o); return o; };
+
+function stars(n, area, size) {
+  const pos = [];
+  for (let i = 0; i < n; i++) pos.push(rnd() * area[0], rnd() * area[1], -500);
+  const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+  scene.add(new THREE.Points(geo, new THREE.PointsMaterial({ color: 0xbfd6ff, size, sizeAttenuation: false, transparent: true, opacity: .7 })));
+}
+
+const ov = document.createElement("div"); ov.className = "ov"; stage.appendChild(ov);
+
+if (mode === "banner") {
+  // cámara ortográfica en píxeles: x = px, y = H - py
+  const cam = new THREE.OrthographicCamera(0, W, H, 0, -3000, 3000);
+  stars(420, [W, H], 2);
+  const base = H - 852;               // línea de suelo (px 880)
+  const tilt = (o) => { o.rotation.set(0.35, -0.5, 0); return o; };
+
+  // 1) átomo (fuera de la zona móvil, decorativo)
+  const atom = tilt(mesh(lowpoly(new THREE.IcosahedronGeometry(16, 0), .25, [C.cyan, 0x7af3ff]), mat({ emissive: 0x0b4a55 })));
+  atom.position.set(400, base + 22, 0);
+  for (let i = 0; i < 3; i++) {
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(30, 1.6, 4, 24), new THREE.MeshBasicMaterial({ color: C.cyan, transparent: true, opacity: .75 }));
+    ring.position.copy(atom.position); ring.rotation.set(1.2, i * 1.05, .3); scene.add(ring);
+  }
+  // 2) persona
+  const person = new THREE.Group(); scene.add(person);
+  const body = new THREE.Mesh(lowpoly(new THREE.CylinderGeometry(7, 9, 34, 6, 1), .05, [C.orange, 0xff9447]), mat()); body.position.y = 17;
+  const head = new THREE.Mesh(lowpoly(new THREE.IcosahedronGeometry(9, 0), .1, [0xf2c9a0, 0xe0b48a]), mat()); head.position.y = 44;
+  person.add(body, head); person.position.set(560, base, 0); person.rotation.y = -0.4;
+  // 3) edificio
+  const bld = new THREE.Group(); scene.add(bld);
+  [[60, 150, 60, 0], [44, 40, 44, 150], [24, 30, 24, 190]].forEach(([w, h, d, y]) => {
+    const b = new THREE.Mesh(lowpoly(new THREE.BoxGeometry(w, h, d), 0, [0x34407a, 0x2a3466, 0x3d4b8f]), mat());
+    b.position.y = y + h / 2; bld.add(b);
+  });
+  const ant = new THREE.Mesh(new THREE.CylinderGeometry(1.5, 1.5, 40, 4), new THREE.MeshBasicMaterial({ color: C.orange })); ant.position.y = 240; bld.add(ant);
+  bld.position.set(660, base, 0); bld.rotation.set(0.25, -0.6, 0);
+  // 4) montaña
+  const mtn = mesh(lowpoly(new THREE.ConeGeometry(115, 300, 7, 3), .18, [0x3b4a7a, 0x2f3c66, 0x46578c]), mat());
+  mtn.position.set(790, base + 150, 0); mtn.rotation.set(0.2, 0.3, 0);
+  const snow = mesh(lowpoly(new THREE.ConeGeometry(36, 86, 7, 1), .12, [C.white, 0xdde8ff]), mat());
+  snow.position.set(790, base + 262, 4); snow.rotation.copy(mtn.rotation);
+  // 5) planeta
+  const planet = mesh(lowpoly(new THREE.IcosahedronGeometry(195, 2), .06, [0x1f6fd1, 0x1a5bb0, 0x2b86e8, 0x2fb38a, 0x258a6c]), mat());
+  planet.position.set(1950, 720, -200); planet.rotation.set(.4, .6, .1);
+  const atmo = new THREE.Mesh(new THREE.IcosahedronGeometry(206, 3), new THREE.MeshBasicMaterial({ color: C.cyan, transparent: true, opacity: .12 }));
+  atmo.position.copy(planet.position); scene.add(atmo);
+  // 6) estrella gigante, cortada por el borde
+  const sun = mesh(lowpoly(new THREE.IcosahedronGeometry(900, 2), .04, [C.orange, 0xff8f33, 0xffa14d, 0xff6a00]),
+                   mat({ emissive: 0xff5a00, emissiveIntensity: .9, roughness: 1 }));
+  sun.position.set(3170, 720, -1500);
+
+  // rejilla tenue bajo el suelo
+  const grid = new THREE.GridHelper(12000, 240, C.cyan, C.cyan);
+  grid.material.transparent = true; grid.material.opacity = .08;
+  grid.position.set(1280, base - 2, 0); grid.rotation.x = 0.35; scene.add(grid);
+
+  renderer.render(scene, cam);
+
+  // regla de escala (HUD) y etiquetas
+  ov.innerHTML = `
+  <svg width="${W}" height="${H}" style="position:absolute;inset:0">
+    <line x1="300" y1="876" x2="2560" y2="876" stroke="#2ee6ff" stroke-width="3" opacity=".9"/>
+    ${[400, 560, 660, 790, 1950, 2330].map(x => `<line x1="${x}" y1="864" x2="${x}" y2="888" stroke="#2ee6ff" stroke-width="3"/>`).join("")}
+    ${Array.from({ length: 90 }, (_, i) => 300 + i * 25).map(x => `<line x1="${x}" y1="871" x2="${x}" y2="881" stroke="#2ee6ff" stroke-width="1.5" opacity=".45"/>`).join("")}
+  </svg>
+  ${[[400, "0,1 nm"], [560, "1,7 m"], [660, "250 m"], [790, "8.848 m"], [1950, "12.742 km"], [2330, "1.392.684 km"]]
+    .map(([x, t]) => `<div class="label mono" style="left:${x}px;top:${892}px;font-size:20px">${t}</div>`).join("")}
+  <div class="mono" style="position:absolute;left:1280px;top:566px;transform:translateX(-50%);color:#2ee6ff;font-size:26px;font-weight:700;letter-spacing:.18em">ZOOM ×10<sup style="font-size:18px">19</sup> →</div>
+  <div class="title" style="position:absolute;left:1280px;top:614px;transform:translateX(-50%);font-size:100px">HIPERESCALA</div>
+  <div class="mono" style="position:absolute;left:1280px;top:742px;transform:translateX(-50%);color:#f4f8ff;font-size:28px;white-space:nowrap;opacity:.92">Llevamos cada idea al límite, <span style="color:#ff7a1a;font-weight:700">número a número.</span></div>
+  `;
+} else {
+  // perfil 800x800: planeta facetado + H + dial de escala
+  const cam = new THREE.PerspectiveCamera(35, 1, 1, 5000); cam.position.set(0, 0, 1000);
+  stars(160, [1600, 1600], 2); scene.children.at(-1).position.set(-800, -800, 0);
+  const planet = mesh(lowpoly(new THREE.IcosahedronGeometry(215, 1), .07, [0x1f6fd1, 0x1a5bb0, 0x2b86e8, 0x163f8a, 0x2fb38a]), mat());
+  planet.rotation.set(.5, .4, .2);
+  const atmo = new THREE.Mesh(new THREE.IcosahedronGeometry(228, 3), new THREE.MeshBasicMaterial({ color: C.cyan, transparent: true, opacity: .13 }));
+  scene.add(atmo);
+  renderer.render(scene, cam);
+  const ticks = [];
+  for (let i = 0; i <= 40; i++) {
+    const a = (-215 + i * (250 / 40)) * Math.PI / 180, big = i % 5 === 0;
+    const r1 = 318, r2 = big ? 288 : 300, hot = i >= 33;
+    ticks.push(`<line x1="${400 + r1 * Math.cos(a)}" y1="${400 + r1 * Math.sin(a)}" x2="${400 + r2 * Math.cos(a)}" y2="${400 + r2 * Math.sin(a)}"
+      stroke="${hot ? "#ff7a1a" : "#2ee6ff"}" stroke-width="${big ? 9 : 5}" stroke-linecap="round"/>`);
+  }
+  ov.innerHTML = `
+  <svg width="800" height="800" style="position:absolute;inset:0">${ticks.join("")}</svg>
+  <div class="title" style="position:absolute;left:0;right:0;top:205px;text-align:center;font-size:400px;text-shadow:0 0 40px rgba(46,230,255,.55),0 12px 0 rgba(0,0,0,.45)">H</div>`;
+}
+document.fonts.ready.then(() => { window.READY = true; });
+</script>
+</body>
+</html>
