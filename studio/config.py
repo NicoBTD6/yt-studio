@@ -15,8 +15,12 @@ PROJECTS = ROOT / "projects"
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "dummy")
 GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
 # Cadena de modelos: si uno falla por saturación/cuota se prueba el siguiente.
+# Para VÍDEO solo modelos completos: los "lite" se probaron y confunden voz/edición
+# (p.ej. atribuyen narrador a vídeos sin voz). Actívalos solo con STUDIO_ALLOW_LITE=1.
+_FULL = "gemini-3.5-flash,gemini-3.6-flash,gemini-3-flash-preview,gemini-3.7-flash,gemini-3.8-flash,gemini-flash-latest"
+_LITE = "gemini-3.5-flash-lite,gemini-flash-lite-latest,gemini-3.1-flash-lite,gemini-3.1-flash-lite-preview"
 VIDEO_MODELS = os.environ.get(
-    "STUDIO_VIDEO_MODELS", "gemini-3.5-flash,gemini-3.6-flash,gemini-3-flash-preview,gemini-3.7-flash,gemini-3.8-flash,gemini-flash-latest,gemini-3.5-flash-lite,gemini-flash-lite-latest,gemini-3.1-flash-lite,gemini-3.1-flash-lite-preview"
+    "STUDIO_VIDEO_MODELS", _FULL + ("," + _LITE if os.environ.get("STUDIO_ALLOW_LITE") == "1" else "")
 ).split(",")
 TEXT_MODELS = os.environ.get(
     "STUDIO_TEXT_MODELS", "gemini-3.5-flash,gemini-3.6-flash,gemini-3-flash-preview,gemini-3.7-flash,gemini-3.8-flash,gemini-flash-latest,gemini-3.5-flash-lite,gemini-flash-lite-latest,gemini-3.1-flash-lite,gemini-3.1-flash-lite-preview"

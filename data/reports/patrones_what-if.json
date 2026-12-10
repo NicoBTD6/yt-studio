@@ -1,6 +1,6 @@
 {
  "nicho": "what-if",
- "aviso": "OBSERVADO = recuento sobre vídeos analizados; no implica causalidad. Muestras pequeñas = poca fiabilidad.",
+ "aviso": "OBSERVADO = recuento sobre vídeos analizados; no implica causalidad. Muestras pequeñas = poca fiabilidad. Los análisis hechos con modelos lite (modelo_lite_pct) son menos fiables en voz y edición: usa `analyze --upgrade`.",
  "observado": {
   "todos": {
    "grupo": "todos los analizados",
@@ -33,6 +33,7 @@
     "comparacion_escala 5% (3)",
     "documental 3% (2)"
    ],
+   "modelo_lite_pct": 75,
    "gancho_tipo": [
     "pregunta_hipotetica 41% (26)",
     "in_media_res 34% (22)",
@@ -190,6 +191,7 @@
     "comparacion_escala 6% (3)",
     "documental 2% (1)"
    ],
+   "modelo_lite_pct": 70,
    "gancho_tipo": [
     "pregunta_hipotetica 43% (23)",
     "in_media_res 28% (15)",
@@ -346,6 +348,7 @@
     "documental 8% (1)",
     "narrador_explicativo 8% (1)"
    ],
+   "modelo_lite_pct": 100,
    "gancho_tipo": [
     "in_media_res 64% (7)",
     "pregunta_hipotetica 27% (3)",
@@ -482,6 +485,7 @@
     "narrador_explicativo 8% (2)",
     "documental 4% (1)"
    ],
+   "modelo_lite_pct": 76,
    "gancho_tipo": [
     "in_media_res 44% (11)",
     "pregunta_hipotetica 20% (5)",
@@ -629,6 +633,7 @@
     "comparacion_escala 8% (3)",
     "documental 2% (1)"
    ],
+   "modelo_lite_pct": 75,
    "gancho_tipo": [
     "pregunta_hipotetica 54% (21)",
     "in_media_res 28% (11)",
@@ -749,40 +754,55 @@
    ]
   }
  },
- "hipotesis_modelo": "gemini-3.1-flash-lite",
+ "hipotesis_modelo": "gemini-3.5-flash-lite",
  "HIPOTESIS": {
   "hipotesis": [
    {
-    "hipotesis": "El formato de 'historia de personaje' con escalada de apuestas maximiza el tiempo de visualización.",
-    "evidencia": "Los vídeos de alto rendimiento utilizan frecuentemente la escalada de apuestas (23% en outliers) frente a formatos puramente explicativos.",
-    "confianza": "media",
-    "como_probarla": "Realizar un test A/B con un mismo guion: una versión centrada en hechos científicos y otra transformando la información en una narrativa con un protagonista que enfrenta retos crecientes."
-   },
-   {
-    "hipotesis": "La brevedad en el plano medio inicial (gancho) es crítica para retener a la audiencia de vídeos 'what-if'.",
-    "evidencia": "Los vídeos con mejor rendimiento (outliers) mantienen una mediana de cambio de plano en el gancho de 3.75s, sugiriendo una necesidad de dinamismo visual temprano.",
+    "hipotesis": "Los ganchos basados en preguntas hipotéticas directas aumentan la retención inicial y el rendimiento general en comparación con otros enfoques.",
+    "evidencia": "El 41% de todos los vídeos analizados y el 43% de los outliers utilizan 'pregunta_hipotetica' como gancho principal.",
     "confianza": "baja",
-    "como_probarla": "Comparar vídeos con ganchos de 3 segundos frente a otros de 10 segundos, midiendo la tasa de retención en los primeros 30 segundos."
+    "como_probarla": "Publicar dos vídeos con la misma temática central: uno empezando con una pregunta hipotética directa y otro con un inicio 'in media res', midiendo la retención en el minuto 1."
    },
    {
-    "hipotesis": "Los títulos con formato 'pregunta what-if' poseen una mayor probabilidad de viralidad que las afirmaciones.",
-    "evidencia": "El 83% de los vídeos con mayor rendimiento usan este formato de título.",
-    "confianza": "alta",
-    "como_probarla": "Analizar CTR de 5 vídeos idénticos en contenido pero variando el título entre pregunta hipotética y afirmación directa."
+    "hipotesis": "El formato de historia de personaje combinada con técnicas de escalada de apuestas impulsa los vídeos a convertirse en outliers.",
+    "evidencia": "El formato 'historia_personaje' domina tanto en general (51%) como en los outliers (47%), acompañado de la técnica 'escalada_de_apuestas' (presente en el 22% de las técnicas).",
+    "confianza": "baja",
+    "como_probarla": "Crear una serie de vídeos donde la mitad sigan una estructura puramente informativa y la otra mitad sigan una narrativa centrada en un personaje que sufre una progresión extrema y acumulativa."
+   },
+   {
+    "hipotesis": "Las miniaturas con ilustraciones dedicadas y un número bajo de palabras (mediana de 3) generan mejores CTRs y superan la mediana de visualizaciones.",
+    "evidencia": "El 85% de los outliers utilizan miniaturas con ilustraciones dedicadas frente a capturas de vídeo.",
+    "confianza": "baja",
+    "como_probarla": "Realizar pruebas A/B de miniaturas en vídeos nuevos alternando entre una captura directa del vídeo y una ilustración personalizada con foco dramático."
    }
   ],
   "oportunidades": [
    {
-    "oportunidad": "Exploración de narrativas basadas en 'miedo o supervivencia' en el mercado español.",
-    "por_que": "El mercado inglés utiliza más el 'misterio' y 'amenazas' (13% combinado), mientras que el español depende mucho de 'preguntas hipotéticas'. Hay un hueco para tonos más oscuros o de suspenso."
+    "oportunidad": "Mayor uso de bucles (loops) al final del vídeo en el mercado hispanohablante.",
+    "por_que": "Mientras que en el mercado inglés el final tipo 'loop' o 'cliffhanger_parte2' tiene mucha presencia (18% cada uno), en español predominan fuertemente las conclusiones reflexivas (64%), desaprovechando la oportunidad de disparar las métricas de visualizaciones repetidas."
    },
    {
-    "oportunidad": "Uso estratégico de los 'bucles' (loops) finales.",
-    "por_que": "El mercado inglés utiliza loops en el 18% de sus vídeos de alto rendimiento, mientras que en español solo se menciona como una técnica minoritaria, lo que podría aumentar artificialmente la retención media por usuario."
+    "oportunidad": "Experimentación con la animación 3D de bajo poligonaje (3d_low_poly) en canales en español.",
+    "por_que": "El mercado inglés utiliza 3D low poly en un 42% de sus vídeos (asociado a altos rendimientos), mientras que en español predomina la animación 2D vectorial e ilustrada, lo que deja un espacio visualmente diferenciador poco explotado."
+   },
+   {
+    "oportunidad": "Diversificación de los tipos de gancho inicial en el mercado anglosajón.",
+    "por_que": "El mercado en inglés confía mayoritariamente en la pregunta hipotética (54%), dejando un hueco claro para captar la atención mediante afirmaciones impactantes o cifras extremas al inicio, que funcionan bien en otros segmentos."
    }
   ],
-  "diferencias_es_en": {
-   "observacion": "Existen diferencias marcadas en estilo narrativo y técnico. El mercado inglés es más experimental con el ritmo (variable 38%) y la técnica de 'contador creciente' (21%), lo que indica un público acostumbrado a estímulos visuales constantes. Por el contrario, el mercado español tiende a ser más tradicional (ritmo medio 72%) y enfocado en la 'historia de personaje' (60%), lo cual sugiere que la audiencia hispana valora más la conexión emocional o la narrativa estructurada que la estimulación visual frenética."
-  }
+  "diferencias_es_en": [
+   {
+    "diferencia": "Duración de los vídeos",
+    "detalle": "Los canales en español tienden a hacer vídeos sustancialmente más largos, con una mediana de duración de 13.23 minutos, frente a los 9.04 minutos de mediana en el mercado inglés."
+   },
+   {
+    "diferencia": "Estilo de animación",
+    "detalle": "En inglés hay una fuerte inclinación hacia el 3D low poly (42%), mientras que el español prioriza la animación 2D vectorial (44%) e ilustrada (20%)."
+   },
+   {
+    "diferencia": "Estructura de cierre",
+    "detalle": "El mercado inglés utiliza más los bucles (18%) y cliffhangers de segunda parte para retener al usuario, en contraste con el mercado en español, donde la conclusión reflexiva acapara el 64% de los finales."
+   }
+  ]
  }
 }

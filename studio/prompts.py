@@ -28,7 +28,9 @@ Devuelve SOLO JSON válido, en español, con esta forma exacta (usa exactamente 
  "debilidades": [""],
  "replicable": {{"elementos_clave": [""], "dificultad_produccion": "baja|media|alta", "herramientas_probables": [""]}}
 }}
-"escena_log": una entrada cada ~20-30 s cubriendo TODO el vídeo. "estructura": todas las secciones. Sé concreto y cita tiempos reales."""
+"escena_log": una entrada cada ~20-30 s cubriendo TODO el vídeo. "estructura": todas las secciones. Sé concreto y cita tiempos reales.
+IMPORTANTE: todos los campos de tiempo (t_s, t_inicio_s, t_fin_s) son SEGUNDOS desde el inicio como número entero (5:30 = 330, nunca 530).
+Las citas literales (texto_literal, frases) van en el IDIOMA ORIGINAL del vídeo, sin traducir; el resto del análisis en español."""
 
 HOOK = """Analiza con precisión los primeros {secs} segundos de este vídeo de YouTube ("{title}"), fotograma a fotograma y escuchando el audio.
 Devuelve SOLO JSON en español:

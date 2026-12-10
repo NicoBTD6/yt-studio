@@ -1,0 +1,179 @@
+{
+ "escenas": [
+  {
+   "n": 1,
+   "t_inicio_s": 0,
+   "t_fin_s": 90,
+   "texto_narracion": "Esta noche, la Luna está un kilómetro más cerca. Mañana, otro. Y pasado mañana, uno más. Nadie puede pararlo. Al principio, es solo una anomalía en las pantallas de los observatorios. Para el mundo, la Luna sigue siendo la misma pálida compañera de siempre. Te sientas en el alféizar de tu ventana, miras al cielo y no notas absolutamente nada. Pero la física no descansa. Si la Luna, que lleva alejándose de nosotros 3 milímetros al año, decide de repente invertir su rumbo y caer hacia la Tierra a mil metros por día... la cuenta atrás para el fin de la civilización acaba de empezar. Y tú vas a vivir cada segundo de ella.",
+   "objetivo": "Establecer el gancho inicial, el ritmo diario de aproximación y la perspectiva en segunda persona.",
+   "planos": [
+    {
+     "dur_s": 4,
+     "descripcion": "Primer plano de un observatorio astronómico con pantallas parpadeando gráficos complejos."
+    },
+    {
+     "dur_s": 4,
+     "descripcion": "HUD digital flotante en pantalla: DISTANCIA: 383,400 KM | DÍA: 1."
+    },
+    {
+     "dur_s": 5,
+     "descripcion": "Plano medio desde la ventana de un apartamento nocturno, mirando hacia una Luna de tamaño aparentemente normal."
+    },
+    {
+     "dur_s": 4,
+     "descripcion": "Macro de la superficie lunar en 3D estilizado, con un vector sutil indicando el avance diario de 1 km."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "t_inicio_s": 90,
+   "t_fin_s": 180,
+   "texto_narracion": "Pasan las semanas. El contador en tu pantalla baja sin piedad. A 350 mil kilómetros, un ojo entrenado ya empieza a notar algo extraño. La Luna se ve... un poco más grande. En las noticias, los científicos restan importancia al asunto. \"No hay peligro de impacto inmediato\" dicen los titulares. Pero las mareas costeras empiezan a comportarse de forma extraña. El agua sube unos centímetros más de lo habitual en cada pleamar. Las zonas bajas de Venecia, Miami y Róterdam empiezan a sufrir inundaciones crónicas. Los sacos de arena ya no sirven. Las familias abandonan sus casas con el agua a las rodillas, mientras miran hacia arriba y descubren que la Luna ya no cabe cómodamente entre los edificios. Ocupa más espacio. Te mira fijamente. Pero esto es solo el prólogo. Lo peor ocurre bajo tus pies.",
+   "objetivo": "Mostrar la Fase 1: las primeras semanas, el incremento visual de la Luna y las primeras inundaciones costeras.",
+   "planos": [
+    {
+     "dur_s": 4,
+     "descripcion": "HUD actualizado: DISTANCIA: 350,000 KM | DÍA: 34."
+    },
+    {
+     "dur_s": 4,
+     "descripcion": "Telediario en pantalla de televisión con titulares alarmantes y gráficos de mareas."
+    },
+    {
+     "dur_s": 5,
+     "descripcion": "Vista a nivel de calle en Venecia: agua desbordando los canales y cubriendo los adoquines."
+    },
+    {
+     "dur_s": 4,
+     "descripcion": "Plano contrapicado desde un callejón urbano donde la Luna se ve notablemente sobredimensionada."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "t_inicio_s": 180,
+   "t_fin_s": 330,
+   "texto_narracion": "¿Qué pasa cuando la gravedad de un cuerpo de 73 trillones de toneladas se acerca un 25% más de golpe? La Tierra no es una roca sólida; es una cáscara frágil flotando sobre magma. A los cien días, la marea terrestre —la deformación física de la corteza sólida bajo la atracción lunar— empieza a desgarrar las fallas geológicas. Te despiertas a las tres de la mañana con un temblor. No es una noticia lejana; es el suelo de tu casa crujiendo. Un terremoto de magnitud 6 sacude tu ciudad. Al día siguiente, otro. Y al siguiente, también. El vulcanismo global se dispara. Volcanes que llevaban mil años dormidos en los Andes, en Islandia y en el cinturón de fuego del Pacífico despiertan con una furia inusitada. El cielo diurno empieza a teñirse de gris. Y por la noche... la Luna ya no es un disco plateado. Es una cicatriz gigante que domina la mitad del firmamento. Y te haces la gran pregunta: si la Tierra se está rompiendo... ¿cuánto falta para que el cielo entero se caiga sobre nuestras cabezas? Quédate, porque los números que verás a continuación desafían la lógica.",
+   "objetivo": "Desarrollar la Fase 2: sismicidad extrema, deformación de la corteza y vulcanismo global.",
+   "planos": [
+    {
+     "dur_s": 4,
+     "descripcion": "HUD: DISTANCIA: 284,400 KM | DÍA: 100 con parpadeo de advertencia."
+    },
+    {
+     "dur_s": 4,
+     "descripcion": "Animación 3D de la Tierra mostrando ondas de marea terrestre deformando la corteza."
+    },
+    {
+     "dur_s": 5,
+     "descripcion": "Interior de una habitación temblando violentamente, lámparas oscilando y grietas en la pared."
+    },
+    {
+     "dur_s": 4,
+     "descripcion": "Plano general de una cadena montañosa con múltiples volcanes erupcionando simultáneamente."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "t_inicio_s": 330,
+   "t_fin_s": 510,
+   "texto_narracion": "Hemos cruzado la marca de los 150 mil kilómetros. La Luna está tan cerca que su gravedad empieza a competir directamente con la de la Tierra. Las mareas oceánicas ya no son subidas y bajadas diarias: son monstruosas murallas de agua de cientos de metros de altura que barren los litorales dos veces al día. Las ciudades costeras del planeta han dejado de existir. La población mundial se ha hacinado en el interior de los continentes. Pero hay algo más aterrador que el agua. Debido al tirón gravitacional extremo, la atmósfera terrestre comienza a deformarse. En las zonas donde la Luna se alinea directamente sobre el horizonte, el aire es literalmente succionado hacia arriba, hacia el espacio exterior. En esas regiones, respirar se vuelve una agonía. Tienes que llevar una máscara de oxígeno incluso a nivel del mar. El clima global colapsa. Corrientes de aire huracanadas cruzan continentes enteros mientras el calor de la fricción y la furia volcánica asfixian el planeta. El contador sigue bajando. Faltas semanas. Y lo que vas a ver en el cielo va a cambiar la historia de la humanidad para siempre.",
+   "objetivo": "Presentar la Fase 3: megatsunamis, colapso atmosférico y pérdida de presión en zonas alineadas.",
+   "planos": [
+    {
+     "dur_s": 4,
+     "descripcion": "HUD: DISTANCIA: 150,000 KM | DÍA: 234."
+    },
+    {
+     "dur_s": 5,
+     "descripcion": "Simulación cinemática de una ola de más de 100 metros arrasando rascacielos costeros."
+    },
+    {
+     "dur_s": 4,
+     "descripcion": "Primer plano de una persona con máscara de oxígeno industrial en una calle azotada por vientos huracanados."
+    },
+    {
+     "dur_s": 4,
+     "descripcion": "Vista espacial de la Tierra mostrando la atmósfera distendiéndose hacia la Luna cercana."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "t_inicio_s": 510,
+   "t_fin_s": 630,
+   "texto_narracion": "Estamos en el umbral. A solo 20 mil kilómetros de la superficie terrestre. Si miras al cielo, la Luna ya no tiene forma redonda. Las fuerzas de marea que la Tierra ejerce sobre ella son tan violentas, tan increíblemente brutales, que la están estirando. La cara de la Luna que apunta hacia nosotros sufre una atracción gravitatoria mucho mayor que la cara opuesta. Es el famoso Límite de Roche. La gravedad propia de la roca lunar ya no es suficiente para mantener unida su estructura. La Luna está a punto de dejar de existir. En este preciso instante, el mundo entero contiene la respiración. Millones de personas miran por última vez hacia arriba, entendiendo que el destino de la humanidad no va a ser un choque contra un meteorito... sino algo infinitamente más hermoso y aterrador.",
+   "objetivo": "Explicar el Límite de Roche y la deformación plástica del satélite por fuerzas de marea.",
+   "planos": [
+    {
+     "dur_s": 4,
+     "descripcion": "HUD: DISTANCIA: 20,000 KM | DÍA: 364."
+    },
+    {
+     "dur_s": 5,
+     "descripcion": "Primer plano de la Luna deformándose en forma de elipsoide gigante sobre el cielo nocturno."
+    },
+    {
+     "dur_s": 4,
+     "descripcion": "Detalle 3D de fallas y grietas titánicas abriéndose en la superficie lunar con magma brillando."
+    },
+    {
+     "dur_s": 4,
+     "descripcion": "Muchedumbre en una plaza urbana mirando al cielo con expresiones de asombro y terror."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "t_inicio_s": 630,
+   "t_fin_s": 720,
+   "texto_narracion": "No hay impacto. La Luna no cae de golpe sobre las ciudades. En su lugar, a 18 mil kilómetros del centro de la Tierra, la Luna se desgarra. En cuestión de días, los escombros de nuestro antiguo satélite se distribuyen en una órbita perfecta. La Tierra se convierte en un planeta con anillos. Es, sin lugar a dudas, la vista más hermosa que ningún ojo humano ha presenciado jamás. Las noches oscuras han muerto. Un brillo crepuscular permanente baña los continentes destrozados. Por un breve momento, la humanidad cree que se ha salvado. Miras al cielo y lloras de asombro ante la belleza de nuestro nuevo hogar cósmico. Pero la física no tiene compasión.",
+   "objetivo": "Desarrollar el giro final: la fragmentación lunar y el nacimiento de los anillos planetarios.",
+   "planos": [
+    {
+     "dur_s": 4,
+     "descripcion": "HUD: DISTANCIA: 10,000 KM | DÍA: 374."
+    },
+    {
+     "dur_s": 5,
+     "descripcion": "Cámara lenta extrema: explosión y desintegración masiva de la Luna en órbita."
+    },
+    {
+     "dur_s": 4,
+     "descripcion": "Vista orbital de la Tierra rodeada por un anillo brillante de rocas y polvo recién formado."
+    },
+    {
+     "dur_s": 4,
+     "descripcion": "Plano romántico y desolador de un paisaje terrestre bañado por la luz plateada de los nuevos anillos."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "t_inicio_s": 720,
+   "t_fin_s": 810,
+   "texto_narracion": "Un anillo planetario no es una estructura estática. Es una trampa mortal en cámara lenta. Los fragmentos más pequeños del nuevo anillo, atrapados en una órbita inestable, empiezan a perder velocidad. Poco a poco, rozan las capas altas de la atmósfera. Y entonces, comienza la verdadera lluvia. Durante los siguientes diez años, los restos de la Luna caen sobre la Tierra como un bombardeo incesante. Los océanos hierven en las zonas de impacto. La civilización humana se refugia bajo tierra, observando a través de pantallas cómo el cielo de su hermoso planeta anillado se consume en una pira funeraria. El contador en tu pantalla por fin se detiene. Ya no hay Luna. Ya no hay anillos. Solo queda un pálido punto azul, cubierto de cicatrices de fuego, girando solitario en la oscuridad del espacio. Y en el silencio de la noche... te preguntas qué pasaría si el Sol decidiera hacer exactamente lo mismo.",
+   "objetivo": "Concluir con el epílogo de la lluvia de meteoritos por descomposición de los anillos y dejar un gancho para futuros vídeos.",
+   "planos": [
+    {
+     "dur_s": 4,
+     "descripcion": "HUD: DISTANCIA: 0 KM | DÍA: 400."
+    },
+    {
+     "dur_s": 5,
+     "descripcion": "Lluvia masiva de estrellas fugaces incandescentes cruzando todo el firmamento nocturno."
+    },
+    {
+     "dur_s": 4,
+     "descripcion": "Búnker subterráneo con pantallas mostrando el exterior asolado por impactos."
+    },
+    {
+     "dur_s": 5,
+     "descripcion": "HUD final: DISTANCIA: 0 KM | DÍA: 999+ | ESTADO: ÓRBITA LIMPIA, desvaneciéndose a negro."
+    }
+   ]
+  }
+ ]
+}

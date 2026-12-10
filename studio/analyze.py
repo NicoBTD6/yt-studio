@@ -31,6 +31,28 @@ def hook_metrics(h, secs):
             "cortes_por_min_gancho": round(len(cuts) * 60 / secs, 1)}
 
 
+TIME_KEYS = ("t_s", "t_inicio_s", "t_fin_s")
+
+
+def fix_times(obj, dur):
+    """Corrige tiempos escritos como MMSS (5:30 -> 530) cuando superan la duración. Devuelve nº de cambios."""
+    if not dur:
+        return 0
+    n = 0
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k in TIME_KEYS and isinstance(v, (int, float)) and v > dur + 2:
+                mm, ss = divmod(int(v), 100)
+                if ss < 60 and mm * 60 + ss <= dur + 2:
+                    obj[k] = mm * 60 + ss
+                    n += 1
+            else:
+                n += fix_times(v, dur)
+    elif isinstance(obj, list):
+        n += sum(fix_times(x, dur) for x in obj)
+    return n
+
+
 def analyze(con, vid, kinds=("full", "hook", "thumb"), force=False, hook_secs=60):
     m = _meta(con, vid)
     done = {}
@@ -61,6 +83,8 @@ def analyze(con, vid, kinds=("full", "hook", "thumb"), force=False, hook_secs=60
                     [gemini.image_part(f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"), {"text": p}])
             else:
                 continue
+            if kind == "full":
+                fix_times(res, m["duration_s"])
             db.save_analysis(con, vid, kind, model, res, tok)
             done[kind] = f"{model} {tok} tok"
         except gemini.QuotaExhausted:

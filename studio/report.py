@@ -5,6 +5,7 @@ from . import db, metrics, patterns
 from .config import REPORTS
 
 LABELS = {
+    "modelo_lite_pct": "% analizado con modelo lite (menos fiable)",
     "formato": "Formato", "gancho_tipo": "Tipo de gancho", "gancho_duracion_s": "Duración del gancho (s)",
     "final_tipo": "Tipo de final", "tecnicas_retencion": "Técnicas de retención", "voz_tipo": "Voz",
     "voz_genero": "Género de voz", "voz_velocidad": "Velocidad de voz", "ppm": "Palabras/min (estimado)",

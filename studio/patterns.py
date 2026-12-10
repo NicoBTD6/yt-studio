@@ -46,6 +46,7 @@ def collect(con, niche=None):
         vid = r[0]
         if vid not in rows:
             continue
+        rows[vid]["_model"] = con.execute("SELECT model FROM analyses WHERE video_id=? AND kind='full'", (vid,)).fetchone()[0]
         out.append((rows[vid], db.get_analysis(con, vid, "full") or {},
                     db.get_analysis(con, vid, "hook") or {}, db.get_analysis(con, vid, "thumb") or {}))
     return out
@@ -67,6 +68,7 @@ def _group(items, label):
         "engagement": _stats([m["engagement"] for m in meta]),
     }
     g["formato"] = _freq(G(full, "formato"))
+    g["modelo_lite_pct"] = round(100 * sum("lite" in (m.get("_model") or "") for m in meta) / len(meta))
     g["gancho_tipo"] = _freq(G(full, "guion", "gancho", "tipo"))
     g["gancho_duracion_s"] = _stats([_num(x) for x in G(full, "guion", "gancho", "t_fin_s")])
     g["final_tipo"] = _freq(G(full, "guion", "final", "tipo"))
@@ -104,7 +106,8 @@ def digest(con, niche=None, hypotheses=False):
     lang = lambda i: i[0].get("lang") or i[0].get("ch_lang")  # noqa: E731
     d = {
         "nicho": niche or "todos",
-        "aviso": "OBSERVADO = recuento sobre vídeos analizados; no implica causalidad. Muestras pequeñas = poca fiabilidad.",
+        "aviso": "OBSERVADO = recuento sobre vídeos analizados; no implica causalidad. Muestras pequeñas = poca fiabilidad. "
+                 "Los análisis hechos con modelos lite (modelo_lite_pct) son menos fiables en voz y edición: usa `analyze --upgrade`.",
         "observado": {
             "todos": _group(items, "todos los analizados"),
             "outliers_x2": _group(top, "outlier >= 2x la mediana del canal"),

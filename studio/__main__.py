@@ -88,12 +88,22 @@ def cmd_analyze(con, a):
                 if d < 0.6 and (r["channel_id"] not in best or d < best[r["channel_id"]][0]):
                     best[r["channel_id"]] = (d, r["video_id"])
         vids += [v for _, v in best.values()][:a.controls]
+    if a.upgrade:
+        # repetir con modelo completo lo que se analizó con un modelo lite
+        kinds = a.kinds.split(",")
+        old = [r[0] for r in con.execute(
+            f"SELECT DISTINCT video_id FROM analyses WHERE model LIKE '%lite%' AND kind IN ({','.join('?' * len(kinds))})", kinds)]
+        vids += [v for v in old if v not in vids]
+        a.force = True
     if a.shard:
         i, n = (int(x) for x in a.shard.split("/"))
         vids = vids[i - 1::n]
     for v in vids:
+        kinds = a.kinds.split(",")
+        if a.upgrade:  # solo las pasadas hechas con lite
+            kinds = [k for k in kinds if (con.execute("SELECT model FROM analyses WHERE video_id=? AND kind=?", (v, k)).fetchone() or ["lite"])[0].find("lite") >= 0]
         try:
-            res = analyze.analyze(con, v, a.kinds.split(","), a.force)
+            res = analyze.analyze(con, v, kinds, a.force)
         except gemini.QuotaExhausted as e:
             sys.exit(f"PARADO: {e}")
         print(v, " | ".join(f"{k}: {s}" for k, s in res.items()), flush=True)
@@ -198,6 +208,7 @@ def main(argv=None):
     s.add_argument("--per-channel", type=int, help="máximo de vídeos por canal al usar --top")
     filt(s)
     s.add_argument("--kinds", default="full,hook,thumb")
+    s.add_argument("--upgrade", action="store_true", help="reanalizar con modelo completo lo hecho con modelos lite")
     s.add_argument("--controls", type=int, help="analizar N vídeos de control (rendimiento normal) de los canales con outliers")
     s.add_argument("--shard", help="i/n: procesa solo la parte i de n (para lanzar n procesos en paralelo)")
     s.add_argument("--force", action="store_true")

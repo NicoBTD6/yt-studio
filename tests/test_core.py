@@ -33,3 +33,8 @@ def test_ingest_rank_patterns():
 def test_hook_metrics():
     m = analyze.hook_metrics({"cortes_s": [2, 4, 6, 70]}, 60)
     assert m["cortes_en_gancho"] == 3 and m["plano_medio_gancho_s"] == 15.0
+
+
+def test_fix_times():
+    d = {"guion": {"estructura": [{"t_inicio_s": 530}, {"t_inicio_s": 90}]}}
+    assert analyze.fix_times(d, 400) == 1 and d["guion"]["estructura"][0]["t_inicio_s"] == 330

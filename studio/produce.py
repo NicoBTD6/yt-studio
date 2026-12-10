@@ -103,7 +103,17 @@ def build(con, slug, only=None, force=False):
                   f"Escribe en español. Sé concreto y accionable.")
         is_json = fname.endswith(".json")
         tools = [{"google_search": {}}] if fname.startswith("01") else None
-        res, model, _ = gemini.generate([{"text": prompt}], as_json=is_json, media_res=None, tools=tools)
+        try:
+            res, model, _ = gemini.generate([{"text": prompt}], as_json=is_json, media_res=None, tools=tools)
+        except gemini.QuotaExhausted as e:
+            raise SystemExit(f"PARADO en {fname}: {e}")
+        except gemini.GeminiError:
+            if not tools:
+                raise
+            # la búsqueda web tiene su propia cuota: sin ella, se marca para verificar a mano
+            res, model, _ = gemini.generate([{"text": prompt + "\n(No hay búsqueda web disponible: marca cada dato con [VERIFICAR] "
+                                              "y propone fuentes donde comprobarlo.)"}], as_json=False, media_res=None)
+            res = "> ⚠️ Generado SIN búsqueda web (cuota agotada): verifica los datos marcados.\n\n" + res
         f.write_text(json.dumps(res, ensure_ascii=False, indent=1) if is_json else res)
         done.append((fname, model))
         print(f"  ✓ {fname} ({model})")
