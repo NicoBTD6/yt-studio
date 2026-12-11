@@ -5,3 +5,7 @@ data/*.db-wal
 data/*.db-shm
 data/analyze_log*.txt
 node_modules/
+projects/*/video/render/
+projects/*/video/*.wav
+projects/*/video/*.mp4
+projects/*/video/audio/

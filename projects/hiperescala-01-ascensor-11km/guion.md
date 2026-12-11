@@ -48,7 +48,7 @@ Las cifras marcadas con ⚑ están en la tabla de comprobación de `fuentes.md`.
 
 ## 2. Zona crepuscular (1:40 – 2:50)
 
-> Doscientos metros. Aquí llega menos del 1 % de la luz del Sol ⚑. Las plantas ya no pueden vivir: no hay suficiente luz para la fotosíntesis. A partir de aquí, todo lo que vive depende de lo que cae desde arriba.
+> Cuatrocientos metros. Desde los doscientos, aquí llega menos del 1 % de la luz del Sol ⚑. Las plantas ya no pueden vivir: no hay suficiente luz para la fotosíntesis. A partir de aquí, todo lo que vive depende de lo que cae desde arriba.
 >
 > Esto se llama la zona crepuscular: un atardecer eterno de color azul oscuro.
 >
@@ -84,7 +84,7 @@ Las cifras marcadas con ⚑ están en la tabla de comprobación de `fuentes.md`.
 >
 > Pero el récord no es suyo. A casi tres mil metros, 2.992 exactamente ⚑, se registró a un zifio de Cuvier, una ballena que muy poca gente ha visto. Aguantó tres horas y cuarenta y dos minutos sin respirar ⚑.
 >
-> Hemos llegado a 2.992 metros en dos minutos y medio de ascensor. Esa ballena lo hizo con su propio cuerpo.
+> Nosotros hemos llegado hasta aquí en dos minutos y medio de ascensor. Esa ballena lo hizo con su propio cuerpo.
 
 **[HUD: 2.992 m · 300 atm · 2,5 °C · 0 % · 2:30]**
 
@@ -118,7 +118,7 @@ Las cifras marcadas con ⚑ están en la tabla de comprobación de `fuentes.md`.
 
 > Ocho mil ochocientos cuarenta y nueve metros. Tercera parada.
 >
-> Esta es la altura del Everest ⚑. Si pusieras la montaña más alta del mundo aquí abajo, su cima estaría justo a nuestro lado, a la altura del ascensor.
+> Esta es la altura del Everest ⚑. Si colgaras la montaña más alta del mundo boca abajo desde la superficie, su cima estaría justo aquí, al lado del ascensor. El Everest al revés.
 >
 > Y aún nos quedan dos kilómetros más.
 >

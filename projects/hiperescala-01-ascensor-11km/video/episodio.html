@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Hiperescala #01</title>
+<style>
+@font-face{font-family:AB;src:url(/channel/hiperescala/src/node_modules/@fontsource/archivo-black/files/archivo-black-latin-400-normal.woff2)}
+@font-face{font-family:SM;src:url(/channel/hiperescala/src/node_modules/@fontsource/space-mono/files/space-mono-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:SM;src:url(/channel/hiperescala/src/node_modules/@fontsource/space-mono/files/space-mono-latin-400-normal.woff2);font-weight:400}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#070b1f}
+#bg{position:absolute;inset:0}
+canvas{position:absolute;inset:0}
+#ov{position:absolute;inset:0;font-family:SM,monospace;color:#f4f8ff}
+#ov{z-index:3}
+#fade{z-index:2;position:absolute;inset:0;background:#070b1f;pointer-events:none}
+.card{background:rgba(7,11,31,.82);border:2px solid rgba(46,230,255,.6);border-radius:16px;padding:26px 34px;box-shadow:0 0 30px rgba(46,230,255,.2)}
+.big{font-family:AB,sans-serif;font-size:96px;line-height:1;color:#f4f8ff;text-shadow:0 0 20px rgba(46,230,255,.5)}
+.mid{font-family:AB,sans-serif;font-size:58px;line-height:1.05}
+.cap{font-size:28px;font-weight:700;letter-spacing:.06em;margin-top:10px}
+.lab{font-size:20px;letter-spacing:.22em;color:#2ee6ff;font-weight:700}
+.or{color:#ff7a1a}
+.cy{color:#2ee6ff}
+.stop{font-family:AB,sans-serif;font-size:64px;letter-spacing:.02em;background:#ff7a1a;color:#070b1f;padding:10px 34px;border-radius:12px}
+</style></head>
+<body><div id="bg"></div><div id="ov"></div><div id="fade"></div>
+<script type="module">
+import * as THREE from "/channel/hiperescala/src/node_modules/three/build/three.module.js";
+import { createHUD, createCards, fmt, clamp, smooth, lerp, C } from "/channel/hiperescala/engine/hud.js";
+
+const W = 1920, H = 1080;
+const TL = await (await fetch("timeline.json")).json();
+const SEG = Object.fromEntries(TL.segments.map(s => [s.id, s]));
+const S = (id) => SEG[id].start, E = (id) => SEG[id].end;
+const BOTTOM = 10935;
+
+// ---------- profundidad en función del tiempo ----------
+// [tiempo, profundidad, modo hacia el siguiente: l=lineal, i=entra suave, o=sale suave, b=ambos]
+const K = [
+  [0, -3, "l"], [S("S1.0") - 0.2, -3, "i"], [S("S1.0") + 0.6, 10, "o"], [E("S1.2"), 38, "o"], [S("S1.3") + 0.8, 40, "l"],
+  [S("S1.3") + 4, 42, "i"], [S("S1.4") + 0.4, 332, "o"], [E("S1.4"), 345, "l"],
+  [S("S2.0") + 0.3, 400, "l"], [E("S2.2"), 940, "o"], [S("S2.3") + 1.2, 1000, "l"],
+  [S("S3.6"), 1000, "i"], [S("S4.0") + 0.4, 2000, "o"], [E("S4.0"), 2120, "l"], [S("S4.1") + 2, 2250, "l"], [E("S4.1") - 1, 2992, "o"],
+  [S("S4.2") + 1, 2992, "i"], [E("S4.2"), 3300, "o"], [S("S5.0") + 1.2, 3800, "l"],
+  [S("S5.3"), 3800, "i"], [S("S6.0") + 0.5, 4000, "l"], [E("S6.1"), 5000, "l"], [S("S6.2") + 1.5, 6000, "l"], [E("S6.3"), 8300, "o"],
+  [S("S7.0") + 1.4, 8849, "l"],
+  [E("S7.4"), 8849, "i"], [S("S8.3") + 0.3, 10000, "o"], [E("S8.3"), 10500, "o"], [S("S9.0") + 2.0, BOTTOM, "l"],
+  [TL.duration + 10, BOTTOM, "l"],
+];
+function ease(k, m) {
+  if (m === "i") return k * k; if (m === "o") return 1 - (1 - k) * (1 - k); if (m === "b") return smooth(k); return k;
+}
+function depthAt(t) {
+  for (let i = 0; i < K.length - 1; i++) {
+    const [t0, d0, m] = K[i], [t1, d1] = K[i + 1];
+    if (t <= t1) return t <= t0 ? d0 : lerp(d0, d1, ease((t - t0) / (t1 - t0), m));
+  }
+  return K[K.length - 1][1];
+}
+const pressure = (d) => 1 + Math.max(0, d) / 10.2;
+const TEMP = [[0, 28], [100, 27], [200, 22], [400, 12], [700, 6], [1000, 4.3], [2000, 2.5], [4000, 1.5], [6000, 1.5], [8849, 1.8], [BOTTOM, 2.4]];
+const temp = (d) => { d = Math.max(0, d); for (let i = 0; i < TEMP.length - 1; i++) { const [a, x] = TEMP[i], [b, y] = TEMP[i + 1]; if (d <= b) return lerp(x, y, (d - a) / (b - a)); } return 2.4; };
+const light = (d) => d <= 0 ? 100 : 100 * Math.exp(-d / 43.4);
+const lightFmt = (v) => v >= 1 ? fmt(v, 0) + " %" : v >= 0.01 ? fmt(v, 2) + " %" : v > 1e-6 ? "<0,01 %" : "0 %";
+const travel = (d) => Math.max(0, d) / 20;
+const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+
+// ---------- color del agua ----------
+const WCOL = [[0, "#1f86c4"], [40, "#156aa6"], [200, "#0b3566"], [600, "#071a42"], [1000, "#060c26"], [3000, "#04071a"], [BOTTOM, "#030512"]].map(([d, c]) => [d, new THREE.Color(c)]);
+function waterCol(d) {
+  d = Math.max(0, d); for (let i = 0; i < WCOL.length - 1; i++) { const [a, x] = WCOL[i], [b, y] = WCOL[i + 1]; if (d <= b) return x.clone().lerp(y, (d - a) / (b - a)); }
+  return WCOL[WCOL.length - 1][1].clone();
+}
+
+// ---------- three.js ----------
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H); renderer.setPixelRatio(1); document.body.insertBefore(renderer.domElement, document.getElementById("ov"));
+const scene = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(40, W / H, 0.1, 5000);
+const amb = new THREE.AmbientLight(0xbfd8ff, 1); scene.add(amb);
+const sun = new THREE.DirectionalLight(0xffffff, 1.5); sun.position.set(10, 30, 20); scene.add(sun);
+const flat = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, emissive: new THREE.Color(c).multiplyScalar(.22), flatShading: true, roughness: .85, metalness: .05, ...o });
+const holo = (c = C.cyan, op = .18) => new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: op, depthWrite: false });
+const wire = (geo, c = C.cyan, op = .9) => new THREE.LineSegments(new THREE.EdgesGeometry(geo, 18), new THREE.LineBasicMaterial({ color: c, transparent: true, opacity: op }));
+
+// Cabina
+const cabin = new THREE.Group(); scene.add(cabin);
+const bodyGeo = new THREE.BoxGeometry(3, 4, 3);
+cabin.add(new THREE.Mesh(bodyGeo, flat(0x1a2446, { metalness: .4, roughness: .5 })));
+cabin.add(wire(bodyGeo, C.cyan, .95));
+const winMat = new THREE.MeshBasicMaterial({ color: 0xffc58a });
+const win = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 2.6), winMat); win.position.set(0, .2, 1.51); cabin.add(win);
+const person = new THREE.Group();
+const pm = new THREE.MeshBasicMaterial({ color: 0x070b1f });
+const head = new THREE.Mesh(new THREE.CircleGeometry(.22, 20), pm); head.position.set(-.35, .55, 1.52); person.add(head);
+const torso = new THREE.Mesh(new THREE.PlaneGeometry(.42, 1.05), pm); torso.position.set(-.35, -.3, 1.52); person.add(torso);
+cabin.add(person);
+const seam = new THREE.Mesh(new THREE.PlaneGeometry(.05, 2.6), pm); seam.position.set(.25, .2, 1.525); cabin.add(seam);
+const roof = new THREE.Mesh(new THREE.CylinderGeometry(.5, .9, .5, 8), flat(0x2a3560)); roof.position.y = 2.25; cabin.add(roof);
+const cable = new THREE.Mesh(new THREE.CylinderGeometry(.07, .07, 4000, 6), flat(0x9fb3c8)); cable.position.y = 2002; cabin.add(cable);
+const beamMat = new THREE.MeshBasicMaterial({ color: C.cyan, transparent: true, opacity: .16, depthWrite: false, blending: THREE.AdditiveBlending });
+const beam = new THREE.Mesh(new THREE.ConeGeometry(5, 14, 24, 1, true), beamMat); beam.position.y = -9; cabin.add(beam);
+const lampL = new THREE.PointLight(0x9feaff, 60, 30, 1.6); lampL.position.set(0, -3, 3); cabin.add(lampL);
+
+// Superficie e intro
+const surface = new THREE.Group(); scene.add(surface);
+const sea = new THREE.Mesh(new THREE.PlaneGeometry(4000, 4000, 60, 60), flat(0x1f86c4, { transparent: true, opacity: .55, side: THREE.DoubleSide }));
+sea.rotation.x = -Math.PI / 2; surface.add(sea);
+const tower = new THREE.Group(); surface.add(tower);
+for (const x of [-2.6, 2.6]) for (const z of [-2.6, 2.6]) { const p = new THREE.Mesh(new THREE.BoxGeometry(.35, 40, .35), flat(0x2a3560)); p.position.set(x - 0, 18, z); tower.add(p); }
+const deck = new THREE.Mesh(new THREE.BoxGeometry(9, .6, 9), flat(0x3a4670)); deck.position.y = .2; tower.add(deck);
+{ const top = new THREE.Mesh(new THREE.BoxGeometry(7, .5, 7), flat(0xff7a1a)); top.position.set(0, 38.5, 0); tower.add(top); }
+
+// Nieve marina (líneas que se estiran con la velocidad)
+const NP = 1400, snowPos = new Float32Array(NP * 6), seeds = [];
+for (let i = 0; i < NP; i++) seeds.push([Math.random() * 80 - 40, Math.random() * 60, Math.random() * 50 - 35]);
+const snowGeo = new THREE.BufferGeometry(); snowGeo.setAttribute("position", new THREE.BufferAttribute(snowPos, 3));
+const snowMat = new THREE.LineBasicMaterial({ color: 0xcfefff, transparent: true, opacity: .55 });
+const snow = new THREE.LineSegments(snowGeo, snowMat); scene.add(snow);
+
+// ---------- utilidades para criaturas low-poly ----------
+function fish(len, col, emis = null) {
+  const g = new THREE.Group();
+  const b = new THREE.Mesh(new THREE.ConeGeometry(len * .22, len * .75, 6), flat(col)); b.rotation.z = Math.PI / 2; b.position.x = len * .1; g.add(b);
+  const t = new THREE.Mesh(new THREE.ConeGeometry(len * .2, len * .3, 4), flat(col)); t.rotation.z = -Math.PI / 2; t.position.x = -len * .38; g.add(t);
+  if (emis) { const d = new THREE.Mesh(new THREE.SphereGeometry(len * .06, 6, 4), new THREE.MeshBasicMaterial({ color: emis })); d.position.set(len * .1, -len * .1, len * .15); g.add(d); }
+  return g;
+}
+function whale(len, col) {
+  const g = new THREE.Group();
+  const b = new THREE.Mesh(new THREE.CylinderGeometry(len * .11, len * .05, len * .8, 7), flat(col)); b.rotation.z = Math.PI / 2; g.add(b);
+  const h = new THREE.Mesh(new THREE.BoxGeometry(len * .3, len * .2, len * .2), flat(col)); h.position.x = len * .48; g.add(h);
+  const f = new THREE.Mesh(new THREE.ConeGeometry(len * .1, len * .14, 3), flat(col)); f.rotation.z = -Math.PI / 2; f.scale.z = .2; f.position.x = -len * .45; g.add(f);
+  return g;
+}
+function diver(col = 0xff7a1a) {
+  const g = new THREE.Group();
+  g.add(new THREE.Mesh(new THREE.CapsuleGeometry(.25, 1.1, 3, 6), flat(0x14182c)));
+  const tank = new THREE.Mesh(new THREE.CylinderGeometry(.16, .16, .8, 6), flat(col)); tank.position.set(0, .15, -.3); g.add(tank);
+  const hd = new THREE.Mesh(new THREE.SphereGeometry(.22, 8, 6), flat(0x14182c)); hd.position.y = .95; g.add(hd);
+  const mask = new THREE.Mesh(new THREE.BoxGeometry(.25, .12, .1), new THREE.MeshBasicMaterial({ color: C.cyan })); mask.position.set(0, 1, .2); g.add(mask);
+  for (const s of [-1, 1]) { const l = new THREE.Mesh(new THREE.BoxGeometry(.18, .9, .18), flat(0x14182c)); l.position.set(s * .12, -1.0, 0); g.add(l);
+    const fin = new THREE.Mesh(new THREE.BoxGeometry(.25, .5, .04), flat(col)); fin.position.set(s * .12, -1.6, .1); g.add(fin); }
+  g.rotation.z = Math.PI / 2.4; g.scale.setScalar(1.6); return g;
+}
+const props = [];
+// p: {obj, start, end, place(obj, t, k, depth)} – fade k por escala/opacidad
+function prop(obj, start, end, place, fade = 1) { obj.visible = false; scene.add(obj); props.push({ obj, start, end, place, fade }); return obj; }
+function setOpacity(o, a) { o.traverse(m => { if (m.material) { m.material.transparent = true; m.material.opacity = (m.userData.op ??= m.material.opacity) * a; } }); }
+
+// Buceadores (anclados a su profundidad)
+prop(Object.assign(diver(), {}), S("S1.3") - 1, E("S1.3") + 2, (o, t) => { o.position.set(3, -40.5 + Math.sin(t) * .2, 4); o.rotation.y = Math.sin(t * .5) * .3; });
+prop(diver(C.cyan), S("S1.4") - 1, E("S1.4") + 2, (o, t) => { o.position.set(3, -332.5 + Math.sin(t) * .2, 4); });
+// Peces linterna (relativos a la cámara)
+const school = new THREE.Group(); for (let i = 0; i < 40; i++) { const f = fish(.6 + Math.random() * .4, 0x3b4f7a, 0x7ff3ff); f.userData.s = [Math.random() * 30 - 8, Math.random() * 18 - 9, Math.random() * 10 - 6, Math.random() * 6]; school.add(f); }
+prop(school, S("S2.0"), E("S2.1") + 1, (o, t, k, d) => { o.position.set(0, -d, 0); o.children.forEach(f => { const [x, y, z, p] = f.userData.s; f.position.set(x + Math.sin(t * .4 + p) * 1.5 - t * .3 % 30, y + Math.sin(t + p) * .3, z); }); });
+// Migración: columna de animales que sube
+const mig = new THREE.Group(); for (let i = 0; i < 160; i++) { const f = fish(.5 + Math.random() * .5, 0x4a6aa0, Math.random() < .5 ? 0x7ff3ff : null); f.rotation.z = Math.PI / 2; f.userData.s = [Math.random() * 14 + 2, Math.random() * 60, Math.random() * 10 - 5, Math.random() * 3 + 4]; mig.add(f); }
+prop(mig, S("S2.2"), E("S2.2") + .8, (o, t, k, d) => { o.position.set(0, -d, 0); o.children.forEach(f => { const [x, y, z, v] = f.userData.s; f.position.set(x, ((y + t * v) % 60) - 30, z); }); });
+// Bioluminiscencia
+const bio = new THREE.Group(); for (let i = 0; i < 220; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(.06 + Math.random() * .1, 6, 4), new THREE.MeshBasicMaterial({ color: Math.random() < .8 ? 0x39d0ff : 0x9cff6a, transparent: true })); m.userData.s = [Math.random() * 44 - 22, Math.random() * 24 - 12, Math.random() * 16 - 14, Math.random() * 10, .5 + Math.random() * 2]; bio.add(m); }
+prop(bio, S("S3.3"), E("S3.5") + 1, (o, t, k, d) => { o.position.set(0, -d, 0); o.children.forEach(m => { const [x, y, z, p, f] = m.userData.s; m.position.set(x, y, z); m.material.opacity = k * Math.max(0, Math.sin(t * f + p)) ** 6; }); });
+// Rape con señuelo
+const angler = new THREE.Group();
+angler.add(new THREE.Mesh(new THREE.IcosahedronGeometry(1.1, 0), flat(0x2a2236)));
+const jaw = new THREE.Mesh(new THREE.ConeGeometry(.9, 1, 5), flat(0x2a2236)); jaw.rotation.z = Math.PI / 2; jaw.position.x = .9; angler.add(jaw);
+for (let i = 0; i < 6; i++) { const tooth = new THREE.Mesh(new THREE.ConeGeometry(.06, .3, 3), flat(0xf4f8ff)); tooth.position.set(1.2, -.2 + (i % 2) * .4, -.3 + i * .12); tooth.rotation.z = (i % 2 ? 1 : -1) * Math.PI; angler.add(tooth); }
+const rod = new THREE.Mesh(new THREE.CylinderGeometry(.03, .03, 1.6, 4), flat(0x2a2236)); rod.position.set(.6, 1.3, 0); rod.rotation.z = -.7; angler.add(rod);
+const lure = new THREE.Mesh(new THREE.SphereGeometry(.18, 8, 6), new THREE.MeshBasicMaterial({ color: 0x7ff3ff })); lure.position.set(1.25, 1.85, 0); angler.add(lure);
+const lureL = new THREE.PointLight(0x7ff3ff, 25, 8); lureL.position.copy(lure.position); angler.add(lureL);
+prop(angler, S("S3.4") + 3, E("S3.5"), (o, t, k, d) => { o.position.set(lerp(16, 8, smooth(t / 6)), -d - 1 + Math.sin(t) * .3, 2); o.scale.setScalar(.9); });
+// Cachalote y zifio (bucean junto a la cabina)
+const sperm = whale(16, 0x3a4256);
+prop(sperm, S("S4.0") - .5, E("S4.0") + 1.5, (o, t, k, d) => { o.rotation.z = -Math.PI / 2.3; o.position.set(14, -d + lerp(16, -12, t / 8.5), -10); });
+const beaked = whale(6, 0x6b6f7a);
+prop(beaked, S("S4.1") + 2, E("S4.2"), (o, t, k, d) => { o.rotation.z = -Math.PI / 2.6; o.position.set(8, -d + lerp(8, -3, smooth(t / 14)), -2); });
+// Titanic (holograma comparativo)
+const titanic = new THREE.Group();
+{ const hull = new THREE.BoxGeometry(60, 9, 8); const m = new THREE.Mesh(hull, holo(C.cyan, .1)); titanic.add(m, wire(hull)); const bow = new THREE.ConeGeometry(4.5, 12, 4); const b = new THREE.Mesh(bow, holo(C.cyan, .1)); b.rotation.z = -Math.PI / 2; b.position.x = 36; b.rotation.x = Math.PI / 4; titanic.add(b); const bw = wire(bow); bw.rotation.copy(b.rotation); bw.position.copy(b.position); titanic.add(bw);
+  for (let i = 0; i < 4; i++) { const f = new THREE.CylinderGeometry(1.2, 1.2, 7, 8); const fm = wire(f, C.orange, .9); fm.position.set(-14 + i * 9, 8, 0); titanic.add(fm); }
+  const deckG = new THREE.BoxGeometry(44, 3, 7); const dw = wire(deckG); dw.position.y = 6; titanic.add(dw); }
+prop(titanic, S("S5.0") + 1, E("S5.1") + 1, (o, t, k) => { o.position.set(lerp(70, 34, smooth(t / 3)), -3800 - 6, -22); o.rotation.y = -.35; setOpacity(o, k); });
+// Everest al revés (holograma colgado)
+const everest = new THREE.Group();
+{ const g = new THREE.ConeGeometry(260, 900, 7, 3); const m = new THREE.Mesh(g, holo(0x9fb3c8, .14)); everest.add(m, wire(g, C.cyan, .7)); const sn = new THREE.ConeGeometry(52, 180, 7); const s = new THREE.Mesh(sn, flat(0xf4f8ff, { transparent: true, opacity: .85 })); s.position.y = -360; s.rotation.x = Math.PI; everest.add(s); m.rotation.x = Math.PI; everest.children[1].rotation.x = Math.PI; }
+prop(everest, S("S7.0") + 1, E("S7.2") + 1, (o, t, k) => { o.position.set(22, -8849 + 450, -40); setOpacity(o, k); });
+// Pez caracol
+const snail = new THREE.Group();
+{ const b = new THREE.Mesh(new THREE.SphereGeometry(.7, 10, 8), flat(0xffb7c9, { transparent: true, opacity: .7 })); b.scale.set(1.4, 1, .8); snail.add(b);
+  const tl = new THREE.Mesh(new THREE.ConeGeometry(.5, 2.4, 8), flat(0xffb7c9, { transparent: true, opacity: .6 })); tl.rotation.z = Math.PI / 2; tl.position.x = -1.8; snail.add(tl);
+  const eye = new THREE.Mesh(new THREE.SphereGeometry(.12, 6, 4), new THREE.MeshBasicMaterial({ color: 0x111111 })); eye.position.set(.7, .25, .45); snail.add(eye); }
+prop(snail, S("S7.3") + 1, E("S7.3") + .5, (o, t, k, d) => { o.position.set(lerp(9, 5, smooth(t / 5)), -d - 1 + Math.sin(t * 1.3) * .2, 3); o.rotation.y = Math.sin(t * .8) * .25; o.scale.setScalar(1.4); });
+// Fondo marino
+const floor = new THREE.Group(); scene.add(floor);
+{ const g = new THREE.PlaneGeometry(400, 200, 80, 40); g.rotateX(-Math.PI / 2); const p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, Math.sin(p.getX(i) * .21) * .5 + Math.cos(p.getZ(i) * .33) * .5 + (Math.random() - .5) * .4); g.computeVertexNormals();
+  floor.add(new THREE.Mesh(g, flat(0x4a4944))); floor.position.y = -BOTTOM - 2.05; }
+const xeno = new THREE.Mesh(new THREE.IcosahedronGeometry(.5, 1), flat(0xd8c9a8)); xeno.position.set(-4.2, .3, 4); floor.add(xeno);
+const amphi = new THREE.Group(); for (let i = 0; i < 14; i++) { const a = new THREE.Group(); const seg = new THREE.Mesh(new THREE.CapsuleGeometry(.08, .35, 2, 5), flat(0xf0e6d8)); seg.rotation.z = Math.PI / 2; a.add(seg); a.userData.s = [Math.random() * 10 - 2, Math.random() * 4 + 1, Math.random() * 6]; amphi.add(a); }
+floor.add(amphi);
+const bag = new THREE.Mesh((() => { const g = new THREE.PlaneGeometry(1.8, 1.4, 10, 8); const p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, (Math.random() - .5) * .25); g.rotateX(-Math.PI / 2.4); g.computeVertexNormals(); return g; })(), flat(0xf4f8ff, { transparent: true, opacity: .85, side: THREE.DoubleSide, emissive: 0x9aa4aa }));
+bag.position.set(3.2, .35, 5); floor.add(bag);
+// Nube de sedimento al tocar fondo
+const dust = new THREE.Group(); for (let i = 0; i < 90; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(.15 + Math.random() * .35, 5, 3), new THREE.MeshBasicMaterial({ color: 0x8b8a80, transparent: true, opacity: .5 })); m.userData.v = [Math.random() * 2 - 1, Math.random() * .6, Math.random() * 2 - 1]; dust.add(m); }
+scene.add(dust);
+
+// ---------- HUD ----------
+const ov = document.getElementById("ov");
+const RMAX = 11000;
+const hud = createHUD(ov, {
+  series: "HIPERESCALA · EL ASCENSOR",
+  main: { label: "PROFUNDIDAD", unit: "m", fmt: (d) => fmt(Math.max(0, Math.round(d))) },
+  fields: [
+    { key: "p", label: "PRESIÓN", fmt: (v) => fmt(v, v < 10 ? 1 : 0) + " atm" },
+    { key: "T", label: "TEMPERATURA", fmt: (v) => fmt(v, 1) + " °C" },
+    { key: "L", label: "LUZ SOLAR", fmt: lightFmt },
+    { key: "t", label: "TIEMPO DE VIAJE", fmt: mmss },
+  ],
+  ruler: {
+    max: RMAX, scale: (d) => Math.sqrt(clamp(d / RMAX)), ticks: [0, 100, 500, 1000, 2000, 4000, 6000, 8000, 10000],
+    tickLabel: (d) => d >= 1000 ? fmt(d / 1000) + " km" : d + " m",
+    marks: [{ d: 40, label: "40 m · buceo" }, { d: 332, label: "332 m · récord humano" }, { d: 1000, label: "1 km · sin luz" }, { d: 2992, label: "2.992 m · zifio" },
+      { d: 3800, label: "3.800 m · Titanic" }, { d: 6000, label: "6 km · zona hadal" }, { d: 8849, label: "8.849 m · Everest" }, { d: BOTTOM, label: "10.935 m · fondo" }],
+  },
+});
+
+// ---------- tarjetas ----------
+const box = (x, y, html, cls = "card") => `<div class="${cls}">${html}</div>`;
+const at = (l, t) => `left:${l}px;top:${t}px;`;
+const center = (t) => `left:50%;top:${t}px;margin-left:-0px;` ;
+const CENTER = (y) => `left:0;right:0;top:${y}px;display:flex;justify-content:center;`;
+
+const trenchSVG = `<svg width="1100" height="560" viewBox="0 0 1100 560">
+  <rect x="0" y="40" width="1100" height="520" fill="#0b3566" opacity=".55"/>
+  <line x1="0" y1="40" x2="1100" y2="40" stroke="#8fd3ff" stroke-width="4"/>
+  <path d="M0 260 L380 260 L500 540 L620 540 L740 260 L1100 260 L1100 560 L0 560Z" fill="#141a2e" stroke="#2ee6ff" stroke-width="3"/>
+  <path d="M430 540 L560 108 L690 540Z" fill="#9fb3c8" opacity=".85"/><path d="M560 108 L585 190 L560 175 L540 190Z" fill="#f4f8ff"/>
+  <line x1="800" y1="40" x2="800" y2="540" stroke="#ff7a1a" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="815" y="300" fill="#ff7a1a" font-family="SM" font-weight="700" font-size="26">10.935 m</text>
+  <line x1="350" y1="40" x2="350" y2="108" stroke="#2ee6ff" stroke-width="3"/><line x1="340" y1="108" x2="560" y2="108" stroke="#2ee6ff" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="120" y="84" fill="#2ee6ff" font-family="SM" font-weight="700" font-size="26">+2.086 m de agua</text>
+  <text x="590" y="420" fill="#f4f8ff" font-family="SM" font-weight="700" font-size="24">Everest 8.849 m</text></svg>`;
+const spectrum = [["ROJO", "#ff3b3b", 10], ["NARANJA", "#ff8a2b", 30], ["AMARILLO", "#ffd84a", 50], ["VERDE", "#4bd66b", 100], ["AZUL", "#3b8bff", 200]];
+const specHTML = `<div class="lab">LUZ QUE QUEDA A <span class="vd or">0 m</span></div>` + spectrum.map(([n, c, d]) => `<div style="display:flex;align-items:center;gap:14px;margin-top:12px"><span style="width:150px;font-weight:700;font-size:22px">${n}</span><div class="bar" data-d="${d}" style="height:22px;border-radius:4px;background:${c};width:400px"></div><span style="font-size:20px;opacity:.8">≈ ${d} m</span></div>`).join("");
+const cupSVG = `<svg width="520" height="250" viewBox="0 0 520 250"><path d="M40 30 L200 30 L175 230 L65 230Z" fill="#f4f8ff"/><path d="M360 150 L440 150 L428 230 L372 230Z" fill="#f4f8ff"/>
+  <text x="120" y="20" text-anchor="middle" fill="#2ee6ff" font-family="SM" font-size="20" font-weight="700">ANTES</text><text x="400" y="138" text-anchor="middle" fill="#ff7a1a" font-family="SM" font-size="20" font-weight="700">DESPUÉS</text></svg>`;
+const plateSVG = `<svg width="1000" height="420" viewBox="0 0 1000 420"><rect width="1000" height="140" fill="#0b3566" opacity=".6"/>
+  <path d="M0 140 L470 140 L520 190 L1000 140 L1000 230 L560 250 L470 420 L380 420 L430 230 L0 230Z" fill="#1a2446" stroke="#2ee6ff" stroke-width="3"/>
+  <path d="M520 190 L470 420" stroke="#ff7a1a" stroke-width="4"/>
+  <path class="arr" d="M150 185 L300 185" stroke="#2ee6ff" stroke-width="6" marker-end="url(#a)"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2ee6ff"/></marker></defs>
+  <text x="120" y="275" fill="#f4f8ff" font-family="SM" font-size="24" font-weight="700">PLACA DEL PACÍFICO</text><text x="640" y="200" fill="#f4f8ff" font-family="SM" font-size="24" font-weight="700">PLACA DE FILIPINAS</text>
+  <text x="520" y="175" fill="#ff7a1a" font-family="SM" font-size="24" font-weight="700">FOSA</text></svg>`;
+const windowSVG = `<svg width="760" height="420" viewBox="0 0 760 420"><circle cx="190" cy="250" r="140" fill="#ffc58a" opacity=".35" stroke="#2ee6ff" stroke-width="8"/>
+  <text x="190" y="262" text-anchor="middle" fill="#f4f8ff" font-family="SM" font-size="26" font-weight="700">Ø 20 cm</text>
+  <g transform="translate(410 120) scale(1.1)" fill="#9fb3c8"><path d="M0 80 L260 70 L280 80 L260 90 L0 84Z"/><path d="M110 78 L170 10 L190 10 L150 80Z"/><path d="M110 84 L170 150 L190 150 L150 82Z"/><path d="M10 80 L0 50 L15 50 L30 80Z"/></g>
+  <text x="560" y="330" text-anchor="middle" fill="#ff7a1a" font-family="AB" font-size="64">≈ 350 t</text></svg>`;
+const hullSVG = `<svg width="620" height="300" viewBox="0 0 620 300"><circle cx="150" cy="150" r="120" fill="none" stroke="#9fb3c8" stroke-width="26"/><circle cx="150" cy="150" r="120" fill="none" stroke="#2ee6ff" stroke-width="2"/>
+  <line x1="270" y1="150" x2="380" y2="110" stroke="#ff7a1a" stroke-width="3"/><text x="390" y="100" fill="#f4f8ff" font-family="SM" font-size="30" font-weight="700">TITANIO</text><text x="390" y="145" fill="#ff7a1a" font-family="AB" font-size="44">≈ 9 cm</text></svg>`;
+const depthChart = `<svg width="900" height="380" viewBox="0 0 900 380"><line x1="60" y1="20" x2="60" y2="360" stroke="#2ee6ff" stroke-width="3"/>
+  ${[["MEDIA DEL OCÉANO", 3682, "#9fb3c8"], ["NOSOTROS", 3800, "#ff7a1a"], ["DESTINO", 10935, "#2ee6ff"]].map(([n, d, c], i) => `<rect x="${120 + i * 260}" y="20" width="150" height="${d / 10935 * 330}" fill="${c}" opacity=".85"/><text x="${195 + i * 260}" y="${40 + d / 10935 * 330}" text-anchor="middle" fill="#f4f8ff" font-family="SM" font-size="20" font-weight="700">${fmt(d)} m</text><text x="${195 + i * 260}" y="${d > 5000 ? 200 : 380}" text-anchor="middle" fill="#f4f8ff" font-family="SM" font-size="18">${n}</text>`).join("")}</svg>`;
+
+const cards = createCards(ov, [
+  // Gancho
+  { start: S("S0.0") + .2, end: E("S0.0") + .3, style: CENTER(380), html: `<div class="big" style="font-size:120px">11 KM <span class="or">↓</span></div>` },
+  { start: S("S0.1") + 6.5, end: E("S0.1"), style: CENTER(700), html: box(0, 0, `<div class="lab">VELOCIDAD</div><div class="mid">20 m/s</div><div class="cap">≈ el ascensor más rápido del mundo</div>`) },
+  { start: S("S0.2") + .2, end: E("S0.2") + .4, style: CENTER(300), html: box(0, 0, trenchSVG) },
+  { start: S("S0.3"), end: E("S0.3"), style: CENTER(380), html: box(0, 0, `<div class="lab">SIN PARADAS</div><div class="big">9:07</div><div class="cap">minutos de viaje</div>`) },
+  // Primeros metros
+  { start: S("S1.0") + 2.2, end: E("S1.0") + .2, style: at(1100, 640), html: box(0, 0, `<div class="lab">10 m</div><div class="big">2 atm</div><div class="cap">la presión se duplica</div>`) },
+  { start: S("S1.1") + 3, end: E("S1.1"), style: at(1060, 640), html: box(0, 0, `<div class="mid">+1 atm</div><div class="cap">cada <span class="cy">10 m</span> de agua</div>`) },
+  { start: S("S1.2"), end: E("S1.2") + .2, style: at(1000, 640), html: box(0, 0, specHTML), anim: (e, t) => { const vd = 230 * smooth((t - 1) / 9); e.querySelector('.vd').textContent = fmt(vd) + ' m'; e.querySelectorAll('.bar').forEach(b => { b.style.width = 400 * clamp(1 - vd / +b.dataset.d) + 'px'; }); } },
+  { start: S("S1.3") + .5, end: S("S1.3") + 7, style: at(1080, 640), html: box(0, 0, `<div class="lab">LÍMITE RECREATIVO</div><div class="big">40 m</div><div class="cap">narcosis de nitrógeno</div>`) },
+  { start: S("S1.4") + .6, end: E("S1.4") + .3, style: at(1060, 640), html: box(0, 0, `<div class="lab">RÉCORD CON BOTELLA</div><div class="big">332 m</div><div class="cap">+13 h para volver a subir</div>`) },
+  // Zona crepuscular
+  { start: S("S2.0") + 1, end: E("S2.0"), style: at(1080, 640), html: box(0, 0, `<div class="lab">LUZ DEL SOL</div><div class="big or">&lt;1 %</div><div class="cap">sin fotosíntesis</div>`) },
+  { start: S("S2.1"), end: E("S2.1") + .3, style: CENTER(820), html: `<div class="stop" style="background:#2ee6ff">ZONA CREPUSCULAR</div>` },
+  { start: S("S2.2") + 5, end: E("S2.2"), style: at(1080, 640), html: box(0, 0, `<div class="lab">CADA NOCHE</div><div class="mid">↑ miles de millones ↓</div><div class="cap">la mayor migración de la Tierra</div>`) },
+  { start: S("S2.3") + .4, end: S("S3.0") + 1.5, style: CENTER(800), html: `<div class="stop">PARADA 1 · 1.000 m</div>` },
+  { start: S("S3.1") + 2, end: E("S3.1"), style: at(1080, 640), html: box(0, 0, `<div class="lab">LUZ SOLAR</div><div class="big">0</div><div class="cap">fotones del Sol</div>`) },
+  { start: S("S3.4") + 3.5, end: E("S3.4") + .3, style: at(1100, 760), html: box(0, 0, `<div class="mid"><span class="cy">3</span> de cada <span class="cy">4</span></div><div class="cap">especies hacen su propia luz</div>`) },
+  { start: S("S3.5") + 2, end: E("S3.5"), style: at(1080, 640), html: box(0, 0, `<div class="lab">100 atm</div><div class="big">100 kg</div><div class="cap">en cada cm²</div>`) },
+  // Buceadores imposibles
+  { start: S("S4.0") + 1, end: E("S4.0") + .3, style: at(1000, 760), html: box(0, 0, `<div class="lab">CACHALOTE</div><div class="mid">≈ 2.000 m</div>`) },
+  { start: S("S4.1") + 4, end: E("S4.1") + 2, style: at(1000, 640), html: box(0, 0, `<div class="lab">ZIFIO DE CUVIER</div><div class="big">2.992 m</div><div class="cap">3 h 42 min sin respirar</div>`) },
+  // Titanic
+  { start: S("S5.0") + .3, end: S("S5.1") + 1.5, style: CENTER(800), html: `<div class="stop">PARADA 2 · 3.800 m</div>` },
+  { start: S("S5.1") + 1, end: E("S5.1"), style: at(1080, 640), html: box(0, 0, `<div class="lab">TITANIC</div><div class="mid">≈ 3.800 m</div><div class="cap">misma profundidad (en el Atlántico)</div>`) },
+  { start: S("S5.2"), end: E("S5.2") + .3, style: CENTER(300), html: box(0, 0, depthChart) },
+  // Abisal / hadal
+  { start: S("S6.0") + .3, end: E("S6.0") + .5, style: CENTER(820), html: `<div class="stop" style="background:#2ee6ff">ZONA ABISAL</div>` },
+  { start: S("S6.1") + 3, end: E("S6.1") + .3, style: at(1000, 640), html: box(0, 0, `<div class="lab">400 atm · VASO DE CORCHO BLANCO</div>${cupSVG}`) },
+  { start: S("S6.2") + 3, end: E("S6.2") + .3, style: CENTER(820), html: `<div class="stop" style="background:#2ee6ff">ZONA HADAL · de Hades</div>` },
+  { start: S("S6.3"), end: E("S6.3") + .3, style: CENTER(280), html: box(0, 0, plateSVG) },
+  // Everest
+  { start: S("S7.0") + .3, end: S("S7.1") + 1.5, style: CENTER(800), html: `<div class="stop">PARADA 3 · 8.849 m</div>` },
+  { start: S("S7.1") + 1.5, end: E("S7.2") + .3, style: at(330, 820), html: box(0, 0, `<div class="mid">EL EVEREST <span class="or">AL REVÉS</span></div>`) },
+  { start: S("S7.3") + 1, end: E("S7.3"), style: at(1000, 640), html: box(0, 0, `<div class="lab">PEZ MÁS PROFUNDO GRABADO</div><div class="big">8.336 m</div><div class="cap">pez caracol · 2022</div>`) },
+  { start: S("S7.4"), end: E("S7.4") + .3, style: CENTER(300), html: `<div style="width:1300px;border-top:5px dashed #ff7a1a;text-align:center;padding-top:14px" class="cap"><span class="or">≈ 8.200 m</span> · límite para los peces</div>` },
+  // Últimos 2 km
+  { start: S("S8.0") + .5, end: E("S8.0") + .3, style: at(1060, 640), html: box(0, 0, `<div class="big or">+900 atm</div>`) },
+  { start: S("S8.1") + 4, end: E("S8.1") + .3, style: CENTER(300), html: box(0, 0, windowSVG) },
+  { start: S("S8.2") + 1, end: E("S8.2") + .3, style: CENTER(320), html: box(0, 0, hullSVG) },
+  { start: S("S8.3"), end: E("S8.3") + .5, style: at(1060, 640), html: box(0, 0, `<div class="lab">AGUA ENCIMA</div><div class="big">10 km</div>`) },
+  // Fondo
+  { start: S("S9.0") + .2, end: E("S9.1"), style: CENTER(250), html: `<div class="big" style="font-size:150px">10.935 m</div>`, },
+  { start: S("S9.1") + 2, end: E("S9.1") + .4, style: CENTER(440), html: `<div class="stop">ABISMO CHALLENGER</div>` },
+  { start: S("S9.2"), end: E("S9.2") + .3, style: CENTER(260), html: box(0, 0, `<div style="display:grid;grid-template-columns:auto auto;gap:18px 60px"><div><div class="lab">PRESIÓN</div><div class="mid">≈ 1.070 atm</div></div><div><div class="lab">TEMPERATURA</div><div class="mid">≈ 2 °C</div></div><div><div class="lab">LUZ</div><div class="mid">0 %</div></div><div><div class="lab">VIAJE</div><div class="mid">9:07</div></div></div>`) },
+  { start: S("S9.3") + 4, end: E("S9.3") + .3, style: at(1080, 640), html: box(0, 0, `<div class="lab">VIDA EN EL FONDO</div><div class="cap">anfípodos · xenofióforos</div>`) },
+  { start: S("S9.5") + 1.5, end: E("S9.6"), style: at(1050, 640), html: box(0, 0, `<div class="lab">≈ 10.898 m</div><div class="mid">una bolsa<br>de plástico</div>`) },
+  // Cierre
+  { start: S("S10.0") + 2.4, end: E("S10.2") + .3, style: CENTER(380), html: `<div style="text-align:center"><div class="lab" style="font-size:28px">PRÓXIMO VIAJE</div><div class="big" style="font-size:140px">100 KM <span class="or">↑</span></div><div class="cap">hasta el espacio</div></div>` },
+  { start: S("S10.3"), end: TL.duration + 5, fade: .8, style: CENTER(380), html: `<div style="text-align:center"><div class="big" style="font-size:150px">HIPERESCALA</div><div class="cap" style="font-size:36px;font-weight:400">Llevamos cada idea al límite, <span class="or" style="font-weight:700">número a número.</span></div></div>` },
+]);
+
+// ---------- render determinista ----------
+const fadeEl = document.getElementById("fade"), bgEl = document.getElementById("bg");
+let prevD = null;
+window.renderAt = (t) => {
+  const d = depthAt(t), dPrev = depthAt(t - 1 / 30), v = (d - dPrev) * 30; // m/s
+  const cy = -d;
+  cabin.position.set(-7, cy, 0);
+  cabin.rotation.y = -.35 + Math.sin(t * .3) * .04;
+  // cámara
+  let camZ = 30, camY = cy + 1.5, camX = 0, lookY = cy;
+  const iA = S("S0.0"), iB = S("S1.0");
+  if (t < iB) { const k = smooth((t - iA) / (iB - iA)); camZ = lerp(150, 30, k); camY = lerp(28, 3, k); camX = lerp(-20, 0, k); lookY = lerp(8, 0, k); }
+  const bA = S("S9.3") - 1, bB = S("S9.3") + 4;
+  if (t > bA && t < S("S10.0")) { const k = smooth((t - bA) / (bB - bA)); camZ = lerp(30, 14, k); camY = lerp(cy + 1.5, -BOTTOM + 1, k); lookY = lerp(cy, -BOTTOM - 1.5, k); camX = lerp(0, -1, k); }
+  const gA = S("S9.5") - .5, gB = S("S9.5") + 3;
+  if (t > gA && t < S("S10.0")) { const k = smooth((t - gA) / (gB - gA)); camX = lerp(-1, 3.2, k); camZ = lerp(14, 10, k); lookY = lerp(-BOTTOM - 1.5, -BOTTOM - 1.8, k); }
+  if (t > S("S7.0") && t < E("S7.2") + 1) { const k = smooth((t - S("S7.0")) / 3) * smooth((E("S7.2") + 1 - t) / 2); camZ = lerp(30, 60, k); camX = lerp(0, 8, k); }
+  if (t > S("S4.0") - .5 && t < E("S4.0") + 1.5) { const k = smooth((t - S("S4.0") + .5) / 2) * smooth((E("S4.0") + 1.5 - t) / 1.5); camZ = lerp(30, 42, k); camX = lerp(0, 4, k); }
+  // vibración con la velocidad
+  const shake = clamp(Math.abs(v) / 400) * .25;
+  cam.position.set(camX + Math.sin(t * 37) * shake, camY + Math.cos(t * 29) * shake, camZ);
+  cam.lookAt(camX * .6, lookY, 0);
+  cam.updateMatrixWorld();
+
+  // luz y fondo
+  const L = light(d) / 100;
+  amb.intensity = .35 + .9 * Math.min(1, L * 3);
+  sun.intensity = 1.6 * Math.min(1, L * 2);
+  const wc = waterCol(d);
+  // posición en pantalla de la superficie
+  const sp = new THREE.Vector3(camX * .6, 0, 0).project(cam); const sy = (1 - (sp.y + 1) / 2) * 100;
+  const sky = `linear-gradient(180deg,#0e2a5c 0%,#3a7fc4 ${clamp(sy, 0, 100) * .85}%,#8cc6ec ${clamp(sy, 0, 100)}%,`;
+  bgEl.style.background = d < 30 && sy > 0 ? `${sky}#${waterCol(0).getHexString()} ${clamp(sy, 0, 100)}%,#${waterCol(25).getHexString()} 100%)` : `radial-gradient(ellipse at 40% 45%,#${wc.clone().multiplyScalar(1.35).getHexString()} 0%,#${wc.getHexString()} 55%,#${wc.clone().multiplyScalar(.55).getHexString()} 100%)`;
+  surface.visible = d < 80;
+  sea.material.opacity = .4;
+  // luces de la cabina (apagadas en la parada 1)
+  const off = t > E("S3.0") - .3 && t < S("S3.4") + 1 ? 1 : 0;
+  const offK = t > E("S3.0") - .3 && t < S("S3.4") + 2 ? smooth(Math.min((t - E("S3.0") + .3) / .3, (S("S3.4") + 2 - t) / 1)) : 0;
+  winMat.color.set(0xffc58a).multiplyScalar(1 - .92 * offK);
+  beamMat.opacity = .16 * (1 - offK) * (d > 5 ? 1 : 0);
+  lampL.intensity = 60 * (1 - offK) * (d > 2 ? 1 : 0);
+  amb.intensity *= 1 - .6 * offK;
+
+  // nieve marina
+  const vis = 1 - .7 * offK;
+  snowMat.opacity = (d > 1 ? .5 : 0) * vis;
+  const len = clamp(Math.abs(v) / 30, .04, 6) * Math.sign(v || 1);
+  for (let i = 0; i < NP; i++) {
+    const [x, y, z] = seeds[i];
+    const yy = cy + (((y + d) % 60) + 60) % 60 - 30 + Math.sin(t * .5 + i) * .1;
+    snowPos.set([x + cam.position.x * .5, yy, z, x + cam.position.x * .5, yy + len, z], i * 6);
+  }
+  snowGeo.attributes.position.needsUpdate = true;
+
+  // props
+  for (const p of props) {
+    const on = t >= p.start && t <= p.end;
+    p.obj.visible = on;
+    if (on) { const k = Math.min(smooth((t - p.start) / .8), smooth((p.end - t) / .8)); p.place(p.obj, t - p.start, k, d); }
+  }
+  // fondo marino
+  floor.visible = d > BOTTOM - 60;
+  amphi.children.forEach((a, i) => { const [x, z, ph] = a.userData.s; a.position.set(x + Math.sin(t * .3 + ph) * 1.2, .15, z + Math.cos(t * .25 + ph) * .6); a.rotation.y = t * .3 + ph; });
+  const touch = S("S9.0") + 2.0; const dk = t - touch;
+  dust.visible = dk > 0 && dk < 14;
+  if (dust.visible) dust.children.forEach(m => { const [vx, vy, vz] = m.userData.v; m.position.set(-7 + vx * dk * 1.6, -BOTTOM - 2 + vy * dk * 1.2 + .2, vz * dk * 1.2); m.material.opacity = .5 * clamp(1 - dk / 14); m.scale.setScalar(1 + dk * .3); });
+
+  renderer.render(scene, cam);
+
+  // HUD
+  const hudOn = smooth((t - S("S0.4")) / .8) * (1 - smooth((t - S("S10.0") - 1.5) / 1));
+  hud.update({
+    main: d, rulerValue: d, opacity: hudOn,
+    values: { p: pressure(d), T: temp(d), L: light(d), t: travel(d) },
+    alerts: { p: d > 8000, L: d > 200 },
+  });
+  cards.update(t);
+  // fundidos
+  const f0 = 1 - smooth(t / 1.2);
+  const fEnd = smooth((t - S("S10.0") - 1.5) / 1) * (t < S("S10.0") + 1.5 ? 0 : 1);
+  fadeEl.style.opacity = Math.max(f0, fEnd * .92);
+};
+window.DURATION = TL.duration;
+window.renderAt(0);
+window.READY = true;
+</script></body></html>
