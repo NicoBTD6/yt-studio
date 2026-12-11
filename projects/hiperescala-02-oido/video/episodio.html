@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Hiperescala · El oído</title>
+<style>
+@font-face{font-family:AB;src:url(/channel/hiperescala/src/node_modules/@fontsource/archivo-black/files/archivo-black-latin-400-normal.woff2)}
+@font-face{font-family:SM;src:url(/channel/hiperescala/src/node_modules/@fontsource/space-mono/files/space-mono-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:SM;src:url(/channel/hiperescala/src/node_modules/@fontsource/space-mono/files/space-mono-latin-400-normal.woff2);font-weight:400}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#070b1f}
+#bg{position:absolute;inset:0}
+canvas{position:absolute;inset:0}
+#fade{position:absolute;inset:0;background:#070b1f;z-index:2;pointer-events:none}
+#ov{position:absolute;inset:0;font-family:SM,monospace;color:#f4f8ff;z-index:3}
+.card{background:rgba(7,11,31,.86);border:2px solid rgba(46,230,255,.6);border-radius:16px;padding:26px 34px;box-shadow:0 0 30px rgba(46,230,255,.2)}
+.big{font-family:AB,sans-serif;font-size:96px;line-height:1;color:#f4f8ff;text-shadow:0 0 20px rgba(46,230,255,.5)}
+.mid{font-family:AB,sans-serif;font-size:58px;line-height:1.05}
+.cap{font-size:28px;font-weight:700;letter-spacing:.04em;margin-top:10px}
+.lab{font-size:20px;letter-spacing:.22em;color:#2ee6ff;font-weight:700}
+.or{color:#ff7a1a}.cy{color:#2ee6ff}
+.slam{text-align:center}
+.slam .d{font-family:AB,sans-serif;font-size:150px;line-height:1;color:#f4f8ff;text-shadow:0 0 30px rgba(46,230,255,.6),0 10px 0 rgba(0,0,0,.5)}
+.slam .x{font-family:AB,sans-serif;font-size:110px;color:#ff7a1a;line-height:1.05;text-shadow:0 8px 0 rgba(0,0,0,.5)}
+.slam .s{font-size:34px;font-weight:700;letter-spacing:.2em;color:#2ee6ff}
+.quote{font-family:AB,sans-serif;font-size:76px;text-align:center;line-height:1.1;text-shadow:0 6px 0 rgba(0,0,0,.6)}
+.sub{position:absolute;left:0;right:0;bottom:70px;text-align:center}
+</style></head>
+<body><div id="bg"></div><div id="fade"></div><div id="ov"></div>
+<script type="module">
+import * as THREE from "/channel/hiperescala/src/node_modules/three/build/three.module.js";
+import { createHUD, createCards, fmt } from "/channel/hiperescala/engine/hud.js";
+import * as LP from "/channel/hiperescala/engine/lowpoly.js";
+const { lerp, clamp, smooth, rnd, PAL, POSES, mix, box } = LP;
+
+const W = 1920, H = 1080;
+const TL = await (await fetch("timeline.json")).json();
+const SEG = Object.fromEntries(TL.segments.map(s => [s.id, s]));
+const S = (id) => SEG[id].start, E = (id) => SEG[id].end, D = (id) => E(id) - S(id);
+const at = (id, f) => S(id) + D(id) * f; // fracción dentro de un segmento
+
+// ---------- escena ----------
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H); renderer.setPixelRatio(1); document.body.insertBefore(renderer.domElement, document.getElementById("fade"));
+const scene = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(40, W / H, .05, 600);
+const hemi = new THREE.HemisphereLight(0xcfe6ff, 0x2a2440, 1.6); scene.add(hemi);
+const sun = new THREE.DirectionalLight(0xffffff, 1.6); sun.position.set(5, 12, 9); scene.add(sun);
+const rings = new LP.Rings(scene, cam);
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+
+// ---------- personajes ----------
+const hero = LP.character({ top: PAL.hoodie }); scene.add(hero.root);
+const plugs = [-1, 1].map(s => { const p = box(.07, .07, .07, PAL.orange, s * .23, .11, 0); hero.head.add(p); p.visible = false; return p; });
+const NPC_C = [0x5a8dd6, 0x7bd389, 0xb084f5, 0xe6c35c, 0x6fc3c9, 0xd86b8f, 0x9aa3b8];
+const npc = (i, o = {}) => { const c = LP.character({ top: NPC_C[i % NPC_C.length], legs: 0x3a3f55, hair: [0x2b211c, 0x8a5a2b, 0x111111, 0xd9b36c][i % 4], skin: [0xe8b894, 0xc68b62, 0x8d5a3b, 0xf1c9a5][i % 4], ...o }); scene.add(c.root); return c; };
+
+// ---------- SET A: piso (x=0) ----------
+const A = new THREE.Group(); scene.add(A);
+const bedroom = LP.room(5, 3, 4, 0x2a335c, 0x4a3a4c); bedroom.position.set(-3, 0, 0); A.add(bedroom);
+const kitchen = LP.room(5, 3, 4, 0x2f4a5c, 0x5a5560, { side: false }); kitchen.position.set(2.05, 0, 0); A.add(kitchen);
+A.add(box(.12, 3, 4, 0x24304f, -.45, 1.5, 0));
+const bedA = LP.bed(); bedA.position.set(-3.8, 0, -.9); A.add(bedA);
+A.add(box(.5, .5, .5, 0x5a4636, -2.8, .25, -1.6));
+const fridgeA = LP.fridge(); fridgeA.position.set(3.9, 0, -1.5); A.add(fridgeA);
+A.add(box(2.2, .9, .6, 0x8f6b4a, 1.6, .45, -1.65)); A.add(box(2.2, .06, .62, 0xd8d2c8, 1.6, .92, -1.65));
+const clockA = LP.clock(); clockA.position.set(1.4, 2.25, -1.9); A.add(clockA);
+const win = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 1), new THREE.MeshBasicMaterial({ color: 0x1b2a6b })); win.position.set(-1.6, 1.8, -1.94); A.add(win);
+const moon = new THREE.Mesh(new THREE.CircleGeometry(.15, 16), new THREE.MeshBasicMaterial({ color: 0xf4f8ff })); moon.position.set(-1.35, 2.05, -1.93); A.add(moon);
+const below = LP.room(5, 3, 4, 0x3b2f4f, 0x3a3046); below.position.set(-3, -3.3, 0); A.add(below);
+A.add(box(10.2, .3, 4, 0x1b2038, -.45, -.2, 0));
+const bedB = LP.bed(); bedB.position.set(-3.2, -3.3, -.9); A.add(bedB);
+const neighbor = npc(2, { hair: 0x8a5a2b }); // vecino de abajo
+const sleeper = npc(5); // persona al lado (día 4)
+
+// ---------- SET B: clase (x=100) ----------
+const B = new THREE.Group(); B.position.x = 100; scene.add(B);
+B.add(LP.room(12, 3.4, 11, 0x35507a, 0x8a7a68));
+B.add(box(4, 1.6, .08, 0x1f3b2c, 0, 1.9, -5.4));
+const students = [];
+for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) {
+  const dk = LP.desk(); dk.position.set(-3.2 + c * 3.2, 0, -2.5 + r * 2.8); B.add(dk);
+  if (r === 0 && c === 1) continue;
+  const n = npc(r * 3 + c); students.push({ n, x: 100 - 3.2 + c * 3.2, z: -2.5 + r * 2.8 + .55, r, c });
+}
+
+// ---------- SET C: edificio en corte (x=200) ----------
+const C = new THREE.Group(); C.position.x = 200; scene.add(C);
+const flats = [];
+for (let f = 0; f < 3; f++) for (let s = 0; s < 2; s++) {
+  const r = LP.room(5, 3, 4, [0x2a335c, 0x3b4f7a, 0x4a3a5c, 0x2f4a5c, 0x3a4a3c, 0x4f3b3b][f * 2 + s], 0x4a3a4c, { side: s === 0 });
+  r.position.set(-2.6 + s * 5.2, f * 3.3, 0); C.add(r); flats.push(r);
+}
+for (let f = 0; f <= 3; f++) C.add(box(10.6, .25, 4.2, 0x1b2038, 0, f * 3.3 - .15, 0));
+C.add(box(.25, 9.9, 4.2, 0x7a86a8, 0, 4.8, 0)); // pared medianera
+C.add(box(.2, 9.9, 4.2, 0x1b2038, 5.3, 4.8, 0));
+const talkers = [npc(1), npc(4)];
+const party = npc(3); const ball = LP.balloons(); ball.position.set(200 + 3, 6.6, -1.2); scene.add(ball);
+const stove = new THREE.Group(); stove.add(box(1, .9, .6, 0xdfe6ee, 0, .45, 0)); stove.add(box(.9, .05, .5, 0x222222, 0, .92, 0)); stove.position.set(200 + 3.5, 0, -1.6); scene.add(stove);
+const tableC = LP.desk(false); tableC.position.set(200 + 2.6, 3.3, -.4); scene.add(tableC);
+
+// ---------- SET D: calle (x=300) ----------
+const Dg = new THREE.Group(); Dg.position.x = 300; scene.add(Dg);
+Dg.add(box(80, .1, 8, 0x30333f, 0, -.05, 2)); Dg.add(box(80, .2, 3, 0x8a8f9e, 0, .1, -3.2)); Dg.add(box(80, .2, 2, 0x8a8f9e, 0, .1, 7));
+for (let i = -38; i < 38; i += 4) Dg.add(box(2, .02, .15, 0xf4f8ff, i, .01, 2));
+for (let i = 0; i < 9; i++) { const b = LP.building(6 + rnd(i) * 3, 7 + rnd(i * 3) * 9, 5, [0x2b3566, 0x3b4f7a, 0x4a3a5c, 0x2f4a5c][i % 4], i, .35); b.position.set(-34 + i * 8.2, 0, -7.5); Dg.add(b); }
+const corner = LP.building(6, 12, 6, 0x45507a, 77, .3); corner.position.set(9, 0, 9.5); Dg.add(corner);
+for (let i = 0; i < 6; i++) { const tr = LP.tree(1 + rnd(i) * .4); tr.position.set(-25 + i * 9, .2, -3.6); Dg.add(tr); const lp = LP.lamp(); lp.position.set(-21 + i * 9, .2, -2.4); Dg.add(lp); }
+const cars = [0xd94848, 0x3d6fd0, 0xf2c14e, 0x7bd389, 0xe6e6e6].map((c, i) => { const k = LP.car(c); scene.add(k); return k; });
+const bus = new THREE.Group(); bus.add(box(7, 2.4, 2.2, 0x2ea36b, 0, 1.5, 0)); for (let i = 0; i < 5; i++) bus.add(box(1, .8, .02, 0xbfe9ff, -2.6 + i * 1.3, 2, 1.11)); scene.add(bus);
+const cornerCar = LP.car(0xff7a1a); scene.add(cornerCar);
+
+// ---------- SET E: escombros (x=400) ----------
+const Eg = new THREE.Group(); Eg.position.x = 400; scene.add(Eg);
+Eg.add(box(40, .1, 30, 0x5d5a58, 0, -.05, 0));
+const rub = LP.rubble(7, 90, 5); Eg.add(rub);
+for (let i = 0; i < 4; i++) { const ruin = box(1.2, 3 + rnd(i) * 3, 1.2, 0x8d8a85, -9 + i * 6, 2, -8 - rnd(i * 2) * 3); ruin.rotation.z = (rnd(i * 5) - .5) * .4; Eg.add(ruin); }
+const rescuers = Array.from({ length: 7 }, (_, i) => npc(i, { helmet: 0xf2c14e, vest: 0xc6ff3a, top: 0x3a4a6a }));
+const trapped = npc(6, { hair: 0x111111 });
+const blanket = box(.9, 1.1, .5, 0xd9d9d9, 0, 0, 0); scene.add(blanket); blanket.visible = false;
+const crowd = Array.from({ length: 10 }, (_, i) => npc(i + 3));
+
+// ---------- SET F: cámara anecoica (x=500) ----------
+const F = new THREE.Group(); F.position.x = 500; scene.add(F);
+const FW = 10, FH = 6, FD = 10;
+const back = LP.wedgeWall(FW, FH, .55); back.position.set(0, 0, -FD / 2); F.add(back);
+const left = LP.wedgeWall(FD, FH, .55); left.rotation.y = Math.PI / 2; left.position.set(-FW / 2, 0, 0); F.add(left);
+const right = LP.wedgeWall(FD, FH, .55); right.rotation.y = -Math.PI / 2; right.position.set(FW / 2, 0, 0); F.add(right);
+const floorW = LP.wedgeWall(FW, FD, .55); floorW.rotation.x = -Math.PI / 2; floorW.position.set(0, -.6, FD / 2); F.add(floorW);
+for (let i = -5; i <= 5; i += .5) { F.add(box(.02, .02, FD, 0x8a93a8, i, .55, 0)); F.add(box(FW, .02, .02, 0x8a93a8, 0, .55, i)); }
+const chairF = new THREE.Group(); chairF.add(box(.5, .06, .5, 0x2e3550, 0, .45, 0)); chairF.add(box(.5, .55, .06, 0x2e3550, 0, .75, -.24)); for (const x of [-.22, .22]) for (const z of [-.22, .22]) chairF.add(box(.04, .45, .04, 0x2e3550, x, .22, z)); chairF.position.set(500, .55, 0); scene.add(chairF);
+// moléculas del aire
+const NM = 900, molGeo = new THREE.IcosahedronGeometry(.006, 0), mol = new THREE.InstancedMesh(molGeo, new THREE.MeshBasicMaterial({ color: 0x9ff3ff }), NM); scene.add(mol); mol.visible = false;
+const dummy = new THREE.Object3D();
+
+// ---------- SET G: vacío con rejilla (x=700) ----------
+const G = new THREE.Group(); G.position.x = 700; scene.add(G);
+const grid = new THREE.GridHelper(60, 60, PAL.cyan, 0x1d2a55); grid.material.transparent = true; grid.material.opacity = .5; G.add(grid);
+const bench = new THREE.Group(); bench.add(box(2.4, .1, .6, 0x8f6b4a, 0, .5, 0)); bench.add(box(.1, .5, .5, 0x3a4060, -1, .25, 0)); bench.add(box(.1, .5, .5, 0x3a4060, 1, .25, 0)); bench.position.set(700, 0, 0); scene.add(bench);
+const friend = npc(0, { hair: 0x8a5a2b });
+const shouters = [npc(1), npc(2), npc(4)];
+
+// ---------- SET H: ecolocalización (x=900) ----------
+const echoMat = new THREE.ShaderMaterial({ linewidth: 2,
+  transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+  uniforms: { o: { value: V(900, 1.6, 0) }, r: { value: 0 }, c: { value: new THREE.Color(PAL.cyan) }, mem: { value: .25 } },
+  vertexShader: `varying vec3 w; void main(){ vec4 p = modelMatrix*vec4(position,1.); w=p.xyz; gl_Position=projectionMatrix*viewMatrix*p; }`,
+  fragmentShader: `uniform vec3 o; uniform float r; uniform vec3 c; uniform float mem; varying vec3 w;
+    void main(){ float d=distance(w,o); float f=exp(-abs(d-r)*2.5)*1.8 + (d<r? mem:0.) + .06; gl_FragColor=vec4(c*f, f); }`,
+});
+const Hh = new THREE.Group(); scene.add(Hh);
+const addEdges = (geo, x, y, z, ry = 0) => { const l = new THREE.LineSegments(new THREE.EdgesGeometry(geo), echoMat); l.position.set(x, y, z); l.rotation.y = ry; Hh.add(l); };
+addEdges(new THREE.BoxGeometry(10, 6, 10, 10, 6, 10), 900, 3, 0);
+addEdges(new THREE.BoxGeometry(1.1, 2.2, .1), 902, 1.1, -4.95);
+addEdges(new THREE.BoxGeometry(1.6, .8, .9, 3, 2, 2), 897.5, .4, -1.5);
+addEdges(new THREE.BoxGeometry(.5, 1, .5), 897.5, .5, -.2);
+addEdges(new THREE.CylinderGeometry(.3, .25, .6, 8), 903, .3, 2);
+addEdges(new THREE.IcosahedronGeometry(.6, 1), 903, 1.2, 2);
+addEdges(new THREE.BoxGeometry(2, 1.8, .4, 4, 4, 1), 903.5, .9, -4.6);
+{ const bike = new THREE.Group(); const t1 = new THREE.TorusGeometry(.35, .03, 6, 20); [[-.55, 0], [.55, 0]].forEach(([x]) => addEdges(t1, 896 + x, .38, 3)); addEdges(new THREE.BoxGeometry(1.1, .05, .05), 896, .7, 3); }
+
+// ---------- cámara por planos ----------
+const P = (p, l, fov) => ({ p, l, fov });
+const sh = (start, end, from, to, set, bg) => ({ start, end, from, to: to || from, set, bg });
+const NIGHT = "radial-gradient(ellipse at 40% 40%,#18245a 0%,#0b1030 60%,#05081a 100%)";
+const DAY = "linear-gradient(180deg,#5aa8e6 0%,#9fd2f5 55%,#d9eefc 100%)";
+const DARK = "radial-gradient(ellipse at 50% 45%,#121a3c 0%,#070b1f 70%)";
+const INDOOR = "radial-gradient(ellipse at 50% 40%,#2a3a6e 0%,#121a3c 70%)";
+const CHAMBER = "radial-gradient(ellipse at 50% 45%,#3a4366 0%,#151a30 80%)";
+const shots = [
+  // gancho (día 4, noche)
+  sh(0, at("S0.0", .45), P([0, 1.6, 15], [0, .3, 0], 40), P([-.4, 1.4, 11], [-.4, .3, 0], 40), "A", NIGHT),
+  sh(at("S0.0", .45), S("S0.1"), P([1.4, 2.25, 2.6], [1.4, 2.2, -2], 34), P([1.4, 2.25, 1.6], [1.4, 2.2, -2], 34), "A", NIGHT),
+  sh(S("S0.1"), at("S0.1", .3), P([3.2, 1.3, 2.6], [3.9, 1, -1.5], 38), P([2.8, 1.4, 2.4], [3.9, 1, -1.5], 38), "A", NIGHT),
+  sh(at("S0.1", .3), at("S0.1", .62), P([-3, -1.4, 5.5], [-3.2, -2.6, -.5], 38), P([-3.4, -1.6, 4.6], [-3.2, -2.6, -.5], 38), "A", NIGHT),
+  sh(at("S0.1", .62), S("S0.2"), P([-2.6, 2.3, 1.6], [-3.8, .7, -.6], 38), P([-3.1, 1.9, .9], [-3.8, .7, -.8], 38), "A", NIGHT),
+  sh(S("S0.2"), S("S0.3"), P([-2.3, 1.35, -.2], [-3.75, 1.1, -1.35], 30), P([-2.6, 1.5, -1.6], [-3.75, 1.1, -1.4], 30), "A", NIGHT),
+  sh(S("S0.3"), E("S0.4") + .7, P([-3.8, 6, 5], [-3.8, .6, -.5], 40), P([-3.8, 12, 8], [-3.8, .6, -.5], 40), "A", NIGHT),
+  // explicación (vacío)
+  sh(E("S0.4") + .7, S("S2.0"), P([705, 2.2, 6], [699.4, 1.5, 0], 36), P([703, 1.9, 4.5], [699.4, 1.6, 0], 32), "G", DARK),
+  // día 1: clase
+  sh(S("S2.0"), S("S2.1"), P([100, 7, 12], [100, .8, -1], 40), P([100, 6, 10], [100, .8, -1], 40), "B", INDOOR),
+  sh(S("S2.1"), at("S2.1", .5), P([100.5, 1.5, -4.5], [100, 1.2, 4], 40), P([100.2, 1.4, -4], [100, 1.1, 4], 40), "B", INDOOR),
+  sh(at("S2.1", .5), S("S2.2"), P([104, 2.2, 6.5], [100, 1, -1.5], 36), P([103.5, 2, 5.5], [100, 1, -1.5], 36), "B", INDOOR),
+  sh(S("S2.2"), S("S3.0"), P([5.5, 1.7, 3.5], [3.4, 1.1, -1.2], 40), P([5, 1.6, 3], [3.4, 1.1, -1.2], 40), "A", INDOOR),
+  // día 2: edificio
+  sh(S("S3.0"), S("S3.1"), P([200, 5, 20], [200, 4.5, 0], 40), P([200, 5, 17], [200, 4.5, 0], 40), "C", NIGHT),
+  sh(S("S3.1"), at("S3.1", .6), P([200, 4.6, 9], [200, 4.3, 0], 40), P([200.6, 4.5, 8], [200.4, 4.3, 0], 40), "C", NIGHT),
+  sh(at("S3.1", .6), S("S3.2"), P([198.5, 4.5, 3.5], [197.5, 4.4, -.5], 36), P([198.2, 4.5, 3], [197.5, 4.4, -.5], 36), "C", NIGHT),
+  sh(S("S3.2"), at("S3.2", .5), P([200, 5, 12], [201, 4, 0], 40), P([201, 8, 11], [202, 7.6, 0], 40), "C", NIGHT),
+  sh(at("S3.2", .5), S("S3.3"), P([198.6, 4.6, 2.6], [197.4, 4.5, -.5], 34), P([198.4, 4.6, 2.2], [197.4, 4.5, -.5], 34), "C", NIGHT),
+  sh(S("S3.3"), S("S4.0"), P([197.4, 4.9, 1.6], [197.4, 4.8, -.5], 34), P([197.4, 4.9, 1.3], [197.4, 4.8, -.5], 34), "C", NIGHT),
+  // día 3: calle
+  sh(S("S4.0"), S("S4.1"), P([300, 9, 26], [300, 2, 0], 40), P([304, 8, 22], [302, 2, 0], 40), "D", DAY),
+  sh(S("S4.1"), at("S4.1", .55), P([301, 2, 8], [297, 1.4, -2.4], 40), P([303, 1.9, 7.5], [299, 1.4, -2.4], 40), "D", DAY),
+  sh(at("S4.1", .55), S("S4.2"), P([300.6, 2, -.3], [300, 1.9, -2.6], 32), P([300.8, 2, .1], [300.1, 1.9, -2.6], 32), "D", DAY),
+  sh(S("S4.2"), at("S4.2", .45), P([306, 14, 20], [307, 0, 4], 40), P([305, 13, 18], [307, 0, 4], 40), "D", DAY),
+  sh(at("S4.2", .45), S("S4.3"), P([203.5, 1.8, 6], [203.5, .9, -1.2], 40), P([203.3, 1.7, 5], [203.5, .9, -1.2], 40), "C", NIGHT),
+  sh(S("S4.3"), S("S5.0"), P([702.8, 1.8, 3.2], [700, 1.4, 0], 38), P([702.3, 1.7, 2.6], [700, 1.4, 0], 38), "G", DARK),
+  // día 4: noche, banco, escombros
+  sh(S("S5.0"), S("S5.1"), P([0, 1.6, 15], [0, .3, 0], 40), P([-.4, 1.4, 12], [-.4, .3, 0], 40), "A", NIGHT),
+  sh(S("S5.1"), S("S5.2"), P([-2.6, 2.3, 1.6], [-3.8, .7, -.6], 38), P([-3.4, 2.6, 1.2], [-3.8, .7, -.8], 38), "A", NIGHT),
+  sh(S("S5.2"), S("S5.3"), P([700, 1.6, 5], [700, 1, 0], 40), P([700, 1.4, 3.8], [700, 1, 0], 40), "G", DARK),
+  sh(S("S5.3"), S("S5.4"), P([701.5, 1.8, 2.8], [699.4, 1.6, 0], 38), P([701.2, 1.7, 2.4], [699.4, 1.6, 0], 38), "G", DARK),
+  sh(S("S5.4"), at("S5.4", .42), P([400, 4, 16], [400, 1.5, 0], 40), P([403, 3, 13], [400, 1.5, 0], 40), "E", DAY),
+  sh(at("S5.4", .42), at("S5.4", .75), P([402.6, 2.6, 3.6], [400.4, 1.6, 0], 38), P([402.2, 2.4, 3.2], [400.4, 1.6, 0], 38), "E", DAY),
+  sh(at("S5.4", .75), S("S5.5"), P([400.2, 1.2, 5], [400.2, .3, 0], 40), P([400.2, .6, 4], [400.2, -.2, 0], 40), "E", DAY),
+  sh(S("S5.5"), S("S6.0"), P([406, 3, 11], [400, 1.4, 0], 40), P([404, 2.6, 9], [400, 1.4, 0], 40), "E", DAY),
+  // día 5: gritos y cámara anecoica
+  sh(S("S6.0"), S("S6.1"), P([500, 3, 4.6], [500, 2.4, -5], 40), P([500, 3, 4.6], [500, 2.4, -5], 40), "F", CHAMBER),
+  sh(S("S6.1"), S("S6.2"), P([703, 2, 6], [700, 1.4, 0], 40), P([702, 1.9, 5], [700, 1.4, 0], 40), "G", DARK),
+  sh(S("S6.2"), at("S6.2", .55), P([500, 3.2, 4.7], [500, 1.2, -4], 44), P([500, 2.4, 3.6], [500, 1.2, -1], 44), "F", CHAMBER),
+  sh(at("S6.2", .55), S("S6.3"), P([503.6, 1.3, 3.4], [500, 2, -4], 44), P([502.8, 1.4, 2.6], [500, 1.8, -4], 44), "F", CHAMBER),
+  sh(S("S6.3"), at("S6.3", .5), P([500.9, 1.7, 1.6], [500, 1.5, 0], 38), P([500.7, 1.6, 1.3], [500, 1.5, 0], 38), "F", CHAMBER),
+  sh(at("S6.3", .5), S("S7.0"), P([500, 3.6, 4.4], [500, 1.2, 0], 44), P([500, 3, 4], [500, 1.2, 0], 44), "F", CHAMBER),
+  // día 6: moléculas
+  sh(S("S7.0"), S("S7.2"), P([500, 3, 4.4], [500, 1.4, -1], 44), P([500, 2.8, 4], [500, 1.4, -1], 44), "F", CHAMBER),
+  sh(S("S7.2"), S("S7.3"), P([501.4, 1.9, 1.8], [500, 1.8, 0], 36), P([500.9, 1.85, 1.1], [500, 1.85, 0], 32), "F", CHAMBER),
+  sh(S("S7.3"), S("S8.0"), P([501.1, 1.9, .95], [500.2, 1.84, .02], 30), P([500.85, 1.88, .7], [500.2, 1.84, .02], 28), "F", CHAMBER),
+  // límite
+  sh(S("S8.0"), S("S9.0"), P([500, 8, 9], [500, 1.2, 0], 40), P([500, 9, 11], [500, 1.2, 0], 40), "F", CHAMBER),
+  // ecolocalización
+  sh(S("S9.0"), S("S9.1"), P([901.6, 1.8, 3], [900, 1.6, 0], 38), P([901.3, 1.8, 2.6], [900, 1.6, 0], 38), "H", "#03050d"),
+  sh(S("S9.1"), S("S9.3"), P([900, 4, 12], [900, 2, 0], 44), P([906, 5, 9], [900, 1.6, 0], 44), "H", "#03050d"),
+  sh(S("S9.3"), S("S9.4"), P([902.5, 2, 4.5], [900, 1.6, 0], 38), P([901.8, 1.9, 3.6], [900, 1.6, 0], 38), "H", "#03050d"),
+  sh(S("S9.4"), E("S9.5") + 6, P([900, 6, 13], [900, 1.5, 0], 44), P([900, 8, 16], [900, 1.5, 0], 44), "H", "#03050d"),
+];
+
+// ---------- nivel / día ----------
+const LV = [["S2.0", 1], ["S3.0", 2], ["S4.0", 3], ["S5.0", 4], ["S6.0", 5], ["S7.0", 6]];
+function dayAt(t) {
+  if (t < S("S1.0")) { const k = smooth((t - S("S0.2") - 1) / 7); return t < S("S0.2") + 1 ? 4 : lerp(0, 4, k) ; }
+  let d = 0; for (const [id, n] of LV) if (t >= S(id)) d = lerp(n - 1, n, smooth((t - S(id)) / 1.6));
+  return d;
+}
+
+// ---------- HUD ----------
+const ov = document.getElementById("ov");
+const hud = createHUD(ov, {
+  series: "HIPERESCALA · ¿Y SI TÚ…?",
+  main: { label: "SENSIBILIDAD DEL OÍDO", unit: "", fmt: (v) => "×" + fmt(Math.round(Math.pow(10, v))) },
+  fields: [
+    { key: "d", label: "DÍA", fmt: (v) => v < .05 ? "—" : String(Math.round(v)) },
+    { key: "g", label: "TODO SUENA", fmt: (v) => "+" + fmt(Math.round(v * 10)) + " dB" },
+    { key: "c", label: "UNA CONVERSACIÓN", fmt: (v) => fmt(Math.round(v)) + " dB" },
+    { key: "w", label: "UN SUSURRO", fmt: (v) => fmt(Math.round(v)) + " dB" },
+  ],
+  ruler: {
+    max: 140, scale: (d) => 1 - clamp(d / 140), ticks: [0, 20, 40, 60, 80, 100, 120, 140], tickLabel: (d) => d + " dB", marksAlways: true, fillFrom: "bottom", cursor: "◀ conversación",
+    marks: [{ d: 0, label: "0 · umbral" }, { d: 30, label: "30 · susurro" }, { d: 60, label: "60 · conversación" }, { d: 75, label: "75 · tráfico" }, { d: 110, label: "110 · concierto" }, { d: 120, label: "120 · DOLOR" }],
+  },
+});
+const painStyle = document.createElement("style"); painStyle.textContent = `.hx-ruler .lab:last-child{border-left-color:#ff7a1a;color:#ff7a1a}`; document.head.appendChild(painStyle);
+
+// ---------- tarjetas ----------
+const CENTER = (y) => `left:0;right:0;top:${y}px;display:flex;justify-content:center;`;
+const AT = (x, y) => `left:${x}px;top:${y}px;`;
+const card = (h) => `<div class="card">${h}</div>`;
+const slam = (d, x, s) => `<div class="slam"><div class="d">${d}</div><div class="x">${x}</div><div class="s">${s}</div></div>`;
+const dbScale = `<svg width="1100" height="380" viewBox="0 0 1100 380"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2ee6ff"/><stop offset=".78" stop-color="#ffd166"/><stop offset=".86" stop-color="#ff7a1a"/><stop offset="1" stop-color="#ff3b3b"/></linearGradient></defs>
+  <rect x="40" y="170" width="1020" height="26" rx="13" fill="url(#g)"/>
+  ${[[0, "umbral"], [30, "susurro"], [60, "conversación"], [75, "tráfico"], [110, "concierto"], [120, "DOLOR"]].map(([d, n], i) => `<line x1="${40 + d / 130 * 1020}" x2="${40 + d / 130 * 1020}" y1="${i % 2 ? 200 : 140}" y2="${i % 2 ? 250 : 166}" stroke="#f4f8ff" stroke-width="3"/><text x="${40 + d / 130 * 1020}" y="${i % 2 ? 285 : 105}" text-anchor="middle" fill="${d >= 120 ? "#ff7a1a" : "#f4f8ff"}" font-family="SM" font-weight="700" font-size="26">${d} dB</text><text x="${40 + d / 130 * 1020}" y="${i % 2 ? 320 : 70}" text-anchor="middle" fill="#2ee6ff" font-family="SM" font-size="24">${n}</text>`).join("")}</svg>`;
+const noiseChart = `<svg width="1100" height="440" viewBox="0 0 1100 440"><line x1="80" y1="380" x2="1060" y2="380" stroke="#2ee6ff" stroke-width="3"/><line x1="80" y1="20" x2="80" y2="380" stroke="#2ee6ff" stroke-width="3"/>
+  <path d="${Array.from({ length: 200 }, (_, i) => `${i ? "L" : "M"}${80 + i * 4.9} ${300 + Math.sin(i * 1.7) * 12 + Math.sin(i * 4.3) * 9 + (rnd(i) - .5) * 26}`).join(" ")}" stroke="#ff7a1a" stroke-width="3" fill="none"/>
+  <text x="1050" y="262" text-anchor="end" fill="#ff7a1a" font-family="SM" font-weight="700" font-size="28">ruido de las moléculas del aire</text>
+  <rect x="200" y="120" width="70" height="260" fill="#2ee6ff" opacity=".85"/><text x="235" y="105" text-anchor="middle" fill="#f4f8ff" font-family="SM" font-size="22" font-weight="700">se oye</text>
+  <rect x="560" y="320" width="70" height="60" fill="#2ee6ff" opacity=".35"/><text x="595" y="410" text-anchor="middle" fill="#f4f8ff" font-family="SM" font-size="22" font-weight="700">enterrado</text>
+  <text x="40" y="200" fill="#2ee6ff" font-family="SM" font-size="22" transform="rotate(-90 40 200)">intensidad</text></svg>`;
+const phone = `<div style="width:420px;height:760px;border-radius:52px;background:#0d1230;border:6px solid #2ee6ff;box-shadow:0 0 40px rgba(46,230,255,.4);padding:28px;box-sizing:border-box">
+  <div style="height:430px;border-radius:24px;background:linear-gradient(160deg,#2a3a6e,#ff7a1a);display:flex;align-items:center;justify-content:center"><div class="big" style="font-size:150px">▶</div></div>
+  <div class="cap" style="font-size:26px">«Adivina TODO lo que pasa en el piso de arriba 😳»</div>
+  <div class="lab" style="margin-top:20px;font-size:22px">VISUALIZACIONES</div><div class="mid views" style="font-size:64px">0</div></div>`;
+
+const cards = createCards(ov, [
+  { start: S("S0.3"), end: E("S0.3") + .6, style: CENTER(330), html: slam("DÍA 6", "×1.000.000", "SENSIBILIDAD") },
+  { start: S("S0.4"), end: E("S0.4") + .5, style: CENTER(400), html: `<div class="quote">¿QUÉ SE OYE CUANDO<br><span class="or">LO OYES TODO</span>?</div>` },
+  { start: at("S1.0", .15), end: E("S1.0") + .2, style: AT(110, 300), html: card(`<div class="lab">TU OÍDO DETECTA</div><div class="big">20 µPa</div><div class="cap">el tímpano se mueve menos<br>que el tamaño de un átomo</div>`) },
+  { start: S("S1.1"), end: E("S1.1") + .2, style: CENTER(560), html: card(dbScale) },
+  { start: S("S1.2"), end: E("S1.2") + .2, style: AT(110, 300), html: card(`<div class="mid">+10 dB = <span class="or">×10</span></div><div class="cap" style="margin-top:22px">×10 → +10 dB<br>×1.000 → +30 dB<br>×1.000.000 → <span class="or">+60 dB</span></div>`) },
+  { start: S("S1.3"), end: E("S1.3") + .5, style: CENTER(380), html: `<div class="quote">60 dB → <span class="or">120 dB</span></div>` },
+  { start: S("S2.0") + .1, end: E("S2.0") + .8, style: CENTER(330), html: slam("DÍA 1", "×10", "+10 dB") },
+  { start: S("S3.0") + .1, end: E("S3.0") + .8, style: CENTER(330), html: slam("DÍA 2", "×100", "+20 dB") },
+  { start: at("S3.1", .25), end: at("S3.1", .62), style: AT(1080, 640), html: card(`<div class="lab">UNA PARED</div><div class="mid">−45 dB</div><div class="cap">ahora no es suficiente</div>`) },
+  { start: S("S3.3") - .2, end: E("S3.3") + .9, style: CENTER(800), html: `<div class="quote" style="font-size:64px">Los oídos no tienen <span class="or">párpados</span>.</div>` },
+  { start: S("S4.0") + .1, end: E("S4.0") + .8, style: CENTER(330), html: slam("DÍA 3", "×1.000", "+30 dB") },
+  { start: at("S4.1", .05), end: at("S4.1", .5), style: AT(1060, 620), html: card(`<div class="lab">TRÁFICO</div><div class="mid">70 → <span class="or">100 dB</span></div><div class="cap">como una moto al lado</div>`) },
+  { start: at("S4.1", .6), end: E("S4.1"), style: AT(1060, 620), html: card(`<div class="lab">TAPONES</div><div class="mid">−30 dB</div><div class="cap">justo lo que has ganado hoy</div>`) },
+  { start: S("S4.3"), end: E("S4.3") + .5, style: AT(1150, 190), html: phone, anim: (e, t) => { e.querySelector(".views").textContent = fmt(Math.round(2.4e6 * smooth(t / 5) ** 2)); } },
+  { start: S("S5.0") + .1, end: E("S5.0") + .8, style: CENTER(330), html: slam("DÍA 4", "×10.000", "+40 dB") },
+  { start: at("S5.1", .3), end: E("S5.1"), style: AT(1060, 620), html: card(`<div class="lab">HABITACIÓN EN SILENCIO</div><div class="mid">30 → <span class="or">70 dB</span></div>`) },
+  { start: at("S5.4", .02), end: at("S5.4", .42), style: AT(1080, 620), html: card(`<div class="lab">RESCATE</div><div class="mid">✊ silencio</div><div class="cap">para oír bajo los escombros</div>`) },
+  { start: S("S5.5"), end: E("S5.5") + .5, style: CENTER(860), html: `<div class="card" style="padding:14px 30px"><span class="or" style="font-weight:700">ÚLTIMA HORA</span> · Rescatado bajo 3 metros de hormigón gracias a «el oído»</div>` },
+  { start: S("S6.0") + .1, end: E("S6.0") + .8, style: CENTER(330), html: slam("DÍA 5", "×100.000", "+50 dB") },
+  { start: at("S6.1", .1), end: E("S6.1"), style: AT(1060, 600), html: card(`<div class="lab">UNA CONVERSACIÓN</div><div class="mid">60 → <span class="or">110 dB</span></div><div class="cap">como un concierto</div>`) },
+  { start: at("S6.2", .5), end: E("S6.2"), style: AT(1080, 620), html: card(`<div class="lab">CÁMARA ANECOICA</div><div class="big">−20 dB</div><div class="cap">la sala más silenciosa medida</div>`) },
+  { start: S("S6.4"), end: E("S6.4") + .6, style: CENTER(820), html: `<div class="quote" style="font-size:64px">Tu cuerpo es lo más <span class="or">ruidoso</span> de la sala.</div>` },
+  { start: S("S7.0") + .1, end: E("S7.0") + .8, style: CENTER(330), html: slam("DÍA 6", "×1.000.000", "+60 dB") },
+  { start: S("S7.1"), end: E("S7.1") + .2, style: CENTER(380), html: `<div class="quote">CONVERSACIÓN: <span class="or">120 dB</span><br><span style="font-size:44px">UMBRAL DEL DOLOR</span></div>` },
+  { start: S("S7.3"), end: E("S7.3") + .5, style: CENTER(820), html: `<div class="quote" style="font-size:64px">Son las <span class="cy">moléculas del aire</span>.</div>` },
+  { start: at("S7.4", .35), end: E("S7.4"), style: AT(110, 640), html: card(`<div class="lab">RUIDO TÉRMICO</div><div class="mid">miles de millones</div><div class="cap">de choques por instante</div>`) },
+  { start: S("S8.0"), end: E("S8.0") + .4, style: CENTER(360), html: `<div class="quote">EL LÍMITE NO ES TU CUERPO.<br><span class="or">ES LA FÍSICA.</span></div>` },
+  { start: S("S8.1"), end: E("S8.1") + .2, style: CENTER(300), html: card(noiseChart) },
+  { start: S("S8.2"), end: E("S8.2") + .9, style: CENTER(420), html: `<div class="quote">El silencio total<br><span class="or">no existe</span>.</div>` },
+  { start: at("S9.2", .2), end: E("S9.2"), style: AT(1080, 640), html: card(`<div class="lab">ES REAL</div><div class="mid">ECOLOCALIZACIÓN</div><div class="cap">personas ciegas que «ven» con ecos</div>`) },
+  { start: S("S9.4"), end: E("S9.4") + .3, style: CENTER(380), html: `<div><div class="quote">¿Te quedarías<br>con este <span class="cy">poder</span>?</div><div class="cap" style="text-align:center;margin-top:20px">Te leo en los comentarios ↓</div></div>` },
+  { start: S("S9.5"), end: TL.duration + 5, fade: .8, style: CENTER(380), html: `<div style="text-align:center"><div class="big" style="font-size:150px">HIPERESCALA</div><div class="cap" style="font-size:36px;font-weight:400">Llevamos cada idea al límite, <span class="or" style="font-weight:700">número a número.</span></div></div>` },
+]);
+
+// ---------- emisores de sonido ----------
+const RED = 0xff4d6d, ORG = PAL.orange;
+const headPos = (c) => () => c.head.getWorldPosition(V(0, 0, 0)).add(V(0, .1, 0));
+const chestPos = (c) => () => c.torso.getWorldPosition(V(0, 0, 0)).add(V(0, .45, 0));
+// gancho
+rings.add({ pos: V(1.4, 2.25, -1.8), start: S("S0.0") + 1, end: S("S0.1"), period: 1, speed: 3, max: 3.5, color: ORG, width: .06 });
+rings.add({ pos: V(3.9, 1.2, -1.2), start: S("S0.1"), end: at("S0.1", .32), period: .35, speed: 2, max: 1.6, color: PAL.cyan });
+rings.add({ pos: V(-3.2, -2.6, -.3), start: at("S0.1", .3), end: at("S0.1", .62), period: .9, speed: 2.4, max: 3, color: PAL.cyan });
+rings.add({ pos: chestPos(hero), start: at("S0.1", .62), end: E("S0.2"), period: .85, speed: 1.6, max: 1.6, color: RED, width: .05 });
+// clase
+rings.add({ pos: V(100 - 3.2, 1.5, 3.1 + .2), start: S("S2.1"), end: at("S2.1", .55), period: .6, speed: 3, max: 6.5, color: PAL.cyan, width: .04 });
+rings.add({ pos: V(3.9, 1.2, -1.2), start: S("S2.2"), end: E("S2.2"), period: .3, speed: 2, max: 2, color: PAL.cyan });
+// edificio
+rings.add({ pos: V(202.6, 4.9, -.4), start: S("S3.1"), end: at("S3.2", .5), period: .5, speed: 3, max: 5, color: PAL.cyan, width: .05 });
+rings.add({ pos: V(203, 8, -1), start: S("S3.2"), end: at("S3.2", .6), period: .55, speed: 3, max: 4.5, color: 0xffd166 });
+// calle
+rings.add({ pos: () => cars[1].position.clone().add(V(0, .8, 0)), start: S("S4.1"), end: S("S4.2"), period: .5, speed: 5, max: 6, color: ORG });
+rings.add({ pos: () => bus.position.clone().add(V(0, 1.6, 0)), start: S("S4.1"), end: S("S4.2"), period: .7, speed: 5, max: 7, color: ORG });
+rings.add({ pos: () => cornerCar.position.clone().add(V(0, .8, 0)), start: S("S4.2"), end: at("S4.2", .45), period: .5, speed: 6, max: 13, color: ORG, width: .12 });
+rings.add({ pos: V(203.5, 1.1, -1.4), start: at("S4.2", .45), end: S("S4.3"), period: .25, speed: 2.4, max: 2.5, color: ORG });
+// día 4
+rings.add({ pos: V(1.4, 2.25, -1.8), start: S("S5.0"), end: S("S5.2"), period: 1, speed: 3, max: 3.5, color: ORG, width: .06 });
+rings.add({ pos: chestPos(friend), start: S("S5.2"), end: S("S5.4"), period: .55, speed: 1.6, max: 1.8, color: RED, width: .05 });
+rings.add({ pos: V(400.2, -.6, .2), start: at("S5.4", .62), end: E("S5.4"), period: 1.5, speed: 1.2, max: 2.4, color: PAL.cyan, width: .05 });
+// día 5
+rings.add({ pos: () => shouters[0].head.getWorldPosition(V(0, 0, 0)), start: S("S6.1"), end: E("S6.1"), period: .3, speed: 4, max: 4, color: RED, width: .08 });
+rings.add({ pos: () => shouters[1].head.getWorldPosition(V(0, 0, 0)), start: S("S6.1") + .15, end: E("S6.1"), period: .35, speed: 4, max: 4, color: ORG, width: .08 });
+rings.add({ pos: chestPos(hero), start: S("S6.3"), end: E("S6.4"), period: .9, speed: 1.2, max: 1.4, color: RED, width: .05 });
+rings.add({ pos: () => hero.torso.getWorldPosition(V(0, 0, 0)).add(V(0, .1, .15)), start: at("S6.3", .3), end: E("S6.4"), period: 1.7, speed: 1, max: 1.1, color: ORG, width: .05 });
+// eco
+rings.add({ pos: () => hero.head.getWorldPosition(V(0, 0, 0)).add(V(0, .1, .2)), start: S("S9.1"), end: S("S9.4"), period: 2.6, speed: 4, max: 9, color: PAL.cyan, width: .05, opacity: .5 });
+
+// ---------- etiquetas 3D ----------
+const tags = [];
+const tag = (txt, start, end, pos, col) => { const s = LP.label(txt, col); scene.add(s); tags.push({ s, start, end, pos }); };
+tag("TIC · 65 dB", S("S0.0") + 1.5, S("S0.1"), V(1.4, 2.95, -1.8), "#ff7a1a");
+tag("ZUMBIDO", S("S0.1") + .3, at("S0.1", .3), V(3.9, 2.2, -1.2));
+tag("VECINO", at("S0.1", .32), at("S0.1", .62), V(-3.2, -1.6, -.3));
+tag("TU CORAZÓN", at("S0.1", .66), S("S0.2"), V(-3.7, 1.5, -.3), "#ff4d6d");
+tag("«…psst…»", S("S2.1") + .4, at("S2.1", .55), V(96.8, 2.4, 3.3));
+tag("«…fiesta sorpresa…»", S("S3.2") + .5, at("S3.2", .62), V(203, 9, -1), "#ffd166");
+tag("«…¿qué cenamos?…»", at("S3.1", .1), at("S3.2", .4), V(202.6, 6, -.4));
+tag("FUGA DE GAS", at("S4.2", .5), S("S4.3"), V(203.5, 2.3, -1.4), "#ff7a1a");
+tag("PULSO 110 lpm", at("S5.2", .35), S("S5.3"), V(700.7, 2.4, 0), "#ff4d6d");
+tag("RESPIRACIÓN · −3 m", at("S5.4", .78), E("S5.4"), V(400.2, 1.2, .2), "#2ee6ff");
+
+// ---------- render ----------
+const bgEl = document.getElementById("bg"), fadeEl = document.getElementById("fade");
+const SETS = { A, B, C, D: Dg, E: Eg, F, G, H: Hh };
+const ease = (t, a, b) => smooth((t - a) / (b - a));
+window.renderAt = (t) => {
+  const s = LP.cameraAt(cam, shots, t);
+  bgEl.style.background = s.bg;
+  const day = dayAt(t), gain = day * 10;
+  const night = s.bg === NIGHT;
+  hemi.intensity = night ? .75 : s.set === "H" ? .2 : 1.6; sun.intensity = night ? .45 : 1.5;
+  hemi.color.setHex(night ? 0x8fa6ff : 0xcfe6ff);
+
+  // personajes por defecto ocultos
+  const all = [hero, neighbor, sleeper, ...students.map(x => x.n), ...talkers, party, ...rescuers, trapped, ...crowd, friend, ...shouters];
+  all.forEach(c => c.root.visible = false);
+  plugs.forEach(p => p.visible = false);
+  const show = (c, pose) => { c.root.visible = true; c.pose(pose); };
+  hero.glow(clamp(gain / 60) * (t < S("S1.0") || t >= S("S2.0") ? 1 : 0));
+
+  // ----- set A -----
+  if (s.set === "A") {
+    const sleeping = t < S("S2.2") || (t >= S("S5.0") && t < S("S5.2"));
+    if (sleeping) {
+      const sitUp = t > S("S0.2") && t < S("S0.3") ? ease(t, S("S0.2"), S("S0.2") + 2) : 0;
+      const p = mix(POSES.lieBack(t), { ...POSES.sit(t), rx: 0, y: .25 }, sitUp * .0);
+      show(hero, { ...p, x: -3.8, y: .62, z: .05, hy: Math.sin(t * .7) * .2 + (t > S("S0.1") ? .4 : 0) });
+      if (t > S("S0.2") && t < S("S0.3")) hero.pose({ ...POSES.lieBack(t), x: -3.8, y: .62, z: .05, hz: .9 * ease(t, S("S0.2"), S("S0.2") + 1.5) });
+    } else {
+      show(hero, { ...POSES.listen(t), x: 2.6, y: 0, z: .2, ry: .9 });
+    }
+    show(neighbor, { ...POSES.lieBack(t), x: -3.2, y: -2.68, z: .05, ry: 0, rz: Math.sin(t * .8) * .5 * (t > at("S0.1", .3) ? 1 : 0) });
+    clockA.userData.hand.rotation.z = -Math.floor(t) * Math.PI / 30;
+  }
+  // ----- set B -----
+  if (s.set === "B") {
+    show(hero, { ...POSES.sit(t), x: 100, y: 0, z: -2.5 + .55, ry: Math.PI + (t > S("S2.1") + 2 ? .9 * ease(t, S("S2.1") + 2, S("S2.1") + 3) : 0), hy: 0 });
+    hero.root.rotation.y = Math.PI - (t > S("S2.1") + 2 ? 1.0 * ease(t, S("S2.1") + 2, S("S2.1") + 3) : 0);
+    students.forEach(({ n, x, z, r, c }, i) => show(n, { ...POSES.sit(t + i), x, y: 0, z, ry: Math.PI, hz: r === 2 && c === 0 ? .35 + Math.sin(t * 3) * .05 : 0, hy: r === 2 && c === 1 ? .6 : 0 }));
+  }
+  // ----- set C -----
+  if (s.set === "C") {
+    const ears = t >= S("S3.3");
+    show(hero, ears ? { ...POSES.coverEars(t), x: 197.4, y: 3.3, z: -.3, ry: .2 } : { ...POSES.listen(t), x: 197.6, y: 3.3, z: -.3, ry: .6 });
+    show(talkers[0], { ...POSES.stand(t), x: 201.8, y: 3.3, z: -.4, ry: .9, hx: Math.sin(t * 5) * .06 });
+    show(talkers[1], { ...POSES.stand(t + 1), x: 203.4, y: 3.3, z: -.4, ry: -.9, hx: Math.sin(t * 4 + 1) * .06, ra: [-.8, .3] });
+    show(party, { ...POSES.stand(t), x: 202.4, y: 6.6, z: -.6, ry: -.4, ra: [-1.4 + Math.sin(t * 2) * .2, .4] });
+    if (t > at("S4.2", .4)) { const k = Math.sin(t * 2); }
+  }
+  // ----- set D -----
+  if (s.set === "D") {
+    const tt = t - S("S4.0");
+    cars.forEach((c, i) => { const dir = i % 2 ? 1 : -1, lane = i % 2 ? 3.4 : .8; c.position.set(300 + ((tt * 7 * (1 + i * .1) * dir + i * 17) % 70 + 70) % 70 - 35, 0, lane); c.rotation.y = dir > 0 ? 0 : Math.PI; c.visible = true; });
+    bus.position.set(300 + ((-tt * 6 + 20) % 70 + 70) % 70 - 35, 0, .8); bus.visible = true;
+    cornerCar.visible = t > S("S4.2"); cornerCar.position.set(300 + 9 - 4.5, 0, 14 - (t - S("S4.2")) * 2.2); cornerCar.rotation.y = Math.PI / 2;
+    if (t < at("S4.1", .55)) show(hero, { ...POSES.walk(t, .7), x: 300 - 4 + tt * .4, y: .2, z: -2.6, ry: Math.PI / 2 });
+    else show(hero, { ...POSES.stand(t), x: 300.1, y: .2, z: -2.6, ry: .5 });
+    if (t > S("S4.2")) show(hero, { ...POSES.listen(t), x: 300 + 7.2, y: .2, z: 5.6, ry: Math.PI / 2 });
+    plugs.forEach(p => p.visible = t < S("S4.2"));
+  } else { cars.forEach(c => c.visible = false); bus.visible = false; cornerCar.visible = false; }
+  if (s.set === "C" && t > at("S4.2", .4) && t < S("S4.3")) { hero.root.visible = false; show(talkers[0], { ...POSES.stand(t), x: 202.6, y: 0, z: .4, ry: -.3 }); }
+  // ----- set E -----
+  if (s.set === "E") {
+    const silence = t < at("S5.4", .42) || t >= S("S5.5");
+    rescuers.forEach((c, i) => { const a = -.6 + i * .2 + Math.PI, R = 6.2 + (i % 2) * .8; show(c, { ...(silence || t >= S("S5.5") ? POSES.fistUp(t + i) : POSES.stand(t + i)), x: 400 + Math.cos(a) * R * -1, y: 0, z: Math.sin(a) * R * -1 + 2, ry: Math.atan2(Math.cos(a), Math.sin(a)) + Math.PI }); });
+    if (t >= at("S5.4", .42) && t < S("S5.5")) show(hero, { ...POSES.lieBelly(t), x: 400.2, y: 1.35, z: -.9, hy: 1.4 });
+    if (t >= at("S5.4", .75) && t < S("S5.5")) show(trapped, { ...POSES.lieBack(t), x: 400.2, y: -1.3, z: .9, ry: 0 });
+    if (t >= S("S5.5")) {
+      show(hero, { ...POSES.stand(t), x: 401.2, y: 0, z: 2.5, ry: .4 });
+      show(trapped, { ...POSES.stand(t), x: 399.9, y: 0, z: 2.4, ry: .2, la: [-.5, .4], ra: [-.5, .4] });
+      blanket.visible = true; blanket.position.set(399.9, 1.25, 2.3);
+      crowd.forEach((c, i) => show(c, { ...POSES.fistUp(t * 2 + i), x: 396 + i * .9, y: 0, z: 6 + (i % 2) * .8, ry: Math.PI + (rnd(i) - .5) * .4, la: [0, 2.6 + Math.sin(t * 6 + i) * .2] }));
+    } else blanket.visible = false;
+    if (s.start === at("S5.4", .75)) { rub.children.forEach((b, i) => { b.material.transparent = true; b.material.opacity = .35; }); } else rub.children.forEach(b => { b.material.opacity = 1; b.material.transparent = false; });
+  }
+  // ----- set F -----
+  if (s.set === "F") {
+    const sitting = true;
+    show(hero, { ...POSES.sit(t), x: 500, y: .55, z: .25, ry: 0, la: [-.5, .1], ra: [-.5, .1] });
+    if (t >= S("S7.1") && t < S("S7.2")) hero.pose({ ...POSES.sit(t), ...POSES.coverEars(t), drop: .45, x: 500, y: .55, z: .25 });
+    const molOn = t >= S("S7.2") && t < S("S9.0");
+    mol.visible = molOn;
+    if (molOn) {
+      const k = clamp((t - S("S7.2")) / 8), c = hero.head.getWorldPosition(V(0, 0, 0)).add(V(.21, .11, 0));
+      for (let i = 0; i < NM; i++) {
+        const sp = .35 + rnd(i) * .3, ph = rnd(i * 3) * 50, R = .08 + rnd(i * 7) * .45;
+        const x = Math.sin(t * sp * 7.1 + ph) * Math.cos(t * sp * 3.3 + ph * 2), y = Math.sin(t * sp * 5.7 + ph * 3), z = Math.cos(t * sp * 6.3 + ph);
+        dummy.position.set(c.x + x * R + .05, c.y + y * R, c.z + z * R); dummy.scale.setScalar(i / NM < k ? 1 : 0); dummy.updateMatrix(); mol.setMatrixAt(i, dummy.matrix);
+      }
+      mol.instanceMatrix.needsUpdate = true;
+    }
+  } else mol.visible = false;
+  // ----- set G -----
+  if (s.set === "G") {
+    if (t < S("S2.0")) show(hero, { ...POSES.stand(t), x: 699.4, y: 0, z: 0, ry: .6 });
+    else if (t < S("S5.0")) show(hero, { ...POSES.phone(t), x: 700, y: 0, z: 0, ry: .5 });
+    else if (t < S("S5.3")) { show(hero, { ...POSES.sit(t), x: 699.4, y: 0, z: .1, ry: 0, hy: .5 }); show(friend, { ...POSES.sit(t + 2), x: 700.6, y: 0, z: .1, ry: 0, hx: .1, tx: .05 + Math.sin(t * 9) * .01 }); }
+    else if (t < S("S6.0")) show(hero, { ...POSES.phone(t), x: 699.4, y: 0, z: 0, ry: .3 });
+    else { show(hero, { ...POSES.coverEars(t), x: 700, y: 0, z: 0, ry: .3 }); shouters.forEach((c, i) => show(c, { ...POSES.stand(t + i), x: 697.6 + i * 2.2, y: 0, z: -1.8 + (i % 2) * .4, ry: (i - 1) * -.5, hx: Math.sin(t * 6 + i) * .08, ra: [-.6 + Math.sin(t * 3 + i) * .3, .3] })); }
+    bench.visible = t >= S("S5.2") && t < S("S5.3");
+  } else bench.visible = false;
+  // ----- set H -----
+  if (s.set === "H") {
+    show(hero, { ...(t < S("S9.1") ? POSES.click(t) : POSES.stand(t)), x: 900, y: 0, z: 0, ry: .4 });
+    const pt = t - S("S9.1"); const k = pt < 0 ? -1 : pt % 2.6;
+    echoMat.uniforms.r.value = t < S("S9.1") ? 0 : k * 4; echoMat.uniforms.mem.value = clamp(pt / 6) * .55 + .2;
+    echoMat.uniforms.o.value.copy(hero.head.getWorldPosition(V(0, 0, 0)));
+    hero.glow(1);
+  }
+  Object.entries(SETS).forEach(([k, g]) => g.visible = k === s.set);
+  chairF.visible = s.set === "F";
+  ball.visible = s.set === "C"; stove.visible = s.set === "C"; tableC.visible = s.set === "C";
+  sleeper.root.visible = false;
+
+  rings.update(t);
+  tags.forEach(({ s: sp, start, end, pos }) => { const on = t >= start && t <= end; sp.visible = on; if (on) { sp.position.copy(pos); sp.material.opacity = Math.min(smooth((t - start) / .3), smooth((end - t) / .3)); } });
+  renderer.render(scene, cam);
+
+  // HUD
+  const hudOn = (t > S("S0.0") + .8 && t < S("S0.3") - .3) || (t > S("S2.0") + 1.2 && t < S("S8.0"));
+  hud.update({ main: gain / 10, rulerValue: 60 + gain, opacity: hudOn ? 1 : 0, values: { d: day, g: day, c: 60 + gain, w: 30 + gain }, alerts: { c: 60 + gain >= 110, w: 30 + gain >= 110 } });
+  cards.update(t);
+  fadeEl.style.opacity = Math.max(1 - smooth(t / 1), smooth((t - E("S9.5") - 1.5) / 2));
+};
+window.DURATION = TL.duration;
+window.renderAt(0);
+window.READY = true;
+</script></body></html>

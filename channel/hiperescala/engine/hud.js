@@ -60,7 +60,7 @@ export function createHUD(root, opts) {
         <line x1="296" x2="296" y1="0" y2="100%" stroke="${C.cyan}" stroke-width="3" opacity=".8"/>
         <line class="fill" x1="296" x2="296" y1="0" y2="0" stroke="${C.orange}" stroke-width="5"/>${ticks}</svg>
       ${r.ticks.map(d => `<div class="tick" style="top:${r.scale(d) * 100}%">${r.tickLabel(d)}</div>`).join("")}
-      <div class="marks"></div><div class="hx-cur">◀</div>`;
+      <div class="marks"></div><div class="hx-cur">${opts.ruler.cursor || "◀"}</div>`;
     root.appendChild(ruler);
   }
   const marks = ruler && ruler.querySelector(".marks");
@@ -78,9 +78,9 @@ export function createHUD(root, opts) {
       if (ruler) {
         const y = opts.ruler.scale(Math.max(0, rulerValue)) * 100;
         ruler.querySelector(".hx-cur").style.top = y + "%";
-        ruler.querySelector(".fill").setAttribute("y2", y + "%");
+        const fl = ruler.querySelector(".fill"); fl.setAttribute("y2", y + "%"); if (opts.ruler.fillFrom === "bottom") fl.setAttribute("y1", "100%");
         for (const m of opts.ruler.marks || []) {
-          const on = rulerValue >= m.d - 0.5;
+          const on = opts.ruler.marksAlways || rulerValue >= m.d - 0.5;
           if (on && !shown.has(m.d)) {
             const e = document.createElement("div"); e.className = "lab"; e.dataset.d = m.d;
             e.style.top = opts.ruler.scale(m.d) * 100 + "%"; e.textContent = m.label; marks.appendChild(e); shown.add(m.d);
