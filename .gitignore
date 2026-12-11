@@ -9,3 +9,4 @@ projects/*/video/render/
 projects/*/video/*.wav
 projects/*/video/*.mp4
 projects/*/video/audio/
+projects/*/voz_muestras/

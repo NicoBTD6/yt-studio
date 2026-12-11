@@ -1,0 +1,981 @@
+{
+ "duration": 372.993,
+ "engine": "cb-83ed2156-0.7-0.4",
+ "segments": [
+  {
+   "id": "S0.0",
+   "start": 1.2,
+   "end": 8.124,
+   "text": "Son las tres de la mañana. En la cocina, a dos habitaciones de ti, hay un reloj. Y lo oyes como si alguien estuviera dando martillazos.",
+   "sentences": [
+    {
+     "text": "Son las tres de la mañana.",
+     "start": 1.2,
+     "end": 2.519
+    },
+    {
+     "text": "En la cocina, a dos habitaciones de ti, hay un reloj.",
+     "start": 2.699,
+     "end": 5.519
+    },
+    {
+     "text": "Y lo oyes como si alguien estuviera dando martillazos.",
+     "start": 5.699,
+     "end": 8.124
+    }
+   ]
+  },
+  {
+   "id": "S0.1",
+   "start": 8.674,
+   "end": 19.551,
+   "text": "Oyes el zumbido de la nevera. Oyes a tu vecino de abajo darse la vuelta en la cama. Y debajo de todo eso, un golpe sordo y constante: tu propio corazón.",
+   "sentences": [
+    {
+     "text": "Oyes el zumbido de la nevera.",
+     "start": 8.674,
+     "end": 11.868
+    },
+    {
+     "text": "Oyes a tu vecino de abajo darse la vuelta en la cama.",
+     "start": 12.048,
+     "end": 15.175
+    },
+    {
+     "text": "Y debajo de todo eso, un golpe sordo y constante: tu propio corazón.",
+     "start": 15.355,
+     "end": 19.551
+    }
+   ]
+  },
+  {
+   "id": "S0.2",
+   "start": 20.101,
+   "end": 29.349,
+   "text": "Hace cuatro días tenías un oído normal. Desde entonces, cada mañana te despiertas oyendo diez veces mejor que el día anterior. Hoy, diez mil veces mejor.",
+   "sentences": [
+    {
+     "text": "Hace cuatro días tenías un oído normal.",
+     "start": 20.101,
+     "end": 22.854
+    },
+    {
+     "text": "Desde entonces, cada mañana te despiertas oyendo diez veces mejor que el día anterior.",
+     "start": 23.034,
+     "end": 27.616
+    },
+    {
+     "text": "Hoy, diez mil veces mejor.",
+     "start": 27.796,
+     "end": 29.349
+    }
+   ]
+  },
+  {
+   "id": "S0.3",
+   "start": 29.899,
+   "end": 31.544,
+   "text": "Y dentro de dos días, un millón.",
+   "sentences": [
+    {
+     "text": "Y dentro de dos días, un millón.",
+     "start": 29.899,
+     "end": 31.544
+    }
+   ]
+  },
+  {
+   "id": "S0.4",
+   "start": 32.094,
+   "end": 34.902,
+   "text": "¿Qué se oye cuando lo oyes todo? Vamos al principio.",
+   "sentences": [
+    {
+     "text": "¿Qué se oye cuando lo oyes todo?",
+     "start": 32.094,
+     "end": 33.622
+    },
+    {
+     "text": "Vamos al principio.",
+     "start": 33.802,
+     "end": 34.902
+    }
+   ]
+  },
+  {
+   "id": "S1.0",
+   "start": 36.302,
+   "end": 45.962,
+   "text": "Tu oído ya es una maravilla. Detecta cambios en la presión del aire de veinte millonésimas de pascal. Con un sonido así, tu tímpano se mueve menos que el tamaño de un átomo.",
+   "sentences": [
+    {
+     "text": "Tu oído ya es una maravilla.",
+     "start": 36.302,
+     "end": 38.006
+    },
+    {
+     "text": "Detecta cambios en la presión del aire de veinte millonésimas de pascal.",
+     "start": 38.186,
+     "end": 41.914
+    },
+    {
+     "text": "Con un sonido así, tu tímpano se mueve menos que el tamaño de un átomo.",
+     "start": 42.094,
+     "end": 45.962
+    }
+   ]
+  },
+  {
+   "id": "S1.1",
+   "start": 46.512,
+   "end": 60.668,
+   "text": "Para medir el sonido usamos decibelios. Cero decibelios es lo más bajo que oye una persona joven. Un susurro tiene unos treinta. Una conversación, sesenta. Y a partir de unos ciento veinte, el sonido ya no se oye: duele.",
+   "sentences": [
+    {
+     "text": "Para medir el sonido usamos decibelios.",
+     "start": 46.512,
+     "end": 49.837
+    },
+    {
+     "text": "Cero decibelios es lo más bajo que oye una persona joven.",
+     "start": 50.017,
+     "end": 52.688
+    },
+    {
+     "text": "Un susurro tiene unos treinta.",
+     "start": 52.868,
+     "end": 54.414
+    },
+    {
+     "text": "Una conversación, sesenta.",
+     "start": 54.594,
+     "end": 56.436
+    },
+    {
+     "text": "Y a partir de unos ciento veinte, el sonido ya no se oye: duele.",
+     "start": 56.616,
+     "end": 60.668
+    }
+   ]
+  },
+  {
+   "id": "S1.2",
+   "start": 61.218,
+   "end": 75.381,
+   "text": "Y aquí está el truco: cada diez decibelios más, el sonido es diez veces más intenso. Si tu oído es diez veces más fino, todo lo que oyes sube diez decibelios. Si es un millón de veces más fino, sube sesenta.",
+   "sentences": [
+    {
+     "text": "Y aquí está el truco: cada diez decibelios más, el sonido es diez veces más intenso.",
+     "start": 61.218,
+     "end": 67.176
+    },
+    {
+     "text": "Si tu oído es diez veces más fino, todo lo que oyes sube diez decibelios.",
+     "start": 67.356,
+     "end": 72.246
+    },
+    {
+     "text": "Si es un millón de veces más fino, sube sesenta.",
+     "start": 72.426,
+     "end": 75.381
+    }
+   ]
+  },
+  {
+   "id": "S1.3",
+   "start": 75.931,
+   "end": 82.514,
+   "text": "Una conversación normal, de sesenta, pasaría a ciento veinte. Recuerda ese número.",
+   "sentences": [
+    {
+     "text": "Una conversación normal, de sesenta, pasaría a ciento veinte.",
+     "start": 75.931,
+     "end": 79.137
+    },
+    {
+     "text": "Recuerda ese número.",
+     "start": 79.317,
+     "end": 82.514
+    }
+   ]
+  },
+  {
+   "id": "S2.0",
+   "start": 83.914,
+   "end": 86.044,
+   "text": "Día uno. Diez veces más fino.",
+   "sentences": [
+    {
+     "text": "Día uno.",
+     "start": 83.914,
+     "end": 84.689
+    },
+    {
+     "text": "Diez veces más fino.",
+     "start": 84.869,
+     "end": 86.044
+    }
+   ]
+  },
+  {
+   "id": "S2.1",
+   "start": 86.594,
+   "end": 95.93,
+   "text": "Al principio es casi divertido. En clase oyes lo que se susurran los de la última fila. En el autobús, la música de los auriculares de alguien que va tres asientos más atrás.",
+   "sentences": [
+    {
+     "text": "Al principio es casi divertido.",
+     "start": 86.594,
+     "end": 88.369
+    },
+    {
+     "text": "En clase oyes lo que se susurran los de la última fila.",
+     "start": 88.549,
+     "end": 91.573
+    },
+    {
+     "text": "En el autobús, la música de los auriculares de alguien que va tres asientos más atrás.",
+     "start": 91.753,
+     "end": 95.93
+    }
+   ]
+  },
+  {
+   "id": "S2.2",
+   "start": 96.48,
+   "end": 104.709,
+   "text": "La nevera de tu casa, que antes ni notabas, ahora tiene un zumbido molesto. Pero nada grave. Si acaso, eres el que mejor se entera de todo.",
+   "sentences": [
+    {
+     "text": "La nevera de tu casa, que antes ni notabas, ahora tiene un zumbido molesto.",
+     "start": 96.48,
+     "end": 100.131
+    },
+    {
+     "text": "Pero nada grave.",
+     "start": 100.311,
+     "end": 101.988
+    },
+    {
+     "text": "Si acaso, eres el que mejor se entera de todo.",
+     "start": 102.168,
+     "end": 104.709
+    }
+   ]
+  },
+  {
+   "id": "S3.0",
+   "start": 106.109,
+   "end": 109.396,
+   "text": "Día dos. Cien veces. Veinte decibelios más.",
+   "sentences": [
+    {
+     "text": "Día dos.",
+     "start": 106.109,
+     "end": 106.927
+    },
+    {
+     "text": "Cien veces.",
+     "start": 107.107,
+     "end": 107.828
+    },
+    {
+     "text": "Veinte decibelios más.",
+     "start": 108.008,
+     "end": 109.396
+    }
+   ]
+  },
+  {
+   "id": "S3.1",
+   "start": 109.946,
+   "end": 121.974,
+   "text": "Ahora las paredes ya no sirven de mucho. Una pared normal de un piso frena unos cuarenta o cincuenta decibelios. Antes, una conversación al otro lado te llegaba como un murmullo. Hoy la entiendes palabra por palabra.",
+   "sentences": [
+    {
+     "text": "Ahora las paredes ya no sirven de mucho.",
+     "start": 109.946,
+     "end": 111.767
+    },
+    {
+     "text": "Una pared normal de un piso frena unos cuarenta o cincuenta decibelios.",
+     "start": 111.947,
+     "end": 115.66
+    },
+    {
+     "text": "Antes, una conversación al otro lado te llegaba como un murmullo.",
+     "start": 115.84,
+     "end": 119.429
+    },
+    {
+     "text": "Hoy la entiendes palabra por palabra.",
+     "start": 119.609,
+     "end": 121.974
+    }
+   ]
+  },
+  {
+   "id": "S3.2",
+   "start": 122.524,
+   "end": 133.106,
+   "text": "Sabes lo que van a cenar tus vecinos. Sabes que la del tercero está preparando una fiesta sorpresa. Y empiezas a darte cuenta de algo incómodo: ya no puedes dejar de escuchar.",
+   "sentences": [
+    {
+     "text": "Sabes lo que van a cenar tus vecinos.",
+     "start": 122.524,
+     "end": 125.741
+    },
+    {
+     "text": "Sabes que la del tercero está preparando una fiesta sorpresa.",
+     "start": 125.921,
+     "end": 128.851
+    },
+    {
+     "text": "Y empiezas a darte cuenta de algo incómodo: ya no puedes dejar de escuchar.",
+     "start": 129.031,
+     "end": 133.106
+    }
+   ]
+  },
+  {
+   "id": "S3.3",
+   "start": 133.656,
+   "end": 135.23,
+   "text": "Los oídos no tienen párpados.",
+   "sentences": [
+    {
+     "text": "Los oídos no tienen párpados.",
+     "start": 133.656,
+     "end": 135.23
+    }
+   ]
+  },
+  {
+   "id": "S4.0",
+   "start": 136.63,
+   "end": 140.086,
+   "text": "Día tres. Mil veces. Treinta decibelios más.",
+   "sentences": [
+    {
+     "text": "Día tres.",
+     "start": 136.63,
+     "end": 137.322
+    },
+    {
+     "text": "Mil veces.",
+     "start": 137.502,
+     "end": 138.359
+    },
+    {
+     "text": "Treinta decibelios más.",
+     "start": 138.539,
+     "end": 140.086
+    }
+   ]
+  },
+  {
+   "id": "S4.1",
+   "start": 140.636,
+   "end": 154.51,
+   "text": "Una calle con tráfico anda por los setenta decibelios. Para ti, cien: como tener al lado una moto acelerando. Sales de casa con tapones. Unos buenos quitan unos treinta decibelios … justo lo que has ganado hoy.",
+   "sentences": [
+    {
+     "text": "Una calle con tráfico anda por los setenta decibelios.",
+     "start": 140.636,
+     "end": 143.418
+    },
+    {
+     "text": "Para ti, cien: como tener al lado una moto acelerando.",
+     "start": 143.598,
+     "end": 147.275
+    },
+    {
+     "text": "Sales de casa con tapones.",
+     "start": 147.455,
+     "end": 150.833
+    },
+    {
+     "text": "Unos buenos quitan unos treinta decibelios …",
+     "start": 151.013,
+     "end": 153.017
+    },
+    {
+     "text": "justo lo que has ganado hoy.",
+     "start": 153.197,
+     "end": 154.51
+    }
+   ]
+  },
+  {
+   "id": "S4.2",
+   "start": 155.06,
+   "end": 164.18,
+   "text": "Pero también descubres para qué sirve. Oyes un coche que gira la esquina antes de verlo. Oyes el silbido de una fuga de gas en la cocina del vecino, y avisas a tiempo.",
+   "sentences": [
+    {
+     "text": "Pero también descubres para qué sirve.",
+     "start": 155.06,
+     "end": 157.199
+    },
+    {
+     "text": "Oyes un coche que gira la esquina antes de verlo.",
+     "start": 157.379,
+     "end": 159.824
+    },
+    {
+     "text": "Oyes el silbido de una fuga de gas en la cocina del vecino, y avisas a tiempo.",
+     "start": 160.004,
+     "end": 164.18
+    }
+   ]
+  },
+  {
+   "id": "S4.3",
+   "start": 164.73,
+   "end": 169.01,
+   "text": "Alguien te graba adivinando lo que pasa en el piso de arriba. El vídeo se hace viral.",
+   "sentences": [
+    {
+     "text": "Alguien te graba adivinando lo que pasa en el piso de arriba.",
+     "start": 164.73,
+     "end": 167.521
+    },
+    {
+     "text": "El vídeo se hace viral.",
+     "start": 167.701,
+     "end": 169.01
+    }
+   ]
+  },
+  {
+   "id": "S5.0",
+   "start": 170.41,
+   "end": 174.086,
+   "text": "Día cuatro. Diez mil veces. Cuarenta decibelios más.",
+   "sentences": [
+    {
+     "text": "Día cuatro.",
+     "start": 170.41,
+     "end": 171.15
+    },
+    {
+     "text": "Diez mil veces.",
+     "start": 171.33,
+     "end": 172.444
+    },
+    {
+     "text": "Cuarenta decibelios más.",
+     "start": 172.624,
+     "end": 174.086
+    }
+   ]
+  },
+  {
+   "id": "S5.1",
+   "start": 174.636,
+   "end": 182.094,
+   "text": "Esta es la noche del reloj. Una habitación en silencio, de unos treinta decibelios, te suena como el tráfico de una ciudad. No duermes.",
+   "sentences": [
+    {
+     "text": "Esta es la noche del reloj.",
+     "start": 174.636,
+     "end": 175.94
+    },
+    {
+     "text": "Una habitación en silencio, de unos treinta decibelios, te suena como el tráfico de una ciudad.",
+     "start": 176.12,
+     "end": 180.74
+    },
+    {
+     "text": "No duermes.",
+     "start": 180.92,
+     "end": 182.094
+    }
+   ]
+  },
+  {
+   "id": "S5.2",
+   "start": 182.644,
+   "end": 191.58,
+   "text": "Pero en ese silencio oyes cosas que nadie ha oído sin aparatos. El corazón de la persona que tienes al lado. Si está nerviosa, lo sabes: su pulso se acelera.",
+   "sentences": [
+    {
+     "text": "Pero en ese silencio oyes cosas que nadie ha oído sin aparatos.",
+     "start": 182.644,
+     "end": 186.187
+    },
+    {
+     "text": "El corazón de la persona que tienes al lado.",
+     "start": 186.367,
+     "end": 188.329
+    },
+    {
+     "text": "Si está nerviosa, lo sabes: su pulso se acelera.",
+     "start": 188.509,
+     "end": 191.58
+    }
+   ]
+  },
+  {
+   "id": "S5.3",
+   "start": 192.13,
+   "end": 194.326,
+   "text": "Esa mañana te llama un equipo de rescate.",
+   "sentences": [
+    {
+     "text": "Esa mañana te llama un equipo de rescate.",
+     "start": 192.13,
+     "end": 194.326
+    }
+   ]
+  },
+  {
+   "id": "S5.4",
+   "start": 194.876,
+   "end": 210.476,
+   "text": "Después de un terremoto, los rescatistas hacen algo increíble: levantan el puño y todo el mundo se queda en silencio para escuchar si hay alguien bajo los escombros. Tú no necesitas ese silencio. Te tumbas sobre las ruinas… y oyes una respiración. Debajo de tres metros de hormigón.",
+   "sentences": [
+    {
+     "text": "Después de un terremoto, los rescatistas hacen algo increíble: levantan el puño y todo el mundo se queda en silencio para escuchar si hay alguien bajo los escombros.",
+     "start": 194.876,
+     "end": 203.283
+    },
+    {
+     "text": "Tú no necesitas ese silencio.",
+     "start": 203.463,
+     "end": 205.115
+    },
+    {
+     "text": "Te tumbas sobre las ruinas…",
+     "start": 205.295,
+     "end": 206.737
+    },
+    {
+     "text": "y oyes una respiración.",
+     "start": 206.917,
+     "end": 208.305
+    },
+    {
+     "text": "Debajo de tres metros de hormigón.",
+     "start": 208.485,
+     "end": 210.476
+    }
+   ]
+  },
+  {
+   "id": "S5.5",
+   "start": 211.026,
+   "end": 214.39,
+   "text": "Ese día salvas a alguien. Y el mundo entero aprende tu nombre.",
+   "sentences": [
+    {
+     "text": "Ese día salvas a alguien.",
+     "start": 211.026,
+     "end": 212.427
+    },
+    {
+     "text": "Y el mundo entero aprende tu nombre.",
+     "start": 212.607,
+     "end": 214.39
+    }
+   ]
+  },
+  {
+   "id": "S6.0",
+   "start": 215.79,
+   "end": 220.55,
+   "text": "Día cinco. Cien mil veces. Cincuenta decibelios más.",
+   "sentences": [
+    {
+     "text": "Día cinco.",
+     "start": 215.79,
+     "end": 217.445
+    },
+    {
+     "text": "Cien mil veces.",
+     "start": 217.625,
+     "end": 218.568
+    },
+    {
+     "text": "Cincuenta decibelios más.",
+     "start": 218.748,
+     "end": 220.55
+    }
+   ]
+  },
+  {
+   "id": "S6.1",
+   "start": 221.1,
+   "end": 230.521,
+   "text": "Ahora el problema es otro. Una conversación normal te llega a ciento diez decibelios, como estar en primera fila de un concierto. Tu propia voz te hace daño. Tienes que aislarte.",
+   "sentences": [
+    {
+     "text": "Ahora el problema es otro.",
+     "start": 221.1,
+     "end": 222.283
+    },
+    {
+     "text": "Una conversación normal te llega a ciento diez decibelios, como estar en primera fila de un concierto.",
+     "start": 222.463,
+     "end": 227.775
+    },
+    {
+     "text": "Tu propia voz te hace daño.",
+     "start": 227.955,
+     "end": 229.293
+    },
+    {
+     "text": "Tienes que aislarte.",
+     "start": 229.473,
+     "end": 230.521
+    }
+   ]
+  },
+  {
+   "id": "S6.2",
+   "start": 231.071,
+   "end": 245.139,
+   "text": "Te llevan a la sala más silenciosa del mundo: una cámara anecoica. Las paredes están cubiertas de cuñas de espuma que se tragan el sonido. La más silenciosa que se ha medido está por debajo de menos veinte decibelios, por debajo de lo que puede oír un oído humano.",
+   "sentences": [
+    {
+     "text": "Te llevan a la sala más silenciosa del mundo: una cámara anecoica.",
+     "start": 231.071,
+     "end": 234.779
+    },
+    {
+     "text": "Las paredes están cubiertas de cuñas de espuma que se tragan el sonido.",
+     "start": 234.959,
+     "end": 238.66
+    },
+    {
+     "text": "La más silenciosa que se ha medido está por debajo de menos veinte decibelios, por debajo de lo que puede oír un oído humano.",
+     "start": 238.84,
+     "end": 245.139
+    }
+   ]
+  },
+  {
+   "id": "S6.3",
+   "start": 245.689,
+   "end": 257.525,
+   "text": "Las personas normales que entran en una sala así cuentan que, a los pocos minutos, empiezan a oír su propio cuerpo: el corazón, la sangre, el estómago. Tú oyes todo eso como si estuvieras en una fábrica.",
+   "sentences": [
+    {
+     "text": "Las personas normales que entran en una sala así cuentan que, a los pocos minutos, empiezan a oír su propio cuerpo: el corazón, la sangre, el estómago.",
+     "start": 245.689,
+     "end": 254.728
+    },
+    {
+     "text": "Tú oyes todo eso como si estuvieras en una fábrica.",
+     "start": 254.908,
+     "end": 257.525
+    }
+   ]
+  },
+  {
+   "id": "S6.4",
+   "start": 258.075,
+   "end": 260.031,
+   "text": "Tu cuerpo es lo más ruidoso de la sala.",
+   "sentences": [
+    {
+     "text": "Tu cuerpo es lo más ruidoso de la sala.",
+     "start": 258.075,
+     "end": 260.031
+    }
+   ]
+  },
+  {
+   "id": "S7.0",
+   "start": 261.431,
+   "end": 265.509,
+   "text": "Día seis. Un millón de veces. Sesenta decibelios más.",
+   "sentences": [
+    {
+     "text": "Día seis.",
+     "start": 261.431,
+     "end": 262.119
+    },
+    {
+     "text": "Un millón de veces.",
+     "start": 262.299,
+     "end": 263.692
+    },
+    {
+     "text": "Sesenta decibelios más.",
+     "start": 263.872,
+     "end": 265.509
+    }
+   ]
+  },
+  {
+   "id": "S7.1",
+   "start": 266.059,
+   "end": 273.332,
+   "text": "Una conversación normal ya está en ciento veinte: el umbral del dolor. El mundo de fuera es, literalmente, insoportable.",
+   "sentences": [
+    {
+     "text": "Una conversación normal ya está en ciento veinte: el umbral del dolor.",
+     "start": 266.059,
+     "end": 269.891
+    },
+    {
+     "text": "El mundo de fuera es, literalmente, insoportable.",
+     "start": 270.071,
+     "end": 273.332
+    }
+   ]
+  },
+  {
+   "id": "S7.2",
+   "start": 273.882,
+   "end": 283.752,
+   "text": "Pero aquí dentro, en el silencio más absoluto que puede crear el ser humano, empiezas a oír otra cosa. Un siseo suave y constante. Viene de todas partes y de ninguna.",
+   "sentences": [
+    {
+     "text": "Pero aquí dentro, en el silencio más absoluto que puede crear el ser humano, empiezas a oír otra cosa.",
+     "start": 273.882,
+     "end": 279.46
+    },
+    {
+     "text": "Un siseo suave y constante.",
+     "start": 279.64,
+     "end": 281.472
+    },
+    {
+     "text": "Viene de todas partes y de ninguna.",
+     "start": 281.652,
+     "end": 283.752
+    }
+   ]
+  },
+  {
+   "id": "S7.3",
+   "start": 284.302,
+   "end": 285.752,
+   "text": "Son las moléculas del aire.",
+   "sentences": [
+    {
+     "text": "Son las moléculas del aire.",
+     "start": 284.302,
+     "end": 285.752
+    }
+   ]
+  },
+  {
+   "id": "S7.4",
+   "start": 286.302,
+   "end": 300.662,
+   "text": "Miles de millones de ellas chocan contra tu tímpano a cada instante, al azar, solo porque el aire está a temperatura ambiente. Siempre han estado ahí. Pero nuestro oído está ajustado casi justo por encima de ese ruido. Un poco más sensible, y oiríamos hervir el aire.",
+   "sentences": [
+    {
+     "text": "Miles de millones de ellas chocan contra tu tímpano a cada instante, al azar, solo porque el aire está a temperatura ambiente.",
+     "start": 286.302,
+     "end": 292.389
+    },
+    {
+     "text": "Siempre han estado ahí.",
+     "start": 292.569,
+     "end": 293.64
+    },
+    {
+     "text": "Pero nuestro oído está ajustado casi justo por encima de ese ruido.",
+     "start": 293.82,
+     "end": 297.636
+    },
+    {
+     "text": "Un poco más sensible, y oiríamos hervir el aire.",
+     "start": 297.816,
+     "end": 300.662
+    }
+   ]
+  },
+  {
+   "id": "S8.0",
+   "start": 302.062,
+   "end": 305.897,
+   "text": "Y aquí llegamos al límite. No el de tu cuerpo: el de la física.",
+   "sentences": [
+    {
+     "text": "Y aquí llegamos al límite.",
+     "start": 302.062,
+     "end": 303.39
+    },
+    {
+     "text": "No el de tu cuerpo: el de la física.",
+     "start": 303.57,
+     "end": 305.897
+    }
+   ]
+  },
+  {
+   "id": "S8.1",
+   "start": 306.447,
+   "end": 319.778,
+   "text": "Aunque mañana tu oído vuelva a ser diez veces más fino, no oirás nada nuevo. Solo un siseo más fuerte. Cualquier sonido más débil que ese ruido queda enterrado debajo. Da igual lo perfecto que sea tu oído: el propio aire hace ruido.",
+   "sentences": [
+    {
+     "text": "Aunque mañana tu oído vuelva a ser diez veces más fino, no oirás nada nuevo.",
+     "start": 306.447,
+     "end": 310.212
+    },
+    {
+     "text": "Solo un siseo más fuerte.",
+     "start": 310.392,
+     "end": 312.566
+    },
+    {
+     "text": "Cualquier sonido más débil que ese ruido queda enterrado debajo.",
+     "start": 312.746,
+     "end": 316.091
+    },
+    {
+     "text": "Da igual lo perfecto que sea tu oído: el propio aire hace ruido.",
+     "start": 316.271,
+     "end": 319.778
+    }
+   ]
+  },
+  {
+   "id": "S8.2",
+   "start": 320.328,
+   "end": 325.108,
+   "text": "El silencio total no existe. Ni siquiera aquí.",
+   "sentences": [
+    {
+     "text": "El silencio total no existe.",
+     "start": 320.328,
+     "end": 321.921
+    },
+    {
+     "text": "Ni siquiera aquí.",
+     "start": 322.101,
+     "end": 325.108
+    }
+   ]
+  },
+  {
+   "id": "S9.0",
+   "start": 326.508,
+   "end": 331.794,
+   "text": "Pasas semanas en la cámara. Y un día haces algo raro: chasqueas la lengua.",
+   "sentences": [
+    {
+     "text": "Pasas semanas en la cámara.",
+     "start": 326.508,
+     "end": 327.797
+    },
+    {
+     "text": "Y un día haces algo raro: chasqueas la lengua.",
+     "start": 327.977,
+     "end": 331.794
+    }
+   ]
+  },
+  {
+   "id": "S9.1",
+   "start": 332.344,
+   "end": 339.349,
+   "text": "El sonido rebota en la pared, en la puerta, en tu mano… y vuelve a ti. Con tu oído, ese eco te dibuja la habitación entera en la cabeza.",
+   "sentences": [
+    {
+     "text": "El sonido rebota en la pared, en la puerta, en tu mano…",
+     "start": 332.344,
+     "end": 335.113
+    },
+    {
+     "text": "y vuelve a ti.",
+     "start": 335.293,
+     "end": 336.039
+    },
+    {
+     "text": "Con tu oído, ese eco te dibuja la habitación entera en la cabeza.",
+     "start": 336.219,
+     "end": 339.349
+    }
+   ]
+  },
+  {
+   "id": "S9.2",
+   "start": 339.899,
+   "end": 348.753,
+   "text": "No es ciencia ficción. Hay personas ciegas que hacen exactamente esto. Se llama ecolocalización, y algunas pueden ir en bici por la calle gracias a ella.",
+   "sentences": [
+    {
+     "text": "No es ciencia ficción.",
+     "start": 339.899,
+     "end": 341.472
+    },
+    {
+     "text": "Hay personas ciegas que hacen exactamente esto.",
+     "start": 341.652,
+     "end": 344.087
+    },
+    {
+     "text": "Se llama ecolocalización, y algunas pueden ir en bici por la calle gracias a ella.",
+     "start": 344.267,
+     "end": 348.753
+    }
+   ]
+  },
+  {
+   "id": "S9.3",
+   "start": 349.303,
+   "end": 353.218,
+   "text": "Tienes el oído más fino de la historia. Y acabas de aprender a ver con él.",
+   "sentences": [
+    {
+     "text": "Tienes el oído más fino de la historia.",
+     "start": 349.303,
+     "end": 351.395
+    },
+    {
+     "text": "Y acabas de aprender a ver con él.",
+     "start": 351.575,
+     "end": 353.218
+    }
+   ]
+  },
+  {
+   "id": "S9.4",
+   "start": 353.768,
+   "end": 361.669,
+   "text": "Ahora dime tú: ¿te quedarías con este poder… o pedirías volver al silencio? Te leo en los comentarios.",
+   "sentences": [
+    {
+     "text": "Ahora dime tú: ¿te quedarías con este poder…",
+     "start": 353.768,
+     "end": 356.021
+    },
+    {
+     "text": "o pedirías volver al silencio?",
+     "start": 356.201,
+     "end": 357.751
+    },
+    {
+     "text": "Te leo en los comentarios.",
+     "start": 357.931,
+     "end": 361.669
+    }
+   ]
+  },
+  {
+   "id": "S9.5",
+   "start": 362.219,
+   "end": 367.443,
+   "text": "Esto es Hiperescala. Llevamos cada idea al límite, número a número.",
+   "sentences": [
+    {
+     "text": "Esto es Hiperescala.",
+     "start": 362.219,
+     "end": 363.273
+    },
+    {
+     "text": "Llevamos cada idea al límite, número a número.",
+     "start": 363.453,
+     "end": 367.443
+    }
+   ]
+  }
+ ]
+}

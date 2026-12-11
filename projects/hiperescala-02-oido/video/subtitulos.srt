@@ -1,0 +1,491 @@
+1
+00:00:01,199 --> 00:00:02,519
+Son las tres de la mañana.
+
+2
+00:00:02,698 --> 00:00:05,519
+En la cocina, a dos habitaciones de ti, hay un reloj.
+
+3
+00:00:05,698 --> 00:00:08,124
+Y lo oyes como si alguien estuviera dando martillazos.
+
+4
+00:00:08,673 --> 00:00:11,868
+Oyes el zumbido de la nevera.
+
+5
+00:00:12,048 --> 00:00:15,175
+Oyes a tu vecino de abajo darse la vuelta en la cama.
+
+6
+00:00:15,355 --> 00:00:19,550
+Y debajo de todo eso, un golpe sordo y constante: tu propio corazón.
+
+7
+00:00:20,100 --> 00:00:22,853
+Hace cuatro días tenías un oído normal.
+
+8
+00:00:23,033 --> 00:00:27,615
+Desde entonces, cada mañana te despiertas oyendo diez veces mejor que el día anterior.
+
+9
+00:00:27,795 --> 00:00:29,349
+Hoy, diez mil veces mejor.
+
+10
+00:00:29,899 --> 00:00:31,544
+Y dentro de dos días, un millón.
+
+11
+00:00:32,094 --> 00:00:33,621
+¿Qué se oye cuando lo oyes todo?
+
+12
+00:00:33,801 --> 00:00:34,902
+Vamos al principio.
+
+13
+00:00:36,301 --> 00:00:38,006
+Tu oído ya es una maravilla.
+
+14
+00:00:38,185 --> 00:00:41,914
+Detecta cambios en la presión del aire de veinte millonésimas de pascal.
+
+15
+00:00:42,094 --> 00:00:45,962
+Con un sonido así, tu tímpano se mueve menos que el tamaño de un átomo.
+
+16
+00:00:46,512 --> 00:00:49,837
+Para medir el sonido usamos decibelios.
+
+17
+00:00:50,017 --> 00:00:52,688
+Cero decibelios es lo más bajo que oye una persona joven.
+
+18
+00:00:52,868 --> 00:00:54,414
+Un susurro tiene unos treinta.
+
+19
+00:00:54,594 --> 00:00:56,435
+Una conversación, sesenta.
+
+20
+00:00:56,615 --> 00:01:00,667
+Y a partir de unos ciento veinte, el sonido ya no se oye: duele.
+
+21
+00:01:01,218 --> 00:01:07,176
+Y aquí está el truco: cada diez decibelios más, el sonido es diez veces más intenso.
+
+22
+00:01:07,355 --> 00:01:12,245
+Si tu oído es diez veces más fino, todo lo que oyes sube diez decibelios.
+
+23
+00:01:12,426 --> 00:01:15,381
+Si es un millón de veces más fino, sube sesenta.
+
+24
+00:01:15,930 --> 00:01:19,137
+Una conversación normal, de sesenta, pasaría a ciento veinte.
+
+25
+00:01:19,316 --> 00:01:22,513
+Recuerda ese número.
+
+26
+00:01:23,914 --> 00:01:24,688
+Día uno.
+
+27
+00:01:24,868 --> 00:01:26,043
+Diez veces más fino.
+
+28
+00:01:26,593 --> 00:01:28,368
+Al principio es casi divertido.
+
+29
+00:01:28,549 --> 00:01:31,572
+En clase oyes lo que se susurran los de la última fila.
+
+30
+00:01:31,753 --> 00:01:35,930
+En el autobús, la música de los auriculares de alguien que va tres asientos más atrás.
+
+31
+00:01:36,480 --> 00:01:40,131
+La nevera de tu casa, que antes ni notabas, ahora tiene un zumbido molesto.
+
+32
+00:01:40,311 --> 00:01:41,987
+Pero nada grave.
+
+33
+00:01:42,168 --> 00:01:44,709
+Si acaso, eres el que mejor se entera de todo.
+
+34
+00:01:46,108 --> 00:01:46,927
+Día dos.
+
+35
+00:01:47,106 --> 00:01:47,828
+Cien veces.
+
+36
+00:01:48,007 --> 00:01:49,396
+Veinte decibelios más.
+
+37
+00:01:49,945 --> 00:01:51,766
+Ahora las paredes ya no sirven de mucho.
+
+38
+00:01:51,947 --> 00:01:55,659
+Una pared normal de un piso frena unos cuarenta o cincuenta decibelios.
+
+39
+00:01:55,840 --> 00:01:59,429
+Antes, una conversación al otro lado te llegaba como un murmullo.
+
+40
+00:01:59,608 --> 00:02:01,974
+Hoy la entiendes palabra por palabra.
+
+41
+00:02:02,524 --> 00:02:05,740
+Sabes lo que van a cenar tus vecinos.
+
+42
+00:02:05,921 --> 00:02:08,850
+Sabes que la del tercero está preparando una fiesta sorpresa.
+
+43
+00:02:09,031 --> 00:02:13,105
+Y empiezas a darte cuenta de algo incómodo: ya no puedes dejar de escuchar.
+
+44
+00:02:13,656 --> 00:02:15,229
+Los oídos no tienen párpados.
+
+45
+00:02:16,629 --> 00:02:17,322
+Día tres.
+
+46
+00:02:17,502 --> 00:02:18,359
+Mil veces.
+
+47
+00:02:18,538 --> 00:02:20,086
+Treinta decibelios más.
+
+48
+00:02:20,635 --> 00:02:23,418
+Una calle con tráfico anda por los setenta decibelios.
+
+49
+00:02:23,598 --> 00:02:27,275
+Para ti, cien: como tener al lado una moto acelerando.
+
+50
+00:02:27,455 --> 00:02:30,832
+Sales de casa con tapones.
+
+51
+00:02:31,013 --> 00:02:33,016
+Unos buenos quitan unos treinta decibelios …
+
+52
+00:02:33,197 --> 00:02:34,509
+justo lo que has ganado hoy.
+
+53
+00:02:35,060 --> 00:02:37,199
+Pero también descubres para qué sirve.
+
+54
+00:02:37,378 --> 00:02:39,824
+Oyes un coche que gira la esquina antes de verlo.
+
+55
+00:02:40,003 --> 00:02:44,180
+Oyes el silbido de una fuga de gas en la cocina del vecino, y avisas a tiempo.
+
+56
+00:02:44,729 --> 00:02:47,520
+Alguien te graba adivinando lo que pasa en el piso de arriba.
+
+57
+00:02:47,700 --> 00:02:49,009
+El vídeo se hace viral.
+
+58
+00:02:50,409 --> 00:02:51,150
+Día cuatro.
+
+59
+00:02:51,330 --> 00:02:52,443
+Diez mil veces.
+
+60
+00:02:52,623 --> 00:02:54,086
+Cuarenta decibelios más.
+
+61
+00:02:54,635 --> 00:02:55,939
+Esta es la noche del reloj.
+
+62
+00:02:56,120 --> 00:03:00,740
+Una habitación en silencio, de unos treinta decibelios, te suena como el tráfico de una ciudad.
+
+63
+00:03:00,919 --> 00:03:02,093
+No duermes.
+
+64
+00:03:02,644 --> 00:03:06,187
+Pero en ese silencio oyes cosas que nadie ha oído sin aparatos.
+
+65
+00:03:06,366 --> 00:03:08,329
+El corazón de la persona que tienes al lado.
+
+66
+00:03:08,508 --> 00:03:11,580
+Si está nerviosa, lo sabes: su pulso se acelera.
+
+67
+00:03:12,129 --> 00:03:14,325
+Esa mañana te llama un equipo de rescate.
+
+68
+00:03:14,876 --> 00:03:23,282
+Después de un terremoto, los rescatistas hacen algo increíble: levantan el puño y todo el mundo se queda en silencio para escuchar si hay alguien bajo los escombros.
+
+69
+00:03:23,462 --> 00:03:25,115
+Tú no necesitas ese silencio.
+
+70
+00:03:25,294 --> 00:03:26,736
+Te tumbas sobre las ruinas…
+
+71
+00:03:26,917 --> 00:03:28,305
+y oyes una respiración.
+
+72
+00:03:28,485 --> 00:03:30,475
+Debajo de tres metros de hormigón.
+
+73
+00:03:31,026 --> 00:03:32,426
+Ese día salvas a alguien.
+
+74
+00:03:32,606 --> 00:03:34,389
+Y el mundo entero aprende tu nombre.
+
+75
+00:03:35,789 --> 00:03:37,444
+Día cinco.
+
+76
+00:03:37,625 --> 00:03:38,568
+Cien mil veces.
+
+77
+00:03:38,747 --> 00:03:40,550
+Cincuenta decibelios más.
+
+78
+00:03:41,099 --> 00:03:42,282
+Ahora el problema es otro.
+
+79
+00:03:42,462 --> 00:03:47,775
+Una conversación normal te llega a ciento diez decibelios, como estar en primera fila de un concierto.
+
+80
+00:03:47,955 --> 00:03:49,293
+Tu propia voz te hace daño.
+
+81
+00:03:49,473 --> 00:03:50,520
+Tienes que aislarte.
+
+82
+00:03:51,070 --> 00:03:54,778
+Te llevan a la sala más silenciosa del mundo: una cámara anecoica.
+
+83
+00:03:54,959 --> 00:03:58,659
+Las paredes están cubiertas de cuñas de espuma que se tragan el sonido.
+
+84
+00:03:58,840 --> 00:04:05,139
+La más silenciosa que se ha medido está por debajo de menos veinte decibelios, por debajo de lo que puede oír un oído humano.
+
+85
+00:04:05,688 --> 00:04:14,728
+Las personas normales que entran en una sala así cuentan que, a los pocos minutos, empiezan a oír su propio cuerpo: el corazón, la sangre, el estómago.
+
+86
+00:04:14,907 --> 00:04:17,524
+Tú oyes todo eso como si estuvieras en una fábrica.
+
+87
+00:04:18,074 --> 00:04:20,031
+Tu cuerpo es lo más ruidoso de la sala.
+
+88
+00:04:21,430 --> 00:04:22,119
+Día seis.
+
+89
+00:04:22,298 --> 00:04:23,692
+Un millón de veces.
+
+90
+00:04:23,872 --> 00:04:25,509
+Sesenta decibelios más.
+
+91
+00:04:26,059 --> 00:04:29,891
+Una conversación normal ya está en ciento veinte: el umbral del dolor.
+
+92
+00:04:30,071 --> 00:04:33,331
+El mundo de fuera es, literalmente, insoportable.
+
+93
+00:04:33,882 --> 00:04:39,459
+Pero aquí dentro, en el silencio más absoluto que puede crear el ser humano, empiezas a oír otra cosa.
+
+94
+00:04:39,639 --> 00:04:41,471
+Un siseo suave y constante.
+
+95
+00:04:41,651 --> 00:04:43,752
+Viene de todas partes y de ninguna.
+
+96
+00:04:44,302 --> 00:04:45,752
+Son las moléculas del aire.
+
+97
+00:04:46,302 --> 00:04:52,389
+Miles de millones de ellas chocan contra tu tímpano a cada instante, al azar, solo porque el aire está a temperatura ambiente.
+
+98
+00:04:52,569 --> 00:04:53,639
+Siempre han estado ahí.
+
+99
+00:04:53,819 --> 00:04:57,636
+Pero nuestro oído está ajustado casi justo por encima de ese ruido.
+
+100
+00:04:57,815 --> 00:05:00,661
+Un poco más sensible, y oiríamos hervir el aire.
+
+101
+00:05:02,062 --> 00:05:03,389
+Y aquí llegamos al límite.
+
+102
+00:05:03,569 --> 00:05:05,896
+No el de tu cuerpo: el de la física.
+
+103
+00:05:06,447 --> 00:05:10,211
+Aunque mañana tu oído vuelva a ser diez veces más fino, no oirás nada nuevo.
+
+104
+00:05:10,391 --> 00:05:12,565
+Solo un siseo más fuerte.
+
+105
+00:05:12,745 --> 00:05:16,091
+Cualquier sonido más débil que ese ruido queda enterrado debajo.
+
+106
+00:05:16,271 --> 00:05:19,778
+Da igual lo perfecto que sea tu oído: el propio aire hace ruido.
+
+107
+00:05:20,327 --> 00:05:21,920
+El silencio total no existe.
+
+108
+00:05:22,100 --> 00:05:25,108
+Ni siquiera aquí.
+
+109
+00:05:26,507 --> 00:05:27,797
+Pasas semanas en la cámara.
+
+110
+00:05:27,976 --> 00:05:31,793
+Y un día haces algo raro: chasqueas la lengua.
+
+111
+00:05:32,343 --> 00:05:35,112
+El sonido rebota en la pared, en la puerta, en tu mano…
+
+112
+00:05:35,293 --> 00:05:36,038
+y vuelve a ti.
+
+113
+00:05:36,218 --> 00:05:39,348
+Con tu oído, ese eco te dibuja la habitación entera en la cabeza.
+
+114
+00:05:39,899 --> 00:05:41,471
+No es ciencia ficción.
+
+115
+00:05:41,651 --> 00:05:44,086
+Hay personas ciegas que hacen exactamente esto.
+
+116
+00:05:44,266 --> 00:05:48,752
+Se llama ecolocalización, y algunas pueden ir en bici por la calle gracias a ella.
+
+117
+00:05:49,302 --> 00:05:51,394
+Tienes el oído más fino de la historia.
+
+118
+00:05:51,574 --> 00:05:53,218
+Y acabas de aprender a ver con él.
+
+119
+00:05:53,767 --> 00:05:56,021
+Ahora dime tú: ¿te quedarías con este poder…
+
+120
+00:05:56,201 --> 00:05:57,750
+o pedirías volver al silencio?
+
+121
+00:05:57,930 --> 00:06:01,668
+Te leo en los comentarios.
+
+122
+00:06:02,218 --> 00:06:03,273
+Esto es Hiperescala.
+
+123
+00:06:03,452 --> 00:06:07,442
+Llevamos cada idea al límite, número a número.
